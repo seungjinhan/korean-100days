@@ -23,7 +23,7 @@
         },
         {
           "kind": "note",
-          "text": "In speech, 예요 after a vowel often sounds like [에요]: 의사예요 → [의사에요]."
+          "text": "In fast speech, 예요 after a vowel can sound close to [에요], but the standard pronunciation is [예요]. Always write 예요: 의사예요, never 의사에요."
         }
       ],
       "examples": {
@@ -62,7 +62,7 @@
     "v2": "a university student",
     "v3": "an office worker",
     "v4": "a doctor",
-    "v5": "a teacher (polite, with 님: use it to call or talk about a teacher; about yourself, a teacher says 교사)",
+    "v5": "a teacher (polite, with 님: use it to call or talk about a teacher; about yourself, a teacher says 교사; when talking to their own students, teachers do call themselves 선생님)",
     "v6": "a cook, a chef",
     "v7": "a singer",
     "v8": "a homemaker (a person who runs the home)",
@@ -75,7 +75,7 @@
   },
   "culture": {
     "title": "Jobs and self-introductions",
-    "body": "In Korea, a self-introduction (자기소개) usually has the same parts: a greeting, your name, then what you do. 안녕하세요. 저는 린이에요. 학생이에요. At school, at a new job or at a club, you may be asked to stand up and do this in front of everyone. A short, clear introduction with a small bow is perfect.\n\nIn formal places, people use 입니다 instead of 이에요/예요: 저는 린입니다. It means the same, but it is the formal style from Day 2 (-ㅂ니다).\n\nJobs matter in Korean conversation, partly because they often become names. People call their teacher 선생님, and a shop owner or company boss 사장님. At work, coworkers are called by their job title, not their name: for example 김 과장님 (Manager Kim). The 님 at the end shows respect. Never add it to your own name or title.\n\nWhen you meet someone in business, you will probably get a 명함 (business card). Take it with both hands, look at it for a moment, and don't put it straight into your back pocket. That shows respect for the person."
+    "body": "In Korea, a self-introduction (자기소개) usually has the same parts: a greeting, your name, then what you do. 안녕하세요. 저는 린이에요. 학생이에요. At school, at a new job or at a club, you may be asked to stand up and do this in front of everyone. A short, clear introduction with a small bow is perfect.\n\nIn formal places, people use 입니다 instead of 이에요/예요: 저는 린입니다. It means the same, but it is the formal style from Day 2 (-ㅂ니다).\n\nJobs matter in Korean conversation, partly because they often become names. People call their teacher 선생님, and a shop owner or company boss 사장님. At work, coworkers are called by family name + job title, not by first name: for example 김 과장님 (Manager Kim). The 님 at the end shows respect. Never add it to your own name or title.\n\nWhen you meet someone in business, you will probably get a 명함 (business card). Take it with both hands, look at it for a moment, and don't put it straight into your back pocket. That shows respect for the person."
   },
   "extra": {
     "x1": "What do you do (for work)? A polite way to ask someone's job. -세요 shows respect, so don't use it about yourself.",
@@ -94,7 +94,7 @@
     },
     "r3": {
       "prompt": "How do you say \"I'm not a student\"?",
-      "explanation": "N이 아니에요 = is not N. 학생이 없어요 would mean \"there are no students\"."
+      "explanation": "N이 아니에요 = is not N. 저는 학생이 없어요 would mean \"I have no students\"."
     },
     "r4": {
       "prompt": "Listen and choose what you hear.",

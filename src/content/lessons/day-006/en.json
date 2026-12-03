@@ -11,7 +11,7 @@
   "grammar": {
     "g1": {
       "meaning": "Linking: the final consonant moves to the next block",
-      "explanation": "You saw this on Day 3: when the next block starts with the silent ㅇ, the 받침 moves over and starts that block. This is called 연음 (linking). 사람 + 이에요 is read [사라미에요], and 한국어 is read [한구거]. Today, look closer. The real letter moves, not the 7-sound version you learned on Day 3. At the end of a word, 옷 sounds like [옫] (ot). But in 옷이, the ㅅ moves over and keeps its own sound: [오시] (o-si), not [오디]. Double letters like ㅆ move as one: 있어요 → [이써요]. With two different letters, like ㅄ, the first stays and the second moves: 없어요 → [업써요]. The table shows each case.",
+      "explanation": "You saw this on Day 3: when the next block starts with the silent ㅇ, the 받침 moves over and starts that block. This is called 연음 (linking). 사람 + 이에요 is read [사라미에요], and 한국어 is read [한구거]. Today, look closer. Before an ending like 이 or 어요, the real letter moves, not the 7-sound version you learned on Day 3. At the end of a word, 옷 sounds like [옫] (ot). But in 옷이, the ㅅ moves over and keeps its own sound: [오시] (o-si), not [오디]. Double letters like ㅆ move as one: 있어요 → [이써요]. With two different letters, like ㅄ, the first stays and the second moves: 없어요 → [업써요]. The table shows each case.",
       "notes": [
         {
           "kind": "note",
@@ -23,7 +23,7 @@
         },
         {
           "kind": "caution",
-          "text": "Linking happens across words too, when you speak fast: 린 씨는 어느 나라 사람이에요? flows as one long sound. Don't stop between blocks."
+          "text": "Linking happens across words too: 린 씨는 어느 나라 사람이에요? flows as one long sound. But when the next part is a new word, the 7-sound version moves, not the real letter: 맛없어요 → [마덥써요]."
         }
       ],
       "examples": {
@@ -43,11 +43,11 @@
         },
         {
           "kind": "note",
-          "text": "To ask \"And you?\", say the name + 는요: 톰 씨는요? On Day 3 you added 요 to a word: 숙제요? After a consonant, 요 becomes 이요: 베트남이요?"
+          "text": "To ask \"And you?\", say the name + 는요: 톰 씨는요? On Day 3 you added 요 to a word: 숙제요? After a consonant, 요 usually becomes 이요: 베트남이요?"
         },
         {
           "kind": "note",
-          "text": "Most country names come from their own language: 베트남 (Vietnam), 인도네시아 (Indonesia), 스페인 (Spain). Others are Korean words: 한국 (Korea), 중국 (China), 미국 (the USA)."
+          "text": "Most country names come from their own language: 베트남 (Vietnam), 인도네시아 (Indonesia), 스페인 (Spain), 멕시코 (Mexico). Others are Korean words: 한국 (Korea), 중국 (China), 미국 (the USA)."
         }
       ],
       "examples": {
@@ -76,7 +76,7 @@
   },
   "culture": {
     "title": "Foreigners living in Korea",
-    "body": "Not long ago, almost everyone in Korea was Korean. Today, more than two and a half million foreign residents live there, about one in every twenty people. The largest groups come from China, Vietnam and Thailand. Many others come from the USA, Uzbekistan, the Philippines, Indonesia, Japan and more.\n\nThey come for many reasons. Some work in factories, farms and fishing towns. Some study at universities. Many marry Koreans and raise children there. Koreans call these families 다문화 가정 (multicultural families). In places like Ansan, near Seoul, whole streets have shops and restaurants from Vietnam, China, Uzbekistan and other countries.\n\nWhen Koreans learn you are a foreigner, they often ask 어느 나라 사람이에요? It is usually just friendly interest. And if you say even one sentence in Korean, you will probably hear 한국어 정말 잘해요! (Your Korean is really good!). Smile and say 감사합니다.\n\nGood news for learners: many Korean cities offer free or low-cost Korean classes for foreign residents, for example at local family centers (가족센터). If you live in Korea, ask at your city office."
+    "body": "Not long ago, almost everyone in Korea was Korean. Today, more than two and a half million foreign residents (2024) live there, about one in every twenty people. The largest groups come from China, Vietnam and Thailand. Many others come from the USA, Uzbekistan, the Philippines, Indonesia, Japan and more.\n\nThey come for many reasons. Some work in factories, farms and fishing towns. Some study at universities. Many marry Koreans and raise children there. Koreans call these families 다문화 가정 (multicultural families). In places like Ansan, near Seoul, whole streets have shops and restaurants from Vietnam, China, Uzbekistan and other countries.\n\nWhen Koreans learn you are a foreigner, they often ask 어느 나라 사람이에요? It is usually just friendly interest. And if you say even one sentence in Korean, you will probably hear 한국어 정말 잘해요! (Your Korean is really good!). Smile and say 감사합니다.\n\nGood news for learners: many Korean cities offer free or low-cost Korean classes for foreign residents, for example at local family centers (가족센터). If you live in Korea, ask at your city office."
   },
   "extra": {
     "x1": "Your Korean is really good! You will hear this often, even after one sentence. A modest reply is 아니에요, 감사합니다.",

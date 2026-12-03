@@ -21,7 +21,7 @@
         { "base": "한국말", "form": "[한궁말]", "roma": "han-gung-mal" },
         { "base": "좋아요", "form": "[조아요]", "roma": "jo-a-yo" },
         { "base": "좋다", "form": "[조타]", "roma": "jo-ta" },
-        { "base": "안녕히", "form": "[안녕히] → [안녕이]", "roma": "an-nyeong-hi" }
+        { "base": "안녕히", "form": "[안녕히] (fast speech: [안녕이])", "roma": "an-nyeong-hi" }
       ],
       "examples": [
         { "id": "g1e1", "ko": "숙제 없어요.", "roma": "suk-je eop-seo-yo" },

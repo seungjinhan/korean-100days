@@ -6,9 +6,9 @@
     "d3": "Nice to meet you. Linh, are you a student?",
     "d4": "Yes, I'm a student. And you, Sujin?",
     "d5": "I'm an office worker. Oh, what's that?",
-    "d6": "This? It's Vietnamese coffee. Here you are!",
-    "d7": "Thank you so much! See you again.",
-    "d8": "(Later, Linh leaves first.) Yes, see you again. Goodbye!"
+    "d6": "(Linh hands her a packet.) This? It's Vietnamese coffee. Here you are!",
+    "d7": "Oh, thank you so much!",
+    "d8": "(Linh has to go.) Not at all. Well then, see you again. Goodbye!"
   },
   "grammar": {
     "g1": {
@@ -45,7 +45,7 @@
         },
         {
           "kind": "note",
-          "text": "Remember the sound rules: 있어요 [이써요], 없어요 [업써요], 학생 [학쌩]. The romanization doesn't show tense sounds, so trust the audio."
+          "text": "Remember the sound rules: 있어요 [이써요] (linking), 없어요 [업써요] and 학생 [학쌩] (tense sounds). The romanization doesn't show tense sounds, so trust the audio."
         },
         {
           "kind": "note",
@@ -72,17 +72,17 @@
     "v9": "coffee",
     "v10": "we, our",
     "v11": "let's be friends",
-    "v12": "please speak casually to me (said by the older person to a younger one, never the other way)",
-    "v13": "shall we speak casually with each other? (between people of about the same age)",
+    "v12": "please speak casually to me (often said by a younger person to an older one who still speaks politely; 말씀 편하게 하세요 is even more polite)",
+    "v13": "shall we speak casually with each other? (between people of about the same age, or offered by the older person)",
     "v14": "next time"
   },
   "culture": {
     "title": "Making Korean friends",
-    "body": "In English, a friend can be any age. In Korean, 친구 usually means someone born in the same year as you. People who are older or younger are friends too, but you call them differently. A woman calls an older woman 언니 and an older man 오빠. A man calls an older woman 누나 and an older man 형. That is why Koreans often ask your age early (Day 5).\n\nAt first, new friends speak politely, with -요 at the end, like everything in this unit. When they get closer, they may switch to casual speech (반말). Someone may say 우리 말 놓을까요? (Shall we speak casually?). If you are younger, wait for the older person to offer: 말 편하게 하세요. Don't switch first with someone older.\n\nWhere can you meet Korean friends? Language exchange meetups are popular in big cities. You teach your language, and your partner teaches you Korean. Universities, churches, hobby clubs and online groups are other good places.\n\nKoreans often say 언제 밥 한번 먹어요 (let's have a meal sometime). It is often just a friendly goodbye, not a real plan. If you want to meet again, suggest a day. And don't worry about mistakes. Your Korean friends will be happy that you are learning their language."
+    "body": "In English, a friend can be any age. In Korean, 친구 usually means someone born in the same year as you. People who are older or younger are friends too, but you call them differently. A woman calls an older woman 언니 and an older man 오빠. A man calls an older woman 누나 and an older man 형. That is why Koreans often ask your age early (Day 5).\n\nAt first, new friends speak politely, with -요 at the end, like everything in this unit. When they get closer, they may switch to casual speech (반말). Friends of the same age may ask 우리 말 놓을까요? (Shall we speak casually?). With someone older, let them decide. If an older friend still speaks politely to you, you can say 말 편하게 하세요 (please speak casually to me). Don't switch to casual speech with someone older until they ask you to.\n\nWhere can you meet Korean friends? Language exchange meetups are popular in big cities. You teach your language, and your partner teaches you Korean. Universities, churches, hobby clubs and online groups are other good places.\n\nKoreans often say 언제 밥 한번 먹어요 (let's have a meal sometime). It is often just a friendly goodbye, not a real plan. If you want to meet again, suggest a day. And don't worry about mistakes. Your Korean friends will be happy that you are learning their language."
   },
   "extra": {
     "x1": "Let's be friends! (lit. \"Let's do friend.\") A warm, simple line that you often hear in dramas. 우리 = we.",
-    "x2": "Please speak casually to me. The older person says it to a younger one. Don't say it to someone older than you.",
+    "x2": "Please speak casually to me. You often say this to an older person who still speaks politely to you. It invites them to use casual speech with you. It does not mean you will speak casually back.",
     "x3": "Shall we drop the formal speech? Between people of about the same age who are getting closer. 놓을까요 sounds like [노을까요]: the ㅎ is silent.",
     "x4": "See you next time. A friendly goodbye. 다음에 = next time, 또 = again."
   },
@@ -116,9 +116,9 @@
       "explanation": "감사합니다 = Thank you (Day 2). 죄송합니다 means \"I'm sorry\"."
     },
     "r8": {
-      "prompt": "An older friend tells you 말 편하게 하세요. What do they mean?",
-      "options": { "0": "You can speak casually with me.", "1": "Please speak more slowly.", "2": "Please say it again." },
-      "explanation": "말 = speech, 편하게 = comfortably. The older person is inviting you to use casual speech."
+      "prompt": "You are younger. An older friend still speaks politely to you, so you say 말 편하게 하세요. What do you mean?",
+      "options": { "0": "Please speak more slowly.", "1": "Please speak more politely.", "2": "Please speak casually with me." },
+      "explanation": "말 = speech, 편하게 = comfortably. You are inviting the older person to use casual speech with you."
     }
   }
 }

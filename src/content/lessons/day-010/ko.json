@@ -8,8 +8,8 @@
     { "id": "d4", "speaker": "Linh", "ko": "네, 학생이에요. 수진 씨는요?", "roma": "ne, hak-saeng-i-e-yo. su-jin ssi-neun-yo" },
     { "id": "d5", "speaker": "Sujin", "ko": "저는 회사원이에요. 아, 그거 뭐예요?", "roma": "jeo-neun hoe-sa-wo-ni-e-yo. a, geu-geo mwo-ye-yo" },
     { "id": "d6", "speaker": "Linh", "ko": "이거요? 베트남 커피예요. 여기요!", "roma": "i-geo-yo? be-teu-nam keo-pi-ye-yo. yeo-gi-yo" },
-    { "id": "d7", "speaker": "Sujin", "ko": "정말 감사합니다! 또 만나요.", "roma": "jeong-mal gam-sa-ham-ni-da! tto man-na-yo" },
-    { "id": "d8", "speaker": "Linh", "ko": "네, 또 만나요. 안녕히 계세요!", "roma": "ne, tto man-na-yo. an-nyeong-hi gye-se-yo" }
+    { "id": "d7", "speaker": "Sujin", "ko": "아, 정말 감사합니다!", "roma": "a, jeong-mal gam-sa-ham-ni-da" },
+    { "id": "d8", "speaker": "Linh", "ko": "아니에요. 그럼 또 만나요. 안녕히 계세요!", "roma": "a-ni-e-yo. geu-reom tto man-na-yo. an-nyeong-hi gye-se-yo" }
   ],
   "grammar": [
     {
@@ -88,6 +88,6 @@
       "answer": 2
     },
     { "id": "r7", "type": "choice", "day": 10, "options": ["죄송합니다.", "감사합니다.", "괜찮아요."], "answer": 1 },
-    { "id": "r8", "type": "choice", "day": 10, "options": [null, null, null], "answer": 0 }
+    { "id": "r8", "type": "choice", "day": 10, "options": [null, null, null], "answer": 2 }
   ]
 }

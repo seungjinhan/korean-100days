@@ -87,7 +87,7 @@
     { "id": "r4", "type": "choice", "day": 6, "options": [null, null, null], "answer": 2 },
     { "id": "r5", "type": "choice", "day": 6, "options": ["o-di", "o-si", "ot-i"], "answer": 1 },
     { "id": "r6", "type": "listen", "day": 6, "audio": "물이 없어요.", "options": ["물이 있어요.", "옷이 없어요.", "물이 없어요."], "answer": 2 },
-    { "id": "r7", "type": "blank", "day": 6, "stem": "아, 베트남___!", "options": ["이요", "요"], "answer": 0 },
+    { "id": "r7", "type": "blank", "day": 6, "stem": "아, 베트남___!", "options": ["이요", "는요", "예요"], "answer": 0 },
     { "id": "r8", "type": "choice", "day": 6, "options": [null, null, null], "answer": 0 }
   ]
 }

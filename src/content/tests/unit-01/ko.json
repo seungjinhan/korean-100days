@@ -22,11 +22,11 @@
     { "id": "t12", "type": "listen", "day": 6, "audio": "어느 나라 사람이에요?", "options": ["무슨 일 하세요?", "이름이 뭐예요?", "어느 나라 사람이에요?"], "answer": 2 },
     { "id": "t13", "type": "choice", "day": 7, "options": ["안녕히 가세요.", "안녕히 계세요.", "안녕히 주무세요."], "answer": 1 },
     { "id": "t14", "type": "listen", "day": 7, "audio": "조심히 들어가세요.", "options": ["조심히 들어가세요.", "안녕히 주무세요.", "안녕히 계세요."], "answer": 0 },
-    { "id": "t15", "type": "blank", "day": 8, "stem": "저는 의사___.", "options": ["이에요", "예요"], "answer": 1 },
+    { "id": "t15", "type": "blank", "day": 8, "stem": "제 친구는 가수___.", "options": ["이에요", "예요"], "answer": 1 },
     { "id": "t16", "type": "blank", "day": 8, "stem": "저는 학생이 ___.", "options": ["아니에요", "없어요", "예요"], "answer": 0 },
     { "id": "t17", "type": "choice", "day": 9, "options": ["이거", "그거", "저거"], "answer": 2 },
     { "id": "t18", "type": "listen", "day": 9, "audio": "이거 하나 주세요.", "options": ["이거 뭐예요?", "이거 하나 주세요.", "그거 하나 주세요."], "answer": 1 },
-    { "id": "t19", "type": "choice", "day": 10, "options": [null, null, null], "answer": 0 },
-    { "id": "t20", "type": "blank", "day": 10, "stem": "린 씨는 학생이에요. 저___ 학생이에요.", "options": ["는", "도", "가"], "answer": 1 }
+    { "id": "t19", "type": "choice", "day": 10, "options": ["다음에 또 만나요.", "안녕히 주무세요.", "처음 뵙겠습니다."], "answer": 0 },
+    { "id": "t20", "type": "blank", "day": 10, "stem": "린 씨는 학생이에요. 저___ 학생이에요.", "options": ["가", "도", "이"], "answer": 1 }
   ]
 }

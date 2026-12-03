@@ -57,12 +57,12 @@
       "explanation": "You heard 조심히 들어가세요 = Get home safely."
     },
     "t15": {
-      "prompt": "Fill in the blank: \"I'm a doctor.\"",
-      "explanation": "의사 ends in a vowel, so add 예요: 의사예요."
+      "prompt": "Fill in the blank: \"My friend is a singer.\"",
+      "explanation": "가수 ends in a vowel, so add 예요: 제 친구는 가수예요."
     },
     "t16": {
       "prompt": "Fill in the blank: \"I'm not a student.\"",
-      "explanation": "N이 아니에요 = is not N: 학생이 아니에요. 학생이 없어요 would mean \"there are no students\"."
+      "explanation": "N이 아니에요 = is not N: 학생이 아니에요. 저는 학생이 없어요 would mean \"I have no students\"."
     },
     "t17": {
       "prompt": "The thing is far from you and from the person you're talking to. Which word do you use?",
@@ -73,13 +73,8 @@
       "explanation": "You heard 이거 하나 주세요 = One of these, please."
     },
     "t19": {
-      "prompt": "Who usually says 말 편하게 하세요 (please speak casually to me)?",
-      "options": {
-        "0": "The older person, to a younger one",
-        "1": "The younger person, to an older one",
-        "2": "A shop worker, to a customer"
-      },
-      "explanation": "The older person offers casual speech. If you are younger, wait for them to say it."
+      "prompt": "How do you say \"See you next time\"?",
+      "explanation": "다음에 = next time, 또 만나요 = see you again."
     },
     "t20": {
       "prompt": "Fill in the blank: \"Linh is a student. I'm a student, too.\"",
