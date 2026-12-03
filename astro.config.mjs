@@ -9,5 +9,9 @@ export default defineConfig({
   base: BASE,
   trailingSlash: "always",
   output: "static",
-  integrations: [sitemap({ filter: (page) => !page.includes("/admin/") }), pwa()],
+  integrations: [
+    // Not for search: the admin page, the offline fallback and the post-detail shell (its content is in ?id=).
+    sitemap({ filter: (page) => !/\/(admin|offline|info\/post)\//.test(page) }),
+    pwa(),
+  ],
 });

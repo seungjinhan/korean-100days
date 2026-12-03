@@ -132,3 +132,13 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
     expect(REGIONAL_INDICATOR.test(page(".").text)).toBe(false);
   });
 });
+
+describe.skipIf(missing)("sitemap (needs `npm run build`)", () => {
+  it("lists real pages only: no admin, offline or post-detail pages", () => {
+    const xml = readFileSync(resolve(DIST, "sitemap-0.xml"), "utf8");
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(locs.length).toBeGreaterThan(0);
+    expect(locs.some((u) => u.endsWith(`${BASE}en/learn/day-1/`))).toBe(true);
+    for (const u of locs) expect(u).not.toMatch(/\/(admin|offline|info\/post)\//);
+  });
+});
