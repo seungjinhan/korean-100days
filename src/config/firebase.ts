@@ -11,5 +11,5 @@ export const firebaseConfig = {
 
 export const PROJECT_ID = firebaseConfig.projectId;
 
-// Set after the owner's first sign-in on /admin/ (plan Task 15, Step 7).
-export const ADMIN_UID = "SET_AFTER_FIRST_LOGIN";
+// The owner's Google account (plan Task 15, Step 7). Must match isAdmin() in firestore.rules.
+export const ADMIN_UID = "v3pj7M8r1IdVD2eCyTMQQeCrKhv1";
