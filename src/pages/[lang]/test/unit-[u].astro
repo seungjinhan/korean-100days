@@ -51,7 +51,9 @@ const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
       <button type="button" class="btn" id="test-retake">{t(lang, "test.retake")}</button>
     </div>
 
-    <SpeedControl lang={lang} />
+    <div class="speed">
+      <SpeedControl lang={lang} name="speed-test" />
+    </div>
     <p class="audio-status" id="audio-status" role="status"></p>
 
     <form id="test-form" novalidate>
@@ -69,6 +71,9 @@ const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
 <style>
   form > .btn {
     margin-top: var(--space-6);
+  }
+  .speed {
+    margin-bottom: var(--space-5);
   }
   .audio-status {
     position: sticky;

@@ -66,6 +66,10 @@ describe.skipIf(missing)("unit test pages (needs `npm run build`)", () => {
       expect(speed).toHaveLength(1);
       expect(speed[0].querySelector("legend")?.text).toBe(t("en", "audio.speed"));
       expect(speed[0].querySelectorAll("input[type=radio]").map((i) => i.getAttribute("value"))).toEqual(["slow", "normal", "fast"]);
+      const scope = Object.keys(speed[0].attributes).find((n) => n.startsWith("data-astro-cid-"))!;
+      const svgs = speed[0].querySelectorAll("svg.seg__check");
+      expect(svgs).toHaveLength(3);
+      svgs.forEach((svg) => expect(svg.hasAttribute(scope)).toBe(true));
       expect(d.querySelector("#audio-status")?.getAttribute("role")).toBe("status");
       expect(d.querySelector(".unit-test")?.getAttribute("data-unavailable")).toBe(t("en", "audio.unavailable"));
       expect(d.querySelector("form")!.querySelector("fieldset[data-speed]")).toBeNull();

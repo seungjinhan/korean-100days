@@ -7,9 +7,10 @@ import { SPEEDS } from "../lib/speed";
 
 interface Props {
   lang: Lang;
+  /** Radio group name; give each instance on a page its own. */
+  name?: string;
 }
-const { lang } = Astro.props;
-const check = '<svg class="seg__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+const { lang, name = "speed" } = Astro.props;
 ---
 
 <fieldset class="seg" data-speed>
@@ -18,9 +19,11 @@ const check = '<svg class="seg__check" width="16" height="16" viewBox="0 0 24 24
     {
       SPEEDS.map((value) => (
         <label class="seg__opt">
-          <input type="radio" name="speed" value={value} checked={value === "normal"} />
+          <input type="radio" name={name} value={value} checked={value === "normal"} />
           <span>
-            <Fragment set:html={check} />
+            <svg class="seg__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+              <path d="M5 12l5 5 9-10" />
+            </svg>
             {t(lang, `audio.speed-${value}`)}
           </span>
         </label>

@@ -115,6 +115,11 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
       );
       expect(speed.querySelector("input:checked")?.getAttribute("value")).toBe("normal");
       expect(main().querySelectorAll("fieldset[data-speed]")).toHaveLength(1);
+      // Scoped CSS only matches markup that carries the component's scope attribute (set:html would not).
+      const svg = speed.querySelector("svg.seg__check")!;
+      const scope = Object.keys(speed.attributes).find((n) => n.startsWith("data-astro-cid-"))!;
+      expect(scope).toBeTruthy();
+      expect(svg.hasAttribute(scope)).toBe(true);
     });
 
     it("has a progressbar, one action button and a Previous link", () => {
