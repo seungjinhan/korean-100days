@@ -62,7 +62,10 @@ function init(root: HTMLElement): void {
       const label = document.createElement("a");
       label.href = `#${item.id}`;
       const prompt = item.querySelector(".quiz-item__prompt")!.textContent;
-      const stem = item.querySelector(".quiz-item__stem")?.textContent?.replace(/\s+/g, " ").trim();
+      // The stem's blank holds a screen-reader word; show "___" to sighted users instead.
+      const stemEl = item.querySelector(".quiz-item__stem")?.cloneNode(true) as HTMLElement | undefined;
+      stemEl?.querySelectorAll(".blank").forEach((b) => b.replaceWith("___"));
+      const stem = stemEl?.textContent?.replace(/\s+/g, " ").trim();
       label.textContent = `${items.indexOf(item) + 1}. ${prompt}${stem ? ` ${stem}` : ""}`;
       li.appendChild(label);
       if (lessonDays.has(w.day)) {
