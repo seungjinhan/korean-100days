@@ -1,0 +1,112 @@
+{
+  "title": "Menanyakan nama seseorang",
+  "dialogue": {
+    "d1": "Siapa namamu?",
+    "d2": "Saya Linh.",
+    "d3": "Maaf? Linh?",
+    "d4": "Ya, betul. Siapa namamu?",
+    "d5": "Saya Kim Minsu.",
+    "d6": "Minsu, senang berkenalan denganmu."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Konsonan aspirasi dan konsonan tegang",
+      "explanation": "Bahasa Korea punya tiga jenis bunyi k, t, p, dan c. Biasa: ㄱ ㄷ ㅂ ㅈ, yang sudah kamu pelajari pada Hari 2. Bunyinya lembut, dengan sedikit embusan napas. Aspirasi (거센소리): ㅋ ㅌ ㅍ ㅊ. Kamu mengucapkannya dengan embusan napas yang kuat. ㅋ, ㅌ, dan ㅊ menambahkan satu goresan pada ㄱ, ㄷ, dan ㅈ. ㅍ adalah bentuk baru yang dibuat dari ㅂ. Tegang (된소리): ㄲ ㄸ ㅃ ㅉ ㅆ. Masing-masing menggandakan huruf biasanya. Kencangkan tenggorokanmu dan keluarkan hampir tidak ada napas. ㅅ hanya punya dua jenis: ㅅ dan ㅆ. Coba ini: pegang selembar kertas di depan mulutmu. Dengan ㅋ kertas bergerak banyak, dengan ㄱ sedikit, dan dengan ㄲ hampir tidak bergerak.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Bunyi-bunyi ini mengubah arti: 달 (bulan), 탈 (topeng), dan 딸 (anak perempuan) adalah tiga kata yang berbeda. Dengarkan contohnya berkali-kali."
+        },
+        {
+          "kind": "note",
+          "text": "Kamu sudah mengenal satu bunyi tegang: 씨 dalam 민수 씨. Dengan ㅋ ㅌ ㅍ ㅊ, sekarang kamu sudah mengenal semua 14 konsonan dasar, ditambah 5 konsonan ganda."
+        }
+      ],
+      "examples": {
+        "g1e1": "bulan, topeng, anak perempuan",
+        "g1e2": "api, rumput, tanduk",
+        "g1e3": "tidur, dingin, asin",
+        "g1e4": "membeli, murah"
+      }
+    },
+    "g2": {
+      "meaning": "Saya adalah N; itu adalah N",
+      "explanation": "이름이 뭐예요? berarti \"Siapa namamu?\" (harfiah \"Apa namamu?\"). 이름 = nama, 뭐 = apa, dan 예요 = adalah. 이 setelah 이름 menandai subjek: \"nama\" adalah hal yang ditanyakan. Untuk menjawab, ucapkan 저는 + namamu + 이에요 atau 예요. 저는 berarti \"saya\" atau \"kalau soal saya\". Jika nama berakhir dengan konsonan (ada 받침), tambahkan 이에요: 린 → 린이에요. Jika berakhir dengan vokal, tambahkan 예요: 민수 → 민수예요. Kamu akan mempelajari 이에요/예요 lebih lanjut pada Hari 8.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Dengan 이에요, 받침 pindah ke blok berikutnya, seperti yang kamu pelajari pada Hari 3: 린이에요 terdengar seperti ri-ni-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Orang Korea jarang mengatakan \"mu\" atau \"kamu\". 이름이 뭐예요? sudah berarti \"Siapa namamu?\""
+        },
+        {
+          "kind": "caution",
+          "text": "Dengan orang yang lebih tua atau di tempat formal, 이름이 뭐예요? bisa terdengar terlalu langsung. Lihat pertanyaan sopan di Kalimat tambahan."
+        }
+      ],
+      "examples": {
+        "g2e1": "Saya Jia.",
+        "g2e2": "Saya Park Jihun.",
+        "g2e3": "Apa itu?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "nama",
+    "v2": "apa",
+    "v3": "adalah (setelah konsonan)",
+    "v4": "adalah (setelah vokal)",
+    "v5": "penanda topik (setelah vokal): 저는 = kalau soal saya, saya",
+    "v6": "sebutan hormat setelah nama orang lain (seperti Tuan/Nona): 민수 씨; jangan pernah untuk namamu sendiri",
+    "v7": "nama keluarga, marga",
+    "v8": "nama (bentuk hormat: hanya untuk nama orang lain, jangan pernah untuk namamu sendiri)",
+    "v9": "siapa",
+    "v10": "penanda subjek (setelah konsonan): 이름이"
+  },
+  "culture": {
+    "title": "Cara kerja nama orang Korea",
+    "body": "Kebanyakan nama Korea terdiri dari tiga suku kata, seperti 김민수. Nama keluarga (성) ada di depan: 김. Nama diri menyusul di belakangnya: 민수. Kebanyakan nama keluarga satu suku kata, dan kebanyakan nama diri dua suku kata.\n\nBeberapa nama keluarga sangat umum. Sekitar satu dari lima orang Korea bermarga 김 (Kim). 이 (Lee) dan 박 (Park) menyusul. Ketiganya bersama-sama mencakup hampir separuh penduduk. Itulah salah satu alasan orang Korea jarang memanggil orang hanya dengan nama keluarganya.\n\nLalu bagaimana cara memanggil seseorang? Dengan orang seusiamu atau yang lebih muda, pakai nama lengkap atau nama diri, ditambah 씨: 김민수 씨 atau 민수 씨. Jangan memanggil orang yang kamu hormati dengan 김 씨. Itu bisa terdengar kasar. Untuk orang yang lebih tua, guru, atau atasan, orang Korea memakai gelar, seperti 선생님 (guru), sering bersama nama keluarga: 김 선생님.\n\nDi Korea, perempuan biasanya tetap memakai nama keluarganya sendiri setelah menikah. Anak-anak biasanya memakai nama keluarga ayahnya.\n\nSaat menyebutkan namamu kepada orang Korea, ucapkan perlahan. Nama asing ditulis dalam Hangul menurut bunyinya, jadi Linh menjadi 린 dan Tom menjadi 톰."
+  },
+  "extra": {
+    "x1": "Boleh saya tahu nama Anda? Sangat sopan. Pakai dengan orang yang lebih tua dan pelanggan. 성함 = nama (bentuk hormat). Jangan pernah dipakai untuk namamu sendiri.",
+    "x2": "Siapa namamu? Santai: untuk anak-anak, atau antarteman muda. Jangan dipakai dengan orang dewasa yang tidak kamu kenal.",
+    "x3": "Siapa itu? / Siapa Anda? Diucapkan di pintu, atau saat orang asing muncul. Kamu sering mendengarnya di drama.",
+    "x4": "Kamu Linh, kan? (harfiah \"Linh, ya?\") Pakai untuk memastikan nama dengan orang seusiamu."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bagaimana cara menanyakan \"Siapa namamu?\"",
+      "explanation": "이름이 뭐예요? = Siapa namamu? 이름 = nama, 뭐 = apa."
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Saya Linh.\"",
+      "explanation": "린 berakhir dengan konsonan (ㄴ), jadi tambahkan 이에요: 린이에요."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Saya Jia.\"",
+      "explanation": "지아 berakhir dengan vokal, jadi tambahkan 예요: 지아예요."
+    },
+    "r4": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 저는 김민수예요 = Saya Kim Minsu."
+    },
+    "r5": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 딸 (ttal, anak perempuan). ㄸ itu tegang: tenggorokan kencang dan hampir tidak ada napas."
+    },
+    "r6": {
+      "prompt": "Manakah yang merupakan konsonan tegang (ganda)?",
+      "explanation": "ㄲ itu tegang. ㅋ itu aspirasi (embusan napas yang kuat), dan ㄱ itu biasa."
+    },
+    "r7": {
+      "prompt": "Dalam 김민수, bagian manakah yang merupakan nama keluarga?",
+      "explanation": "Nama keluarga ada di depan: 김. 민수 adalah nama diri."
+    },
+    "r8": {
+      "prompt": "Manakah yang BUKAN cara sopan untuk memanggil Kim Minsu?",
+      "explanation": "Nama keluarga + 씨 (김 씨) bisa terdengar kasar. Pakai 민수 씨 atau 김민수 씨."
+    }
+  }
+}

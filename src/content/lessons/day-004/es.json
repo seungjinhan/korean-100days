@@ -1,0 +1,112 @@
+{
+  "title": "Preguntar el nombre de alguien",
+  "dialogue": {
+    "d1": "¿Cómo te llamas?",
+    "d2": "Me llamo Linh.",
+    "d3": "¿Perdón? ¿Linh?",
+    "d4": "Sí, así es. ¿Y tú, cómo te llamas?",
+    "d5": "Me llamo Kim Minsu.",
+    "d6": "Minsu, espero que nos llevemos bien."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Consonantes aspiradas y tensas",
+      "explanation": "El coreano tiene tres tipos de sonidos k, t, p y ch. Simples: ㄱ ㄷ ㅂ ㅈ, que aprendiste en el Día 2. Son suaves, con poco aire. Aspiradas (거센소리): ㅋ ㅌ ㅍ ㅊ. Se dicen con una fuerte exhalación de aire. ㅋ, ㅌ y ㅊ añaden un trazo a ㄱ, ㄷ y ㅈ. ㅍ es una forma nueva que sale de ㅂ. Tensas (된소리): ㄲ ㄸ ㅃ ㅉ ㅆ. Cada una duplica la letra simple. Tensa la garganta y deja salir casi nada de aire. ㅅ solo tiene dos tipos: ㅅ y ㅆ. Prueba esto: sostén un papel delante de la boca. Con ㅋ se mueve mucho, con ㄱ un poco y con ㄲ casi nada.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Estos sonidos cambian el significado: 달 (luna), 탈 (máscara) y 딸 (hija) son tres palabras distintas. Escucha los ejemplos muchas veces."
+        },
+        {
+          "kind": "note",
+          "text": "Ya conoces un sonido tenso: el 씨 de 민수 씨. Con ㅋ ㅌ ㅍ ㅊ, ya conoces las 14 consonantes básicas, más las 5 dobles."
+        }
+      ],
+      "examples": {
+        "g1e1": "luna, máscara, hija",
+        "g1e2": "fuego, hierba, cuerno",
+        "g1e3": "dormir, tener frío, estar salado",
+        "g1e4": "comprar, ser barato"
+      }
+    },
+    "g2": {
+      "meaning": "Soy N; es N",
+      "explanation": "이름이 뭐예요? significa \"¿Cómo te llamas?\" (lit. \"¿Cuál es tu nombre?\"). 이름 = nombre, 뭐 = qué, y 예요 = es. El 이 después de 이름 marca el sujeto: \"nombre\" es de lo que trata la pregunta. Para responder, di 저는 + tu nombre + 이에요 o 예요. 저는 significa \"yo\" o \"en cuanto a mí\". Si el nombre termina en consonante (tiene 받침), agrega 이에요: 린 → 린이에요. Si termina en vocal, agrega 예요: 민수 → 민수예요. Estudiarás 이에요/예요 más a fondo en el Día 8.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Con 이에요, el 받침 se pasa a la sílaba siguiente, como aprendiste en el Día 3: 린이에요 suena ri-ni-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Los coreanos casi nunca dicen \"tu\". 이름이 뭐예요? ya significa \"¿Cuál es tu nombre?\""
+        },
+        {
+          "kind": "caution",
+          "text": "Con personas mayores o en lugares formales, 이름이 뭐예요? puede sonar demasiado directo. Mira la pregunta cortés en Más frases."
+        }
+      ],
+      "examples": {
+        "g2e1": "Me llamo Jia.",
+        "g2e2": "Me llamo Park Jihun.",
+        "g2e3": "¿Qué es?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "nombre",
+    "v2": "qué",
+    "v3": "soy, es, eres (después de consonante)",
+    "v4": "soy, es, eres (después de vocal)",
+    "v5": "partícula de tema (después de vocal): 저는 = en cuanto a mí, yo",
+    "v6": "señor, señora (después del nombre de otra persona: 민수 씨; nunca después del tuyo)",
+    "v7": "apellido",
+    "v8": "nombre (honorífico: solo para el nombre de otra persona, nunca el tuyo)",
+    "v9": "quién",
+    "v10": "partícula de sujeto (después de consonante): 이름이"
+  },
+  "culture": {
+    "title": "Cómo funcionan los nombres coreanos",
+    "body": "La mayoría de los nombres coreanos tienen tres sílabas, como 김민수. El apellido (성) va primero: 김. El nombre de pila va después: 민수. La mayoría de los apellidos tienen una sílaba y la mayoría de los nombres de pila tienen dos.\n\nAlgunos apellidos son muy comunes. Aproximadamente una de cada cinco personas en Corea es 김 (Kim). Siguen 이 (Lee) y 박 (Park). Juntos, estos tres cubren casi la mitad del país. Esa es una razón por la que los coreanos casi nunca llaman a alguien solo por el apellido.\n\nEntonces, ¿cómo llamar a alguien? Con personas de tu edad o más jóvenes, usa el nombre completo o el nombre de pila, más 씨: 김민수 씨 o 민수 씨. No llames 김 씨 a alguien a quien respetas. Puede sonar grosero. Con personas mayores, un profesor o un jefe, los coreanos usan un título, como 선생님 (profesor o profesora), a menudo con el apellido: 김 선생님.\n\nEn Corea, las mujeres normalmente conservan su apellido al casarse. Los hijos suelen llevar el apellido del padre.\n\nCuando le digas tu nombre a una persona coreana, dilo despacio. Los nombres extranjeros se escriben en hangul según su sonido, así que Linh se convierte en 린 y Tom en 톰."
+  },
+  "extra": {
+    "x1": "¿Me permite preguntar su nombre? Muy cortés. Úsalo con personas mayores y clientes. 성함 = nombre (honorífico). Nunca lo uses para tu propio nombre.",
+    "x2": "¿Cómo te llamas? Informal: para niños, o entre amigos jóvenes. No lo uses con adultos que no conoces.",
+    "x3": "¿Quién es? / ¿Quién eres? Se dice en la puerta, o cuando aparece un desconocido. Lo oyes todo el tiempo en los dramas.",
+    "x4": "¿Eres Linh? (lit. \"¿Linh, verdad?\") Úsalo para confirmar un nombre con alguien de tu edad."
+  },
+  "review": {
+    "r1": {
+      "prompt": "¿Cómo preguntas \"¿Cómo te llamas?\"",
+      "explanation": "이름이 뭐예요? = ¿Cómo te llamas? 이름 = nombre, 뭐 = qué."
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Me llamo Linh.\"",
+      "explanation": "린 termina en consonante (ㄴ), así que agrega 이에요: 린이에요."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Me llamo Jia.\"",
+      "explanation": "지아 termina en vocal, así que agrega 예요: 지아예요."
+    },
+    "r4": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 저는 김민수예요 = Me llamo Kim Minsu."
+    },
+    "r5": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 딸 (ttal, hija). ㄸ es tensa: garganta tensa y casi nada de aire."
+    },
+    "r6": {
+      "prompt": "¿Cuál es una consonante tensa (doble)?",
+      "explanation": "ㄲ es tensa. ㅋ es aspirada (con una fuerte exhalación de aire) y ㄱ es simple."
+    },
+    "r7": {
+      "prompt": "En 김민수, ¿qué parte es el apellido?",
+      "explanation": "El apellido va primero: 김. 민수 es el nombre de pila."
+    },
+    "r8": {
+      "prompt": "¿Cuál NO es una forma cortés de llamar a Kim Minsu?",
+      "explanation": "Apellido + 씨 (김 씨) puede sonar grosero. Usa 민수 씨 o 김민수 씨."
+    }
+  }
+}

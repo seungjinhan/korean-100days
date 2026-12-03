@@ -1,0 +1,124 @@
+{
+  "title": "Repaso: conocer a alguien nuevo",
+  "dialogue": {
+    "d1": "Hola. Mucho gusto. Soy Lee Sujin.",
+    "d2": "Ah, hola. Soy Linh. Soy vietnamita.",
+    "d3": "Mucho gusto. Linh, ¿eres estudiante?",
+    "d4": "Sí, soy estudiante. ¿Y tú, Sujin?",
+    "d5": "Soy oficinista. Ah, ¿qué es eso?",
+    "d6": "(Linh le da un paquetito.) ¿Esto? Es café vietnamita. ¡Toma!",
+    "d7": "¡Ah, muchas gracias!",
+    "d8": "(Linh tiene que irse.) De nada. Bueno, nos vemos otra vez. ¡Adiós!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Repaso de la Unidad 1: las palabras cortas después de un sustantivo",
+      "explanation": "En la Unidad 1 conociste tres palabras cortas (partículas) que van justo después de un sustantivo. 은/는 marca el tema, de lo que estás hablando: 저는 = en cuanto a mí (Días 4–5). 이/가 marca el sujeto: 이름이 뭐예요? (Día 4), 학생이 아니에요 (Día 8). 도 significa \"también\": 저도 (Día 1). Las dos primeras tienen dos formas. Después de consonante, usa 은 e 이. Después de vocal, usa 는 y 가. 도 nunca cambia. La tabla muestra las tres con cuatro sustantivos.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "도 reemplaza a 은/는 y a 이/가. Di 저도 학생이에요, nunca 저는도."
+        },
+        {
+          "kind": "note",
+          "text": "Después de una consonante, el 받침 se enlaza con la partícula (Día 6): 이름이 → [이르미], 이쪽은 → [이쪼근]."
+        },
+        {
+          "kind": "caution",
+          "text": "En el habla diaria, los coreanos a menudo omiten 은/는 e 이/가 (저 학생 아니에요). Pero 도 nunca se omite, porque cambia el significado."
+        }
+      ],
+      "examples": {
+        "g1e1": "Soy vietnamita.",
+        "g1e2": "Esta es mi amiga Sujin.",
+        "g1e3": "¿Cómo te llamas?",
+        "g1e4": "Yo también soy estudiante."
+      }
+    },
+    "g2": {
+      "meaning": "Repaso de la Unidad 1: terminaciones de oración para \"es\", \"no es\", \"hay\" y \"no hay\"",
+      "explanation": "Con estas pocas terminaciones ya puedes decir mucho. N이에요/예요 = (es) N (Días 4 y 8): 이에요 después de consonante, 예요 después de vocal. N이/가 아니에요 = (no es) N (Día 8). N 있어요 / N 없어요 = hay N / no hay N, o tengo N / no tengo N (Día 3). Para hacer una pregunta, usa la misma oración subiendo la voz. También aprendiste muchas frases hechas, como 감사합니다 (Día 2), 만나서 반갑습니다 (Día 5) y 안녕히 가세요 / 안녕히 계세요 (Día 7). Apréndelas como bloques completos.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Dos ortografías para recordar: 이에요 (nunca 이예요) y 아니에요 (nunca 아니예요)."
+        },
+        {
+          "kind": "note",
+          "text": "Recuerda las reglas de sonido: 있어요 [이써요] (enlace), 없어요 [업써요] y 학생 [학쌩] (sonidos tensos). La romanización no muestra los sonidos tensos, así que confía en el audio."
+        },
+        {
+          "kind": "note",
+          "text": "Lo siguiente es el examen de la Unidad 1. Tiene 20 preguntas de los Días 1–10. Si fallas una, el examen te indica a qué Día volver."
+        }
+      ],
+      "examples": {
+        "g2e1": "Sujin es oficinista.",
+        "g2e2": "¿Esto es café?",
+        "g2e3": "No, no es café. Es leche.",
+        "g2e4": "¿Alguna pregunta? Sí, tengo una."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "mucho gusto (formal; Día 1)",
+    "v2": "mucho gusto (Día 5)",
+    "v3": "estudiante (Día 8)",
+    "v4": "oficinista (Día 8)",
+    "v5": "eso (cosa cerca de ti; Día 9)",
+    "v6": "aquí tienes (Día 2)",
+    "v7": "nos vemos otra vez (Día 7)",
+    "v8": "adiós (lo dice quien se va, a quien se queda; Día 7)",
+    "v9": "café",
+    "v10": "nosotros, nuestro",
+    "v11": "seamos amigos",
+    "v12": "por favor háblame con confianza (lo suele decir una persona más joven a otra mayor que todavía le habla con cortesía; 말씀 편하게 하세요 es aún más cortés)",
+    "v13": "¿hablamos con confianza entre nosotros? (entre personas de edad parecida, o lo ofrece la persona mayor)",
+    "v14": "la próxima vez"
+  },
+  "culture": {
+    "title": "Hacer amistades coreanas",
+    "body": "En español, un amigo o una amiga puede ser de cualquier edad. En coreano, 친구 suele ser alguien que nació el mismo año que tú. Las personas mayores o menores también son amigas, pero las llamas de otra manera. Una mujer llama 언니 a una mujer mayor y 오빠 a un hombre mayor. Un hombre llama 누나 a una mujer mayor y 형 a un hombre mayor. Por eso los coreanos suelen preguntar tu edad pronto (Día 5).\n\nAl principio, las amistades nuevas hablan con cortesía, con -요 al final, como todo en esta unidad. Cuando se acercan, pueden pasar al habla informal (반말). Amistades de la misma edad pueden preguntar 우리 말 놓을까요? (¿Nos hablamos con confianza?). Con alguien mayor, deja que decida esa persona. Si una amistad mayor todavía te habla con cortesía, puedes decir 말 편하게 하세요 (por favor háblame con confianza). No pases al habla informal con alguien mayor hasta que te lo pida.\n\n¿Dónde puedes conocer amistades coreanas? Los encuentros de intercambio de idiomas son populares en las grandes ciudades. Tú enseñas tu idioma y tu pareja de intercambio te enseña coreano. Las universidades, las iglesias, los clubes de pasatiempos y los grupos en línea son otros buenos lugares.\n\nLos coreanos suelen decir 언제 밥 한번 먹어요 (comamos juntos algún día). A menudo es solo una despedida amable, no un plan real. Si quieres volver a verte con alguien, propón un día. Y no te preocupes por los errores. Tus amistades coreanas se alegrarán de que aprendas su idioma."
+  },
+  "extra": {
+    "x1": "¡Seamos amigos! (lit. \"Hagamos amistad\".) Una frase cálida y simple que se oye a menudo en los dramas. 우리 = nosotros.",
+    "x2": "Por favor háblame con confianza. Se suele decir a una persona mayor que todavía te habla con cortesía. La invita a usar el habla informal contigo. No significa que tú le hablarás de forma informal.",
+    "x3": "¿Dejamos el trato formal? Entre personas de edad parecida que se están acercando. 놓을까요 suena [노을까요]: la ㅎ es muda.",
+    "x4": "Nos vemos la próxima vez. Una despedida amistosa. 다음에 = la próxima vez, 또 = otra vez."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Alguien pregunta 어느 나라 사람이에요? ¿Qué respuesta encaja?",
+      "explanation": "La pregunta es por tu país: 저는 베트남 사람이에요 (Día 6)."
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Sujin es oficinista.\"",
+      "explanation": "회사원 termina en consonante (ㄴ), así que agrega 이에요 (Día 8)."
+    },
+    "r3": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 만나서 반갑습니다 = Mucho gusto (Día 5)."
+    },
+    "r4": {
+      "prompt": "Linh se va y Sujin se queda. ¿Qué le dice Sujin a Linh?",
+      "explanation": "A quien se va se le dice 안녕히 가세요 (Día 7)."
+    },
+    "r5": {
+      "prompt": "Completa el espacio: \"No, no es café.\"",
+      "explanation": "커피 termina en vocal, así que lleva 가: 커피가 아니에요 (Día 8)."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 이거요? 베트남 커피예요. 여기요! = ¿Esto? Es café vietnamita. ¡Toma!"
+    },
+    "r7": {
+      "prompt": "Una nueva amistad te da un pequeño regalo. ¿Qué dices?",
+      "explanation": "감사합니다 = Gracias (Día 2). 죄송합니다 significa \"lo siento\"."
+    },
+    "r8": {
+      "prompt": "Eres más joven. Una amistad mayor todavía te habla con cortesía, así que dices 말 편하게 하세요. ¿Qué quieres decir?",
+      "options": { "0": "Por favor habla más despacio.", "1": "Por favor habla con más cortesía.", "2": "Por favor háblame con confianza." },
+      "explanation": "말 = habla, 편하게 = con comodidad. Invitas a la persona mayor a usar el habla informal contigo."
+    }
+  }
+}

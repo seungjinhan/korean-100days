@@ -1,0 +1,121 @@
+{
+  "title": "Tự giới thiệu bản thân",
+  "dialogue": {
+    "d1": "Xin chào. Tôi là Park Jihun.",
+    "d2": "Xin chào. Tôi là Linh. Tôi là người Việt Nam.",
+    "d3": "Linh, bạn là học sinh à?",
+    "d4": "Vâng, tôi là học sinh. Jihun, bạn cũng là học sinh à?",
+    "d5": "Không, tôi không phải học sinh. Tôi là bác sĩ.",
+    "d6": "Ồ, vậy à? Rất vui được gặp bạn, Jihun."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tôi là N; đó là N",
+      "explanation": "Bạn đã gặp mẫu này ở Ngày 4 với tên người. Giờ hãy dùng cho nghề nghiệp và các danh từ khác. 이에요 và 예요 đều có nghĩa là \"là\". Hãy nhìn khối cuối của danh từ. Nếu có 받침 (○ trong bảng), thêm 이에요: 학생 → 학생이에요. Nếu kết thúc bằng nguyên âm (×), thêm 예요: 의사 → 의사예요. Để hỏi, dùng đúng những từ đó với giọng lên cao: 학생이에요? = Bạn là học sinh à? Tiếng Hàn không có từ riêng cho \"một\" hay \"cái\", và cùng một dạng dùng được cho tôi, bạn, anh ấy, cô ấy và nó.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Một lỗi chính tả rất hay gặp: đừng bao giờ viết 이예요. Phải là 학생이에요, không phải 학생이예요."
+        },
+        {
+          "kind": "note",
+          "text": "Với 이에요, 받침 chuyển sang khối sau (Ngày 6): 회사원이에요 nghe như [회사워니에요]. Nhưng ㅇ thì ở lại: 학생이에요 là hak-saeng-i-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Khi nói nhanh, 예요 sau nguyên âm có thể nghe gần với [에요], nhưng cách phát âm chuẩn là [예요]. Hãy luôn viết 예요: 의사예요, không bao giờ viết 의사에요."
+        }
+      ],
+      "examples": {
+        "g1e1": "Tôi là nhân viên văn phòng.",
+        "g1e2": "Jia là ca sĩ.",
+        "g1e3": "Bạn tôi là đầu bếp.",
+        "g1e4": "Bạn là giáo viên à?"
+      }
+    },
+    "g2": {
+      "meaning": "Tôi không phải N; đó không phải N",
+      "explanation": "Để nói \"không phải\", dùng 아니에요 (không phải là). Trước nó, danh từ đi kèm một từ nhỏ đánh dấu chủ ngữ: 이 sau phụ âm, 가 sau nguyên âm. 학생 → 학생이 아니에요 (Tôi không phải học sinh). 의사 → 의사가 아니에요 (Tôi không phải bác sĩ). Bạn đã biết 아니에요 từ Ngày 2, khi nó có nghĩa là \"không có gì\" để đáp lại lời cảm ơn. Đó là cùng một từ: \"(Không) phải vậy đâu.\"",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Hãy viết 아니에요, không bao giờ viết 아니예요."
+        },
+        {
+          "kind": "note",
+          "text": "Đừng nhầm 아니요 với 아니에요. 아니요 là câu trả lời \"không\". 아니에요 kết thúc một câu: \"không phải là\". Bạn có thể dùng cả hai: 아니요, 학생이 아니에요."
+        },
+        {
+          "kind": "note",
+          "text": "Trong lời nói hằng ngày, người ta thường bỏ 이/가: 저 학생 아니에요. Bạn sẽ nghe kiểu này trong phần Câu mở rộng."
+        }
+      ],
+      "examples": {
+        "g2e1": "Tôi không phải học sinh.",
+        "g2e2": "Minsu không phải bác sĩ.",
+        "g2e3": "Không, tôi không phải người Hàn."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "học sinh",
+    "v2": "sinh viên đại học",
+    "v3": "nhân viên văn phòng",
+    "v4": "bác sĩ",
+    "v5": "giáo viên (lịch sự, kèm 님: dùng để gọi hoặc nói về một giáo viên; khi nói về chính mình, giáo viên nói 교사; khi nói với học sinh của mình, giáo viên vẫn tự gọi mình là 선생님)",
+    "v6": "đầu bếp",
+    "v7": "ca sĩ",
+    "v8": "nội trợ (người quán xuyến việc nhà)",
+    "v9": "công việc, nghề",
+    "v10": "gì, nào (đứng trước danh từ: 무슨 일 = công việc gì)",
+    "v11": "Bạn làm nghề gì? (câu hỏi lịch sự về nghề nghiệp; dùng cho người khác, không bao giờ cho mình)",
+    "v12": "không phải là (N이/가 아니에요); cũng có nghĩa \"không có gì\" (Ngày 2)",
+    "v13": "tiểu từ chủ ngữ (sau nguyên âm): 의사가",
+    "v14": "Thật à? Vậy sao? (với giọng lên cao)"
+  },
+  "culture": {
+    "title": "Nghề nghiệp và tự giới thiệu",
+    "body": "Ở Hàn Quốc, một bài tự giới thiệu (자기소개) thường có các phần giống nhau: lời chào, tên bạn, rồi bạn làm gì. 안녕하세요. 저는 린이에요. 학생이에요. Ở trường, ở nơi làm việc mới hay ở câu lạc bộ, bạn có thể được mời đứng lên nói như vậy trước mọi người. Một lời giới thiệu ngắn, rõ ràng kèm một cái cúi chào nhẹ là hoàn hảo.\n\nỞ những nơi trang trọng, người ta dùng 입니다 thay cho 이에요/예요: 저는 린입니다. Nghĩa vẫn như vậy, nhưng đây là kiểu trang trọng từ Ngày 2 (-ㅂ니다).\n\nNghề nghiệp rất quan trọng trong giao tiếp tiếng Hàn, một phần vì chúng thường trở thành cách gọi tên. Người ta gọi giáo viên là 선생님, còn chủ cửa hàng hoặc giám đốc công ty là 사장님. Ở nơi làm việc, đồng nghiệp được gọi bằng họ + chức danh, không gọi bằng tên riêng: ví dụ 김 과장님 (Trưởng phòng Kim). Chữ 님 ở cuối thể hiện sự tôn trọng. Không bao giờ thêm nó vào tên hay chức danh của chính mình. Cách gọi này khá giống thói quen gọi \"thầy Nam\" hay \"chị Hoa kế toán\" của người Việt.\n\nKhi gặp ai đó trong công việc, bạn có thể sẽ nhận được một tấm 명함 (danh thiếp). Hãy nhận bằng hai tay, nhìn nó một lát, và đừng nhét ngay vào túi quần sau. Điều đó thể hiện sự tôn trọng với người đưa."
+  },
+  "extra": {
+    "x1": "Bạn làm nghề gì (công việc)? Một cách lịch sự để hỏi nghề của ai đó. -세요 thể hiện sự tôn trọng, nên đừng dùng về chính mình.",
+    "x2": "Tôi không phải học sinh. Trong lời nói hằng ngày, người Hàn thường bỏ 는 và 이/가. Bạn nghe kiểu nói này trong phim suốt.",
+    "x3": "Bạn là sinh viên đại học à? Một câu hỏi thường gặp với người trẻ. 대 = lớn, nên 대학 = đại học.",
+    "x4": "Tôi cũng là nhân viên văn phòng. 도 = cũng."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Điền vào chỗ trống: \"Tôi là học sinh.\"",
+      "explanation": "학생 kết thúc bằng phụ âm (ㅇ), nên thêm 이에요: 학생이에요."
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Tôi là bác sĩ.\"",
+      "explanation": "의사 kết thúc bằng nguyên âm, nên thêm 예요: 의사예요."
+    },
+    "r3": {
+      "prompt": "Bạn nói \"Tôi không phải học sinh\" thế nào?",
+      "explanation": "N이 아니에요 = không phải N. 저는 학생이 없어요 sẽ có nghĩa là \"Tôi không có học sinh\"."
+    },
+    "r4": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 저는 회사원이에요 = Tôi là nhân viên văn phòng."
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống: \"Jia không phải ca sĩ.\"",
+      "explanation": "가수 kết thúc bằng nguyên âm, nên đi với 가: 가수가 아니에요."
+    },
+    "r6": {
+      "prompt": "Cách viết nào đúng?",
+      "explanation": "학생 kết thúc bằng phụ âm, nên viết 학생이에요. Không bao giờ viết 이예요."
+    },
+    "r7": {
+      "prompt": "Từ nào có nghĩa là \"nhân viên văn phòng\"?",
+      "explanation": "회사원 = nhân viên văn phòng. 요리사 = đầu bếp, 주부 = nội trợ, 선생님 = giáo viên."
+    },
+    "r8": {
+      "prompt": "Một người bạn Hàn mới hỏi bạn 무슨 일 하세요? Họ muốn biết điều gì?",
+      "options": { "0": "Tên của bạn", "1": "Nghề của bạn", "2": "Đất nước của bạn" },
+      "explanation": "무슨 일 하세요? = Bạn làm nghề gì? Họ đang hỏi về công việc của bạn."
+    }
+  }
+}

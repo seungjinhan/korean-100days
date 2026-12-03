@@ -1,0 +1,115 @@
+{
+  "title": "Nói cảm ơn và xin lỗi",
+  "dialogue": {
+    "d1": "Ôi, xin lỗi bạn!",
+    "d2": "Không sao đâu.",
+    "d3": "Xin lỗi! Của bạn đây. (Anh ấy đưa lại đồ cô ấy làm rơi.)",
+    "d4": "À, cảm ơn anh.",
+    "d5": "Không có gì.",
+    "d6": "Cảm ơn anh nhiều lắm."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Các phụ âm cơ bản",
+      "explanation": "Tiếng Hàn có 14 phụ âm cơ bản. Năm hình dạng chính mô phỏng cách miệng hoạt động khi phát âm. ㄱ cho thấy phần gốc lưỡi nâng lên chạm vòm miệng. ㄴ cho thấy đầu lưỡi chạm vào lợi sau răng trên. ㅁ là hình dạng cái miệng. ㅅ là hình dạng cái răng. ㅇ là hình cổ họng tròn. Các chữ khác thêm một nét vào những hình này để tạo âm mạnh hơn: ㄴ thành ㄷ, ㅁ thành ㅂ, ㅅ thành ㅈ, còn ㅇ thêm nét ở trên để thành ㅎ. ㄹ có hình dạng riêng. Hôm nay bạn học 10 phụ âm trong bảng. Bốn phụ âm còn lại, ㅋ ㅌ ㅍ ㅊ, sẽ học vào Ngày 4. Để đọc một phụ âm, hãy ghép nó với một nguyên âm: ㄱ + ㅏ = 가 (ga).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㄱ, ㄷ, ㅂ và ㅈ là các âm nhẹ. Ở đầu từ, chúng gần với \"c/k\", \"t\", \"p\" và \"ch\" của tiếng Việt, chỉ bật ra rất ít hơi. Giữa hai nguyên âm, chúng nghe như g, d, b và j. Hãy nghe 고기 (thịt): ㄱ đầu gần với \"k\", còn ㄱ thứ hai, nằm giữa các nguyên âm, gần với \"g\". Phiên âm La-tinh viết g, d, b, j ở cả hai chỗ."
+        },
+        {
+          "kind": "note",
+          "text": "ㄹ nằm giữa r và l. Giữa hai nguyên âm, nó là một cái chạm nhanh của đầu lưỡi vào lợi trên, giống chữ \"tt\" trong \"better\" của tiếng Anh Mỹ hay âm \"r\" đọc lướt trong tiếng Tây Ban Nha \"pero\". Ở cuối âm tiết, nó đọc là l."
+        },
+        {
+          "kind": "note",
+          "text": "ㅅ trước ㅣ nghe như \"sh\": 시 gần với \"shi\"."
+        }
+      ],
+      "examples": {
+        "g1e1": "cái cây",
+        "g1e2": "biển",
+        "g1e3": "thịt",
+        "g1e4": "sư tử",
+        "g1e5": "một ngày"
+      }
+    },
+    "g2": {
+      "meaning": "Đuôi câu lịch sự trang trọng",
+      "explanation": "Hãy nhìn các câu hôm nay: 감사합니다 và 죄송합니다. Từ Ngày 1, bạn cũng đã biết 처음 뵙겠습니다 và 잘 부탁드립니다. Tất cả đều kết thúc bằng -ㅂ니다 hoặc -습니다. Đây là đuôi câu lịch sự trang trọng. Hãy dùng với người lạ, ở nơi làm việc, trong cửa hàng và nơi công cộng. Nếu từ kết thúc bằng nguyên âm, thêm ㅂ니다, và ㅂ nằm dưới khối cuối: 감사하 + ㅂ니다 = 감사합니다. Nếu kết thúc bằng phụ âm, thêm 습니다: 고맙 + 습니다 = 고맙습니다. Bây giờ hãy học các câu này như một cụm nguyên khối. Quy tắc này sẽ giúp bạn về sau.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "ㅂ trong 합니다 đọc như ㅁ, vì ㄴ đứng ngay sau nó. Vì vậy 감사합니다 nghe như gam-sa-ham-ni-da, và 습니다 nghe như seum-ni-da."
+        },
+        {
+          "kind": "note",
+          "text": "Các từ kết thúc bằng -요, như 괜찮아요 và 고마워요, cũng lịch sự, nhưng mềm mại và đời thường hơn. Cả hai kiểu đều an toàn khi nói với người bạn không quen."
+        }
+      ],
+      "examples": {
+        "g2e1": "Cảm ơn bạn rất nhiều.",
+        "g2e2": "Tôi thành thật xin lỗi.",
+        "g2e3": "Xin lỗi."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "cảm ơn (trang trọng)",
+    "v2": "cảm ơn (trang trọng; từ thuần Hàn)",
+    "v3": "cảm ơn (lịch sự, mềm hơn)",
+    "v4": "xin lỗi (trang trọng, rất lịch sự)",
+    "v5": "xin lỗi (trang trọng, ít khiêm nhường hơn 죄송합니다 một chút)",
+    "v6": "xin lỗi (lịch sự, mềm hơn)",
+    "v7": "không sao; tôi ổn",
+    "v8": "xin lỗi, cho hỏi (để gọi ai đó chú ý)",
+    "v9": "của bạn đây; ở đây ạ",
+    "v10": "không có gì; không đâu (đáp lại lời cảm ơn)",
+    "v11": "thật sự, thực sự"
+  },
+  "culture": {
+    "title": "Cảm ơn và xin lỗi, nhiều lần mỗi ngày",
+    "body": "Người Hàn nói 감사합니다 nhiều lần mỗi ngày: với nhân viên cửa hàng, với tài xế taxi, với người giữ cửa cho mình. Có người còn nói với tài xế xe buýt khi xuống xe. Khi bạn trả tiền ở cửa hàng, nhân viên nói 감사합니다, và bạn cũng có thể nói lại như vậy.\n\n감사합니다 và 고맙습니다 đều có nghĩa là \"cảm ơn\", và đều lịch sự. 감사합니다 có gốc từ chữ Hán và nghe trang trọng hơn một chút. 고맙습니다 là từ thuần Hàn và nghe ấm áp hơn một chút. Bạn dùng cái nào cũng được. (Nếu bạn quen với từ Hán Việt thì 감사 chính là \"cảm tạ\".)\n\nVới lời xin lỗi, hãy nghĩ đến người đối diện. 죄송합니다 là an toàn nhất: dùng với người lạ, người lớn tuổi, khách hàng và sếp. 미안해요 dùng cho lỗi nhỏ với người quen. Người Hàn thường hơi cúi đầu khi xin lỗi. Với lỗi lớn, họ cúi sâu và nói lại lần nữa: 정말 죄송합니다.\n\nNgười ta cũng xin lỗi vì những chuyện nhỏ không hẳn là lỗi của mình, như đứng chắn đường ai đó. Điều đó giúp mọi thứ êm đẹp và thân thiện.\n\nVới bạn rất thân và người nhà thì khác. Quá nhiều lời cảm ơn có thể nghe xa cách. Bạn thân thường thể hiện lòng biết ơn bằng hành động, ví dụ như trả tiền bữa ăn lần sau."
+  },
+  "extra": {
+    "x1": "Bạn có sao không? Hãy lên giọng ở cuối câu. Trong phim, bạn sẽ nghe câu này khi ai đó bị ngã hoặc trông buồn.",
+    "x2": "Cảm ơn bạn nhiều lắm. Ấm áp và thân thiện. 고마워요 nhẹ nhàng hơn 고맙습니다.",
+    "x3": "Xin lỗi nhé. Nhẹ hơn 죄송합니다. Dùng cho lỗi nhỏ, với người quen.",
+    "x4": "Không đâu, không sao cả. Một lời đáp tử tế khi ai đó cảm ơn hoặc xin lỗi bạn."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 감사합니다 = cảm ơn."
+    },
+    "r2": {
+      "prompt": "Bạn va phải ai đó trên đường. Bạn nói gì?",
+      "explanation": "죄송합니다 = xin lỗi. Đây là lời xin lỗi an toàn nhất với người bạn không quen."
+    },
+    "r3": {
+      "prompt": "Ai đó nói 감사합니다 với bạn. Lời đáp tử tế là gì?",
+      "explanation": "아니에요 = không có gì. Đây là lời đáp khiêm tốn khi được cảm ơn."
+    },
+    "r4": {
+      "prompt": "Điền vào chỗ trống: \"Cảm ơn.\"",
+      "explanation": "감사하 + ㅂ니다 = 감사합니다."
+    },
+    "r5": {
+      "prompt": "Chữ nào có hình dạng cái miệng?",
+      "explanation": "ㅁ là hình dạng cái miệng. ㅅ là cái răng, còn ㄱ và ㄴ cho thấy cái lưỡi."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn từ đúng.",
+      "explanation": "바다 (ba-da) = biển."
+    },
+    "r7": {
+      "prompt": "Điền vào chỗ trống: \"Cảm ơn.\"",
+      "explanation": "고맙 kết thúc bằng phụ âm (ㅂ), nên thêm 습니다: 고맙습니다."
+    },
+    "r8": {
+      "prompt": "괜찮아요 có nghĩa là gì?",
+      "options": { "0": "Cảm ơn.", "1": "Xin lỗi, cho hỏi.", "2": "Của bạn đây.", "3": "Không sao." },
+      "explanation": "괜찮아요 = không sao. Khi lên giọng, 괜찮아요? hỏi \"Bạn có sao không?\""
+    }
+  }
+}

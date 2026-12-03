@@ -1,0 +1,115 @@
+{
+  "title": "Dar las gracias y pedir perdón",
+  "dialogue": {
+    "d1": "¡Ay, lo siento!",
+    "d2": "No pasa nada.",
+    "d3": "¡Disculpa! Aquí tienes. (Él le devuelve algo que ella se dejó caer.)",
+    "d4": "Ah, gracias.",
+    "d5": "De nada.",
+    "d6": "Muchas gracias."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Consonantes básicas",
+      "explanation": "El coreano tiene 14 consonantes básicas. Cinco formas clave copian la boca al hacer el sonido. ㄱ muestra la parte de atrás de la lengua subiendo hasta tocar el paladar. ㄴ muestra la punta de la lengua tocando las encías detrás de los dientes de arriba. ㅁ es la forma de la boca. ㅅ es la forma de un diente. ㅇ es la garganta redonda. Las demás letras añaden un trazo a estas formas para un sonido más fuerte: ㄴ pasa a ㄷ, ㅁ pasa a ㅂ, ㅅ pasa a ㅈ, y ㅇ recibe trazos arriba para ser ㅎ. ㄹ tiene su propia forma. Hoy aprendes las 10 consonantes de la tabla. Las otras cuatro, ㅋ ㅌ ㅍ ㅊ, llegan en el Día 4. Para leer una consonante, ponle una vocal: ㄱ + ㅏ = 가 (ga).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㄱ, ㄷ, ㅂ y ㅈ son sonidos suaves. Al inicio de una palabra se acercan a k, t, p y ch, con muy poco aire. Entre vocales suenan como g, d, b y j. Escucha 고기 (carne): la primera ㄱ se acerca a k, y la segunda, entre vocales, se acerca a g. La romanización escribe g, d, b, j en los dos casos."
+        },
+        {
+          "kind": "note",
+          "text": "ㄹ está entre r y l. Entre vocales es un golpe rápido de la lengua, como la \"r\" de \"caro\". Al final de una sílaba es l."
+        },
+        {
+          "kind": "note",
+          "text": "ㅅ delante de ㅣ suena como \"sh\": 시 se acerca a \"shi\"."
+        }
+      ],
+      "examples": {
+        "g1e1": "árbol",
+        "g1e2": "mar",
+        "g1e3": "carne",
+        "g1e4": "león",
+        "g1e5": "un día"
+      }
+    },
+    "g2": {
+      "meaning": "La terminación cortés formal",
+      "explanation": "Mira las frases de hoy: 감사합니다 y 죄송합니다. Desde el Día 1 también conoces 처음 뵙겠습니다 y 잘 부탁드립니다. Todas terminan en -ㅂ니다 o -습니다. Es la terminación cortés formal. Úsala con desconocidos, en el trabajo, en las tiendas y en público. Si la palabra termina en vocal, agrega ㅂ니다, y la ㅂ va debajo del último bloque: 감사하 + ㅂ니다 = 감사합니다. Si termina en consonante, agrega 습니다: 고맙 + 습니다 = 고맙습니다. Por ahora, aprende estas frases como bloques completos. La regla te ayudará más adelante.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "La ㅂ de 합니다 se pronuncia como ㅁ, porque justo después viene ㄴ. Así que 감사합니다 suena gam-sa-ham-ni-da, y 습니다 suena seum-ni-da."
+        },
+        {
+          "kind": "note",
+          "text": "Las palabras que terminan en -요, como 괜찮아요 y 고마워요, también son corteses, pero más suaves y cotidianas. Los dos estilos son seguros con personas que no conoces."
+        }
+      ],
+      "examples": {
+        "g2e1": "Muchas gracias.",
+        "g2e2": "De verdad lo siento mucho.",
+        "g2e3": "Lo siento."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "gracias (formal)",
+    "v2": "gracias (formal; palabra coreana nativa)",
+    "v3": "gracias (cortés, más suave)",
+    "v4": "lo siento (formal, muy cortés)",
+    "v5": "lo siento (formal, un poco menos humilde que 죄송합니다)",
+    "v6": "perdón (cortés, más suave)",
+    "v7": "no pasa nada; estoy bien",
+    "v8": "disculpa, perdone (para llamar la atención de alguien)",
+    "v9": "aquí tienes; por aquí",
+    "v10": "de nada; no es nada (respuesta a un agradecimiento)",
+    "v11": "de verdad, realmente"
+  },
+  "culture": {
+    "title": "Gracias y perdón, muchas veces al día",
+    "body": "Los coreanos dicen 감사합니다 muchas veces al día: al personal de las tiendas, al taxista, a quien sostiene la puerta. Algunas personas incluso se lo dicen al conductor del autobús cuando bajan. Cuando pagas en una tienda, el personal dice 감사합니다 y tú puedes responder lo mismo.\n\n감사합니다 y 고맙습니다 significan \"gracias\" y los dos son corteses. 감사합니다 viene de caracteres chinos y suena un poco más formal. 고맙습니다 es una palabra coreana nativa y suena un poco más cálida. Puedes usar cualquiera.\n\nPara pedir perdón, piensa en la otra persona. 죄송합니다 es lo más seguro: úsalo con desconocidos, personas mayores, clientes y tu jefe. 미안해요 es para errores pequeños con gente que conoces. Los coreanos suelen inclinarse un poco al disculparse. Si el error es grande, se inclinan mucho y lo repiten: 정말 죄송합니다.\n\nTambién se pide perdón por cosas pequeñas que no son realmente culpa de nadie, como estar en el camino de alguien. Así todo se mantiene fluido y amable.\n\nCon amistades muy cercanas y con la familia es distinto. Demasiadas palabras de agradecimiento pueden sonar distantes. Las amistades cercanas suelen mostrar su gratitud con gestos, por ejemplo pagando la próxima comida."
+  },
+  "extra": {
+    "x1": "¿Estás bien? Dilo subiendo la voz al final. En los dramas lo oyes cuando alguien se cae o se ve triste.",
+    "x2": "Muchas gracias. Cálido y cercano. 고마워요 es más suave que 고맙습니다.",
+    "x3": "Perdón. Más suave que 죄송합니다. Para errores pequeños, con gente que conoces.",
+    "x4": "No, está bien. Una respuesta amable cuando alguien te da las gracias o te pide perdón."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 감사합니다 = gracias."
+    },
+    "r2": {
+      "prompt": "Te chocas con alguien en la calle. ¿Qué dices?",
+      "explanation": "죄송합니다 = lo siento. Es la disculpa más segura con personas que no conoces."
+    },
+    "r3": {
+      "prompt": "Alguien te dice 감사합니다. ¿Cuál es una respuesta amable?",
+      "explanation": "아니에요 = de nada. Es una respuesta modesta a un agradecimiento."
+    },
+    "r4": {
+      "prompt": "Completa el espacio: \"Gracias.\"",
+      "explanation": "감사하 + ㅂ니다 = 감사합니다."
+    },
+    "r5": {
+      "prompt": "¿Qué letra tiene la forma de la boca?",
+      "explanation": "ㅁ es la forma de la boca. ㅅ es un diente, y ㄱ y ㄴ muestran la lengua."
+    },
+    "r6": {
+      "prompt": "Escucha y elige la palabra.",
+      "explanation": "바다 (ba-da) = mar."
+    },
+    "r7": {
+      "prompt": "Completa el espacio: \"Gracias.\"",
+      "explanation": "고맙 termina en consonante (ㅂ), así que agrega 습니다: 고맙습니다."
+    },
+    "r8": {
+      "prompt": "¿Qué significa 괜찮아요?",
+      "options": { "0": "Gracias.", "1": "Disculpa.", "2": "Aquí tienes.", "3": "No pasa nada." },
+      "explanation": "괜찮아요 = no pasa nada. Subiendo la voz, 괜찮아요? pregunta \"¿Estás bien?\""
+    }
+  }
+}

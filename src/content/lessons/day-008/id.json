@@ -1,0 +1,121 @@
+{
+  "title": "Memperkenalkan diri",
+  "dialogue": {
+    "d1": "Halo. Saya Park Jihun.",
+    "d2": "Halo. Saya Linh. Saya orang Vietnam.",
+    "d3": "Linh, kamu seorang pelajar?",
+    "d4": "Ya, saya pelajar. Jihun, kamu juga pelajar?",
+    "d5": "Bukan, saya bukan pelajar. Saya dokter.",
+    "d6": "Oh, benarkah? Senang bertemu denganmu, Jihun."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Saya adalah N; itu adalah N",
+      "explanation": "Kamu sudah bertemu pola ini pada Hari 4 dengan nama. Sekarang pakai untuk pekerjaan dan kata benda lain. 이에요 dan 예요 sama-sama berarti \"adalah\". Lihat blok terakhir dari kata benda. Jika ada 받침 (○ di tabel), tambahkan 이에요: 학생 → 학생이에요. Jika berakhir dengan vokal (×), tambahkan 예요: 의사 → 의사예요. Untuk bertanya, pakai kata yang sama dengan nada naik: 학생이에요? = Kamu seorang pelajar? Bahasa Korea tidak punya kata terpisah untuk \"sebuah\" atau \"si\", dan bentuk yang sama berlaku untuk saya, kamu, dia, dan itu.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Kesalahan ejaan yang sangat umum: jangan pernah menulis 이예요. Yang benar 학생이에요, bukan 학생이예요."
+        },
+        {
+          "kind": "note",
+          "text": "Dengan 이에요, 받침 pindah ke blok berikutnya (Hari 6): 회사원이에요 terdengar seperti [회사워니에요]. Tetapi ㅇ tetap di tempatnya: 학생이에요 dibaca hak-saeng-i-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam percakapan cepat, 예요 setelah vokal bisa terdengar dekat dengan [에요], tetapi pengucapan bakunya [예요]. Selalu tulis 예요: 의사예요, jangan pernah 의사에요."
+        }
+      ],
+      "examples": {
+        "g1e1": "Saya karyawan kantoran.",
+        "g1e2": "Jia seorang penyanyi.",
+        "g1e3": "Temanku seorang koki.",
+        "g1e4": "Kamu seorang guru?"
+      }
+    },
+    "g2": {
+      "meaning": "Saya bukan N; itu bukan N",
+      "explanation": "Untuk mengatakan \"bukan\", pakai 아니에요 (bukan). Sebelumnya, kata benda mendapat kata kecil yang menandai subjek: 이 setelah konsonan, 가 setelah vokal. 학생 → 학생이 아니에요 (Saya bukan pelajar). 의사 → 의사가 아니에요 (Saya bukan dokter). Kamu sudah mengenal 아니에요 dari Hari 2, ketika artinya \"sama-sama\" sebagai balasan untuk terima kasih. Itu kata yang sama: \"(Itu) bukan (begitu).\"",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Tulis 아니에요, jangan pernah 아니예요."
+        },
+        {
+          "kind": "note",
+          "text": "Jangan tertukar antara 아니요 dan 아니에요. 아니요 adalah jawaban \"tidak\". 아니에요 mengakhiri kalimat: \"bukan\". Kamu bisa memakai keduanya: 아니요, 학생이 아니에요."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam percakapan sehari-hari, orang sering menghilangkan 이/가: 저 학생 아니에요. Kamu akan mendengarnya di Kalimat tambahan."
+        }
+      ],
+      "examples": {
+        "g2e1": "Saya bukan pelajar.",
+        "g2e2": "Minsu bukan dokter.",
+        "g2e3": "Bukan, saya bukan orang Korea."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "pelajar, siswa",
+    "v2": "mahasiswa",
+    "v3": "karyawan kantoran",
+    "v4": "dokter",
+    "v5": "guru (sopan, dengan 님: pakai untuk memanggil atau membicarakan seorang guru; tentang dirinya sendiri, guru mengatakan 교사; saat berbicara dengan murid-muridnya, guru memang menyebut dirinya 선생님)",
+    "v6": "koki",
+    "v7": "penyanyi",
+    "v8": "ibu rumah tangga (orang yang mengurus rumah)",
+    "v9": "pekerjaan",
+    "v10": "macam apa (sebelum kata benda: 무슨 일 = pekerjaan apa)",
+    "v11": "Apa pekerjaan Anda? (pertanyaan sopan tentang pekerjaan seseorang; untuk orang lain, jangan pernah untuk dirimu sendiri)",
+    "v12": "bukan (N이/가 아니에요); juga \"sama-sama\" (Hari 2)",
+    "v13": "penanda subjek (setelah vokal): 의사가",
+    "v14": "Benarkah? Begitu ya? (dengan nada naik)"
+  },
+  "culture": {
+    "title": "Pekerjaan dan perkenalan diri",
+    "body": "Di Korea, perkenalan diri (자기소개) biasanya terdiri dari bagian yang sama: sapaan, namamu, lalu pekerjaanmu. 안녕하세요. 저는 린이에요. 학생이에요. Di sekolah, di tempat kerja baru, atau di sebuah klub, kamu mungkin diminta berdiri dan melakukan ini di depan semua orang. Perkenalan yang singkat dan jelas dengan bungkukan kecil sudah sempurna.\n\nDi tempat formal, orang memakai 입니다 sebagai pengganti 이에요/예요: 저는 린입니다. Artinya sama, tetapi ini gaya formal dari Hari 2 (-ㅂ니다).\n\nPekerjaan itu penting dalam percakapan Korea, sebagian karena sering menjadi sebutan. Orang memanggil gurunya 선생님, dan pemilik toko atau bos perusahaan 사장님. Di tempat kerja, rekan kerja dipanggil dengan nama keluarga + jabatan, bukan nama depan: misalnya 김 과장님 (Manajer Kim). 님 di akhir menunjukkan rasa hormat. Jangan pernah menambahkannya pada namamu atau jabatanmu sendiri.\n\nSaat bertemu seseorang dalam urusan bisnis, kamu kemungkinan akan menerima 명함 (kartu nama). Terimalah dengan kedua tangan, lihat sebentar, dan jangan langsung memasukkannya ke saku belakang. Itu menunjukkan rasa hormat kepada orangnya."
+  },
+  "extra": {
+    "x1": "Apa pekerjaan Anda? Cara sopan untuk menanyakan pekerjaan seseorang. -세요 menunjukkan rasa hormat, jadi jangan dipakai untuk dirimu sendiri.",
+    "x2": "Saya bukan pelajar. Dalam percakapan sehari-hari, orang Korea sering menghilangkan 는 dan 이/가. Gaya ini sering kamu dengar di drama.",
+    "x3": "Kamu mahasiswa? Pertanyaan umum untuk anak muda. 대 = besar, jadi 대학 = universitas.",
+    "x4": "Saya juga karyawan kantoran. 도 = juga."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Isi bagian kosong: \"Saya pelajar.\"",
+      "explanation": "학생 berakhir dengan konsonan (ㅇ), jadi tambahkan 이에요: 학생이에요."
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Saya dokter.\"",
+      "explanation": "의사 berakhir dengan vokal, jadi tambahkan 예요: 의사예요."
+    },
+    "r3": {
+      "prompt": "Bagaimana cara mengatakan \"Saya bukan pelajar\"?",
+      "explanation": "N이 아니에요 = bukan N. 저는 학생이 없어요 akan berarti \"Saya tidak punya murid\"."
+    },
+    "r4": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 저는 회사원이에요 = Saya karyawan kantoran."
+    },
+    "r5": {
+      "prompt": "Isi bagian kosong: \"Jia bukan penyanyi.\"",
+      "explanation": "가수 berakhir dengan vokal, jadi memakai 가: 가수가 아니에요."
+    },
+    "r6": {
+      "prompt": "Ejaan manakah yang benar?",
+      "explanation": "학생 berakhir dengan konsonan, jadi yang benar 학생이에요. Jangan pernah menulis 이예요."
+    },
+    "r7": {
+      "prompt": "Kata manakah yang berarti \"karyawan kantoran\"?",
+      "explanation": "회사원 = karyawan kantoran. 요리사 = koki, 주부 = ibu rumah tangga, 선생님 = guru."
+    },
+    "r8": {
+      "prompt": "Seorang teman Korea yang baru kamu kenal bertanya 무슨 일 하세요? Apa yang ingin ia ketahui?",
+      "options": { "0": "Namamu", "1": "Pekerjaanmu", "2": "Negaramu" },
+      "explanation": "무슨 일 하세요? = Apa pekerjaan Anda? Ia menanyakan pekerjaanmu."
+    }
+  }
+}

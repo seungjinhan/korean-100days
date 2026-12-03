@@ -1,0 +1,124 @@
+{
+  "title": "Trả lời có hoặc không",
+  "dialogue": {
+    "d1": "Bạn hiểu chưa?",
+    "d2": "Vâng, tôi hiểu rồi.",
+    "d3": "Bạn có câu hỏi nào không?",
+    "d4": "Vâng, không có.",
+    "d5": "Tốt. Hôm nay bạn có bài tập về nhà.",
+    "d6": "Gì cơ? Bài tập ạ?",
+    "d7": "Vâng, bài tập."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Phụ âm cuối (받침): chỉ có 7 âm",
+      "explanation": "Phụ âm nằm ở dưới cùng của khối được gọi là 받침 (bat-chim). Bạn đã gặp một cái ở Ngày 1: ㄴ trong 안. Nhiều chữ có thể đứng ở dưới cùng, nhưng ở cuối âm tiết, tiếng Hàn chỉ có 7 âm: ㄱ (k), ㄴ (n), ㄷ (t), ㄹ (l), ㅁ (m), ㅂ (p) và ㅇ (ng). Các chữ khác đổi thành một trong 7 âm này. Ví dụ, ㅅ, ㅈ và ㅎ ở dưới cùng đều nghe như ㄷ (t), nên 옷 (quần áo) đọc là ot. Bảng cho thấy những chữ nào dùng chung một âm. Bạn sẽ gặp ㅋ, ㅌ, ㅍ, ㅊ, ㄲ và ㅆ vào Ngày 4. Điều thuận lợi là tiếng Việt cũng có các âm cuối tương tự: k giống \"c\" trong \"bác\", t giống \"t\" trong \"mát\", p giống \"p\" trong \"đẹp\", m, n và ng giống \"m\", \"n\", \"ng\" trong \"làm\", \"bàn\", \"trong\".",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㄱ, ㄷ và ㅂ cuối không bật hơi. Hãy chặn luồng hơi bằng gốc lưỡi (ㄱ), đầu lưỡi (ㄷ) hoặc môi (ㅂ), rồi dừng lại. Giống như âm cuối \"c\", \"t\", \"p\" của tiếng Việt trong \"bác\", \"mát\", \"đẹp\". 집 (nhà) kết thúc khi môi khép lại."
+        },
+        {
+          "kind": "note",
+          "text": "Khi khối sau bắt đầu bằng ㅇ câm, 받침 sẽ chuyển sang và mở đầu khối đó: 있어요 nghe như 이써요 (i-sseo-yo), và 맞아요 nghe như 마자요 (ma-ja-yo). Bạn sẽ luyện thêm điều này vào Ngày 6."
+        },
+        {
+          "kind": "note",
+          "text": "ㅎ ở dưới cùng thường câm trước nguyên âm: 좋아요 nghe như 조아요 (jo-a-yo)."
+        },
+        {
+          "kind": "note",
+          "text": "Có khối có hai phụ âm khác nhau ở dưới cùng, như ㅄ trong 없어요. Trước nguyên âm, phụ âm đầu ở lại và phụ âm sau chuyển sang: 없어요 nghe như 업써요. Sau âm cuối ㄱ, ㄷ hoặc ㅂ, phụ âm thường kế tiếp thường nghe căng hơn (ㅅ→ㅆ, ㄱ→ㄲ, ㅈ→ㅉ). Phiên âm La-tinh không thể hiện điều này, nên hãy tin vào âm thanh. Bạn sẽ học thêm vào Ngày 7."
+        }
+      ],
+      "examples": {
+        "g1e1": "canh",
+        "g1e2": "núi",
+        "g1e3": "quần áo",
+        "g1e4": "nước",
+        "g1e5": "đêm",
+        "g1e6": "nhà",
+        "g1e7": "sông"
+      }
+    },
+    "g2": {
+      "meaning": "Có N / Không có N (Tôi có N / Tôi không có N)",
+      "explanation": "있어요 nghĩa là \"có\". 없어요 là từ trái nghĩa: \"không có\". Hãy đặt sự vật lên trước: 질문 있어요 = Tôi có câu hỏi. Để hỏi, hãy nói cùng những từ đó với giọng lên cao: 질문 있어요? Rồi trả lời 네, 있어요 hoặc 아니요, 없어요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Tiếng Hàn thường bỏ \"tôi\" và \"bạn\". 질문 있어요? có thể nghĩa là \"Bạn có câu hỏi không?\" hoặc \"Tôi có câu hỏi.\" Tình huống sẽ cho bạn biết ai là người nói."
+        },
+        {
+          "kind": "note",
+          "text": "Câu kể và câu hỏi có thể dùng đúng cùng những từ. Chỉ có giọng nói thay đổi: lên cao ở cuối câu hỏi."
+        }
+      ],
+      "examples": {
+        "g2e1": "Có nước không? / Bạn có nước không?",
+        "g2e2": "Vâng, có.",
+        "g2e3": "Không có bài tập.",
+        "g2e4": "Tôi có câu hỏi."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "vâng, dạ; Gì ạ? (네? với giọng lên cao)",
+    "v2": "không",
+    "v3": "tôi hiểu rồi; đã rõ",
+    "v4": "tôi không biết; tôi không hiểu",
+    "v5": "câu hỏi",
+    "v6": "bài tập về nhà",
+    "v7": "có; (tôi) có",
+    "v8": "không có; (tôi) không có",
+    "v9": "tốt; được",
+    "v10": "đúng rồi",
+    "v11": "đuôi lịch sự có thể thêm vào sau một từ: 숙제요? = Bài tập ạ?",
+    "v12": "hôm nay"
+  },
+  "culture": {
+    "title": "네 không chỉ có nghĩa là \"vâng\"",
+    "body": "네 có nghĩa là \"vâng\", nhưng người Hàn còn dùng nó theo nhiều cách khác.\n\nThứ nhất, 네 cho thấy bạn đang lắng nghe. Khi ai đó nói chuyện với bạn, nhất là qua điện thoại, bạn sẽ nghe 네, 네 lặp đi lặp lại. Không phải lúc nào cũng có nghĩa là \"tôi đồng ý\". Nó có nghĩa là \"Tôi đang theo dõi bạn. Cứ nói tiếp đi.\" Người Hàn gọi kiểu đáp này là 맞장구. Giống như người Việt nói \"dạ\", \"vâng ạ\", \"ừ\" liên tục khi nghe điện thoại. Nếu bạn im lặng, người nói có thể nghĩ là bạn không nghe.\n\nThứ hai, 네? với giọng lên cao có nghĩa là \"Dạ?\" hoặc \"Gì cơ ạ?\". Hãy dùng khi bạn nghe không rõ, hoặc khi bạn ngạc nhiên.\n\nThứ ba, 네 là cách bạn đáp khi ai đó gọi tên mình, như \"Dạ!\" hay \"Dạ, có em!\".\n\nThứ tư, 네 có thể nghĩa là \"Vâng, tôi sẽ làm\" khi ai đó nhờ bạn làm việc gì.\n\nCòn một điều nữa: trong tiếng Hàn, 네 nghĩa là \"Điều bạn nói là đúng.\" Vì vậy câu trả lời cho một câu hỏi phủ định có thể làm bạn bất ngờ. Nếu ai đó hỏi 숙제 없어요? (Không có bài tập à?) và quả thật không có, người Hàn nói 네, 없어요: \"Đúng vậy, không có.\" Cách này gần giống \"Dạ, không có\" trong tiếng Việt, nhưng khác với tiếng Anh, nơi người ta sẽ nói \"No\".\n\nBạn cũng có thể nghe 예. Nó cùng nghĩa với 네 và nghe trang trọng hơn một chút."
+  },
+  "extra": {
+    "x1": "Thôi, không cần đâu, cảm ơn. / Không, tôi ổn. Một cách lịch sự để từ chối khi ai đó mời bạn món gì.",
+    "x2": "Đúng rồi, đúng rồi! Nói hai lần để đồng ý mạnh mẽ. Rất hay gặp trong phim khi bạn bè đồng tình với nhau.",
+    "x3": "Tôi không chắc lắm. Một cách nhẹ nhàng để nói là bạn không biết. 잘 = rõ, kỹ.",
+    "x4": "Vâng, tôi đã rõ. Dạng trang trọng của 알겠어요. Trong phim, nhân viên nói với sếp, còn binh sĩ nói với cấp trên."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Giáo viên hỏi 질문 있어요? Bạn không có câu hỏi nào. Bạn nói gì?",
+      "explanation": "아니요, 없어요 = Không, tôi không có."
+    },
+    "r2": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 알겠어요 = Tôi hiểu rồi."
+    },
+    "r3": {
+      "prompt": "네? (với giọng lên cao) có nghĩa là gì?",
+      "options": { "0": "Không.", "1": "Cảm ơn.", "2": "Dạ? / Gì cơ?" },
+      "explanation": "Khi lên giọng, 네? nhờ người kia nói lại. Nó cũng có thể thể hiện sự ngạc nhiên."
+    },
+    "r4": {
+      "prompt": "Điền vào chỗ trống: \"Có bài tập.\"",
+      "explanation": "있어요 = có. 숙제 있어요 = Có bài tập."
+    },
+    "r5": {
+      "prompt": "Đọc 옷 (quần áo) thế nào?",
+      "explanation": "ㅅ ở dưới cùng nghe như ㄷ (t), nên 옷 đọc là ot."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 밥 (bap, cơm). Âm này kết thúc khi môi khép lại."
+    },
+    "r7": {
+      "prompt": "Tiếng Hàn có bao nhiêu âm phụ âm cuối?",
+      "explanation": "Chỉ có 7: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ."
+    },
+    "r8": {
+      "prompt": "Điền vào chỗ trống: \"Vâng, tôi hiểu rồi.\"",
+      "explanation": "알겠어요 = tôi hiểu rồi; đã rõ."
+    }
+  }
+}

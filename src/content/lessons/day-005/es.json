@@ -1,0 +1,112 @@
+{
+  "title": "Mucho gusto",
+  "dialogue": {
+    "d1": "¡Hola, Linh!",
+    "d2": "¡Ah, Minsu! Hola.",
+    "d3": "Te presento a mi amiga Jia.",
+    "d4": "Hola. Mucho gusto.",
+    "d5": "Mucho gusto también. Soy Linh.",
+    "d6": "Qué gusto conocerte, Linh."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Vocales con ㅣ añadida: ㅐ ㅔ ㅒ ㅖ",
+      "explanation": "El coreano forma más vocales uniendo las básicas. Agrega ㅣ a ㅏ y obtienes ㅐ (ae). Agrega ㅣ a ㅓ y obtienes ㅔ (e). Con las vocales con y, ㅑ + ㅣ = ㅒ (yae) y ㅕ + ㅣ = ㅖ (ye). Ya conoces algunas: 네 (sí), el 세 de 안녕하세요, el 예 de 뭐예요 y el 제 de 제 친구.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Hoy la mayoría de los coreanos dicen ㅐ y ㅔ igual, como la \"e\" del español. Así que 개 (perro) y 게 (cangrejo) suenan igual. La situación te dice de qué palabra se trata, pero igual debes aprender la ortografía."
+        },
+        {
+          "kind": "note",
+          "text": "ㅒ y ㅖ también suenan igual: \"ye\", como en \"yema\". Después de una consonante, ㅖ a menudo se dice como ㅔ."
+        }
+      ],
+      "examples": {
+        "g1e1": "perro",
+        "g1e2": "cangrejo",
+        "g1e3": "sí (formal)",
+        "g1e4": "una charla, una historia"
+      }
+    },
+    "g2": {
+      "meaning": "Vocales que se deslizan: ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ",
+      "explanation": "Cuando ㅗ o ㅜ se unen a otra vocal, los dos sonidos se deslizan en uno, con una \"w\" al principio. ㅗ + ㅏ = ㅘ (wa), ㅗ + ㅐ = ㅙ (wae), ㅗ + ㅣ = ㅚ (oe), ㅜ + ㅓ = ㅝ (wo), ㅜ + ㅔ = ㅞ (we), ㅜ + ㅣ = ㅟ (wi). La última es ㅡ + ㅣ = ㅢ (ui): di ㅡ y desliza rápido a ㅣ. Ya conoces algunas: 뭐 (qué), 죄송합니다, 괜찮아요 y 반가워요 del diálogo de hoy.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅙ, ㅚ y ㅞ suenan casi igual en el habla diaria, como \"hue\" en \"huevo\". ㅚ se escribe oe, pero no digas o + e. Aprende la ortografía con cada palabra."
+        },
+        {
+          "kind": "note",
+          "text": "ㅢ cambia según su posición. Al inicio de una palabra es ui: 의사 (ui-sa). Después de una consonante suena como ㅣ: 희 suena como 히. Como la palabra corta 의 (de), a menudo suena como 에."
+        }
+      ],
+      "examples": {
+        "g2e1": "manzana",
+        "g2e2": "¿Por qué?",
+        "g2e3": "empresa",
+        "g2e4": "oreja",
+        "g2e5": "médico o médica"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "Mucho gusto. (lit. \"Al conocerte, me alegro.\")",
+    "v2": "(me) alegro de verte (formal)",
+    "v3": "mucho gusto; qué gusto verte (cortés, más suave)",
+    "v4": "qué gusto verte (informal: para amigos)",
+    "v5": "encontrarse; conocer a alguien",
+    "v6": "por aquí; esta persona (cortés, al presentar a alguien)",
+    "v7": "mi (cortés)",
+    "v8": "amigo o amiga",
+    "v9": "partícula de tema (después de consonante): 이쪽은 = esta persona (es)",
+    "v10": "otra vez",
+    "v11": "He oído hablar mucho de ti."
+  },
+  "culture": {
+    "title": "Preguntas que hacen los coreanos en un primer encuentro",
+    "body": "Después de 만나서 반갑습니다, una persona coreana puede hacerte algunas preguntas que parecen muy personales. No te sorprendas. Es una forma normal de conocerte.\n\nLas más comunes son: ¿De qué país eres? (어느 나라 사람이에요?) ¿A qué te dedicas? (무슨 일 하세요?) ¿Cuántos años tienes? (나이가 어떻게 되세요?, o con personas más jóvenes 몇 살이에요?) Algunas personas también preguntan si estás casada o casado.\n\n¿Por qué preguntar la edad? En coreano, la edad decide cómo se hablan las personas. A quien es incluso un año mayor se le habla con más cortesía y a menudo se le llama por un título en lugar de por su nombre, como 언니 o 누나 (hermana mayor) y 형 o 오빠 (hermano mayor). Mujeres y hombres usan palabras distintas: una mujer dice 언니 y 오빠, un hombre dice 누나 y 형. Por eso la gente quiere saber tu edad pronto, para elegir las palabras correctas. Algunas personas preguntan el año de nacimiento.\n\nNo tienes que responder todo. Una sonrisa y una respuesta corta bastan. Si no quieres decir tu edad, puedes reírte y decir que es un secreto. También puedes devolver la misma pregunta. Muestra interés y mantiene viva la conversación.\n\nOtra pregunta común es 밥 먹었어요? (¿Ya comiste?) A menudo es solo un saludo amable, como \"¿Cómo estás?\". No siempre es una invitación a comer."
+  },
+  "extra": {
+    "x1": "Qué gusto verte otra vez. Para alguien que ya conociste. 다시 = otra vez.",
+    "x2": "Fue un gusto conocerte. Dilo al despedirte. 반가웠어요 es el pasado de 반가워요.",
+    "x3": "¡Qué gusto verte! Informal: entre amigos. En los dramas, los viejos amigos lo dicen con una gran sonrisa.",
+    "x4": "He oído hablar mucho de ti. Una frase hecha cortés. En los dramas se oye cuando alguien conoce a la familia de su pareja o a un nuevo jefe. Apréndela como un solo bloque. Con amistades de tu edad, di 얘기 많이 들었어요."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Conoces a alguien nuevo. ¿Cómo dices \"Mucho gusto\"?",
+      "explanation": "만나서 반갑습니다 = Mucho gusto."
+    },
+    "r2": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 반가워요, la forma más suave de 반갑습니다."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Mucho gusto también.\"",
+      "explanation": "저 + 도 = yo también. 저도 만나서 반갑습니다."
+    },
+    "r4": {
+      "prompt": "¿Qué significa 이쪽은 제 친구 지아예요?",
+      "options": { "0": "Soy Jia.", "1": "Jia es mi profesora.", "2": "¿Dónde está Jia?", "3": "Esta es mi amiga Jia." },
+      "explanation": "이쪽 = esta persona, 제 = mi, 친구 = amigo o amiga."
+    },
+    "r5": {
+      "prompt": "¿Qué vocal forma ㅗ + ㅏ?",
+      "explanation": "ㅗ + ㅏ = ㅘ (wa), como en 사과 (manzana)."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 사과 (sa-gwa, manzana)."
+    },
+    "r7": {
+      "prompt": "¿Qué palabra tiene la vocal ㅝ?",
+      "explanation": "반가워요 tiene 워 (wo): ㅜ + ㅓ."
+    },
+    "r8": {
+      "prompt": "Completa el espacio: \"Esta es mi amiga.\"",
+      "explanation": "제 = mi (cortés). 제 친구예요 = (Esta es) mi amiga o amigo."
+    }
+  }
+}

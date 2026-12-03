@@ -1,0 +1,123 @@
+{
+  "title": "Decir de dónde eres",
+  "dialogue": {
+    "d1": "Linh, ¿de dónde eres? (lit. \"¿De qué país eres?\")",
+    "d2": "Soy vietnamita.",
+    "d3": "¡Ah, Vietnam! ¿Y tú, Tom?",
+    "d4": "Soy estadounidense.",
+    "d5": "Minsu, ¿eres coreano?",
+    "d6": "Sí, así es. Soy coreano."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Enlace: la consonante final pasa al siguiente bloque",
+      "explanation": "Esto lo viste en el Día 3: cuando el siguiente bloque empieza con la ㅇ muda, el 받침 se pasa y empieza ese bloque. Esto se llama 연음 (enlace). 사람 + 이에요 se lee [사라미에요], y 한국어 se lee [한구거]. Hoy míralo más de cerca. Antes de una terminación como 이 o 어요, se pasa la letra real, no la versión de 7 sonidos que aprendiste en el Día 3. Al final de una palabra, 옷 suena [옫] (ot). Pero en 옷이, la ㅅ se pasa y conserva su propio sonido: [오시] (o-si), no [오디]. Las letras dobles como ㅆ se pasan juntas: 있어요 → [이써요]. Con dos letras distintas, como ㅄ, la primera se queda y la segunda se pasa: 없어요 → [업써요]. La tabla muestra cada caso.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Dos letras nunca se pasan. La ㅇ de abajo se queda donde está, porque es el sonido \"ng\": 강이 es gang-i. La ㅎ de abajo se vuelve muda en lugar de pasarse: 좋아요 → [조아요]."
+        },
+        {
+          "kind": "note",
+          "text": "La romanización de este curso escribe el sonido enlazado: sa-ra-mi-e-yo, han-gu-geo. Úsala para comprobar tu lectura y luego imita el audio."
+        },
+        {
+          "kind": "caution",
+          "text": "El enlace también ocurre entre palabras: 린 씨는 어느 나라 사람이에요? fluye como un solo sonido largo. Pero cuando lo que sigue es una palabra nueva, se pasa la versión de 7 sonidos, no la letra real: 맛없어요 (no está rico) → [마덥써요]."
+        }
+      ],
+      "examples": {
+        "g1e1": "el idioma coreano",
+        "g1e2": "La ropa es bonita.",
+        "g1e3": "No hay agua.",
+        "g1e4": "Hay un río."
+      }
+    },
+    "g2": {
+      "meaning": "País + 사람: una persona de ese país",
+      "explanation": "Para decir de dónde es alguien, pon el nombre del país antes de 사람 (persona). 한국 + 사람 = una persona coreana. 베트남 사람 = una persona vietnamita. Luego agrega 이에요, como aprendiste en el Día 4: 저는 베트남 사람이에요 = Soy vietnamita. 사람 termina en consonante (ㅁ), así que siempre lleva 이에요. Para preguntar, usa 어느 (cuál) + 나라 (país): 어느 나라 사람이에요? = ¿De qué país eres?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "No omitas 사람. 저는 베트남이에요 significa \"Yo soy Vietnam\". Di 저는 베트남 사람이에요."
+        },
+        {
+          "kind": "note",
+          "text": "Para preguntar \"¿Y tú?\", di el nombre + 는요: 톰 씨는요? En el Día 3 agregaste 요 a una palabra: 숙제요? Después de una consonante, 요 suele convertirse en 이요: 베트남이요?"
+        },
+        {
+          "kind": "note",
+          "text": "La mayoría de los nombres de países vienen de su propia lengua: 베트남 (Vietnam), 인도네시아 (Indonesia), 스페인 (España), 멕시코 (México). Otros son palabras coreanas: 한국 (Corea), 중국 (China), 미국 (EE. UU.)."
+        }
+      ],
+      "examples": {
+        "g2e1": "¿De qué país eres?",
+        "g2e2": "Soy japonés o japonesa.",
+        "g2e3": "Mi amigo o amiga es tailandés o tailandesa.",
+        "g2e4": "Jia, ¿tú también eres coreana?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "país",
+    "v2": "persona",
+    "v3": "cuál (antes de un sustantivo: 어느 나라 = qué país)",
+    "v4": "Corea",
+    "v5": "Vietnam",
+    "v6": "Estados Unidos",
+    "v7": "Japón",
+    "v8": "China",
+    "v9": "Taiwán",
+    "v10": "Tailandia",
+    "v11": "Indonesia",
+    "v12": "el idioma coreano",
+    "v13": "un extranjero o una extranjera",
+    "v14": "(lo) haces bien; se te da bien"
+  },
+  "culture": {
+    "title": "Personas extranjeras que viven en Corea",
+    "body": "Hace no mucho, casi todas las personas en Corea eran coreanas. Hoy viven allí más de dos millones y medio de residentes extranjeros (2024), cerca de una de cada veinte personas. Los grupos más grandes vienen de China, Vietnam y Tailandia. Muchas otras vienen de Estados Unidos, Uzbekistán, Filipinas, Indonesia, Japón y más.\n\nVienen por muchas razones. Algunas trabajan en fábricas, granjas y pueblos pesqueros. Otras estudian en universidades. Muchas se casan con coreanos y crían a sus hijos allí. Los coreanos llaman a estas familias 다문화 가정 (familias multiculturales). En lugares como Ansan, cerca de Seúl, calles enteras tienen tiendas y restaurantes de Vietnam, China, Uzbekistán y otros países.\n\nCuando los coreanos saben que eres extranjero o extranjera, a menudo preguntan 어느 나라 사람이에요? Suele ser solo interés amistoso. Y si dices aunque sea una frase en coreano, probablemente oirás 한국어 정말 잘해요! (¡Hablas muy bien coreano!). Sonríe y di 감사합니다.\n\nBuenas noticias para quienes aprenden: muchas ciudades de Corea ofrecen clases de coreano gratuitas o de bajo costo para residentes extranjeros, por ejemplo en los centros de familia locales (가족센터). Si vives en Corea, pregunta en la oficina de tu ciudad."
+  },
+  "extra": {
+    "x1": "¡Hablas muy bien coreano! Lo oirás a menudo, incluso después de una sola frase. Una respuesta modesta es 아니에요, 감사합니다.",
+    "x2": "¿No eres coreano o coreana? Se le dice a alguien que parece coreano pero no lo es, o a coreanos que crecieron en el extranjero. Aquí 아니에요 significa \"no es\". Lo aprenderás en el Día 8.",
+    "x3": "Yo también soy extranjero o extranjera. 외국인 + 이에요, y 도 = también.",
+    "x4": "¿Tienes amigos extranjeros? Una pregunta común cuando los coreanos conocen a alguien de otro país."
+  },
+  "review": {
+    "r1": {
+      "prompt": "¿Cómo dices \"Soy vietnamita\"?",
+      "explanation": "País + 사람 + 이에요: 저는 베트남 사람이에요. Sin 사람, significa \"Yo soy Vietnam\"."
+    },
+    "r2": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 어느 나라 사람이에요? = ¿De qué país eres?"
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Tom es estadounidense.\"",
+      "explanation": "미국 + 사람 = un estadounidense. 톰 씨는 미국 사람이에요."
+    },
+    "r4": {
+      "prompt": "¿Qué significa 한국어?",
+      "options": { "0": "Corea", "1": "una persona coreana", "2": "el idioma coreano" },
+      "explanation": "한국어 = el idioma coreano. 한국 = Corea, y 한국 사람 = una persona coreana."
+    },
+    "r5": {
+      "prompt": "¿Cómo se lee 옷이?",
+      "explanation": "La letra real ㅅ se pasa al siguiente bloque: 옷이 → [오시] (o-si). No es [오디]."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 물이 없어요 = No hay agua. La ㄹ se pasa: [무리]."
+    },
+    "r7": {
+      "prompt": "Completa el espacio: \"¡Ah, Vietnam!\"",
+      "explanation": "베트남 termina en consonante (ㅁ), así que 요 se convierte en 이요: 베트남이요!"
+    },
+    "r8": {
+      "prompt": "Después de que dices una frase en coreano, alguien te dice 한국어 정말 잘해요! ¿Qué significa?",
+      "options": { "0": "¡Hablas muy bien coreano!", "1": "¿Eres coreano o coreana?", "2": "¿Hablas coreano?" },
+      "explanation": "한국어 = coreano, 정말 = muy, 잘해요 = lo haces bien."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Conoces a la abuela de tu amigo por primera vez. ¿Qué dices primero?",
+      "explanation": "안녕하세요? es el saludo cortés. 안녕! y 반가워! son informales, solo para amigos y niños."
+    },
+    "t2": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 처음 뵙겠습니다 = Mucho gusto (formal; solo en un primer encuentro)."
+    },
+    "t3": {
+      "prompt": "Pisas a alguien sin querer. ¿Qué dices?",
+      "explanation": "죄송합니다 = lo siento (formal). 감사합니다 significa \"gracias\" y 괜찮아요 significa \"no pasa nada\"."
+    },
+    "t4": {
+      "prompt": "Completa el espacio: \"Muchas gracias.\"",
+      "explanation": "감사하다 termina en vocal, así que lleva -ㅂ니다: 감사합니다."
+    },
+    "t5": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 질문 있어요? = ¿Tienes alguna pregunta? La voz sube en una pregunta."
+    },
+    "t6": {
+      "prompt": "Completa el espacio: \"No, no hay tarea.\"",
+      "explanation": "없어요 = no hay. 숙제 없어요 = No hay tarea."
+    },
+    "t7": {
+      "prompt": "¿Cómo le preguntas el nombre a un compañero o compañera nueva?",
+      "explanation": "이름이 뭐예요? = ¿Cómo te llamas? 누구세요? significa \"¿Quién es?\" y 이거 뭐예요? significa \"¿Qué es esto?\"."
+    },
+    "t8": {
+      "prompt": "¿Qué palabra es honorífica? Úsala solo para el nombre de otra persona, nunca para el tuyo.",
+      "explanation": "성함 es la palabra honorífica para \"nombre\". 이름 es la palabra de uso diario y 성 significa \"apellido\"."
+    },
+    "t9": {
+      "prompt": "Completa el espacio: \"Esta es mi amiga Jia.\"",
+      "explanation": "제 = mi (cortés). 이쪽은 제 친구 지아예요."
+    },
+    "t10": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 말씀 많이 들었어요 = He oído hablar mucho de ti."
+    },
+    "t11": {
+      "prompt": "Completa el espacio: \"Linh es vietnamita.\"",
+      "explanation": "País + 사람 = una persona de ese país: 베트남 사람이에요."
+    },
+    "t12": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 어느 나라 사람이에요? = ¿De qué país eres?"
+    },
+    "t13": {
+      "prompt": "Visitaste la casa de un amigo. Ahora te vas y tu amigo se queda. ¿Qué dices?",
+      "explanation": "Tú te vas y tu amigo se queda, así que dices 안녕히 계세요 (quédate bien)."
+    },
+    "t14": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 조심히 들어가세요 = Llega bien a casa."
+    },
+    "t15": {
+      "prompt": "Completa el espacio: \"Mi amigo es cantante.\"",
+      "explanation": "가수 termina en vocal, así que agrega 예요: 제 친구는 가수예요."
+    },
+    "t16": {
+      "prompt": "Completa el espacio: \"No soy estudiante.\"",
+      "explanation": "N이 아니에요 = no es N: 학생이 아니에요. 저는 학생이 없어요 significaría \"No tengo estudiantes\"."
+    },
+    "t17": {
+      "prompt": "La cosa está lejos de ti y de la persona con quien hablas. ¿Qué palabra usas?",
+      "explanation": "저거 = aquello (allá). 이거 está cerca de ti y 그거 está cerca de quien escucha."
+    },
+    "t18": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 이거 하나 주세요 = Uno de estos, por favor."
+    },
+    "t19": {
+      "prompt": "¿Cómo dices \"Nos vemos la próxima vez\"?",
+      "explanation": "다음에 = la próxima vez, 또 만나요 = nos vemos otra vez."
+    },
+    "t20": {
+      "prompt": "Completa el espacio: \"Linh es estudiante. Yo también soy estudiante.\"",
+      "explanation": "도 = también: 저도 학생이에요."
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Hỏi tên một người",
+  "dialogue": {
+    "d1": "Bạn tên là gì?",
+    "d2": "Tôi là Linh.",
+    "d3": "Hả? Linh à?",
+    "d4": "Vâng, đúng rồi. Bạn tên là gì?",
+    "d5": "Tôi là Kim Minsu.",
+    "d6": "Minsu, mong được bạn giúp đỡ."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Phụ âm bật hơi và phụ âm căng",
+      "explanation": "Tiếng Hàn có ba loại âm k, t, p và ch. Âm thường: ㄱ ㄷ ㅂ ㅈ, bạn đã học ở Ngày 2. Chúng nhẹ, chỉ có chút hơi. Âm bật hơi (거센소리): ㅋ ㅌ ㅍ ㅊ. Bạn phát âm với một luồng hơi mạnh. ㅋ, ㅌ và ㅊ thêm một nét vào ㄱ, ㄷ và ㅈ. ㅍ là hình mới làm từ ㅂ. Âm căng (된소리): ㄲ ㄸ ㅃ ㅉ ㅆ. Mỗi chữ là chữ thường được viết đôi. Hãy siết cổ họng và gần như không thở hơi ra. ㅅ chỉ có hai loại: ㅅ và ㅆ. Hãy thử thế này: giữ một mảnh giấy trước miệng. Với ㅋ giấy bay mạnh, với ㄱ bay nhẹ, và với ㄲ gần như không động đậy. Một gợi ý cho người Việt: ㄷ gần với \"t\" trong \"tôi\" (không bật hơi), còn ㅌ gần với \"th\" trong \"thôi\" (có bật hơi).",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Những âm này làm thay đổi nghĩa: 달 (mặt trăng), 탈 (mặt nạ) và 딸 (con gái) là ba từ khác nhau. Hãy nghe các ví dụ nhiều lần."
+        },
+        {
+          "kind": "note",
+          "text": "Bạn đã biết một âm căng: 씨 trong 민수 씨. Với ㅋ ㅌ ㅍ ㅊ, giờ bạn đã biết cả 14 phụ âm cơ bản, cộng thêm 5 phụ âm đôi."
+        }
+      ],
+      "examples": {
+        "g1e1": "mặt trăng, mặt nạ, con gái",
+        "g1e2": "lửa, cỏ, sừng",
+        "g1e3": "ngủ, lạnh, mặn",
+        "g1e4": "mua, rẻ"
+      }
+    },
+    "g2": {
+      "meaning": "Tôi là N; đó là N",
+      "explanation": "이름이 뭐예요? có nghĩa là \"Tên bạn là gì?\" 이름 = tên, 뭐 = gì, và 예요 = là. Chữ 이 sau 이름 đánh dấu chủ ngữ: \"tên\" là điều câu hỏi nhắm tới. Để trả lời, hãy nói 저는 + tên của bạn + 이에요 hoặc 예요. 저는 có nghĩa là \"tôi\" hoặc \"còn tôi thì\". Nếu tên kết thúc bằng phụ âm (có 받침), thêm 이에요: 린 → 린이에요. Nếu kết thúc bằng nguyên âm, thêm 예요: 민수 → 민수예요. Bạn sẽ học thêm về 이에요/예요 vào Ngày 8.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Với 이에요, 받침 chuyển sang khối sau, như bạn đã học ở Ngày 3: 린이에요 nghe như ri-ni-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Người Hàn hiếm khi nói \"của bạn\". 이름이 뭐예요? đã có nghĩa là \"Tên bạn là gì?\""
+        },
+        {
+          "kind": "caution",
+          "text": "Với người lớn tuổi hoặc ở nơi trang trọng, 이름이 뭐예요? có thể nghe quá thẳng. Hãy xem câu hỏi lịch sự trong phần Câu mở rộng."
+        }
+      ],
+      "examples": {
+        "g2e1": "Tôi là Jia.",
+        "g2e2": "Tôi là Park Jihun.",
+        "g2e3": "Đó là gì?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "tên",
+    "v2": "gì, cái gì",
+    "v3": "là (sau phụ âm)",
+    "v4": "là (sau nguyên âm)",
+    "v5": "tiểu từ chủ đề (sau nguyên âm): 저는 = còn tôi thì, tôi",
+    "v6": "anh, chị, bạn (đặt sau tên người khác: 민수 씨; không bao giờ dùng sau tên mình)",
+    "v7": "họ",
+    "v8": "tên (kính ngữ: chỉ dùng cho tên người khác, không bao giờ cho tên mình)",
+    "v9": "ai",
+    "v10": "tiểu từ chủ ngữ (sau phụ âm): 이름이"
+  },
+  "culture": {
+    "title": "Tên người Hàn được đặt thế nào",
+    "body": "Hầu hết tên người Hàn có ba âm tiết, như 김민수. Họ (성) đứng trước: 김. Tên riêng đứng sau: 민수. Giống tiếng Việt, họ đứng trước tên. Đa số họ có một âm tiết, và đa số tên riêng có hai.\n\nMột vài họ rất phổ biến. Khoảng một phần năm người Hàn mang họ 김 (Kim). 이 (Lee) và 박 (Park) đứng tiếp theo. Cộng lại, ba họ này chiếm gần một nửa cả nước. Đó là một lý do người Hàn hiếm khi gọi ai chỉ bằng họ.\n\nVậy nên gọi người khác thế nào? Với người bằng tuổi hoặc nhỏ tuổi hơn, hãy dùng họ tên đầy đủ hoặc tên riêng, kèm 씨: 김민수 씨 hoặc 민수 씨. Đừng gọi người mình tôn trọng là 김 씨, nghe có thể bất lịch sự. Với người lớn tuổi, thầy cô hoặc sếp, người Hàn dùng chức danh thay cho tên, như 선생님 (thầy cô), thường đi kèm họ: 김 선생님.\n\nỞ Hàn Quốc, phụ nữ thường giữ nguyên họ của mình sau khi kết hôn. Con cái thường mang họ cha.\n\nKhi bạn nói tên mình với người Hàn, hãy nói chậm. Tên nước ngoài được viết bằng Hangul theo âm thanh, nên Linh thành 린 và Tom thành 톰."
+  },
+  "extra": {
+    "x1": "Cho tôi xin tên được không ạ? Rất lịch sự. Dùng với người lớn tuổi và khách hàng. 성함 = tên (kính ngữ). Không bao giờ dùng cho tên của chính mình.",
+    "x2": "Tên cậu là gì? Thân mật: dùng với trẻ em, hoặc giữa những người bạn trẻ. Đừng dùng với người lớn mà bạn không quen.",
+    "x3": "Ai đấy ạ? / Bạn là ai? Nói ở cửa, hoặc khi có người lạ xuất hiện. Bạn nghe câu này trong phim suốt.",
+    "x4": "Bạn là Linh đúng không? (nghĩa đen: \"Linh, đúng không?\") Dùng để xác nhận tên với người bằng tuổi."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bạn hỏi \"Tên bạn là gì?\" thế nào?",
+      "explanation": "이름이 뭐예요? = Tên bạn là gì? 이름 = tên, 뭐 = gì."
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Tôi là Linh.\"",
+      "explanation": "린 kết thúc bằng phụ âm (ㄴ), nên thêm 이에요: 린이에요."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Tôi là Jia.\"",
+      "explanation": "지아 kết thúc bằng nguyên âm, nên thêm 예요: 지아예요."
+    },
+    "r4": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 저는 김민수예요 = Tôi là Kim Minsu."
+    },
+    "r5": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 딸 (ttal, con gái). ㄸ là âm căng: cổ họng siết lại và gần như không có hơi."
+    },
+    "r6": {
+      "prompt": "Chữ nào là phụ âm căng (phụ âm đôi)?",
+      "explanation": "ㄲ là âm căng. ㅋ là âm bật hơi (một luồng hơi mạnh), còn ㄱ là âm thường."
+    },
+    "r7": {
+      "prompt": "Trong 김민수, phần nào là họ?",
+      "explanation": "Họ đứng trước: 김. 민수 là tên riêng."
+    },
+    "r8": {
+      "prompt": "Cách nào KHÔNG phải là cách gọi lịch sự với Kim Minsu?",
+      "explanation": "Họ + 씨 (김 씨) có thể nghe bất lịch sự. Hãy dùng 민수 씨 hoặc 김민수 씨."
+    }
+  }
+}

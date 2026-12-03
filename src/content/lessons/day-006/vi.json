@@ -1,0 +1,123 @@
+{
+  "title": "Nói mình đến từ đâu",
+  "dialogue": {
+    "d1": "Linh ơi, bạn là người nước nào? (nghĩa đen: \"Bạn là người của nước nào?\")",
+    "d2": "Mình là người Việt Nam.",
+    "d3": "À, Việt Nam à! Còn bạn thì sao, Tom?",
+    "d4": "Mình là người Mỹ.",
+    "d5": "Minsu, bạn là người Hàn Quốc à?",
+    "d6": "Ừ, đúng rồi. Mình là người Hàn Quốc."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Nối âm: phụ âm cuối chuyển sang khối kế tiếp",
+      "explanation": "Bạn đã thấy điều này ở Ngày 3: khi khối sau bắt đầu bằng ㅇ câm, 받침 sẽ chuyển sang và mở đầu khối đó. Hiện tượng này gọi là 연음 (nối âm). 사람 + 이에요 đọc là [사라미에요], và 한국어 đọc là [한구거]. Hôm nay hãy nhìn kỹ hơn. Trước đuôi như 이 hoặc 어요, chính chữ thật sự chuyển sang, chứ không phải âm trong nhóm 7 âm bạn đã học ở Ngày 3. Ở cuối từ, 옷 nghe như [옫] (ot). Nhưng trong 옷이, chữ ㅅ chuyển sang và giữ nguyên âm của mình: [오시] (o-si), chứ không phải [오디]. Chữ đôi như ㅆ chuyển cùng nhau: 있어요 → [이써요]. Với hai chữ khác nhau, như ㅄ, chữ đầu ở lại và chữ sau chuyển sang: 없어요 → [업써요]. Bảng cho thấy từng trường hợp.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Có hai chữ không bao giờ chuyển. ㅇ ở dưới cùng ở nguyên chỗ, vì nó là âm \"ng\": 강이 là gang-i. ㅎ ở dưới cùng bị câm thay vì chuyển: 좋아요 → [조아요]."
+        },
+        {
+          "kind": "note",
+          "text": "Phiên âm La-tinh trong khóa học này viết âm đã được nối: sa-ra-mi-e-yo, han-gu-geo. Hãy dùng nó để kiểm tra cách đọc của bạn, rồi nhại theo âm thanh."
+        },
+        {
+          "kind": "caution",
+          "text": "Nối âm cũng xảy ra giữa các từ: 린 씨는 어느 나라 사람이에요? được đọc liền thành một dải âm dài. Nhưng khi phần tiếp theo là một từ mới, thì âm trong nhóm 7 âm mới chuyển sang, chứ không phải chữ thật: 맛없어요 (không ngon) → [마덥써요]."
+        }
+      ],
+      "examples": {
+        "g1e1": "tiếng Hàn",
+        "g1e2": "Quần áo đẹp.",
+        "g1e3": "Không có nước.",
+        "g1e4": "Có một con sông."
+      }
+    },
+    "g2": {
+      "meaning": "Tên nước + 사람: người của nước đó",
+      "explanation": "Để nói ai đó đến từ đâu, hãy đặt tên nước trước 사람 (người). 한국 + 사람 = người Hàn Quốc. 베트남 사람 = người Việt Nam. Rồi thêm 이에요, như bạn đã học ở Ngày 4: 저는 베트남 사람이에요 = Tôi là người Việt Nam. 사람 kết thúc bằng phụ âm (ㅁ), nên luôn đi với 이에요. Để hỏi, dùng 어느 (nào) + 나라 (nước): 어느 나라 사람이에요? = Bạn là người nước nào?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Đừng bỏ 사람. 저는 베트남이에요 nghĩa là \"Tôi là Việt Nam\". Hãy nói 저는 베트남 사람이에요."
+        },
+        {
+          "kind": "note",
+          "text": "Để hỏi \"Còn bạn thì sao?\", hãy nói tên + 는요: 톰 씨는요? Ở Ngày 3, bạn đã thêm 요 vào sau một từ: 숙제요? Sau phụ âm, 요 thường thành 이요: 베트남이요?"
+        },
+        {
+          "kind": "note",
+          "text": "Phần lớn tên nước được phiên theo âm gốc của nước đó: 베트남 (Việt Nam), 인도네시아 (Indonesia), 스페인 (Tây Ban Nha), 멕시코 (Mexico). Một số khác là từ Hán-Hàn, giống từ Hán Việt: 한국 (Hàn Quốc), 중국 (Trung Quốc), 미국 (Mỹ quốc, tức nước Mỹ)."
+        }
+      ],
+      "examples": {
+        "g2e1": "Bạn là người nước nào?",
+        "g2e2": "Tôi là người Nhật.",
+        "g2e3": "Bạn tôi là người Thái.",
+        "g2e4": "Jia, bạn cũng là người Hàn Quốc à?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "đất nước",
+    "v2": "người",
+    "v3": "nào (đứng trước danh từ: 어느 나라 = nước nào)",
+    "v4": "Hàn Quốc",
+    "v5": "Việt Nam",
+    "v6": "Mỹ",
+    "v7": "Nhật Bản",
+    "v8": "Trung Quốc",
+    "v9": "Đài Loan",
+    "v10": "Thái Lan",
+    "v11": "Indonesia",
+    "v12": "tiếng Hàn",
+    "v13": "người nước ngoài",
+    "v14": "(bạn) giỏi đấy; (bạn) làm tốt"
+  },
+  "culture": {
+    "title": "Người nước ngoài sống ở Hàn Quốc",
+    "body": "Cách đây không lâu, hầu như ai ở Hàn Quốc cũng là người Hàn. Ngày nay, hơn hai triệu rưỡi cư dân nước ngoài (năm 2024) sống ở đó, khoảng một trên hai mươi người. Các nhóm lớn nhất đến từ Trung Quốc, Việt Nam và Thái Lan. Nhiều người khác đến từ Mỹ, Uzbekistan, Philippines, Indonesia, Nhật Bản và nhiều nước khác.\n\nHọ đến vì nhiều lý do. Có người làm việc ở nhà máy, nông trại và các thị trấn đánh cá. Có người học ở đại học. Nhiều người kết hôn với người Hàn và nuôi con ở đó. Người Hàn gọi những gia đình này là 다문화 가정 (gia đình đa văn hóa). Ở những nơi như Ansan, gần Seoul, có cả những con phố đầy cửa hàng và quán ăn của Việt Nam, Trung Quốc, Uzbekistan và các nước khác. Cộng đồng người Việt ở Hàn Quốc cũng rất đông.\n\nKhi người Hàn biết bạn là người nước ngoài, họ thường hỏi 어느 나라 사람이에요? Thường đó chỉ là sự quan tâm thân thiện. Và nếu bạn nói dù chỉ một câu tiếng Hàn, có lẽ bạn sẽ nghe 한국어 정말 잘해요! (Bạn nói tiếng Hàn giỏi quá!). Hãy mỉm cười và nói 감사합니다.\n\nTin tốt cho người học: nhiều thành phố ở Hàn Quốc mở lớp học tiếng Hàn miễn phí hoặc giá rẻ cho cư dân nước ngoài, ví dụ tại các trung tâm gia đình địa phương (가족센터). Nếu bạn sống ở Hàn Quốc, hãy hỏi ở văn phòng thành phố của bạn."
+  },
+  "extra": {
+    "x1": "Bạn nói tiếng Hàn giỏi quá! Bạn sẽ nghe câu này thường xuyên, dù chỉ nói một câu. Một lời đáp khiêm tốn là 아니에요, 감사합니다.",
+    "x2": "Bạn không phải người Hàn à? Nói với người trông giống người Hàn nhưng không phải, hoặc với người Hàn lớn lên ở nước ngoài. Ở đây 아니에요 nghĩa là \"không phải là\". Bạn sẽ học điều này vào Ngày 8.",
+    "x3": "Tôi cũng là người nước ngoài. 외국인 + 이에요, và 도 = cũng.",
+    "x4": "Bạn có bạn người nước ngoài không? Một câu hỏi thường gặp khi người Hàn gặp ai đó từ nước ngoài."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bạn nói \"Tôi là người Việt Nam\" thế nào?",
+      "explanation": "Tên nước + 사람 + 이에요: 저는 베트남 사람이에요. Nếu không có 사람, nó nghĩa là \"Tôi là Việt Nam\"."
+    },
+    "r2": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 어느 나라 사람이에요? = Bạn là người nước nào?"
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Tom là người Mỹ.\"",
+      "explanation": "미국 + 사람 = người Mỹ. 톰 씨는 미국 사람이에요."
+    },
+    "r4": {
+      "prompt": "한국어 có nghĩa là gì?",
+      "options": { "0": "Hàn Quốc", "1": "người Hàn Quốc", "2": "tiếng Hàn" },
+      "explanation": "한국어 = tiếng Hàn. 한국 = Hàn Quốc, và 한국 사람 = người Hàn Quốc."
+    },
+    "r5": {
+      "prompt": "Đọc 옷이 thế nào?",
+      "explanation": "Chữ thật ㅅ chuyển sang khối tiếp theo: 옷이 → [오시] (o-si). Không phải [오디]."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 물이 없어요 = Không có nước. ㄹ chuyển sang: [무리]."
+    },
+    "r7": {
+      "prompt": "Điền vào chỗ trống: \"À, Việt Nam à!\"",
+      "explanation": "베트남 kết thúc bằng phụ âm (ㅁ), nên 요 thành 이요: 베트남이요!"
+    },
+    "r8": {
+      "prompt": "Sau khi bạn nói một câu tiếng Hàn, có người nói 한국어 정말 잘해요! Câu đó nghĩa là gì?",
+      "options": { "0": "Bạn nói tiếng Hàn giỏi quá!", "1": "Bạn là người Hàn à?", "2": "Bạn có nói tiếng Hàn không?" },
+      "explanation": "한국어 = tiếng Hàn, 정말 = thật sự, 잘해요 = bạn làm giỏi."
+    }
+  }
+}

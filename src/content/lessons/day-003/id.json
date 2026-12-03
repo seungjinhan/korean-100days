@@ -1,0 +1,124 @@
+{
+  "title": "Menjawab ya atau tidak",
+  "dialogue": {
+    "d1": "Kamu mengerti?",
+    "d2": "Ya, saya mengerti.",
+    "d3": "Ada pertanyaan?",
+    "d4": "Tidak, tidak ada.",
+    "d5": "Bagus. Hari ini kamu ada PR.",
+    "d6": "Apa? PR?",
+    "d7": "Ya, PR."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Konsonan akhir (받침): hanya 7 bunyi",
+      "explanation": "Konsonan di bagian bawah blok disebut 받침 (bat-chim). Kamu sudah melihatnya di Hari 1: ㄴ pada 안. Banyak huruf bisa berada di bawah, tetapi di akhir suku kata bahasa Korea hanya punya 7 bunyi: ㄱ (k), ㄴ (n), ㄷ (t), ㄹ (l), ㅁ (m), ㅂ (p), dan ㅇ (ng). Huruf lain berubah menjadi salah satu dari 7 bunyi ini. Misalnya, ㅅ, ㅈ, dan ㅎ di bagian bawah semuanya berbunyi seperti ㄷ (t), jadi 옷 (pakaian) dibaca ot. Tabel menunjukkan huruf mana yang berbunyi sama. Kamu akan bertemu ㅋ, ㅌ, ㅍ, ㅊ, ㄲ, dan ㅆ pada Hari 4.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㄱ, ㄷ, dan ㅂ di akhir tidak dilepaskan. Tahan udara dengan pangkal lidah (ㄱ), ujung lidah (ㄷ), atau bibir (ㅂ), lalu berhenti. 집 (rumah) diakhiri dengan bibir tertutup."
+        },
+        {
+          "kind": "note",
+          "text": "Jika blok berikutnya diawali ㅇ yang tak berbunyi, 받침 pindah dan mengawali blok itu: 있어요 terdengar seperti 이써요 (i-sseo-yo), dan 맞아요 terdengar seperti 마자요 (ma-ja-yo). Kamu akan berlatih ini lebih banyak pada Hari 6."
+        },
+        {
+          "kind": "note",
+          "text": "ㅎ di bagian bawah biasanya tak berbunyi sebelum vokal: 좋아요 terdengar seperti 조아요 (jo-a-yo)."
+        },
+        {
+          "kind": "note",
+          "text": "Beberapa blok punya dua konsonan berbeda di bagian bawah, seperti ㅄ pada 없어요. Sebelum vokal, yang pertama tetap di tempatnya dan yang kedua pindah: 없어요 terdengar seperti 업써요. Setelah bunyi akhir ㄱ, ㄷ, atau ㅂ, konsonan biasa berikutnya sering terdengar tegang (ㅅ→ㅆ, ㄱ→ㄲ, ㅈ→ㅉ). Romanisasi tidak menunjukkan hal ini, jadi percayalah pada audionya. Kamu akan belajar lebih banyak pada Hari 7."
+        }
+      ],
+      "examples": {
+        "g1e1": "sup",
+        "g1e2": "gunung",
+        "g1e3": "pakaian",
+        "g1e4": "air",
+        "g1e5": "malam",
+        "g1e6": "rumah",
+        "g1e7": "sungai"
+      }
+    },
+    "g2": {
+      "meaning": "Ada N / Tidak ada N (Saya punya N / Saya tidak punya N)",
+      "explanation": "있어요 berarti \"ada\" atau \"saya punya\". 없어요 adalah kebalikannya: \"tidak ada\" atau \"saya tidak punya\". Letakkan bendanya lebih dulu: 질문 있어요 = Saya punya pertanyaan. Untuk bertanya, ucapkan kata yang sama dengan nada naik: 질문 있어요? Lalu jawab 네, 있어요 atau 아니요, 없어요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Bahasa Korea sering menghilangkan \"saya\" dan \"kamu\". 질문 있어요? bisa berarti \"Kamu punya pertanyaan?\" atau \"Saya punya pertanyaan.\" Situasinya yang menunjukkan siapa orangnya."
+        },
+        {
+          "kind": "note",
+          "text": "Pernyataan dan pertanyaan bisa memakai kata yang persis sama. Hanya nadamu yang berubah: naik di akhir untuk pertanyaan."
+        }
+      ],
+      "examples": {
+        "g2e1": "Ada air? / Kamu punya air?",
+        "g2e2": "Ya, ada.",
+        "g2e3": "Tidak ada PR.",
+        "g2e4": "Saya punya pertanyaan."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "ya; Hah? / Apa? (네? dengan nada naik)",
+    "v2": "tidak",
+    "v3": "saya mengerti; paham",
+    "v4": "saya tidak tahu; saya tidak mengerti",
+    "v5": "pertanyaan",
+    "v6": "PR, pekerjaan rumah",
+    "v7": "ada; (saya) punya",
+    "v8": "tidak ada; (saya) tidak punya",
+    "v9": "bagus; oke",
+    "v10": "benar; betul",
+    "v11": "akhiran sopan yang bisa kamu tambahkan pada kata: 숙제요? = PR?",
+    "v12": "hari ini"
+  },
+  "culture": {
+    "title": "네 berarti lebih dari \"ya\"",
+    "body": "네 berarti \"ya\", tetapi orang Korea juga memakainya dengan banyak cara lain.\n\nPertama, 네 menunjukkan bahwa kamu sedang mendengarkan. Saat seseorang berbicara kepadamu, apalagi lewat telepon, kamu akan mendengar 네, 네 berulang kali. Ini tidak selalu berarti \"saya setuju\". Maksudnya \"saya menyimak. Silakan lanjut.\" Orang Korea menyebut jenis tanggapan ini 맞장구. Kalau kamu diam saja, lawan bicara bisa mengira kamu tidak mendengarkan.\n\nKedua, 네? dengan nada naik berarti \"Hah?\" atau \"Apa?\" Pakailah saat kamu tidak mendengar, atau saat kamu terkejut.\n\nKetiga, 네 adalah cara menjawab saat seseorang memanggil namamu, seperti \"Ya?\" atau \"Hadir!\" dalam bahasa Indonesia.\n\nKeempat, 네 bisa berarti \"Baik, akan saya lakukan\" saat seseorang menyuruhmu melakukan sesuatu.\n\nSatu hal lagi: dalam bahasa Korea, 네 berarti \"Yang kamu katakan itu benar.\" Jadi jawaban untuk pertanyaan negatif bisa mengejutkanmu. Kalau seseorang bertanya 숙제 없어요? (Tidak ada PR?) dan memang tidak ada, orang Korea menjawab 네, 없어요: \"Benar, tidak ada.\" Dalam bahasa Indonesia, kita menjawab \"Iya, tidak ada\" atau \"Betul, tidak ada.\" Hati-hati supaya tidak langsung menjawab \"tidak\".\n\nKamu juga mungkin mendengar 예. Artinya sama dengan 네 dan terdengar sedikit lebih formal."
+  },
+  "extra": {
+    "x1": "Tidak, terima kasih. / Tidak, saya baik-baik saja. Cara sopan untuk menolak saat seseorang menawarkan sesuatu.",
+    "x2": "Betul, betul! Ucapkan dua kali untuk setuju sekali. Sangat umum di drama saat teman-teman saling setuju.",
+    "x3": "Saya kurang yakin. Cara halus untuk mengatakan kamu tidak tahu. 잘 = dengan baik.",
+    "x4": "Ya, mengerti. Bentuk formal dari 알겠어요. Di drama, karyawan mengucapkannya kepada atasan, dan prajurit kepada perwiranya."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Gurumu bertanya 질문 있어요? Kamu tidak punya pertanyaan. Apa yang kamu ucapkan?",
+      "explanation": "아니요, 없어요 = Tidak, saya tidak punya (pertanyaan)."
+    },
+    "r2": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 알겠어요 = saya mengerti."
+    },
+    "r3": {
+      "prompt": "Apa arti 네? (dengan nada naik)?",
+      "options": { "0": "Tidak.", "1": "Terima kasih.", "2": "Hah? / Apa?" },
+      "explanation": "Dengan nada naik, 네? meminta lawan bicara mengulangi ucapannya. Ini juga bisa menunjukkan keterkejutan."
+    },
+    "r4": {
+      "prompt": "Isi bagian kosong: \"Ada PR.\"",
+      "explanation": "있어요 = ada. 숙제 있어요 = Ada PR."
+    },
+    "r5": {
+      "prompt": "Bagaimana cara membaca 옷 (pakaian)?",
+      "explanation": "ㅅ di bagian bawah berbunyi seperti ㄷ (t), jadi 옷 dibaca ot."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 밥 (bap, nasi). Bibir tertutup di akhir bunyinya."
+    },
+    "r7": {
+      "prompt": "Ada berapa bunyi konsonan akhir dalam bahasa Korea?",
+      "explanation": "Hanya 7: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ."
+    },
+    "r8": {
+      "prompt": "Isi bagian kosong: \"Ya, saya mengerti.\"",
+      "explanation": "알겠어요 = saya mengerti; paham."
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Mengucapkan terima kasih dan maaf",
+  "dialogue": {
+    "d1": "Oh, maaf!",
+    "d2": "Tidak apa-apa.",
+    "d3": "Permisi! Ini, silakan. (Ia mengembalikan sesuatu yang dijatuhkan perempuan itu.)",
+    "d4": "Oh, terima kasih.",
+    "d5": "Sama-sama.",
+    "d6": "Terima kasih banyak."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Konsonan dasar",
+      "explanation": "Bahasa Korea punya 14 konsonan dasar. Lima bentuk utama meniru posisi mulut saat bunyinya diucapkan. ㄱ menunjukkan pangkal lidah yang naik menyentuh langit-langit mulut. ㄴ menunjukkan ujung lidah yang menyentuh gusi di belakang gigi atas. ㅁ adalah bentuk mulut. ㅅ adalah bentuk gigi. ㅇ adalah tenggorokan yang bulat. Huruf lain menambahkan goresan pada bentuk-bentuk ini untuk bunyi yang lebih kuat: ㄴ menjadi ㄷ, ㅁ menjadi ㅂ, ㅅ menjadi ㅈ, dan ㅇ diberi goresan di atasnya menjadi ㅎ. ㄹ punya bentuknya sendiri. Hari ini kamu belajar 10 konsonan di tabel. Empat sisanya, ㅋ ㅌ ㅍ ㅊ, hadir pada Hari 4. Untuk membaca konsonan, sertakan vokal: ㄱ + ㅏ = 가 (ga).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㄱ, ㄷ, ㅂ, dan ㅈ adalah bunyi lembut. Di awal kata, bunyinya dekat dengan k, t, p, dan c, dengan sedikit embusan napas. Di antara vokal, bunyinya seperti g, d, b, dan j. Dengarkan 고기 (daging): ㄱ pertama dekat dengan k, dan ㄱ kedua, di antara vokal, dekat dengan g. Romanisasi menulis g, d, b, j di kedua tempat."
+        },
+        {
+          "kind": "note",
+          "text": "ㄹ ada di antara r dan l. Di antara vokal, bunyinya satu ketukan cepat lidah, seperti r ringan dalam kata \"kari\". Di akhir suku kata, bunyinya l."
+        },
+        {
+          "kind": "note",
+          "text": "ㅅ sebelum ㅣ berbunyi seperti \"sy\": 시 dekat dengan \"syi\"."
+        }
+      ],
+      "examples": {
+        "g1e1": "pohon",
+        "g1e2": "laut",
+        "g1e3": "daging",
+        "g1e4": "singa",
+        "g1e5": "suatu hari; sehari"
+      }
+    },
+    "g2": {
+      "meaning": "Akhiran sopan yang formal",
+      "explanation": "Lihat ungkapan hari ini: 감사합니다 dan 죄송합니다. Sejak Hari 1, kamu juga sudah mengenal 처음 뵙겠습니다 dan 잘 부탁드립니다. Semuanya berakhiran -ㅂ니다 atau -습니다. Inilah akhiran sopan yang formal. Pakai akhiran ini dengan orang asing, di tempat kerja, di toko, dan di tempat umum. Jika kata berakhir dengan vokal, tambahkan ㅂ니다, dan ㅂ ditulis di bawah blok terakhir: 감사하 + ㅂ니다 = 감사합니다. Jika berakhir dengan konsonan, tambahkan 습니다: 고맙 + 습니다 = 고맙습니다. Untuk sekarang, hafalkan ungkapan-ungkapan ini sebagai satu kesatuan. Aturannya akan membantumu nanti.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "ㅂ dalam 합니다 dibaca seperti ㅁ, karena ㄴ datang tepat sesudahnya. Jadi 감사합니다 terdengar seperti gam-sa-ham-ni-da, dan 습니다 terdengar seperti seum-ni-da."
+        },
+        {
+          "kind": "note",
+          "text": "Kata yang berakhiran -요, seperti 괜찮아요 dan 고마워요, juga sopan, tetapi lebih lembut dan lebih sehari-hari. Kedua gaya ini aman dipakai dengan orang yang tidak kamu kenal."
+        }
+      ],
+      "examples": {
+        "g2e1": "Terima kasih banyak.",
+        "g2e2": "Saya benar-benar minta maaf.",
+        "g2e3": "Saya minta maaf."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "terima kasih (formal)",
+    "v2": "terima kasih (formal; kata asli Korea)",
+    "v3": "terima kasih (sopan, lebih lembut)",
+    "v4": "maaf (formal, sangat sopan)",
+    "v5": "maaf (formal, sedikit kurang merendah dibanding 죄송합니다)",
+    "v6": "maaf (sopan, lebih lembut)",
+    "v7": "tidak apa-apa; saya baik-baik saja",
+    "v8": "permisi (untuk menarik perhatian seseorang)",
+    "v9": "ini, silakan; di sini",
+    "v10": "sama-sama; bukan apa-apa (balasan untuk terima kasih)",
+    "v11": "sungguh, benar-benar"
+  },
+  "culture": {
+    "title": "Terima kasih dan maaf, berkali-kali sehari",
+    "body": "Orang Korea mengucapkan 감사합니다 berkali-kali sehari: kepada pegawai toko, sopir taksi, dan orang yang menahankan pintu. Ada juga yang mengucapkannya kepada sopir bus saat turun. Saat kamu membayar di toko, pegawainya mengucapkan 감사합니다, dan kamu boleh membalasnya dengan kata yang sama.\n\n감사합니다 dan 고맙습니다 sama-sama berarti \"terima kasih\", dan keduanya sopan. 감사합니다 berasal dari aksara Cina dan terdengar sedikit lebih formal. 고맙습니다 adalah kata asli Korea dan terdengar sedikit lebih hangat. Kamu boleh memakai yang mana saja.\n\nUntuk permintaan maaf, pikirkan lawan bicaramu. 죄송합니다 paling aman: pakai dengan orang asing, orang yang lebih tua, pelanggan, dan atasanmu. 미안해요 untuk kesalahan kecil dengan orang yang kamu kenal. Orang Korea sering membungkuk sedikit saat meminta maaf. Untuk kesalahan besar, mereka membungkuk dalam-dalam dan mengulanginya: 정말 죄송합니다.\n\nOrang juga minta maaf untuk hal kecil yang sebenarnya bukan salah mereka, misalnya berdiri menghalangi jalan. Ini menjaga suasana tetap lancar dan ramah.\n\nDengan sahabat dekat dan keluarga, lain lagi. Terlalu banyak ucapan terima kasih bisa terdengar berjarak. Sahabat dekat sering menunjukkan rasa terima kasih lewat tindakan, misalnya dengan mentraktir makan berikutnya."
+  },
+  "extra": {
+    "x1": "Kamu baik-baik saja? Ucapkan dengan nada naik. Di drama, kamu mendengarnya saat seseorang jatuh atau tampak sedih.",
+    "x2": "Terima kasih banyak. Hangat dan ramah. 고마워요 lebih lembut daripada 고맙습니다.",
+    "x3": "Maaf ya. Lebih lembut daripada 죄송합니다. Untuk kesalahan kecil, dengan orang yang kamu kenal.",
+    "x4": "Tidak, tidak apa-apa. Balasan yang ramah saat seseorang berterima kasih atau minta maaf kepadamu."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 감사합니다 = terima kasih."
+    },
+    "r2": {
+      "prompt": "Kamu menyenggol seseorang di jalan. Apa yang kamu ucapkan?",
+      "explanation": "죄송합니다 = maaf. Ini permintaan maaf yang paling aman untuk orang yang tidak kamu kenal."
+    },
+    "r3": {
+      "prompt": "Seseorang mengucapkan 감사합니다 kepadamu. Apa balasan yang ramah?",
+      "explanation": "아니에요 = sama-sama; bukan apa-apa. Ini balasan yang rendah hati untuk ucapan terima kasih."
+    },
+    "r4": {
+      "prompt": "Isi bagian kosong: \"Terima kasih.\"",
+      "explanation": "감사하 + ㅂ니다 = 감사합니다."
+    },
+    "r5": {
+      "prompt": "Huruf manakah yang berbentuk seperti mulut?",
+      "explanation": "ㅁ adalah bentuk mulut. ㅅ adalah gigi, sedangkan ㄱ dan ㄴ menunjukkan lidah."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih katanya.",
+      "explanation": "바다 (ba-da) = laut."
+    },
+    "r7": {
+      "prompt": "Isi bagian kosong: \"Terima kasih.\"",
+      "explanation": "고맙 berakhir dengan konsonan (ㅂ), jadi tambahkan 습니다: 고맙습니다."
+    },
+    "r8": {
+      "prompt": "Apa arti 괜찮아요?",
+      "options": { "0": "Terima kasih.", "1": "Permisi.", "2": "Ini, silakan.", "3": "Tidak apa-apa." },
+      "explanation": "괜찮아요 = tidak apa-apa. Dengan nada naik, 괜찮아요? berarti \"Kamu baik-baik saja?\""
+    }
+  }
+}

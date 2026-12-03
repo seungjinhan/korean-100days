@@ -1,0 +1,120 @@
+{
+  "title": "Chào hỏi lần đầu gặp mặt",
+  "dialogue": {
+    "d1": "Xin chào!",
+    "d2": "Ồ, xin chào.",
+    "d3": "Rất vui được gặp bạn.",
+    "d4": "Rất vui được gặp bạn.",
+    "d5": "Mong được bạn giúp đỡ nhiều.",
+    "d6": "Tôi cũng mong được bạn giúp đỡ."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Hangul hoạt động thế nào: các chữ cái ghép thành khối âm tiết",
+      "explanation": "Vua Sejong sáng tạo ra Hangul năm 1443 và ban bố cho dân năm 1446, để ai cũng có thể học đọc. Hangul là một bảng chữ cái: mỗi chữ là một âm. Nhưng tiếng Hàn không viết các chữ thành một hàng dài. Các chữ được ghép lại thành từng khối, và mỗi khối là một âm tiết. Một khối bắt đầu bằng phụ âm, rồi đến nguyên âm. Có khối còn thêm một phụ âm ở dưới cùng. Nguyên âm cao như ㅏ nằm bên phải phụ âm. Nguyên âm dẹt như ㅗ nằm bên dưới phụ âm. Bảng dưới đây cho thấy 안녕하세요 được ghép như thế nào, từng khối một.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Vòng tròn ㅇ không có âm khi đứng đầu khối. Nó chỉ lấp chỗ trống của phụ âm, nên 아 chỉ đọc là \"a\". Khi đứng ở cuối khối, ㅇ đọc là \"ng\", như trong 안녕 (an-nyeong). Âm này giống âm \"ng\" cuối trong tiếng Việt, như \"trong\" hay \"sang\"."
+        },
+        {
+          "kind": "note",
+          "text": "Các phụ âm cơ bản được vẽ theo hình dạng của miệng, lưỡi hoặc cổ họng khi phát âm. Bạn sẽ học các phụ âm (như ㄴ, ㅎ và ㅅ trong bảng) vào Ngày 2, và các nguyên âm như ㅔ vào Ngày 5."
+        }
+      ],
+      "examples": {
+        "g1e1": "đứa trẻ",
+        "g1e2": "dưa chuột",
+        "g1e3": "chào (thân mật)"
+      }
+    },
+    "g2": {
+      "meaning": "10 nguyên âm cơ bản",
+      "explanation": "Mọi nguyên âm tiếng Hàn đều bắt nguồn từ ba nét đơn giản: một chấm (ㆍ) là bầu trời, một nét ngang (ㅡ) là mặt đất, và một nét đứng (ㅣ) là con người. Ngày nay chấm được viết thành một nét ngắn. Thêm một nét ngắn vào ㅣ hoặc ㅡ, bạn có ㅏ, ㅓ, ㅗ và ㅜ. Thêm nét ngắn thứ hai, âm \"y\" sẽ đứng trước: ㅑ ya, ㅕ yeo, ㅛ yo, ㅠ yu. Cùng với ㅡ và ㅣ, đó là 10 nguyên âm cơ bản. Nguyên âm không bao giờ đứng một mình trong khối, nên ta viết nó cùng ㅇ câm: 아, 야, 어, 여 và tiếp tục như vậy.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅓ (eo) và ㅡ (eu) là các âm đơn. Với ㅓ, hãy mở miệng gần giống khi đọc \"ơ\", môi thả lỏng, không tròn. Với ㅡ, hãy đọc \"ư\" của tiếng Việt, môi dẹt như đang mỉm cười."
+        },
+        {
+          "kind": "note",
+          "text": "ㅗ và ㅜ cần tròn môi. ㅗ gần với \"ô\" trong tiếng Việt, còn ㅜ gần với \"u\" trong \"thu\"."
+        },
+        {
+          "kind": "caution",
+          "text": "Phiên âm La-tinh chỉ để tham khảo. Hãy luôn nghe âm thanh và nhại theo."
+        }
+      ],
+      "examples": {
+        "g2e1": "sữa",
+        "g2e2": "con cáo",
+        "g2e3": "lý do",
+        "g2e4": "Ái!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "xin chào (lịch sự; dùng mọi lúc trong ngày)",
+    "v2": "chào; tạm biệt (thân mật: dùng với bạn bè và trẻ em)",
+    "v3": "xin chào (rất trang trọng)",
+    "v4": "ồ, à (tiếng thốt nhỏ khi nhận ra điều gì)",
+    "v5": "lần đầu; lúc bắt đầu",
+    "v6": "rất vui được gặp (trang trọng; nghĩa đen: \"lần đầu tôi được gặp bạn\")",
+    "v7": "tốt, kỹ, khéo",
+    "v8": "lời nhờ vả, sự giúp đỡ",
+    "v9": "mong được giúp đỡ (nghĩa đen: \"xin bạn đối xử tốt với tôi\")",
+    "v10": "tôi (lịch sự)",
+    "v11": "cũng (đứng sau từ: 저도 = tôi cũng vậy)",
+    "v12": "từ nay về sau"
+  },
+  "culture": {
+    "title": "Cúi chào khi chào hỏi",
+    "body": "Ở Hàn Quốc, người ta thường hơi cúi người khi nói 안녕하세요. Cái cúi chào thể hiện sự tôn trọng, và quan trọng không kém lời nói.\n\nCúi sâu đến đâu? Với lời chào hằng ngày, chỉ cần gật đầu nhẹ là đủ. Dùng với hàng xóm, đồng nghiệp và nhân viên cửa hàng. Khi gặp lần đầu, hoặc với thầy cô, người lớn tuổi hay cấp trên, hãy cúi từ thắt lưng thêm một chút. Cúi rất sâu dành cho những lúc đặc biệt, như khi xin lỗi nghiêm túc. Vào ngày Tết Âm lịch (Seollal), trẻ em quỳ xuống và cúi lạy sát đất trước ông bà. Cái lạy này gọi là 세배.\n\nVài lưu ý: giữ lưng thẳng, hai tay buông xuôi hoặc đặt trước người. Hãy nhìn xuống khi cúi, đừng nhìn vào mắt người kia. Người nhỏ tuổi hơn thường cúi chào trước. Trong công việc, người ta hay vừa bắt tay vừa hơi cúi đầu. Với bạn bè cùng tuổi, một nụ cười và câu 안녕! là đủ.\n\n안녕 có nghĩa là \"bình an\" hoặc \"khỏe mạnh\". Vì vậy 안녕하세요? thật ra là hỏi: \"Bạn có khỏe không?\" Đó là lý do câu này thường viết kèm dấu hỏi. Bạn có thể dùng vào buổi sáng, buổi chiều và buổi tối. Tiếng Hàn không cần một câu \"chào buổi sáng\" riêng."
+  },
+  "extra": {
+    "x1": "Chào! / Tạm biệt! Thân mật: chỉ dùng với bạn thân và trẻ em. Trong phim truyền hình, bạn bè nói câu này cả khi gặp nhau lẫn khi chia tay.",
+    "x2": "Xin chào. Rất trang trọng. Bạn sẽ nghe thấy ở phát thanh viên tin tức, quân nhân, và nhân viên mới chào sếp trong các bộ phim công sở.",
+    "x3": "Tôi cũng vậy. Một câu đáp ngắn, lịch sự: 저 + 도 + 요.",
+    "x4": "Từ nay mong được anh/chị giúp đỡ trong công việc. Nhân viên mới thường nói câu này kèm cúi chào vào ngày đầu đi làm. 앞으로 = từ nay về sau."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bạn gặp ai đó lần đầu. Bạn nói gì trước tiên?",
+      "explanation": "안녕하세요? = Xin chào. Bạn có thể dùng vào mọi thời điểm trong ngày."
+    },
+    "r2": {
+      "prompt": "처음 뵙겠습니다 có nghĩa là gì?",
+      "options": { "0": "Tạm biệt.", "1": "Cảm ơn.", "2": "Rất vui được gặp bạn." },
+      "explanation": "처음 뵙겠습니다 là cách nói trang trọng của \"rất vui được gặp bạn\". Bạn chỉ nói khi gặp ai đó lần đầu."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Tôi cũng mong được bạn giúp đỡ.\"",
+      "explanation": "저 + 도 = tôi cũng. 저도 잘 부탁드립니다."
+    },
+    "r4": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 잘 부탁드립니다 (mong được giúp đỡ). Phía đầu không có 저도."
+    },
+    "r5": {
+      "prompt": "Nguyên âm nào được đọc là \"o\"?",
+      "explanation": "ㅗ = o (gần với \"ô\" tiếng Việt). Nét ngắn nằm phía trên nét ngang. Ở ㅜ (u), nét ngắn nằm phía dưới."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn từ đúng.",
+      "explanation": "우유 (u-yu) = sữa."
+    },
+    "r7": {
+      "prompt": "Trong 아, vòng tròn ㅇ có tác dụng gì?",
+      "options": {
+        "0": "Nó đọc là \"ng\".",
+        "1": "Không gì cả. Nó câm và chỉ lấp chỗ trống của phụ âm.",
+        "2": "Nó đọc là \"h\"."
+      },
+      "explanation": "Ở đầu khối, ㅇ là âm câm. Ở cuối khối, nó đọc là \"ng\"."
+    },
+    "r8": {
+      "prompt": "Đọc 여우 (con cáo) thế nào?",
+      "explanation": "ㅕ = yeo và ㅜ = u, nên 여우 đọc là yeo-u."
+    }
+  }
+}

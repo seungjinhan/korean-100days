@@ -1,0 +1,120 @@
+{
+  "title": "Saludar a alguien por primera vez",
+  "dialogue": {
+    "d1": "¡Hola!",
+    "d2": "Ah, hola.",
+    "d3": "Mucho gusto.",
+    "d4": "Mucho gusto.",
+    "d5": "Espero que nos llevemos bien.",
+    "d6": "Yo también lo espero."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Cómo funciona el hangul: las letras forman bloques de sílaba",
+      "explanation": "El rey Sejong creó el hangul en 1443 y lo dio al pueblo en 1446, para que todos pudieran aprender a leer. El hangul es un alfabeto: cada letra es un sonido. Pero el coreano no escribe las letras en una línea larga. Las junta en bloques, y cada bloque es una sílaba. Un bloque empieza con una consonante y sigue una vocal. Algunos bloques tienen otra consonante abajo. Las vocales altas, como ㅏ, van a la derecha de la consonante. Las vocales planas, como ㅗ, van debajo. La tabla muestra cómo se forma 안녕하세요, bloque por bloque.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "El círculo ㅇ no suena al inicio de un bloque. Solo ocupa el lugar vacío de la consonante, así que 아 se lee simplemente \"a\". Al final de un bloque, ㅇ suena \"ng\", como en 안녕 (an-nyeong)."
+        },
+        {
+          "kind": "note",
+          "text": "Las consonantes básicas imitan la forma de la boca, la lengua o la garganta cuando las dices. Aprenderás las consonantes (como ㄴ, ㅎ y ㅅ de la tabla) en el Día 2, y vocales como ㅔ en el Día 5."
+        }
+      ],
+      "examples": {
+        "g1e1": "niño o niña",
+        "g1e2": "pepino",
+        "g1e3": "hola (informal)"
+      }
+    },
+    "g2": {
+      "meaning": "Las 10 vocales básicas",
+      "explanation": "Todas las vocales coreanas salen de tres formas simples: un punto (ㆍ) para el cielo, una línea plana (ㅡ) para la tierra y una línea vertical (ㅣ) para la persona. Hoy el punto se escribe como un trazo corto. Pon un trazo corto en ㅣ o en ㅡ y obtienes ㅏ, ㅓ, ㅗ y ㅜ. Agrega un segundo trazo corto y aparece antes un sonido \"y\": ㅑ ya, ㅕ yeo, ㅛ yo, ㅠ yu. Junto con ㅡ y ㅣ, son las 10 vocales básicas. Una vocal nunca va sola en un bloque, así que la escribimos con la ㅇ muda: 아, 야, 어, 여 y así sucesivamente.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅓ (eo) y ㅡ (eu) son sonidos simples. Para ㅓ, abre la boca como para una \"o\" abierta, pero con los labios relajados, no redondeados. Para ㅡ, di una \"u\" con los labios planos, como si sonrieras."
+        },
+        {
+          "kind": "note",
+          "text": "ㅗ y ㅜ necesitan los labios redondeados. ㅗ suena como la \"o\" del español, y ㅜ como la \"u\" de \"luna\". Ambas son cortas y puras, sin deslizarse hacia otro sonido."
+        },
+        {
+          "kind": "caution",
+          "text": "La romanización es solo una guía. Escucha siempre el audio e imita el sonido."
+        }
+      ],
+      "examples": {
+        "g2e1": "leche",
+        "g2e2": "zorro",
+        "g2e3": "razón",
+        "g2e4": "¡Ay!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "hola (cortés; a cualquier hora del día)",
+    "v2": "hola; adiós (informal: para amigos y niños)",
+    "v3": "hola (muy formal)",
+    "v4": "ah, oh (un sonido corto cuando notas algo)",
+    "v5": "la primera vez; el comienzo",
+    "v6": "mucho gusto (formal; lit. \"te veo por primera vez\")",
+    "v7": "bien",
+    "v8": "una petición, un favor",
+    "v9": "espero que nos llevemos bien (lit. \"te pido que me trates bien\")",
+    "v10": "yo (cortés)",
+    "v11": "también (después de una palabra: 저도 = yo también)",
+    "v12": "de ahora en adelante"
+  },
+  "culture": {
+    "title": "La reverencia al saludar",
+    "body": "En Corea, la gente suele inclinarse un poco al decir 안녕하세요. La reverencia muestra respeto y importa tanto como las palabras.\n\n¿Cuánto hay que inclinarse? Para los saludos de todos los días basta un pequeño movimiento de cabeza. Se usa con los vecinos, los compañeros de trabajo y el personal de las tiendas. En un primer encuentro, o con un profesor, una persona mayor o un jefe, te inclinas un poco más desde la cintura. Las reverencias muy profundas son para momentos especiales, como una disculpa seria. En Año Nuevo, los niños se arrodillan e inclinan todo el cuerpo hasta el suelo ante sus abuelos. Esta reverencia se llama 세배.\n\nAlgunos consejos: mantén la espalda recta, con las manos a los lados o juntas al frente. Mira hacia abajo durante la reverencia, no a los ojos de la otra persona. Quien es más joven suele inclinarse primero. En los negocios, la gente a menudo da la mano e inclina un poco el cuerpo a la vez. Con amistades de tu edad, una sonrisa y un 안녕! bastan.\n\n안녕 significa \"paz\" o \"estar bien\". Así que 안녕하세요? en realidad pregunta: \"¿Estás bien?\" Por eso a menudo se escribe con signo de interrogación. Puedes usarlo por la mañana, por la tarde y por la noche. En coreano no hace falta un \"buenos días\" aparte."
+  },
+  "extra": {
+    "x1": "¡Hola! / ¡Adiós! Informal: solo para amigos cercanos y niños. En los dramas, los amigos lo dicen tanto al encontrarse como al despedirse.",
+    "x2": "Hola. Muy formal. Lo oyes a los presentadores de noticias y a los soldados, y a los empleados nuevos que saludan al jefe en los dramas de oficina.",
+    "x3": "Yo también. Una respuesta corta y cortés: 저 + 도 + 요.",
+    "x4": "Espero que trabajemos bien juntos de ahora en adelante. Los empleados nuevos suelen decirlo con una reverencia el primer día. 앞으로 = de ahora en adelante."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Conoces a alguien por primera vez. ¿Qué dices primero?",
+      "explanation": "안녕하세요? = Hola. Puedes usarlo a cualquier hora del día."
+    },
+    "r2": {
+      "prompt": "¿Qué significa 처음 뵙겠습니다?",
+      "options": { "0": "Adiós.", "1": "Gracias.", "2": "Mucho gusto." },
+      "explanation": "처음 뵙겠습니다 es un \"mucho gusto\" formal. Solo lo dices cuando conoces a alguien por primera vez."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Yo también lo espero.\"",
+      "explanation": "저 + 도 = yo también. 저도 잘 부탁드립니다."
+    },
+    "r4": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 잘 부탁드립니다 (espero que nos llevemos bien). No había 저도 al principio."
+    },
+    "r5": {
+      "prompt": "¿Qué vocal se lee \"o\"?",
+      "explanation": "ㅗ = o. El trazo corto está encima de la línea plana. En ㅜ (u), está debajo."
+    },
+    "r6": {
+      "prompt": "Escucha y elige la palabra.",
+      "explanation": "우유 (u-yu) = leche."
+    },
+    "r7": {
+      "prompt": "En 아, ¿qué hace el círculo ㅇ?",
+      "options": {
+        "0": "Suena \"ng\".",
+        "1": "Nada. Es mudo y solo ocupa el lugar vacío de la consonante.",
+        "2": "Suena \"h\"."
+      },
+      "explanation": "Al inicio de un bloque, ㅇ es mudo. Al final de un bloque, suena \"ng\"."
+    },
+    "r8": {
+      "prompt": "¿Cómo se lee 여우 (zorro)?",
+      "explanation": "ㅕ = yeo y ㅜ = u, así que 여우 es yeo-u."
+    }
+  }
+}

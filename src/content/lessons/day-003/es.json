@@ -1,0 +1,124 @@
+{
+  "title": "Responder sí o no",
+  "dialogue": {
+    "d1": "¿Entiendes?",
+    "d2": "Sí, entiendo.",
+    "d3": "¿Tienes alguna pregunta?",
+    "d4": "No, no tengo.",
+    "d5": "Bien. Hoy tienes tarea.",
+    "d6": "¿Qué? ¿Tarea?",
+    "d7": "Sí, tarea."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Consonantes finales (받침): solo 7 sonidos",
+      "explanation": "Una consonante en la parte de abajo de un bloque se llama 받침 (bat-chim). Ya viste una en el Día 1: la ㄴ de 안. Muchas letras pueden ir abajo, pero al final de una sílaba el coreano tiene solo 7 sonidos: ㄱ (k), ㄴ (n), ㄷ (t), ㄹ (l), ㅁ (m), ㅂ (p) y ㅇ (ng). Las demás letras cambian a uno de estos 7. Por ejemplo, ㅅ, ㅈ y ㅎ abajo suenan todas como ㄷ (t), así que 옷 (ropa) se lee ot. La tabla muestra qué letras comparten cada sonido. Conocerás ㅋ, ㅌ, ㅍ, ㅊ, ㄲ y ㅆ en el Día 4.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Las ㄱ, ㄷ y ㅂ finales no se sueltan. Bloquea el aire con el fondo de la lengua (ㄱ), la punta de la lengua (ㄷ) o los labios (ㅂ), y detente. 집 (casa) termina con los labios cerrados."
+        },
+        {
+          "kind": "note",
+          "text": "Cuando el siguiente bloque empieza con la ㅇ muda, el 받침 se pasa y empieza ese bloque: 있어요 suena como 이써요 (i-sseo-yo), y 맞아요 suena como 마자요 (ma-ja-yo). Lo practicarás más en el Día 6."
+        },
+        {
+          "kind": "note",
+          "text": "ㅎ abajo suele ser muda antes de una vocal: 좋아요 suena como 조아요 (jo-a-yo)."
+        },
+        {
+          "kind": "note",
+          "text": "Algunos bloques tienen dos consonantes distintas abajo, como ㅄ en 없어요. Antes de una vocal, la primera se queda y la segunda se pasa: 없어요 suena como 업써요. Después de un sonido final ㄱ, ㄷ o ㅂ, la siguiente consonante simple suele sonar tensa (ㅅ→ㅆ, ㄱ→ㄲ, ㅈ→ㅉ). La romanización no lo muestra, así que confía en el audio. Aprenderás más en el Día 7."
+        }
+      ],
+      "examples": {
+        "g1e1": "sopa",
+        "g1e2": "montaña",
+        "g1e3": "ropa",
+        "g1e4": "agua",
+        "g1e5": "noche",
+        "g1e6": "casa",
+        "g1e7": "río"
+      }
+    },
+    "g2": {
+      "meaning": "Hay N / No hay N (tengo N / no tengo N)",
+      "explanation": "있어요 significa \"hay\" o \"tengo\". 없어요 es lo contrario: \"no hay\" o \"no tengo\". Pon primero la cosa: 질문 있어요 = Tengo una pregunta. Para preguntar, di las mismas palabras subiendo la voz: 질문 있어요? Luego responde 네, 있어요 o 아니요, 없어요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "El coreano suele omitir \"yo\" y \"tú\". 질문 있어요? puede significar \"¿Tienes una pregunta?\" o \"Tengo una pregunta\". La situación te dice quién habla."
+        },
+        {
+          "kind": "note",
+          "text": "Una afirmación y una pregunta pueden usar exactamente las mismas palabras. Solo cambia la voz: sube al final en una pregunta."
+        }
+      ],
+      "examples": {
+        "g2e1": "¿Hay agua? / ¿Tienes agua?",
+        "g2e2": "Sí, hay.",
+        "g2e3": "No hay tarea.",
+        "g2e4": "Tengo una pregunta."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "sí; ¿Perdón? (네? subiendo la voz)",
+    "v2": "no",
+    "v3": "entiendo; entendido",
+    "v4": "no sé; no entiendo",
+    "v5": "una pregunta",
+    "v6": "tarea",
+    "v7": "hay; (yo) tengo",
+    "v8": "no hay; (yo) no tengo",
+    "v9": "bien; vale",
+    "v10": "así es; es correcto",
+    "v11": "una terminación cortés que puedes añadir a una palabra: 숙제요? = ¿La tarea?",
+    "v12": "hoy"
+  },
+  "culture": {
+    "title": "네 significa más que \"sí\"",
+    "body": "네 significa \"sí\", pero los coreanos también lo usan de muchas otras maneras.\n\nPrimero, 네 muestra que estás escuchando. Cuando alguien te habla, sobre todo por teléfono, oirás 네, 네 una y otra vez. No siempre significa \"estoy de acuerdo\". Significa \"te sigo. Continúa\". Los coreanos llaman a este tipo de respuesta 맞장구. Si te quedas en silencio, quien habla puede pensar que no escuchas.\n\nSegundo, 네? subiendo la voz significa \"¿Perdón?\" o \"¿Qué?\". Úsalo cuando no oíste bien o cuando te sorprendes.\n\nTercero, 네 es lo que respondes cuando alguien dice tu nombre, como \"¡Presente!\" o \"¿Sí?\".\n\nCuarto, 네 puede significar \"Vale, lo haré\" cuando alguien te pide algo.\n\nUna cosa más: en coreano, 네 significa \"Lo que dijiste es cierto\". Por eso la respuesta a una pregunta negativa puede sorprenderte. Si alguien pregunta 숙제 없어요? (¿No hay tarea?) y no hay, los coreanos dicen 네, 없어요: \"Cierto, no hay\". En español dirías \"No, no hay\".\n\nTambién puedes oír 예. Significa lo mismo que 네 y suena un poco más formal."
+  },
+  "extra": {
+    "x1": "No, gracias. / No, estoy bien. Una forma cortés de decir que no cuando alguien te ofrece algo.",
+    "x2": "¡Eso, eso! Dilo dos veces para estar muy de acuerdo. Muy común en los dramas cuando los amigos se dan la razón.",
+    "x3": "No estoy seguro o segura. Una forma suave de decir que no sabes. 잘 = bien.",
+    "x4": "Sí, entendido. La forma formal de 알겠어요. En los dramas, los empleados se lo dicen al jefe y los soldados a su oficial."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Tu profesor o profesora pregunta 질문 있어요? No tienes preguntas. ¿Qué dices?",
+      "explanation": "아니요, 없어요 = No, no tengo."
+    },
+    "r2": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 알겠어요 = entiendo."
+    },
+    "r3": {
+      "prompt": "¿Qué significa 네? (subiendo la voz)?",
+      "options": { "0": "No.", "1": "Gracias.", "2": "¿Perdón? / ¿Qué?" },
+      "explanation": "Subiendo la voz, 네? le pide a la persona que lo repita. También puede mostrar sorpresa."
+    },
+    "r4": {
+      "prompt": "Completa el espacio: \"Hay tarea.\"",
+      "explanation": "있어요 = hay. 숙제 있어요 = Hay tarea."
+    },
+    "r5": {
+      "prompt": "¿Cómo se lee 옷 (ropa)?",
+      "explanation": "ㅅ abajo suena como ㄷ (t), así que 옷 se lee ot."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 밥 (bap, arroz). Termina con los labios cerrados."
+    },
+    "r7": {
+      "prompt": "¿Cuántos sonidos de consonante final tiene el coreano?",
+      "explanation": "Solo 7: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ."
+    },
+    "r8": {
+      "prompt": "Completa el espacio: \"Sí, entiendo.\"",
+      "explanation": "알겠어요 = entiendo; entendido."
+    }
+  }
+}

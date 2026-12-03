@@ -1,0 +1,128 @@
+{
+  "title": "Despedirse",
+  "dialogue": {
+    "d1": "Minsu, muchas gracias por hoy. Adiós. (Linh se va; Minsu se queda en casa.)",
+    "d2": "Está bien, Linh. Adiós.",
+    "d3": "Minsu, adiós.",
+    "d4": "Igualmente, Jia. ¡Llega bien a casa!",
+    "d5": "(Afuera, Linh y Jia van por caminos distintos.) Adiós, Jia. ¡Nos vemos otra vez!",
+    "d6": "Vale. ¡Adiós a ti también, Linh!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tres reglas de sonido: sonidos tensos, sonidos nasales y ㅎ",
+      "explanation": "La ortografía coreana muestra cómo está construida una palabra, así que no siempre muestra cómo suena. En el Día 6 aprendiste el enlace. Aquí van tres reglas más. 1) Sonidos tensos (된소리). Después de un sonido final ㄱ, ㄷ o ㅂ, la siguiente ㄱ, ㄷ, ㅂ, ㅅ o ㅈ se vuelve tensa: ㄲ, ㄸ, ㅃ, ㅆ o ㅉ. Así 학생 suena [학쌩], 숙제 suena [숙쩨] y 없어요 suena [업써요]. 2) Sonidos nasales (비음). Antes de ㄴ o ㅁ, un sonido final ㄱ, ㄷ o ㅂ cambia a ㅇ, ㄴ o ㅁ. Así 합니다 suena [함니다] y 한국말 (el idioma coreano) suena [한궁말]. 3) ㅎ es débil. Antes de una vocal, una ㅎ final desaparece: 좋아요 → [조아요]. Junto a ㄱ, ㄷ, ㅂ o ㅈ, se une a ellas y forma ㅋ, ㅌ, ㅍ o ㅊ: 좋다 (ser bueno) → [조타].",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "La romanización NO muestra los sonidos tensos. Escribe hak-saeng, suk-je y eop-seo-yo, pero se dice [학쌩], [숙쩨] y [업써요]. Esta es la promesa del Día 3: aquí confía en el audio."
+        },
+        {
+          "kind": "note",
+          "text": "La romanización SÍ muestra los sonidos nasales y la ㅎ muda: ham-ni-da, han-gung-mal, jo-a-yo."
+        },
+        {
+          "kind": "note",
+          "text": "En el habla rápida, la ㅎ entre dos sonidos sonoros a menudo se vuelve muy suave. 안녕히 puede sonar [안녕이] y 감사합니다 casi [감사암니다]. La romanización conserva la h."
+        },
+        {
+          "kind": "note",
+          "text": "Este es el final de la parte de lectura del hangul de este curso. Ya puedes leer casi cualquier palabra coreana. Más adelante aparecerán algunas reglas de sonido más."
+        }
+      ],
+      "examples": {
+        "g1e1": "No hay tarea. Suena [숙쩨 업써요].",
+        "g1e2": "Soy coreano o coreana. Suena [한국싸라미에요].",
+        "g1e3": "Gracias. Suena [고맙씀니다]: un sonido tenso y un sonido nasal.",
+        "g1e4": "Adiós (a quien se queda). En el habla rápida, [안녕이 계세요]."
+      }
+    },
+    "g2": {
+      "meaning": "Dos despedidas: para quien se va y para quien se queda",
+      "explanation": "El coreano tiene dos despedidas corteses. 안녕히 significa \"en paz\" o \"bien\". 가세요 viene de 가다 (ir), así que 안녕히 가세요 significa \"Que te vaya bien\". Se lo dices a la persona que se va. 계세요 viene de 계시다, la palabra honorífica para 있다 (estar, quedarse), así que 안녕히 계세요 significa \"Quédate bien\". Se dice cuando TÚ te vas y la otra persona se queda. Si ambos se van por caminos distintos, los dos dicen 안녕히 가세요. En el diálogo de hoy, Linh y Jia le dicen 안녕히 계세요 a Minsu, que se queda en casa. Afuera, las dos dicen 안녕히 가세요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "-세요 aquí muestra respeto hacia la otra persona. Son palabras para los demás, nunca para ti. 계시다 también es solo para otros. Para hablar de ti, di 있어요."
+        },
+        {
+          "kind": "note",
+          "text": "Una forma fácil de recordarlo: fíjate en quién se mueve. A quien se mueve se le dice 가세요 (ve). A quien se queda se le dice 계세요 (quédate)."
+        },
+        {
+          "kind": "note",
+          "text": "Con amistades cercanas, usa palabras informales: 잘 가 (adiós, a quien se va) o simplemente 안녕!"
+        }
+      ],
+      "examples": {
+        "g2e1": "Adiós, Minsu. (Minsu se va.)",
+        "g2e2": "Vale, adiós. (Tú te vas; la otra persona se queda.)",
+        "g2e3": "Nos vemos mañana. Adiós."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "adiós (a quien se va; lit. \"ve bien\")",
+    "v2": "adiós (lo dice quien se va, a quien se queda; lit. \"quédate bien\")",
+    "v3": "en paz; bien",
+    "v4": "ir",
+    "v5": "estar, quedarse (honorífico de 있다: para otros, nunca para ti)",
+    "v6": "con cuidado, a salvo",
+    "v7": "otra vez",
+    "v8": "nos vemos otra vez (lit. \"encontrémonos otra vez\")",
+    "v9": "mañana",
+    "v10": "nos vemos mañana",
+    "v11": "chao (informal: a un amigo que se va)",
+    "v12": "buenas noches (cortés: para personas mayores; lit. \"duerme bien\")",
+    "v13": "llega bien a casa; cuídate (se dice al despedirse, o para terminar una llamada)"
+  },
+  "culture": {
+    "title": "Despedidas para quien se va y para quien se queda",
+    "body": "En español basta decir \"adiós\" o \"chao\". En coreano, primero te fijas en quién se va.\n\nEn casa de un amigo, la visita dice 안녕히 계세요 y quien recibe dice 안녕히 가세요. En una tienda, le dices 안녕히 계세요 al personal cuando sales. El personal dice 안녕히 가세요, o 감사합니다, 또 오세요 (gracias, vuelva pronto). Cuando bajas de un taxi, puedes decir 감사합니다 o 안녕히 가세요, porque quien se va manejando es el conductor.\n\nA los coreanos también les gusta acompañar a las visitas. Quien recibe puede caminar contigo hasta la puerta, el ascensor o incluso la calle, y volver a inclinarse al despedirse. Eso se llama 배웅. Por la noche, la gente suele añadir 조심히 들어가세요 (llega bien a casa).\n\nPor teléfono, los coreanos suelen terminar con 네, 들어가세요 o 안녕히 계세요, aunque nadie se esté yendo a ninguna parte. Es una frase hecha.\n\nCon amistades cercanas es mucho más simple: ¡잘 가! (¡chao!) o 안녕! con la mano. Y con personas mayores, añade una pequeña reverencia al despedirte, igual que al saludar."
+  },
+  "extra": {
+    "x1": "¡Chao! ¡Nos vemos mañana! Informal: solo entre amistades cercanas. 봐 es la forma informal de 봐요.",
+    "x2": "Llega bien a casa. Muy común de noche, después de una cena o una fiesta. También se oye al final de las llamadas.",
+    "x3": "Buenas noches. Cortés: se dice a los padres, los abuelos y las personas mayores a la hora de dormir. Con amistades, di 잘 자!",
+    "x4": "¡Nos vemos! Una despedida ligera y amistosa para gente a quien volverás a ver."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Tu amistad se va de tu casa. Tú te quedas. ¿Qué dices?",
+      "explanation": "A quien se va se le dice 안녕히 가세요 (que te vaya bien)."
+    },
+    "r2": {
+      "prompt": "Sales de una tienda. ¿Qué le dices al personal?",
+      "explanation": "Tú te vas y el personal se queda, así que dices 안녕히 계세요 (quédate bien)."
+    },
+    "r3": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 내일 봐요 = Nos vemos mañana."
+    },
+    "r4": {
+      "prompt": "Completa el espacio: \"¡Nos vemos otra vez!\"",
+      "explanation": "또 = otra vez, 만나요 = encontrémonos. 또 만나요!"
+    },
+    "r5": {
+      "prompt": "¿Cómo suena realmente 학생 (estudiante)?",
+      "explanation": "Después de la ㄱ final, la ㅅ se vuelve tensa: [학쌩]. La romanización sigue escribiendo hak-saeng."
+    },
+    "r6": {
+      "prompt": "¿Por qué 합니다 suena [함니다]?",
+      "options": {
+        "0": "Antes de ㄴ, la ㅂ final cambia a ㅁ.",
+        "1": "La ㅎ es muda.",
+        "2": "La ㅂ se pasa al siguiente bloque."
+      },
+      "explanation": "Esta es la regla nasal: antes de ㄴ o ㅁ, un sonido final ㅂ se convierte en ㅁ."
+    },
+    "r7": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 안녕히 계세요, que se dice a quien se queda."
+    },
+    "r8": {
+      "prompt": "Tú y un compañero o compañera salen juntos de la escuela y luego van por caminos distintos. ¿Qué dicen los dos?",
+      "explanation": "Los dos se van, así que los dos dicen 안녕히 가세요."
+    }
+  }
+}

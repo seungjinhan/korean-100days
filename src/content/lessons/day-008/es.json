@@ -1,0 +1,121 @@
+{
+  "title": "Presentarse",
+  "dialogue": {
+    "d1": "Hola. Soy Park Jihun.",
+    "d2": "Hola. Soy Linh. Soy vietnamita.",
+    "d3": "Linh, ¿eres estudiante?",
+    "d4": "Sí, soy estudiante. Jihun, ¿tú también eres estudiante?",
+    "d5": "No, no soy estudiante. Soy médico.",
+    "d6": "Ah, ¿en serio? Mucho gusto, Jihun."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Soy N; es N",
+      "explanation": "Esto lo viste en el Día 4 con los nombres. Ahora úsalo para profesiones y otros sustantivos. 이에요 y 예요 significan \"soy\", \"es\" o \"eres\". Mira el último bloque del sustantivo. Si tiene 받침 (○ en la tabla), agrega 이에요: 학생 → 학생이에요. Si termina en vocal (×), agrega 예요: 의사 → 의사예요. Para preguntar, usa las mismas palabras subiendo la voz: 학생이에요? = ¿Eres estudiante? El coreano no tiene palabras aparte para \"un\" o \"el\", y la misma forma sirve para yo, tú, él, ella y eso.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Un error de ortografía muy común: nunca escribas 이예요. Es 학생이에요, no 학생이예요."
+        },
+        {
+          "kind": "note",
+          "text": "Con 이에요, el 받침 se pasa (Día 6): 회사원이에요 suena [회사워니에요]. Pero ㅇ se queda: 학생이에요 es hak-saeng-i-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "En el habla rápida, 예요 después de una vocal puede sonar cercano a [에요], pero la pronunciación estándar es [예요]. Escribe siempre 예요: 의사예요, nunca 의사에요."
+        }
+      ],
+      "examples": {
+        "g1e1": "Soy oficinista.",
+        "g1e2": "Jia es cantante.",
+        "g1e3": "Mi amigo o amiga es cocinero o cocinera.",
+        "g1e4": "¿Eres profesor o profesora?"
+      }
+    },
+    "g2": {
+      "meaning": "No soy N; no es N",
+      "explanation": "Para decir \"no es\", usa 아니에요 (no es). Antes, el sustantivo lleva una palabra corta que marca el sujeto: 이 después de consonante, 가 después de vocal. 학생 → 학생이 아니에요 (no soy estudiante). 의사 → 의사가 아니에요 (no soy médico). Ya conoces 아니에요 del Día 2, donde significa \"de nada\" como respuesta a un agradecimiento. Es la misma palabra: \"(Eso) no es (así)\".",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Escríbelo 아니에요, nunca 아니예요."
+        },
+        {
+          "kind": "note",
+          "text": "No confundas 아니요 y 아니에요. 아니요 es la respuesta \"no\". 아니에요 termina una oración: \"no es\". Puedes usar los dos: 아니요, 학생이 아니에요."
+        },
+        {
+          "kind": "note",
+          "text": "En el habla diaria, la gente a menudo omite 이/가: 저 학생 아니에요. Lo oirás en Más frases."
+        }
+      ],
+      "examples": {
+        "g2e1": "No soy estudiante.",
+        "g2e2": "Minsu no es médico.",
+        "g2e3": "No, no soy coreano ni coreana."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "estudiante",
+    "v2": "estudiante universitario o universitaria",
+    "v3": "oficinista",
+    "v4": "médico o médica",
+    "v5": "profesor o profesora (cortés, con 님: úsalo para llamar o hablar de un profesor; de sí mismo, un profesor dice 교사; hablando con sus propios alumnos, los profesores sí se llaman a sí mismos 선생님)",
+    "v6": "cocinero o cocinera, chef",
+    "v7": "cantante",
+    "v8": "ama o amo de casa (quien se encarga del hogar)",
+    "v9": "trabajo, empleo",
+    "v10": "qué clase de (antes de un sustantivo: 무슨 일 = qué trabajo)",
+    "v11": "¿A qué te dedicas? (pregunta cortés sobre el trabajo de alguien; para otros, nunca para ti)",
+    "v12": "no es (N이/가 아니에요); también \"de nada\" (Día 2)",
+    "v13": "partícula de sujeto (después de vocal): 의사가",
+    "v14": "¿En serio? ¿De verdad? (subiendo la voz)"
+  },
+  "culture": {
+    "title": "Profesiones y presentaciones personales",
+    "body": "En Corea, una presentación personal (자기소개) suele tener siempre las mismas partes: un saludo, tu nombre y a qué te dedicas. 안녕하세요. 저는 린이에요. 학생이에요. En la escuela, en un trabajo nuevo o en un club, puede que te pidan ponerte de pie y hacerlo delante de todos. Una presentación corta y clara, con una pequeña reverencia, es perfecta.\n\nEn lugares formales, la gente usa 입니다 en lugar de 이에요/예요: 저는 린입니다. Significa lo mismo, pero es el estilo formal del Día 2 (-ㅂ니다).\n\nEn la conversación coreana las profesiones importan, en parte porque a menudo se convierten en nombres. A un profesor se le llama 선생님, y al dueño de una tienda o al jefe de una empresa, 사장님. En el trabajo, a los compañeros se les llama por apellido + cargo, no por el nombre de pila: por ejemplo 김 과장님 (gerente Kim). El 님 al final muestra respeto. Nunca lo agregues a tu propio nombre o cargo.\n\nCuando conozcas a alguien en un contexto de negocios, probablemente recibirás una 명함 (tarjeta de presentación). Tómala con las dos manos, mírala un momento y no la guardes enseguida en el bolsillo de atrás. Eso muestra respeto por la persona."
+  },
+  "extra": {
+    "x1": "¿A qué te dedicas (de trabajo)? Una forma cortés de preguntar por el trabajo de alguien. -세요 muestra respeto, así que no lo uses para hablar de ti.",
+    "x2": "No soy estudiante. En el habla diaria, los coreanos a menudo omiten 는 y 이/가. Este estilo se oye todo el tiempo en los dramas.",
+    "x3": "¿Eres estudiante universitario o universitaria? Una pregunta común para jóvenes. 대 = grande, así que 대학 = universidad.",
+    "x4": "Yo también soy oficinista. 도 = también."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Completa el espacio: \"Soy estudiante.\"",
+      "explanation": "학생 termina en consonante (ㅇ), así que agrega 이에요: 학생이에요."
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Soy médico.\"",
+      "explanation": "의사 termina en vocal, así que agrega 예요: 의사예요."
+    },
+    "r3": {
+      "prompt": "¿Cómo dices \"No soy estudiante\"?",
+      "explanation": "N이 아니에요 = no es N. 저는 학생이 없어요 significaría \"No tengo estudiantes\"."
+    },
+    "r4": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 저는 회사원이에요 = Soy oficinista."
+    },
+    "r5": {
+      "prompt": "Completa el espacio: \"Jia no es cantante.\"",
+      "explanation": "가수 termina en vocal, así que lleva 가: 가수가 아니에요."
+    },
+    "r6": {
+      "prompt": "¿Qué ortografía es correcta?",
+      "explanation": "학생 termina en consonante, así que es 학생이에요. Nunca escribas 이예요."
+    },
+    "r7": {
+      "prompt": "¿Qué palabra significa \"oficinista\"?",
+      "explanation": "회사원 = oficinista. 요리사 = cocinero o cocinera, 주부 = ama o amo de casa, 선생님 = profesor o profesora."
+    },
+    "r8": {
+      "prompt": "Un nuevo amigo coreano te pregunta 무슨 일 하세요? ¿Qué quiere saber?",
+      "options": { "0": "Tu nombre", "1": "Tu trabajo", "2": "Tu país" },
+      "explanation": "무슨 일 하세요? = ¿A qué te dedicas? Te pregunta por tu trabajo."
+    }
+  }
+}

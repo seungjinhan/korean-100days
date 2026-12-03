@@ -1,0 +1,84 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Kamu bertemu nenek temanmu untuk pertama kali. Apa yang kamu ucapkan lebih dulu?",
+      "explanation": "안녕하세요? adalah sapaan sopan. 안녕! dan 반가워! itu santai, hanya untuk teman dan anak-anak."
+    },
+    "t2": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 처음 뵙겠습니다 = Senang bertemu denganmu (formal; hanya saat pertama kali bertemu)."
+    },
+    "t3": {
+      "prompt": "Kamu tidak sengaja menginjak kaki seseorang. Apa yang kamu ucapkan?",
+      "explanation": "죄송합니다 = Maaf (formal). 감사합니다 berarti \"terima kasih\", dan 괜찮아요 berarti \"tidak apa-apa\"."
+    },
+    "t4": {
+      "prompt": "Isi bagian kosong: \"Terima kasih banyak.\"",
+      "explanation": "감사하다 berakhir dengan vokal, jadi memakai -ㅂ니다: 감사합니다."
+    },
+    "t5": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 질문 있어요? = Ada pertanyaan? Nadamu naik untuk pertanyaan."
+    },
+    "t6": {
+      "prompt": "Isi bagian kosong: \"Tidak, tidak ada PR.\"",
+      "explanation": "없어요 = tidak ada. 숙제 없어요 = Tidak ada PR."
+    },
+    "t7": {
+      "prompt": "Bagaimana cara menanyakan nama teman sekelas yang baru?",
+      "explanation": "이름이 뭐예요? = Siapa namamu? 누구세요? berarti \"Siapa itu?\", dan 이거 뭐예요? berarti \"Ini apa?\"."
+    },
+    "t8": {
+      "prompt": "Kata manakah yang bentuk hormat? Pakai hanya untuk nama orang lain, jangan pernah untuk namamu sendiri.",
+      "explanation": "성함 adalah kata hormat untuk \"nama\". 이름 adalah kata sehari-hari, dan 성 berarti \"nama keluarga\"."
+    },
+    "t9": {
+      "prompt": "Isi bagian kosong: \"Ini temanku, Jia.\"",
+      "explanation": "제 = ... saya (sopan). 이쪽은 제 친구 지아예요."
+    },
+    "t10": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 말씀 많이 들었어요 = Saya sudah sering mendengar tentang Anda."
+    },
+    "t11": {
+      "prompt": "Isi bagian kosong: \"Linh orang Vietnam.\"",
+      "explanation": "Negara + 사람 = orang dari negara itu: 베트남 사람이에요."
+    },
+    "t12": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 어느 나라 사람이에요? = Kamu berasal dari negara mana?"
+    },
+    "t13": {
+      "prompt": "Kamu berkunjung ke rumah temanmu. Sekarang kamu pulang, dan temanmu tinggal. Apa yang kamu ucapkan?",
+      "explanation": "Kamu yang pergi dan temanmu yang tinggal, jadi kamu mengucapkan 안녕히 계세요 (selamat tinggal)."
+    },
+    "t14": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 조심히 들어가세요 = Hati-hati di jalan pulang."
+    },
+    "t15": {
+      "prompt": "Isi bagian kosong: \"Temanku seorang penyanyi.\"",
+      "explanation": "가수 berakhir dengan vokal, jadi tambahkan 예요: 제 친구는 가수예요."
+    },
+    "t16": {
+      "prompt": "Isi bagian kosong: \"Saya bukan pelajar.\"",
+      "explanation": "N이 아니에요 = bukan N: 학생이 아니에요. 저는 학생이 없어요 akan berarti \"Saya tidak punya murid\"."
+    },
+    "t17": {
+      "prompt": "Benda itu jauh darimu dan dari lawan bicaramu. Kata mana yang kamu pakai?",
+      "explanation": "저거 = itu (di sana). 이거 dekat denganmu, dan 그거 dekat dengan pendengar."
+    },
+    "t18": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 이거 하나 주세요 = Satu yang ini, tolong."
+    },
+    "t19": {
+      "prompt": "Bagaimana cara mengatakan \"Sampai bertemu lain kali\"?",
+      "explanation": "다음에 = lain kali, 또 만나요 = sampai bertemu lagi."
+    },
+    "t20": {
+      "prompt": "Isi bagian kosong: \"Linh pelajar. Saya juga pelajar.\"",
+      "explanation": "도 = juga: 저도 학생이에요."
+    }
+  }
+}

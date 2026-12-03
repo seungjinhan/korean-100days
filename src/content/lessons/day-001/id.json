@@ -1,0 +1,120 @@
+{
+  "title": "Menyapa seseorang untuk pertama kali",
+  "dialogue": {
+    "d1": "Halo!",
+    "d2": "Oh, halo.",
+    "d3": "Senang bertemu denganmu.",
+    "d4": "Senang bertemu denganmu juga.",
+    "d5": "Mohon bantuannya ke depan.",
+    "d6": "Saya juga, mohon bantuannya."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Cara kerja Hangul: huruf membentuk blok suku kata",
+      "explanation": "Raja Sejong menciptakan Hangul pada tahun 1443 dan memperkenalkannya kepada rakyat pada tahun 1446, supaya semua orang bisa belajar membaca. Hangul adalah alfabet: satu huruf mewakili satu bunyi. Tapi huruf Korea tidak ditulis berderet panjang. Huruf-hurufnya disusun dalam blok, dan satu blok adalah satu suku kata. Sebuah blok diawali konsonan, lalu vokal. Sebagian blok juga punya konsonan di bagian bawah. Vokal tegak seperti ㅏ ditulis di sebelah kanan konsonan. Vokal datar seperti ㅗ ditulis di bawahnya. Tabel menunjukkan bagaimana 안녕하세요 disusun, blok demi blok.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Lingkaran ㅇ tidak berbunyi di awal blok. Ia hanya mengisi tempat konsonan yang kosong, jadi 아 dibaca \"a\" saja. Di bagian bawah blok, ㅇ berbunyi \"ng\", seperti di 안녕 (an-nyeong)."
+        },
+        {
+          "kind": "note",
+          "text": "Konsonan dasar digambar dari bentuk mulut, lidah, atau tenggorokan saat mengucapkannya. Kamu akan belajar konsonan (seperti ㄴ, ㅎ, dan ㅅ di tabel) pada Hari 2, dan vokal seperti ㅔ pada Hari 5."
+        }
+      ],
+      "examples": {
+        "g1e1": "anak",
+        "g1e2": "mentimun",
+        "g1e3": "hai (santai)"
+      }
+    },
+    "g2": {
+      "meaning": "10 vokal dasar",
+      "explanation": "Semua vokal Korea berasal dari tiga bentuk sederhana: titik (ㆍ) untuk langit, garis datar (ㅡ) untuk bumi, dan garis tegak (ㅣ) untuk manusia. Sekarang titik itu ditulis sebagai goresan pendek. Tambahkan satu goresan pendek pada ㅣ atau ㅡ, dan kamu mendapat ㅏ, ㅓ, ㅗ, dan ㅜ. Tambahkan goresan kedua, maka bunyi \"y\" muncul lebih dulu: ㅑ ya, ㅕ yeo, ㅛ yo, ㅠ yu. Bersama ㅡ dan ㅣ, inilah 10 vokal dasar. Vokal tidak pernah berdiri sendiri dalam blok, jadi kita menulisnya dengan ㅇ yang tak berbunyi: 아, 야, 어, 여, dan seterusnya.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅏ, ㅣ, ㅜ, dan ㅗ mirip vokal bahasa Indonesia a, i, u, dan o, jadi kamu sudah punya modalnya. ㅓ (eo) dan ㅡ (eu) adalah bunyi tunggal yang tidak ada padanan pastinya. Untuk ㅓ, buka mulut seperti mengucapkan \"o\", tapi bibir dibiarkan rileks, tidak dibulatkan. Untuk ㅡ, ucapkan \"u\" dengan bibir datar, seperti sedang tersenyum."
+        },
+        {
+          "kind": "note",
+          "text": "ㅗ dan ㅜ membutuhkan bibir yang bulat. ㅗ seperti \"o\" dalam kata \"toko\", tanpa bunyi \"w\" di ujungnya. ㅜ seperti \"u\" dalam kata \"buku\"."
+        },
+        {
+          "kind": "caution",
+          "text": "Romanisasi hanyalah panduan. Selalu dengarkan audionya dan tirukan bunyinya."
+        }
+      ],
+      "examples": {
+        "g2e1": "susu",
+        "g2e2": "rubah",
+        "g2e3": "alasan",
+        "g2e4": "Aduh!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "halo (sopan; di waktu apa pun)",
+    "v2": "hai; dah (santai: untuk teman dan anak-anak)",
+    "v3": "halo (sangat formal)",
+    "v4": "oh, ah (bunyi kecil saat kamu menyadari sesuatu)",
+    "v5": "pertama kali; permulaan",
+    "v6": "senang bertemu denganmu (formal; harfiah \"saya melihat Anda untuk pertama kali\")",
+    "v7": "dengan baik",
+    "v8": "permintaan, bantuan",
+    "v9": "mohon bantuannya ke depan (harfiah \"saya minta Anda memperlakukan saya dengan baik\")",
+    "v10": "saya (sopan)",
+    "v11": "juga (setelah kata: 저도 = saya juga)",
+    "v12": "mulai sekarang; ke depannya"
+  },
+  "culture": {
+    "title": "Membungkuk saat menyapa",
+    "body": "Di Korea, orang biasanya membungkuk sedikit saat mengucapkan 안녕하세요. Membungkuk menunjukkan rasa hormat, dan sama pentingnya dengan kata-katanya.\n\nSeberapa dalam kamu harus membungkuk? Untuk sapaan sehari-hari, anggukan kecil sudah cukup. Gunakan itu pada tetangga, rekan kerja, dan pegawai toko. Saat pertama bertemu, atau dengan guru, orang yang lebih tua, atau atasan, bungkukkan badan sedikit lebih dalam dari pinggang. Bungkukan yang sangat dalam dipakai pada saat-saat khusus, seperti meminta maaf dengan sungguh-sungguh. Pada Tahun Baru, anak-anak berlutut dan membungkuk sampai ke lantai di depan kakek dan nenek mereka. Bungkukan ini disebut 세배.\n\nBeberapa tips: jaga punggung tetap lurus, dengan tangan di samping badan atau disatukan di depan. Saat membungkuk, tatap ke bawah, bukan ke mata lawan bicara. Yang lebih muda biasanya membungkuk lebih dulu. Dalam bisnis, orang sering berjabat tangan sambil membungkuk sedikit. Dengan teman sebaya, senyuman dan 안녕! sudah cukup.\n\n안녕 berarti \"damai\" atau \"sehat dan baik-baik saja\". Jadi 안녕하세요? sebenarnya bertanya, \"Apakah kamu baik-baik saja?\" Itu sebabnya kalimat ini sering ditulis dengan tanda tanya. Kamu bisa memakainya pagi, siang, dan malam. Bahasa Korea tidak butuh ucapan \"selamat pagi\" tersendiri."
+  },
+  "extra": {
+    "x1": "Hai! / Dah! Santai: hanya untuk teman dekat dan anak-anak. Di drama, teman mengucapkannya baik saat bertemu maupun saat berpisah.",
+    "x2": "Halo. Sangat formal. Kamu mendengarnya dari pembawa berita dan tentara, juga dari karyawan baru yang menyapa atasan di drama kantor.",
+    "x3": "Saya juga. Balasan singkat yang sopan: 저 + 도 + 요.",
+    "x4": "Mohon kerja samanya ke depan. Karyawan baru sering mengucapkan ini sambil membungkuk di hari pertama mereka. 앞으로 = mulai sekarang."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Kamu bertemu seseorang untuk pertama kali. Apa yang kamu ucapkan lebih dulu?",
+      "explanation": "안녕하세요? = Halo. Kamu bisa memakainya di waktu apa pun."
+    },
+    "r2": {
+      "prompt": "Apa arti 처음 뵙겠습니다?",
+      "options": { "0": "Selamat tinggal.", "1": "Terima kasih.", "2": "Senang bertemu denganmu." },
+      "explanation": "처음 뵙겠습니다 adalah \"senang bertemu denganmu\" yang formal. Kamu mengucapkannya hanya saat bertemu seseorang untuk pertama kali."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Saya juga, mohon bantuannya.\"",
+      "explanation": "저 + 도 = saya juga. 저도 잘 부탁드립니다."
+    },
+    "r4": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 잘 부탁드립니다 (mohon bantuannya ke depan). Tidak ada 저도 di awal."
+    },
+    "r5": {
+      "prompt": "Vokal manakah yang dibaca \"o\"?",
+      "explanation": "ㅗ = o. Goresan pendeknya ada di atas garis datar. Pada ㅜ (u), goresannya di bawah."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih katanya.",
+      "explanation": "우유 (u-yu) = susu."
+    },
+    "r7": {
+      "prompt": "Pada 아, apa fungsi lingkaran ㅇ?",
+      "options": {
+        "0": "Berbunyi \"ng\".",
+        "1": "Tidak ada. Ia tak berbunyi dan hanya mengisi tempat konsonan yang kosong.",
+        "2": "Berbunyi \"h\"."
+      },
+      "explanation": "Di awal blok, ㅇ tidak berbunyi. Di bagian bawah blok, ia berbunyi \"ng\"."
+    },
+    "r8": {
+      "prompt": "Bagaimana cara membaca 여우 (rubah)?",
+      "explanation": "ㅕ = yeo dan ㅜ = u, jadi 여우 dibaca yeo-u."
+    }
+  }
+}

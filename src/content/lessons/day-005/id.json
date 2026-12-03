@@ -1,0 +1,112 @@
+{
+  "title": "Senang bertemu denganmu",
+  "dialogue": {
+    "d1": "Halo, Linh!",
+    "d2": "Oh, Minsu! Halo.",
+    "d3": "Ini temanku, Jia.",
+    "d4": "Halo. Senang bertemu denganmu.",
+    "d5": "Aku juga senang bertemu denganmu. Aku Linh.",
+    "d6": "Senang bertemu denganmu, Linh."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Vokal dengan tambahan ㅣ: ㅐ ㅔ ㅒ ㅖ",
+      "explanation": "Bahasa Korea membuat lebih banyak vokal dengan menggabungkan vokal dasar. Tambahkan ㅣ pada ㅏ, dan kamu mendapat ㅐ (ae). Tambahkan ㅣ pada ㅓ, dan kamu mendapat ㅔ (e). Dengan vokal berawalan y, ㅑ + ㅣ = ㅒ (yae) dan ㅕ + ㅣ = ㅖ (ye). Kamu sudah mengenal beberapa: 네 (ya), 세 dalam 안녕하세요, 예 dalam 뭐예요, dan 제 dalam 제 친구.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Sekarang kebanyakan orang Korea mengucapkan ㅐ dan ㅔ dengan cara yang sama, seperti \"e\" dalam kata \"sate\" (e taling, bukan e pepet). Jadi 개 (anjing) dan 게 (kepiting) terdengar sama. Situasinya yang menunjukkan kata mana yang dimaksud, tetapi kamu tetap perlu mempelajari ejaannya."
+        },
+        {
+          "kind": "note",
+          "text": "ㅒ dan ㅖ juga terdengar sama: \"ye\", seperti dalam \"yel-yel\". Setelah konsonan, ㅖ sering diucapkan seperti ㅔ."
+        }
+      ],
+      "examples": {
+        "g1e1": "anjing",
+        "g1e2": "kepiting",
+        "g1e3": "ya (formal)",
+        "g1e4": "obrolan, cerita"
+      }
+    },
+    "g2": {
+      "meaning": "Vokal yang meluncur: ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ",
+      "explanation": "Saat ㅗ atau ㅜ bergabung dengan vokal lain, kedua bunyi meluncur menjadi satu, dengan bunyi \"w\" di awal. ㅗ + ㅏ = ㅘ (wa), ㅗ + ㅐ = ㅙ (wae), ㅗ + ㅣ = ㅚ (oe), ㅜ + ㅓ = ㅝ (wo), ㅜ + ㅔ = ㅞ (we), ㅜ + ㅣ = ㅟ (wi). Yang terakhir adalah ㅡ + ㅣ = ㅢ (ui): ucapkan ㅡ lalu cepat meluncur ke ㅣ. Beberapa sudah kamu kenal: 뭐 (apa), 죄송합니다, 괜찮아요, dan 반가워요 dari percakapan hari ini.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅙ, ㅚ, dan ㅞ terdengar hampir sama dalam percakapan sehari-hari, seperti \"we\" dalam kata \"web\". ㅚ ditulis oe, tetapi jangan diucapkan o + e. Pelajari ejaannya bersama setiap kata."
+        },
+        {
+          "kind": "note",
+          "text": "ㅢ berubah menurut posisinya. Di awal kata, bunyinya ui: 의사 (ui-sa). Setelah konsonan, bunyinya seperti ㅣ: 희 terdengar seperti 히. Sebagai kata kecil 의 (milik), sering terdengar seperti 에."
+        }
+      ],
+      "examples": {
+        "g2e1": "apel",
+        "g2e2": "Kenapa?",
+        "g2e3": "perusahaan",
+        "g2e4": "telinga",
+        "g2e5": "dokter"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "Senang bertemu denganmu. (harfiah \"Bertemu denganmu, saya senang.\")",
+    "v2": "(saya) senang bertemu (formal)",
+    "v3": "senang bertemu denganmu; senang melihatmu (sopan, lebih lembut)",
+    "v4": "senang melihatmu (santai: untuk teman)",
+    "v5": "bertemu",
+    "v6": "sebelah sini; orang ini (sopan, saat memperkenalkan seseorang)",
+    "v7": "... saya (sopan)",
+    "v8": "teman",
+    "v9": "penanda topik (setelah konsonan): 이쪽은 = orang ini (adalah)",
+    "v10": "lagi",
+    "v11": "Saya sudah sering mendengar tentang Anda."
+  },
+  "culture": {
+    "title": "Pertanyaan yang sering diajukan orang Korea saat pertama bertemu",
+    "body": "Setelah 만나서 반갑습니다, orang Korea mungkin mengajukan beberapa pertanyaan yang terasa sangat pribadi. Jangan kaget. Itu cara yang biasa untuk mengenalmu.\n\nYang paling umum adalah: Kamu berasal dari negara mana? (어느 나라 사람이에요?) Apa pekerjaanmu? (무슨 일 하세요?) Berapa umurmu? (나이가 어떻게 되세요?, atau dengan yang lebih muda 몇 살이에요?) Ada juga yang menanyakan apakah kamu sudah menikah.\n\nKenapa menanyakan umur? Dalam bahasa Korea, umur menentukan cara orang berbicara satu sama lain. Orang yang lebih tua walau hanya satu tahun mendapat bahasa yang lebih sopan, dan sering dipanggil dengan sebutan, bukan nama, seperti 언니 atau 누나 (kakak perempuan) dan 형 atau 오빠 (kakak laki-laki). Perempuan dan laki-laki memakai kata yang berbeda: perempuan mengatakan 언니 dan 오빠, laki-laki mengatakan 누나 dan 형. Jadi orang ingin tahu umurmu sejak awal, supaya bisa memilih kata yang tepat. Ada juga yang menanyakan tahun lahirmu.\n\nKamu tidak harus menjawab semuanya. Senyuman dan jawaban singkat sudah cukup. Jika kamu tidak mau menyebutkan umurmu, kamu bisa tertawa dan bilang itu rahasia. Kamu juga bisa menanyakan hal yang sama kembali. Itu menunjukkan ketertarikan dan menjaga obrolan tetap berjalan.\n\nSatu pertanyaan umum lainnya adalah 밥 먹었어요? (Sudah makan?) Ini sering hanya sapaan ramah, seperti \"Apa kabar?\" atau \"Sudah makan?\" dalam bahasa Indonesia. Tidak selalu ajakan untuk makan."
+  },
+  "extra": {
+    "x1": "Senang bertemu lagi. Untuk orang yang pernah kamu temui. 다시 = lagi.",
+    "x2": "Tadi senang bertemu denganmu. Ucapkan saat kamu pamit. 반가웠어요 adalah bentuk lampau dari 반가워요.",
+    "x3": "Senang melihatmu! Santai: antarteman. Di drama, teman lama mengucapkannya dengan senyum lebar.",
+    "x4": "Saya sudah sering mendengar tentang Anda. Ungkapan baku yang sopan. Di drama, kamu mendengarnya saat seseorang bertemu keluarga pasangan atau atasan baru. Hafalkan sebagai satu kesatuan. Dengan teman seusiamu, ucapkan 얘기 많이 들었어요."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Kamu bertemu orang baru. Bagaimana cara mengucapkan \"Senang bertemu denganmu\"?",
+      "explanation": "만나서 반갑습니다 = Senang bertemu denganmu."
+    },
+    "r2": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 반가워요, bentuk yang lebih lembut dari 반갑습니다."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Saya juga senang bertemu denganmu.\"",
+      "explanation": "저 + 도 = saya juga. 저도 만나서 반갑습니다."
+    },
+    "r4": {
+      "prompt": "Apa arti 이쪽은 제 친구 지아예요?",
+      "options": { "0": "Saya Jia.", "1": "Jia adalah guru saya.", "2": "Di mana Jia?", "3": "Ini teman saya, Jia." },
+      "explanation": "이쪽 = orang ini, 제 = ... saya, 친구 = teman."
+    },
+    "r5": {
+      "prompt": "ㅗ + ㅏ membentuk vokal yang mana?",
+      "explanation": "ㅗ + ㅏ = ㅘ (wa), seperti dalam 사과 (apel)."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 사과 (sa-gwa, apel)."
+    },
+    "r7": {
+      "prompt": "Kata manakah yang memiliki vokal ㅝ?",
+      "explanation": "반가워요 memiliki 워 (wo): ㅜ + ㅓ."
+    },
+    "r8": {
+      "prompt": "Isi bagian kosong: \"Ini teman saya.\"",
+      "explanation": "제 = ... saya (sopan). 제 친구예요 = (Ini) teman saya."
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Rất vui được gặp bạn",
+  "dialogue": {
+    "d1": "Chào Linh!",
+    "d2": "Ồ, Minsu! Chào bạn.",
+    "d3": "Đây là bạn tôi, Jia.",
+    "d4": "Xin chào. Rất vui được gặp bạn.",
+    "d5": "Mình cũng rất vui được gặp bạn. Mình là Linh.",
+    "d6": "Rất vui được gặp bạn, Linh."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Nguyên âm thêm ㅣ: ㅐ ㅔ ㅒ ㅖ",
+      "explanation": "Tiếng Hàn tạo thêm nguyên âm bằng cách ghép các nguyên âm cơ bản. Thêm ㅣ vào ㅏ, bạn có ㅐ (ae). Thêm ㅣ vào ㅓ, bạn có ㅔ (e). Với các nguyên âm có \"y\", ㅑ + ㅣ = ㅒ (yae) và ㅕ + ㅣ = ㅖ (ye). Bạn đã biết một số rồi: 네 (vâng), chữ 세 trong 안녕하세요, chữ 예 trong 뭐예요, và chữ 제 trong 제 친구.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Ngày nay hầu hết người Hàn đọc ㅐ và ㅔ như nhau, gần với \"e\" trong \"bé\" của tiếng Việt. Vì vậy 개 (con chó) và 게 (con cua) nghe giống nhau. Tình huống sẽ cho bạn biết đó là từ nào, nhưng bạn vẫn cần học thuộc cách viết."
+        },
+        {
+          "kind": "note",
+          "text": "ㅒ và ㅖ cũng nghe giống nhau: \"ye\", như trong \"yes\". Sau phụ âm, ㅖ thường đọc như ㅔ."
+        }
+      ],
+      "examples": {
+        "g1e1": "con chó",
+        "g1e2": "con cua",
+        "g1e3": "vâng (trang trọng)",
+        "g1e4": "câu chuyện, cuộc trò chuyện"
+      }
+    },
+    "g2": {
+      "meaning": "Nguyên âm trượt: ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ",
+      "explanation": "Khi ㅗ hoặc ㅜ ghép với một nguyên âm khác, hai âm trượt thành một, với âm \"w\" ở đầu. ㅗ + ㅏ = ㅘ (wa), ㅗ + ㅐ = ㅙ (wae), ㅗ + ㅣ = ㅚ (oe), ㅜ + ㅓ = ㅝ (wo), ㅜ + ㅔ = ㅞ (we), ㅜ + ㅣ = ㅟ (wi). Cuối cùng là ㅡ + ㅣ = ㅢ (ui): đọc ㅡ rồi trượt nhanh sang ㅣ. Bạn đã biết một số: 뭐 (gì), 죄송합니다, 괜찮아요, và 반가워요 trong bài hội thoại hôm nay. ㅘ gần với \"oa\" trong \"hoa\", còn ㅟ gần với \"uy\" trong \"tuy\".",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅙ, ㅚ và ㅞ nghe gần như giống nhau trong lời nói hằng ngày, gần với \"oe\" trong \"khoe\". ㅚ được viết là oe, nhưng đừng đọc o + e rời nhau. Hãy học cách viết cùng với từng từ."
+        },
+        {
+          "kind": "note",
+          "text": "ㅢ thay đổi theo vị trí. Ở đầu từ, nó là ui: 의사 (ui-sa). Sau phụ âm, nó nghe như ㅣ: 희 nghe như 히. Khi là từ nhỏ 의 (của), nó thường nghe như 에."
+        }
+      ],
+      "examples": {
+        "g2e1": "quả táo",
+        "g2e2": "Tại sao?",
+        "g2e3": "công ty",
+        "g2e4": "cái tai",
+        "g2e5": "bác sĩ"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "Rất vui được gặp bạn. (nghĩa đen: \"Gặp bạn, tôi vui.\")",
+    "v2": "(Tôi) rất vui được gặp (trang trọng)",
+    "v3": "rất vui được gặp; vui được gặp lại (lịch sự, mềm hơn)",
+    "v4": "vui được gặp lại (thân mật: dùng với bạn bè)",
+    "v5": "gặp",
+    "v6": "bên này; người này (lịch sự, khi giới thiệu ai đó)",
+    "v7": "của tôi (lịch sự)",
+    "v8": "bạn bè",
+    "v9": "tiểu từ chủ đề (sau phụ âm): 이쪽은 = người này (thì)",
+    "v10": "lại, lần nữa",
+    "v11": "Tôi đã nghe nhiều về bạn."
+  },
+  "culture": {
+    "title": "Những câu hỏi người Hàn hay hỏi khi gặp lần đầu",
+    "body": "Sau 만나서 반갑습니다, người Hàn có thể hỏi bạn vài câu nghe rất riêng tư. Đừng ngạc nhiên. Đó là cách bình thường để làm quen với bạn.\n\nNhững câu thường gặp nhất là: Bạn là người nước nào? (어느 나라 사람이에요?) Bạn làm nghề gì? (무슨 일 하세요?) Bạn bao nhiêu tuổi? (나이가 어떻게 되세요?, hoặc với người nhỏ tuổi hơn 몇 살이에요?) Có người còn hỏi bạn đã kết hôn chưa.\n\nTại sao lại hỏi tuổi? Trong tiếng Hàn, tuổi quyết định cách người ta nói chuyện với nhau. Người dù chỉ hơn một tuổi cũng được nói chuyện lịch sự hơn, và thường được gọi bằng danh xưng thay vì tên, như 언니 hoặc 누나 (chị) và 형 hoặc 오빠 (anh). Cũng giống như cách người Việt chọn anh, chị, em. Nữ và nam dùng từ khác nhau: nữ nói 언니 và 오빠, nam nói 누나 và 형. Vì vậy người ta muốn biết tuổi của bạn từ sớm, để chọn đúng từ. Có người hỏi năm sinh thay vì tuổi.\n\nBạn không cần trả lời mọi câu. Một nụ cười và câu trả lời ngắn là đủ. Nếu không muốn nói tuổi, bạn có thể cười và nói đó là bí mật. Bạn cũng có thể hỏi lại cùng câu hỏi đó. Điều này cho thấy bạn quan tâm và giữ cho cuộc trò chuyện tiếp tục.\n\nMột câu hỏi phổ biến nữa là 밥 먹었어요? (Bạn ăn cơm chưa?) Đó thường chỉ là lời chào thân thiện, giống như \"Bạn khỏe không?\" Không phải lúc nào cũng là lời mời ăn. Người Việt cũng có câu \"Ăn cơm chưa?\" với ý nghĩa tương tự."
+  },
+  "extra": {
+    "x1": "Rất vui được gặp lại bạn. Dùng với người bạn đã gặp trước đó. 다시 = lại.",
+    "x2": "Rất vui được gặp bạn. Nói khi chia tay. 반가웠어요 là dạng quá khứ của 반가워요.",
+    "x3": "Vui quá, gặp cậu rồi! Thân mật: giữa bạn bè. Trong phim, bạn cũ nói câu này kèm nụ cười thật tươi.",
+    "x4": "Tôi đã nghe nhiều về bạn. Một câu cố định lịch sự. Trong phim, bạn nghe câu này khi ai đó gặp gia đình của người yêu hoặc sếp mới. Hãy học như một cụm nguyên khối. Với bạn bè cùng tuổi, hãy nói 얘기 많이 들었어요."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bạn gặp một người mới. Bạn nói \"Rất vui được gặp bạn\" thế nào?",
+      "explanation": "만나서 반갑습니다 = Rất vui được gặp bạn."
+    },
+    "r2": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 반가워요, dạng mềm hơn của 반갑습니다."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Tôi cũng rất vui được gặp bạn.\"",
+      "explanation": "저 + 도 = tôi cũng. 저도 만나서 반갑습니다."
+    },
+    "r4": {
+      "prompt": "이쪽은 제 친구 지아예요 có nghĩa là gì?",
+      "options": { "0": "Tôi là Jia.", "1": "Jia là giáo viên của tôi.", "2": "Jia ở đâu?", "3": "Đây là bạn tôi, Jia." },
+      "explanation": "이쪽 = người này, 제 = của tôi, 친구 = bạn."
+    },
+    "r5": {
+      "prompt": "ㅗ + ㅏ tạo thành nguyên âm nào?",
+      "explanation": "ㅗ + ㅏ = ㅘ (wa), như trong 사과 (quả táo)."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 사과 (sa-gwa, quả táo)."
+    },
+    "r7": {
+      "prompt": "Từ nào có nguyên âm ㅝ?",
+      "explanation": "반가워요 có 워 (wo): ㅜ + ㅓ."
+    },
+    "r8": {
+      "prompt": "Điền vào chỗ trống: \"Đây là bạn tôi.\"",
+      "explanation": "제 = của tôi (lịch sự). 제 친구예요 = (Đây là) bạn của tôi."
+    }
+  }
+}

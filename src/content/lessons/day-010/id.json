@@ -1,0 +1,124 @@
+{
+  "title": "Rangkuman: Bertemu orang baru",
+  "dialogue": {
+    "d1": "Halo. Senang bertemu denganmu. Saya Lee Sujin.",
+    "d2": "Oh, halo. Saya Linh. Saya orang Vietnam.",
+    "d3": "Senang bertemu denganmu. Linh, kamu pelajar?",
+    "d4": "Ya, saya pelajar. Kalau kamu, Sujin?",
+    "d5": "Saya karyawan kantoran. Oh, itu apa?",
+    "d6": "(Linh menyerahkan sebungkus kecil kepadanya.) Ini? Ini kopi Vietnam. Silakan!",
+    "d7": "Oh, terima kasih banyak!",
+    "d8": "(Linh harus pergi.) Sama-sama. Nah, sampai bertemu lagi. Sampai jumpa!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Ulasan Unit 1: kata-kata kecil setelah kata benda",
+      "explanation": "Di Unit 1 kamu sudah bertemu tiga kata kecil (partikel) yang ditempatkan tepat setelah kata benda. 은/는 menandai topik, hal yang sedang dibicarakan: 저는 = kalau soal saya (Hari 4–5). 이/가 menandai subjek: 이름이 뭐예요? (Hari 4), 학생이 아니에요 (Hari 8). 도 berarti \"juga\": 저도 (Hari 1). Dua yang pertama punya dua bentuk. Setelah konsonan, pakai 은 dan 이. Setelah vokal, pakai 는 dan 가. 도 tidak pernah berubah. Tabel menunjukkan ketiganya dengan empat kata benda.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "도 menggantikan 은/는 dan 이/가. Ucapkan 저도 학생이에요, jangan pernah 저는도."
+        },
+        {
+          "kind": "note",
+          "text": "Setelah konsonan, 받침 bersambung ke partikel (Hari 6): 이름이 → [이르미], 이쪽은 → [이쪼근]."
+        },
+        {
+          "kind": "caution",
+          "text": "Dalam percakapan sehari-hari, orang Korea sering menghilangkan 은/는 dan 이/가 (저 학생 아니에요). Tetapi 도 tidak pernah dihilangkan, karena mengubah arti."
+        }
+      ],
+      "examples": {
+        "g1e1": "Saya orang Vietnam.",
+        "g1e2": "Ini temanku, Sujin.",
+        "g1e3": "Siapa namamu?",
+        "g1e4": "Saya juga pelajar."
+      }
+    },
+    "g2": {
+      "meaning": "Ulasan Unit 1: akhiran kalimat untuk \"adalah\", \"bukan\", \"ada\", dan \"tidak ada\"",
+      "explanation": "Dengan beberapa akhiran ini, kamu sudah bisa mengatakan banyak hal. N이에요/예요 = (itu) adalah N (Hari 4 dan 8): 이에요 setelah konsonan, 예요 setelah vokal. N이/가 아니에요 = (itu) bukan N (Hari 8). N 있어요 / N 없어요 = ada N / tidak ada N, atau saya punya N / saya tidak punya N (Hari 3). Untuk bertanya, pakai kalimat yang sama dengan nada naik. Kamu juga sudah belajar banyak ungkapan baku, seperti 감사합니다 (Hari 2), 만나서 반갑습니다 (Hari 5), dan 안녕히 가세요 / 안녕히 계세요 (Hari 7). Hafalkan semuanya sebagai satu kesatuan.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Dua ejaan yang perlu diingat: 이에요 (jangan pernah 이예요) dan 아니에요 (jangan pernah 아니예요)."
+        },
+        {
+          "kind": "note",
+          "text": "Ingat aturan bunyinya: 있어요 [이써요] (penyambungan), 없어요 [업써요] dan 학생 [학쌩] (bunyi tegang). Romanisasi tidak menunjukkan bunyi tegang, jadi percayalah pada audionya."
+        },
+        {
+          "kind": "note",
+          "text": "Berikutnya adalah tes Unit 1. Tes ini berisi 20 soal dari Hari 1–10. Jika kamu salah menjawab, tes akan menunjukkan Hari mana yang perlu kamu ulang."
+        }
+      ],
+      "examples": {
+        "g2e1": "Sujin karyawan kantoran.",
+        "g2e2": "Ini kopi?",
+        "g2e3": "Bukan, ini bukan kopi. Ini susu.",
+        "g2e4": "Ada pertanyaan? Ya, saya punya satu."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "senang bertemu denganmu (formal; Hari 1)",
+    "v2": "senang bertemu denganmu (Hari 5)",
+    "v3": "pelajar (Hari 8)",
+    "v4": "karyawan kantoran (Hari 8)",
+    "v5": "itu (benda dekat lawan bicara; Hari 9)",
+    "v6": "ini, silakan (Hari 2)",
+    "v7": "sampai bertemu lagi (Hari 7)",
+    "v8": "selamat tinggal (diucapkan saat kamu pergi, kepada orang yang tinggal; Hari 7)",
+    "v9": "kopi",
+    "v10": "kita, kami; ... kita",
+    "v11": "ayo berteman",
+    "v12": "silakan bicara santai kepada saya (sering diucapkan orang yang lebih muda kepada orang yang lebih tua yang masih berbicara sopan; 말씀 편하게 하세요 lebih sopan lagi)",
+    "v13": "bagaimana kalau kita bicara santai satu sama lain? (antara orang yang seusia, atau ditawarkan oleh yang lebih tua)",
+    "v14": "lain kali"
+  },
+  "culture": {
+    "title": "Berteman dengan orang Korea",
+    "body": "Dalam bahasa Indonesia, seorang \"teman\" bisa berusia berapa pun. Dalam bahasa Korea, 친구 biasanya berarti orang yang lahir pada tahun yang sama denganmu. Orang yang lebih tua atau lebih muda juga bisa menjadi teman, tetapi kamu memanggil mereka dengan cara yang berbeda. Seorang perempuan memanggil perempuan yang lebih tua 언니 dan laki-laki yang lebih tua 오빠. Seorang laki-laki memanggil perempuan yang lebih tua 누나 dan laki-laki yang lebih tua 형. Itulah sebabnya orang Korea sering menanyakan umurmu sejak awal (Hari 5).\n\nAwalnya, teman baru berbicara dengan sopan, dengan -요 di akhir, seperti semua kalimat di unit ini. Saat mereka makin akrab, mereka mungkin beralih ke bahasa santai (반말). Teman seusia mungkin bertanya 우리 말 놓을까요? (Bagaimana kalau kita bicara santai?). Dengan orang yang lebih tua, biarkan mereka yang memutuskan. Jika teman yang lebih tua masih berbicara sopan kepadamu, kamu bisa berkata 말 편하게 하세요 (silakan bicara santai kepada saya). Jangan beralih ke bahasa santai dengan orang yang lebih tua sebelum mereka memintamu.\n\nDi mana kamu bisa bertemu teman Korea? Pertemuan pertukaran bahasa populer di kota-kota besar. Kamu mengajarkan bahasamu, dan pasanganmu mengajarimu bahasa Korea. Universitas, gereja, klub hobi, dan grup daring adalah tempat bagus lainnya.\n\nOrang Korea sering berkata 언제 밥 한번 먹어요 (kapan-kapan kita makan bareng). Ini sering hanya perpisahan yang ramah, bukan rencana sungguhan. Jika kamu ingin bertemu lagi, usulkan harinya. Dan jangan khawatir soal kesalahan. Teman-teman Koreamu akan senang karena kamu mempelajari bahasa mereka."
+  },
+  "extra": {
+    "x1": "Ayo berteman! (harfiah \"Ayo menjadi teman.\") Ungkapan sederhana yang hangat dan sering kamu dengar di drama. 우리 = kita.",
+    "x2": "Silakan bicara santai kepada saya. Kamu sering mengucapkan ini kepada orang yang lebih tua yang masih berbicara sopan kepadamu. Ini mengundang mereka memakai bahasa santai denganmu. Ini tidak berarti kamu akan membalas dengan bahasa santai.",
+    "x3": "Bagaimana kalau kita tidak usah berbahasa formal lagi? Antara orang seusia yang makin akrab. 놓을까요 terdengar seperti [노을까요]: ㅎ tidak berbunyi.",
+    "x4": "Sampai bertemu lain kali. Perpisahan yang ramah. 다음에 = lain kali, 또 = lagi."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Seseorang bertanya 어느 나라 사람이에요? Jawaban mana yang cocok?",
+      "explanation": "Pertanyaan ini menanyakan negaramu: 저는 베트남 사람이에요 (Hari 6)."
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Sujin karyawan kantoran.\"",
+      "explanation": "회사원 berakhir dengan konsonan (ㄴ), jadi tambahkan 이에요 (Hari 8)."
+    },
+    "r3": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 만나서 반갑습니다 = Senang bertemu denganmu (Hari 5)."
+    },
+    "r4": {
+      "prompt": "Linh pergi, dan Sujin tinggal. Apa yang Sujin ucapkan kepada Linh?",
+      "explanation": "Orang yang pergi mendengar 안녕히 가세요 (Hari 7)."
+    },
+    "r5": {
+      "prompt": "Isi bagian kosong: \"Bukan, ini bukan kopi.\"",
+      "explanation": "커피 berakhir dengan vokal, jadi memakai 가: 커피가 아니에요 (Hari 8)."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 이거요? 베트남 커피예요. 여기요! = Ini? Ini kopi Vietnam. Silakan!"
+    },
+    "r7": {
+      "prompt": "Seorang teman baru memberimu hadiah kecil. Apa yang kamu ucapkan?",
+      "explanation": "감사합니다 = Terima kasih (Hari 2). 죄송합니다 berarti \"maaf\"."
+    },
+    "r8": {
+      "prompt": "Kamu lebih muda. Seorang teman yang lebih tua masih berbicara sopan kepadamu, jadi kamu berkata 말 편하게 하세요. Apa maksudmu?",
+      "options": { "0": "Tolong bicara lebih pelan.", "1": "Tolong bicara lebih sopan.", "2": "Tolong bicara santai denganku." },
+      "explanation": "말 = ucapan, 편하게 = dengan nyaman. Kamu mengundang orang yang lebih tua untuk memakai bahasa santai denganmu."
+    }
+  }
+}

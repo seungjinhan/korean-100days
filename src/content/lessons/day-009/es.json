@@ -1,0 +1,103 @@
+{
+  "title": "Preguntar qué es algo",
+  "dialogue": {
+    "d1": "(En una tienda de conveniencia, Linh toma algo.) Minsu, ¿qué es esto?",
+    "d2": "¿Eso? Es un kimbap triangular.",
+    "d3": "¿Un kimbap triangular? ¿Está rico?",
+    "d4": "Sí, está buenísimo.",
+    "d5": "¿Y aquello de allá qué es?",
+    "d6": "¿Aquello? Es leche de banana.",
+    "d7": "Entonces, ¡compremos uno de estos y uno de aquellos!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "esto, eso (cerca de ti), aquello (allá)",
+      "explanation": "것 significa \"cosa\". Pon 이, 그 o 저 delante y eliges cuál cosa. 이것 (esto) está cerca de MÍ, quien habla. 그것 (eso) está cerca de TI, quien escucha. 저것 (aquello, allá) está lejos de los dos. En el habla diaria, casi siempre se usan las formas cortas: 이거, 그거, 저거. En el diálogo de hoy, Linh sostiene el kimbap y dice 이거. Minsu responde 그거요?, porque está cerca de Linh, no de él. La leche de banana está en un estante lejano, así que los dos dicen 저거.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "그 también señala algo de lo que acaban de hablar: 그거 = eso (de lo que hablamos). No tiene que estar cerca de nadie."
+        },
+        {
+          "kind": "note",
+          "text": "Al hablar, 것 + una partícula corta a menudo se acorta: 이것이 → 이게, 이것은 → 이건. Pasa lo mismo con 그 y 저: 그게, 저건. Oirás mucho 이게 뭐예요?"
+        },
+        {
+          "kind": "caution",
+          "text": "No uses 이거, 그거 ni 저거 para personas. Suena grosero. Para una persona, di 이 사람 (esta persona) o, con más cortesía, 이쪽 (esta persona, Día 5)."
+        },
+        {
+          "kind": "note",
+          "text": "저 solo significa \"yo\" (Día 1). 저거 significa \"aquella cosa\". El 거 te dice cuál es."
+        }
+      ],
+      "examples": {
+        "g1e1": "Esto es kimbap. (La forma completa 이것 es más común al escribir.)",
+        "g1e2": "¿Eso es leche? (cerca de ti)",
+        "g1e3": "Aquello de allá está rico.",
+        "g1e4": "Esta es mi tarea."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "esto (cosa); forma corta de 이것",
+    "v2": "eso (cosa cerca de ti, o de la que acabamos de hablar); forma corta de 그것",
+    "v3": "aquello (cosa allá); forma corta de 저것",
+    "v4": "tienda de conveniencia",
+    "v5": "kimbap (arroz y verduras enrollados en alga)",
+    "v6": "kimbap triangular (una bola de arroz en alga, que se vende en tiendas de conveniencia)",
+    "v7": "leche de banana",
+    "v8": "está rico; está delicioso",
+    "v9": "no está rico (suena [마덥써요]: 없어요 es una palabra nueva, así que la ㅅ de 맛 se pasa con su sonido ㄷ, Día 6)",
+    "v10": "entonces, en ese caso",
+    "v11": "uno",
+    "v12": "comprar (사요 = compro; compremos)",
+    "v13": "por favor dame (después de una cosa: 이거 주세요 = este, por favor)",
+    "v14": "cuánto (얼마예요? = ¿Cuánto cuesta?)"
+  },
+  "culture": {
+    "title": "Las tiendas de conveniencia de Corea",
+    "body": "Corea tiene más de 50 000 tiendas de conveniencia (편의점). En una ciudad, a menudo hay una en casi cada esquina, y la mayoría abre las 24 horas.\n\nSon mucho más que pequeñas tiendas. Allí puedes comer una comida completa. La gente compra 삼각김밥 (kimbap triangular), loncheras y fideos instantáneos en vaso, y come en mesitas dentro o fuera. Hay agua caliente para los fideos y un microondas para la comida. En los dramas coreanos, los amigos suelen sentarse en estas mesas por la noche, comer ramyeon y hablar de la vida.\n\nUna bebida favorita es la leche de banana en una botellita redonda. Es popular desde los años 70 y muchos visitantes la prueban el primer día.\n\nFíjate en carteles como 1+1 (compra uno y llévate otro gratis) y 2+1 (compra dos y llévate uno gratis). Están por todas partes y pueden ahorrarte dinero.\n\nLas tiendas de conveniencia también ayudan en la vida diaria. Puedes recargar una tarjeta de transporte, enviar un paquete, usar un cajero automático o comprar un paraguas cuando de pronto llueve. Si no sabes cómo se llama algo, solo señálalo y pregunta: 이거 뭐예요? Y para comprarlo: 이거 주세요."
+  },
+  "extra": {
+    "x1": "¿Cuánto cuesta esto? La pregunta de compras más útil. 얼마 = cuánto.",
+    "x2": "Uno de estos, por favor. Señala la cosa y dilo. 하나 = uno.",
+    "x3": "¿Qué es esto? 이게 = 이거 + 이 (partícula de sujeto). En los dramas, dicho con voz cortante, significa \"¿Qué es ESTO?!\" cuando alguien se sorprende o se enoja.",
+    "x4": "Nunca había visto esto. (lit. \"Veo esto por primera vez\".) 처음 = la primera vez (Día 1)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Tienes algo en la mano y no sabes qué es. ¿Qué preguntas?",
+      "explanation": "이거 뭐예요? = ¿Qué es esto? 이거 = esto (cerca de mí)."
+    },
+    "r2": {
+      "prompt": "La cosa está cerca de la persona con quien hablas, no cerca de ti. ¿Qué palabra usas?",
+      "explanation": "그거 = eso (cerca de ti, quien escucha)."
+    },
+    "r3": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 저거요? 바나나 우유예요. = ¿Aquello de allá? Es leche de banana."
+    },
+    "r4": {
+      "prompt": "Completa el espacio: \"Uno de estos, por favor.\"",
+      "explanation": "주세요 = por favor dame. 이거 하나 주세요."
+    },
+    "r5": {
+      "prompt": "Completa el espacio. La cosa está lejos de ti y de tu amistad: \"¿Qué es aquello de allá?\"",
+      "explanation": "저거 = aquello (allá, lejos de los dos)."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 맛있어요 = Está rico. 맛없어요 es lo contrario."
+    },
+    "r7": {
+      "prompt": "¿Cuál es la forma completa de 이거?",
+      "explanation": "이거 es la forma corta hablada de 이것 (esta cosa)."
+    },
+    "r8": {
+      "prompt": "¿Qué significa 맛없어요?",
+      "options": { "0": "Está delicioso.", "1": "Es barato.", "2": "No está rico." },
+      "explanation": "맛 = sabor. 맛있어요 = está rico, y 맛없어요 = no está rico."
+    }
+  }
+}

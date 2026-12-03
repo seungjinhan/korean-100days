@@ -1,0 +1,128 @@
+{
+  "title": "Nói lời tạm biệt",
+  "dialogue": {
+    "d1": "Minsu, hôm nay cảm ơn bạn nhiều lắm. Tạm biệt nhé. (Linh ra về; Minsu ở lại nhà.)",
+    "d2": "Ừ, Linh. Tạm biệt.",
+    "d3": "Minsu, tạm biệt nhé.",
+    "d4": "Jia cũng vậy nhé. Về nhà cẩn thận!",
+    "d5": "(Ra ngoài, Linh và Jia đi hai hướng khác nhau.) Tạm biệt Jia. Hẹn gặp lại!",
+    "d6": "Ừ. Linh cũng về nhé, tạm biệt!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Ba quy tắc âm thanh: âm căng, âm mũi và ㅎ",
+      "explanation": "Chính tả tiếng Hàn cho thấy cách từ được cấu tạo, nên không phải lúc nào cũng cho thấy từ đó nghe thế nào. Ở Ngày 6, bạn đã học nối âm. Đây là ba quy tắc nữa. 1) Âm căng (된소리). Sau âm cuối ㄱ, ㄷ hoặc ㅂ, chữ ㄱ, ㄷ, ㅂ, ㅅ hoặc ㅈ tiếp theo trở thành âm căng: ㄲ, ㄸ, ㅃ, ㅆ hoặc ㅉ. Vì vậy 학생 nghe như [학쌩], 숙제 như [숙쩨], và 없어요 như [업써요]. 2) Âm mũi (비음). Trước ㄴ hoặc ㅁ, âm cuối ㄱ, ㄷ hoặc ㅂ đổi thành ㅇ, ㄴ hoặc ㅁ. Vì vậy 합니다 nghe như [함니다], và 한국말 (tiếng Hàn) như [한궁말]. 3) ㅎ là âm yếu. Trước nguyên âm, ㅎ cuối biến mất: 좋아요 → [조아요]. Khi đứng cạnh ㄱ, ㄷ, ㅂ hoặc ㅈ, nó nhập với chúng và tạo ㅋ, ㅌ, ㅍ hoặc ㅊ: 좋다 (tốt) → [조타].",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Phiên âm La-tinh KHÔNG thể hiện âm căng. Nó viết hak-saeng, suk-je và eop-seo-yo, nhưng bạn đọc [학쌩], [숙쩨] và [업써요]. Đây là lời hứa ở Ngày 3: ở chỗ này hãy tin vào âm thanh."
+        },
+        {
+          "kind": "note",
+          "text": "Phiên âm La-tinh CÓ thể hiện âm mũi và ㅎ câm: ham-ni-da, han-gung-mal, jo-a-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Khi nói nhanh, ㅎ giữa hai âm hữu thanh thường trở nên rất nhẹ. 안녕히 có thể nghe như [안녕이], và 감사합니다 gần như [감사암니다]. Phiên âm La-tinh vẫn giữ chữ h."
+        },
+        {
+          "kind": "note",
+          "text": "Đây là phần cuối của việc học đọc Hangul trong khóa học này. Giờ bạn có thể đọc gần như mọi từ tiếng Hàn. Một vài quy tắc âm thanh nữa sẽ xuất hiện về sau."
+        }
+      ],
+      "examples": {
+        "g1e1": "Không có bài tập. Nghe như [숙쩨 업써요].",
+        "g1e2": "Tôi là người Hàn. Nghe như [한국싸라미에요].",
+        "g1e3": "Cảm ơn bạn. Nghe như [고맙씀니다]: một âm căng và một âm mũi.",
+        "g1e4": "Tạm biệt (nói với người ở lại). Khi nói nhanh, [안녕이 계세요]."
+      }
+    },
+    "g2": {
+      "meaning": "Hai lời tạm biệt: với người đi và với người ở lại",
+      "explanation": "Tiếng Hàn có hai lời tạm biệt lịch sự. 안녕히 nghĩa là \"bình an\" hoặc \"khỏe\". 가세요 xuất phát từ 가다 (đi), nên 안녕히 가세요 nghĩa là \"Đi bình an nhé.\" Hãy nói với người đang ra về. 계세요 xuất phát từ 계시다, từ kính ngữ của 있다 (ở, ở lại), nên 안녕히 계세요 nghĩa là \"Ở lại bình an nhé.\" Hãy nói khi BẠN ra về và người kia ở lại. Tiếng Việt cũng phân biệt như vậy: người ra về nói \"Em về nhé\", còn người ở lại nói \"Anh về cẩn thận nhé\". Nếu cả hai cùng ra về và đi hai hướng khác nhau, cả hai đều nói 안녕히 가세요. Trong bài hội thoại hôm nay, Linh và Jia nói 안녕히 계세요 với Minsu, người ở lại nhà. Ra ngoài, cả hai đều nói 안녕히 가세요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "-세요 ở đây thể hiện sự tôn trọng người kia. Đây là những từ dành cho người khác, không bao giờ dùng cho chính mình. 계시다 cũng chỉ dành cho người khác. Về bản thân, hãy nói 있어요."
+        },
+        {
+          "kind": "note",
+          "text": "Cách nhớ dễ: nhìn xem ai đang di chuyển. Người di chuyển nghe 가세요 (đi). Người ở lại nghe 계세요 (ở)."
+        },
+        {
+          "kind": "note",
+          "text": "Với bạn thân, hãy dùng từ thân mật: 잘 가 (tạm biệt, nói với người ra về), hoặc chỉ cần 안녕!"
+        }
+      ],
+      "examples": {
+        "g2e1": "Tạm biệt Minsu. (Minsu đang ra về.)",
+        "g2e2": "Vâng, tạm biệt. (Bạn ra về; người kia ở lại.)",
+        "g2e3": "Mai gặp nhé. Tạm biệt."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "tạm biệt (nói với người đang ra về; nghĩa đen: \"đi bình an\")",
+    "v2": "tạm biệt (nói khi bạn ra về, với người ở lại; nghĩa đen: \"ở lại bình an\")",
+    "v3": "bình an; khỏe",
+    "v4": "đi",
+    "v5": "ở, ở lại (kính ngữ của 있다: dùng cho người khác, không bao giờ cho mình)",
+    "v6": "cẩn thận, an toàn",
+    "v7": "lại, lần nữa",
+    "v8": "hẹn gặp lại (nghĩa đen: \"gặp lại nhé\")",
+    "v9": "ngày mai",
+    "v10": "mai gặp nhé",
+    "v11": "tạm biệt (thân mật: nói với bạn đang ra về)",
+    "v12": "chúc ngủ ngon (lịch sự: nói với người lớn tuổi; nghĩa đen: \"ngủ bình an\")",
+    "v13": "về nhà cẩn thận; giữ gìn nhé (nói khi chia tay, hoặc để kết thúc cuộc gọi)"
+  },
+  "culture": {
+    "title": "Lời tạm biệt cho người đi và người ở lại",
+    "body": "Trong tiếng Anh, ai cũng chỉ nói \"bye\". Trong tiếng Hàn, trước tiên bạn phải xem ai là người ra về. Tiếng Việt cũng có sự phân biệt tương tự: người ra về nói \"Em về nhé\", người ở lại nói \"Anh về cẩn thận nhé\".\n\nỞ nhà bạn bè, khách nói 안녕히 계세요, còn chủ nhà nói 안녕히 가세요. Ở cửa hàng, khi ra về, bạn nói 안녕히 계세요 với nhân viên. Nhân viên nói 안녕히 가세요, hoặc 감사합니다, 또 오세요 (cảm ơn, mời quay lại). Khi xuống taxi, bạn có thể nói 감사합니다 hoặc 안녕히 가세요, vì tài xế là người lái xe đi tiếp.\n\nNgười Hàn cũng thích tiễn khách. Chủ nhà có thể đi cùng bạn ra cửa, ra thang máy hoặc thậm chí ra tận đường, rồi cúi chào lần nữa khi chia tay. Việc này gọi là 배웅. Vào buổi tối, người ta thường thêm 조심히 들어가세요 (về nhà cẩn thận nhé).\n\nKhi gọi điện, người Hàn thường kết thúc bằng 네, 들어가세요 hoặc 안녕히 계세요, dù chẳng ai đi đâu cả. Đó là một câu cố định.\n\nVới bạn thân thì đơn giản hơn nhiều: 잘 가! (tạm biệt!) hoặc 안녕! kèm vẫy tay. Và với người lớn tuổi, hãy cúi đầu nhẹ khi chào tạm biệt, giống như khi chào hỏi."
+  },
+  "extra": {
+    "x1": "Tạm biệt! Mai gặp nhé! Thân mật: chỉ dùng giữa bạn thân. 봐 là dạng thân mật của 봐요.",
+    "x2": "Về nhà cẩn thận nhé. Rất hay dùng vào buổi tối, sau bữa tối hoặc bữa tiệc. Bạn cũng nghe câu này ở cuối cuộc gọi điện thoại.",
+    "x3": "Chúc ngủ ngon. Lịch sự: nói với bố mẹ, ông bà và người lớn tuổi lúc đi ngủ. Với bạn bè, hãy nói 잘 자!",
+    "x4": "Hẹn gặp lại! Một lời tạm biệt nhẹ nhàng, thân thiện cho người bạn sẽ gặp lại."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bạn của bạn đang ra về khỏi nhà bạn. Bạn ở lại. Bạn nói gì?",
+      "explanation": "Người ra về nghe 안녕히 가세요 (đi bình an)."
+    },
+    "r2": {
+      "prompt": "Bạn đang rời khỏi một cửa hàng. Bạn nói gì với nhân viên?",
+      "explanation": "Bạn ra về còn nhân viên ở lại, nên bạn nói 안녕히 계세요 (ở lại bình an)."
+    },
+    "r3": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 내일 봐요 = Mai gặp nhé."
+    },
+    "r4": {
+      "prompt": "Điền vào chỗ trống: \"Hẹn gặp lại!\"",
+      "explanation": "또 = lại, 만나요 = gặp nhau nhé. 또 만나요!"
+    },
+    "r5": {
+      "prompt": "학생 (học sinh) thật sự nghe như thế nào?",
+      "explanation": "Sau ㄱ cuối, ㅅ trở thành âm căng: [학쌩]. Phiên âm La-tinh vẫn viết hak-saeng."
+    },
+    "r6": {
+      "prompt": "Tại sao 합니다 nghe như [함니다]?",
+      "options": {
+        "0": "Trước ㄴ, ㅂ cuối đổi thành ㅁ.",
+        "1": "ㅎ bị câm.",
+        "2": "ㅂ chuyển sang khối tiếp theo."
+      },
+      "explanation": "Đây là quy tắc âm mũi: trước ㄴ hoặc ㅁ, âm ㅂ cuối trở thành ㅁ."
+    },
+    "r7": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 안녕히 계세요, nói với người ở lại."
+    },
+    "r8": {
+      "prompt": "Bạn và một bạn cùng lớp cùng rời trường, rồi đi hai hướng khác nhau. Cả hai nói gì?",
+      "explanation": "Cả hai đều ra về, nên cả hai đều nói 안녕히 가세요."
+    }
+  }
+}

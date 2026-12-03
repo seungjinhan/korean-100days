@@ -1,0 +1,123 @@
+{
+  "title": "Menyebutkan asal negaramu",
+  "dialogue": {
+    "d1": "Linh, kamu berasal dari mana? (harfiah \"Kamu orang negara mana?\")",
+    "d2": "Saya orang Vietnam.",
+    "d3": "Oh, Vietnam! Kalau kamu, Tom?",
+    "d4": "Saya orang Amerika.",
+    "d5": "Minsu, kamu orang Korea?",
+    "d6": "Ya, betul. Saya orang Korea."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Penyambungan: konsonan akhir pindah ke blok berikutnya",
+      "explanation": "Kamu sudah melihat ini pada Hari 3: jika blok berikutnya diawali ㅇ yang tak berbunyi, 받침 pindah dan mengawali blok itu. Ini disebut 연음 (penyambungan). 사람 + 이에요 dibaca [사라미에요], dan 한국어 dibaca [한구거]. Hari ini, perhatikan lebih dekat. Sebelum akhiran seperti 이 atau 어요, yang pindah adalah huruf aslinya, bukan versi 7 bunyi yang kamu pelajari pada Hari 3. Di akhir kata, 옷 terdengar seperti [옫] (ot). Tetapi pada 옷이, ㅅ pindah dan tetap mempertahankan bunyinya sendiri: [오시] (o-si), bukan [오디]. Huruf ganda seperti ㅆ pindah sebagai satu kesatuan: 있어요 → [이써요]. Dengan dua huruf berbeda, seperti ㅄ, yang pertama tetap dan yang kedua pindah: 없어요 → [업써요]. Tabel menunjukkan setiap kasus.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Dua huruf tidak pernah pindah. ㅇ di bagian bawah tetap di tempatnya, karena ia bunyi \"ng\": 강이 dibaca gang-i. ㅎ di bagian bawah menjadi tak berbunyi alih-alih pindah: 좋아요 → [조아요]."
+        },
+        {
+          "kind": "note",
+          "text": "Romanisasi di kursus ini menuliskan bunyi yang tersambung: sa-ra-mi-e-yo, han-gu-geo. Pakai itu untuk memeriksa bacaanmu, lalu tirukan audionya."
+        },
+        {
+          "kind": "caution",
+          "text": "Penyambungan juga terjadi antarkata: 린 씨는 어느 나라 사람이에요? mengalir sebagai satu bunyi panjang. Tetapi jika bagian berikutnya adalah kata baru, yang pindah adalah versi 7 bunyi, bukan huruf aslinya: 맛없어요 (tidak enak) → [마덥써요]."
+        }
+      ],
+      "examples": {
+        "g1e1": "bahasa Korea",
+        "g1e2": "Pakaiannya bagus.",
+        "g1e3": "Tidak ada air.",
+        "g1e4": "Ada sungai."
+      }
+    },
+    "g2": {
+      "meaning": "Negara + 사람: orang dari negara itu",
+      "explanation": "Untuk mengatakan asal seseorang, letakkan nama negara sebelum 사람 (orang). 한국 + 사람 = orang Korea. 베트남 사람 = orang Vietnam. Lalu tambahkan 이에요, seperti yang kamu pelajari pada Hari 4: 저는 베트남 사람이에요 = Saya orang Vietnam. 사람 berakhir dengan konsonan (ㅁ), jadi selalu memakai 이에요. Untuk bertanya, pakai 어느 (yang mana) + 나라 (negara): 어느 나라 사람이에요? = Kamu berasal dari negara mana?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Jangan menghilangkan 사람. 저는 베트남이에요 berarti \"Saya adalah Vietnam\". Ucapkan 저는 베트남 사람이에요."
+        },
+        {
+          "kind": "note",
+          "text": "Untuk bertanya \"Kalau kamu?\", ucapkan nama + 는요: 톰 씨는요? Pada Hari 3 kamu menambahkan 요 pada sebuah kata: 숙제요? Setelah konsonan, 요 biasanya menjadi 이요: 베트남이요?"
+        },
+        {
+          "kind": "note",
+          "text": "Sebagian besar nama negara berasal dari bahasanya sendiri: 베트남 (Vietnam), 인도네시아 (Indonesia), 스페인 (Spanyol), 멕시코 (Meksiko). Yang lain adalah kata Korea: 한국 (Korea), 중국 (Tiongkok), 미국 (Amerika Serikat)."
+        }
+      ],
+      "examples": {
+        "g2e1": "Kamu berasal dari negara mana?",
+        "g2e2": "Saya orang Jepang.",
+        "g2e3": "Temanku orang Thailand.",
+        "g2e4": "Jia, kamu juga orang Korea?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "negara",
+    "v2": "orang",
+    "v3": "yang mana (sebelum kata benda: 어느 나라 = negara mana)",
+    "v4": "Korea",
+    "v5": "Vietnam",
+    "v6": "Amerika Serikat",
+    "v7": "Jepang",
+    "v8": "Tiongkok",
+    "v9": "Taiwan",
+    "v10": "Thailand",
+    "v11": "Indonesia",
+    "v12": "bahasa Korea",
+    "v13": "orang asing",
+    "v14": "(kamu) pandai dalam hal itu; (kamu) melakukannya dengan baik"
+  },
+  "culture": {
+    "title": "Orang asing yang tinggal di Korea",
+    "body": "Belum lama ini, hampir semua orang di Korea adalah orang Korea. Sekarang, lebih dari dua setengah juta penduduk asing (2024) tinggal di sana, sekitar satu dari setiap dua puluh orang. Kelompok terbesar berasal dari Tiongkok, Vietnam, dan Thailand. Banyak lagi yang berasal dari Amerika Serikat, Uzbekistan, Filipina, Indonesia, Jepang, dan negara lain.\n\nMereka datang karena berbagai alasan. Ada yang bekerja di pabrik, ladang, dan kota nelayan. Ada yang kuliah di universitas. Banyak yang menikah dengan orang Korea dan membesarkan anak di sana. Orang Korea menyebut keluarga seperti ini 다문화 가정 (keluarga multikultural). Di tempat seperti Ansan, dekat Seoul, ada jalan-jalan yang seluruhnya berisi toko dan restoran dari Vietnam, Tiongkok, Uzbekistan, dan negara lain.\n\nSaat orang Korea tahu kamu orang asing, mereka sering bertanya 어느 나라 사람이에요? Biasanya itu hanya rasa ingin tahu yang ramah. Dan jika kamu mengucapkan satu kalimat saja dalam bahasa Korea, kamu mungkin akan mendengar 한국어 정말 잘해요! (Bahasa Korea kamu bagus sekali!). Tersenyumlah dan ucapkan 감사합니다.\n\nKabar baik untuk pelajar: banyak kota di Korea menawarkan kelas bahasa Korea gratis atau berbiaya murah untuk penduduk asing, misalnya di pusat keluarga setempat (가족센터). Jika kamu tinggal di Korea, tanyakan di kantor kotamu."
+  },
+  "extra": {
+    "x1": "Bahasa Korea kamu bagus sekali! Kamu akan sering mendengar ini, bahkan setelah satu kalimat saja. Balasan yang rendah hati adalah 아니에요, 감사합니다.",
+    "x2": "Bukan orang Korea, ya? Diucapkan kepada orang yang tampak seperti orang Korea tetapi bukan, atau kepada orang Korea yang besar di luar negeri. Di sini 아니에요 berarti \"bukan\". Kamu akan mempelajarinya pada Hari 8.",
+    "x3": "Saya juga orang asing. 외국인 + 이에요, dan 도 = juga.",
+    "x4": "Kamu punya teman orang asing? Pertanyaan umum saat orang Korea bertemu seseorang dari luar negeri."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Bagaimana cara mengatakan \"Saya orang Vietnam\"?",
+      "explanation": "Negara + 사람 + 이에요: 저는 베트남 사람이에요. Tanpa 사람, artinya \"Saya adalah Vietnam\"."
+    },
+    "r2": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 어느 나라 사람이에요? = Kamu berasal dari negara mana?"
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Tom orang Amerika.\"",
+      "explanation": "미국 + 사람 = orang Amerika. 톰 씨는 미국 사람이에요."
+    },
+    "r4": {
+      "prompt": "Apa arti 한국어?",
+      "options": { "0": "Korea", "1": "orang Korea", "2": "bahasa Korea" },
+      "explanation": "한국어 = bahasa Korea. 한국 = Korea, dan 한국 사람 = orang Korea."
+    },
+    "r5": {
+      "prompt": "Bagaimana cara membaca 옷이?",
+      "explanation": "Huruf aslinya, ㅅ, pindah ke blok berikutnya: 옷이 → [오시] (o-si). Bukan [오디]."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 물이 없어요 = Tidak ada air. ㄹ pindah: [무리]."
+    },
+    "r7": {
+      "prompt": "Isi bagian kosong: \"Oh, Vietnam!\"",
+      "explanation": "베트남 berakhir dengan konsonan (ㅁ), jadi 요 menjadi 이요: 베트남이요!"
+    },
+    "r8": {
+      "prompt": "Setelah kamu mengucapkan satu kalimat bahasa Korea, seseorang berkata 한국어 정말 잘해요! Apa artinya?",
+      "options": { "0": "Bahasa Korea kamu bagus sekali!", "1": "Kamu orang Korea?", "2": "Kamu bisa berbahasa Korea?" },
+      "explanation": "한국어 = bahasa Korea, 정말 = sungguh, 잘해요 = kamu melakukannya dengan baik."
+    }
+  }
+}

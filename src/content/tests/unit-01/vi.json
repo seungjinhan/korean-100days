@@ -1,0 +1,84 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Bạn gặp bà của bạn mình lần đầu tiên. Bạn nói gì trước tiên?",
+      "explanation": "안녕하세요? là lời chào lịch sự. 안녕! và 반가워! là cách nói thân mật, chỉ dùng với bạn bè và trẻ em."
+    },
+    "t2": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 처음 뵙겠습니다 = Rất vui được gặp bạn (trang trọng; chỉ dùng khi gặp lần đầu)."
+    },
+    "t3": {
+      "prompt": "Bạn vô tình giẫm lên chân ai đó. Bạn nói gì?",
+      "explanation": "죄송합니다 = xin lỗi (trang trọng). 감사합니다 nghĩa là \"cảm ơn\", và 괜찮아요 nghĩa là \"không sao\"."
+    },
+    "t4": {
+      "prompt": "Điền vào chỗ trống: \"Cảm ơn bạn rất nhiều.\"",
+      "explanation": "감사하다 kết thúc bằng nguyên âm, nên đi với -ㅂ니다: 감사합니다."
+    },
+    "t5": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 질문 있어요? = Bạn có câu hỏi nào không? Giọng lên cao ở câu hỏi."
+    },
+    "t6": {
+      "prompt": "Điền vào chỗ trống: \"Không, không có bài tập.\"",
+      "explanation": "없어요 = không có. 숙제 없어요 = Không có bài tập."
+    },
+    "t7": {
+      "prompt": "Bạn hỏi tên một bạn cùng lớp mới thế nào?",
+      "explanation": "이름이 뭐예요? = Tên bạn là gì? 누구세요? nghĩa là \"Ai đấy ạ?\", và 이거 뭐예요? nghĩa là \"Cái này là gì?\"."
+    },
+    "t8": {
+      "prompt": "Từ nào là kính ngữ? Chỉ dùng cho tên của người khác, không bao giờ cho tên của mình.",
+      "explanation": "성함 là từ kính ngữ của \"tên\". 이름 là từ thông thường, và 성 nghĩa là \"họ\"."
+    },
+    "t9": {
+      "prompt": "Điền vào chỗ trống: \"Đây là bạn tôi, Jia.\"",
+      "explanation": "제 = của tôi (lịch sự). 이쪽은 제 친구 지아예요."
+    },
+    "t10": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 말씀 많이 들었어요 = Tôi đã nghe nhiều về bạn."
+    },
+    "t11": {
+      "prompt": "Điền vào chỗ trống: \"Linh là người Việt Nam.\"",
+      "explanation": "Tên nước + 사람 = người của nước đó: 베트남 사람이에요."
+    },
+    "t12": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 어느 나라 사람이에요? = Bạn là người nước nào?"
+    },
+    "t13": {
+      "prompt": "Bạn đến chơi nhà một người bạn. Giờ bạn ra về, còn bạn của bạn ở lại. Bạn nói gì?",
+      "explanation": "Bạn ra về còn bạn của bạn ở lại, nên bạn nói 안녕히 계세요 (ở lại bình an)."
+    },
+    "t14": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 조심히 들어가세요 = Về nhà cẩn thận nhé."
+    },
+    "t15": {
+      "prompt": "Điền vào chỗ trống: \"Bạn tôi là ca sĩ.\"",
+      "explanation": "가수 kết thúc bằng nguyên âm, nên thêm 예요: 제 친구는 가수예요."
+    },
+    "t16": {
+      "prompt": "Điền vào chỗ trống: \"Tôi không phải học sinh.\"",
+      "explanation": "N이 아니에요 = không phải N: 학생이 아니에요. 저는 학생이 없어요 sẽ có nghĩa là \"Tôi không có học sinh\"."
+    },
+    "t17": {
+      "prompt": "Món đồ ở xa cả bạn và người bạn đang nói chuyện. Bạn dùng từ nào?",
+      "explanation": "저거 = cái kia (ở xa). 이거 ở gần bạn, và 그거 ở gần người nghe."
+    },
+    "t18": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 이거 하나 주세요 = Cho tôi một cái này."
+    },
+    "t19": {
+      "prompt": "Bạn nói \"Lần sau gặp nhé\" thế nào?",
+      "explanation": "다음에 = lần sau, 또 만나요 = hẹn gặp lại."
+    },
+    "t20": {
+      "prompt": "Điền vào chỗ trống: \"Linh là học sinh. Tôi cũng là học sinh.\"",
+      "explanation": "도 = cũng: 저도 학생이에요."
+    }
+  }
+}

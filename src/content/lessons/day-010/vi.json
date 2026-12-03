@@ -1,0 +1,124 @@
+{
+  "title": "Tổng kết: Gặp một người mới",
+  "dialogue": {
+    "d1": "Xin chào. Rất vui được gặp bạn. Tôi là Lee Sujin.",
+    "d2": "Ồ, xin chào. Tôi là Linh. Tôi là người Việt Nam.",
+    "d3": "Rất vui được gặp bạn. Linh, bạn là học sinh à?",
+    "d4": "Vâng, tôi là học sinh. Còn bạn, Sujin?",
+    "d5": "Tôi là nhân viên văn phòng. Ồ, cái đó là gì vậy?",
+    "d6": "(Linh đưa cho cô ấy một gói nhỏ.) Cái này hả? Là cà phê Việt Nam. Của bạn đây!",
+    "d7": "Ôi, cảm ơn bạn nhiều lắm!",
+    "d8": "(Linh phải đi rồi.) Không có gì. Vậy hẹn gặp lại nhé. Tạm biệt!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Ôn tập Chương 1: những từ nhỏ đứng sau danh từ",
+      "explanation": "Trong Chương 1, bạn đã gặp ba từ nhỏ (tiểu từ) đứng ngay sau danh từ. 은/는 đánh dấu chủ đề, điều bạn đang nói tới: 저는 = còn tôi thì (Ngày 4–5). 이/가 đánh dấu chủ ngữ: 이름이 뭐예요? (Ngày 4), 학생이 아니에요 (Ngày 8). 도 nghĩa là \"cũng\": 저도 (Ngày 1). Hai từ đầu có hai dạng. Sau phụ âm, dùng 은 và 이. Sau nguyên âm, dùng 는 và 가. 도 không bao giờ đổi. Bảng cho thấy cả ba từ với bốn danh từ.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "도 thay thế 은/는 và 이/가. Hãy nói 저도 학생이에요, không bao giờ nói 저는도."
+        },
+        {
+          "kind": "note",
+          "text": "Sau phụ âm, 받침 được nối vào tiểu từ (Ngày 6): 이름이 → [이르미], 이쪽은 → [이쪼근]."
+        },
+        {
+          "kind": "caution",
+          "text": "Trong lời nói hằng ngày, người Hàn thường bỏ 은/는 và 이/가 (저 학생 아니에요). Nhưng 도 thì không bao giờ bị bỏ, vì nó làm thay đổi nghĩa."
+        }
+      ],
+      "examples": {
+        "g1e1": "Tôi là người Việt Nam.",
+        "g1e2": "Đây là bạn tôi, Sujin.",
+        "g1e3": "Bạn tên là gì?",
+        "g1e4": "Tôi cũng là học sinh."
+      }
+    },
+    "g2": {
+      "meaning": "Ôn tập Chương 1: đuôi câu cho \"là\", \"không phải là\", \"có\" và \"không có\"",
+      "explanation": "Chỉ với vài đuôi câu này, bạn đã nói được rất nhiều. N이에요/예요 = (nó) là N (Ngày 4 và 8): 이에요 sau phụ âm, 예요 sau nguyên âm. N이/가 아니에요 = (nó) không phải là N (Ngày 8). N 있어요 / N 없어요 = có N / không có N, hoặc tôi có N / tôi không có N (Ngày 3). Để hỏi, dùng cùng câu đó với giọng lên cao. Bạn cũng đã học nhiều câu cố định, như 감사합니다 (Ngày 2), 만나서 반갑습니다 (Ngày 5) và 안녕히 가세요 / 안녕히 계세요 (Ngày 7). Hãy học chúng như những cụm nguyên khối.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Hai cách viết cần nhớ: 이에요 (không bao giờ viết 이예요) và 아니에요 (không bao giờ viết 아니예요)."
+        },
+        {
+          "kind": "note",
+          "text": "Hãy nhớ các quy tắc âm thanh: 있어요 [이써요] (nối âm), 없어요 [업써요] và 학생 [학쌩] (âm căng). Phiên âm La-tinh không thể hiện âm căng, nên hãy tin vào âm thanh."
+        },
+        {
+          "kind": "note",
+          "text": "Bài kiểm tra Chương 1 sẽ đến tiếp theo. Bài có 20 câu hỏi từ Ngày 1–10. Nếu bạn làm sai một câu, bài kiểm tra sẽ chỉ cho bạn Ngày cần ôn lại."
+        }
+      ],
+      "examples": {
+        "g2e1": "Sujin là nhân viên văn phòng.",
+        "g2e2": "Đây là cà phê à?",
+        "g2e3": "Không, không phải cà phê. Là sữa.",
+        "g2e4": "Có câu hỏi nào không? Vâng, tôi có một câu."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "rất vui được gặp (trang trọng; Ngày 1)",
+    "v2": "rất vui được gặp (Ngày 5)",
+    "v3": "học sinh (Ngày 8)",
+    "v4": "nhân viên văn phòng (Ngày 8)",
+    "v5": "cái đó (thứ gần bạn; Ngày 9)",
+    "v6": "của bạn đây (Ngày 2)",
+    "v7": "hẹn gặp lại (Ngày 7)",
+    "v8": "tạm biệt (nói khi bạn ra về, với người ở lại; Ngày 7)",
+    "v9": "cà phê",
+    "v10": "chúng ta, của chúng ta",
+    "v11": "làm bạn nhé",
+    "v12": "xin hãy nói chuyện thoải mái với tôi (thường do người nhỏ tuổi nói với người lớn tuổi vẫn đang nói lịch sự; 말씀 편하게 하세요 còn lịch sự hơn)",
+    "v13": "mình nói chuyện thoải mái với nhau nhé? (giữa những người gần tuổi nhau, hoặc do người lớn tuổi đề nghị)",
+    "v14": "lần sau"
+  },
+  "culture": {
+    "title": "Kết bạn với người Hàn",
+    "body": "Trong tiếng Việt, \"bạn\" có thể ở mọi lứa tuổi. Trong tiếng Hàn, 친구 thường là người sinh cùng năm với bạn. Người lớn hơn hoặc nhỏ hơn cũng có thể là bạn, nhưng bạn gọi họ khác đi, giống như người Việt chọn anh, chị, em. Một phụ nữ gọi phụ nữ lớn tuổi hơn là 언니 và nam giới lớn tuổi hơn là 오빠. Một nam giới gọi phụ nữ lớn tuổi hơn là 누나 và nam giới lớn tuổi hơn là 형. Vì vậy người Hàn thường hỏi tuổi bạn từ sớm (Ngày 5).\n\nLúc đầu, những người bạn mới nói chuyện lịch sự, với -요 ở cuối câu, như mọi thứ trong chương này. Khi thân hơn, họ có thể chuyển sang lối nói thân mật (반말). Bạn bè cùng tuổi có thể hỏi 우리 말 놓을까요? (Mình nói chuyện thoải mái nhé?). Với người lớn tuổi hơn, hãy để họ quyết định. Nếu một người bạn lớn tuổi vẫn nói lịch sự với bạn, bạn có thể nói 말 편하게 하세요 (xin hãy nói chuyện thoải mái với tôi). Đừng chuyển sang nói thân mật với người lớn tuổi hơn cho đến khi họ bảo bạn làm vậy.\n\nBạn có thể gặp bạn người Hàn ở đâu? Các buổi giao lưu ngôn ngữ rất phổ biến ở các thành phố lớn. Bạn dạy ngôn ngữ của mình, và bạn đồng hành dạy bạn tiếng Hàn. Trường đại học, nhà thờ, câu lạc bộ sở thích và nhóm trực tuyến cũng là những nơi tốt.\n\nNgười Hàn hay nói 언제 밥 한번 먹어요 (khi nào mình ăn cơm với nhau nhé). Thường đó chỉ là lời chào tạm biệt thân thiện, không phải một kế hoạch thật. Nếu bạn muốn gặp lại, hãy đề nghị một ngày cụ thể. Và đừng lo về lỗi sai. Những người bạn Hàn của bạn sẽ vui khi thấy bạn học tiếng của họ."
+  },
+  "extra": {
+    "x1": "Mình làm bạn nhé! (nghĩa đen: \"Mình làm bạn nào.\") Một câu ấm áp, đơn giản mà bạn hay nghe trong phim. 우리 = chúng ta.",
+    "x2": "Xin hãy nói chuyện thoải mái với tôi. Bạn hay nói câu này với người lớn tuổi vẫn nói lịch sự với bạn. Nó mời họ nói thân mật với bạn. Không có nghĩa là bạn cũng sẽ nói thân mật lại.",
+    "x3": "Mình bỏ kiểu nói trang trọng nhé? Giữa những người gần tuổi nhau đang thân thiết hơn. 놓을까요 nghe như [노을까요]: ㅎ câm.",
+    "x4": "Lần sau gặp nhé. Một lời tạm biệt thân thiện. 다음에 = lần sau, 또 = lại."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Ai đó hỏi 어느 나라 사람이에요? Câu trả lời nào phù hợp?",
+      "explanation": "Câu hỏi này hỏi về đất nước của bạn: 저는 베트남 사람이에요 (Ngày 6)."
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Sujin là nhân viên văn phòng.\"",
+      "explanation": "회사원 kết thúc bằng phụ âm (ㄴ), nên thêm 이에요 (Ngày 8)."
+    },
+    "r3": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 만나서 반갑습니다 = Rất vui được gặp bạn (Ngày 5)."
+    },
+    "r4": {
+      "prompt": "Linh ra về, còn Sujin ở lại. Sujin nói gì với Linh?",
+      "explanation": "Người ra về nghe 안녕히 가세요 (Ngày 7)."
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống: \"Không, không phải cà phê.\"",
+      "explanation": "커피 kết thúc bằng nguyên âm, nên đi với 가: 커피가 아니에요 (Ngày 8)."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 이거요? 베트남 커피예요. 여기요! = Cái này hả? Là cà phê Việt Nam. Của bạn đây!"
+    },
+    "r7": {
+      "prompt": "Một người bạn mới tặng bạn một món quà nhỏ. Bạn nói gì?",
+      "explanation": "감사합니다 = Cảm ơn (Ngày 2). 죄송합니다 nghĩa là \"Xin lỗi\"."
+    },
+    "r8": {
+      "prompt": "Bạn nhỏ tuổi hơn. Một người bạn lớn tuổi vẫn nói lịch sự với bạn, nên bạn nói 말 편하게 하세요. Bạn muốn nói gì?",
+      "options": { "0": "Xin hãy nói chậm hơn.", "1": "Xin hãy nói lịch sự hơn.", "2": "Xin hãy nói chuyện thoải mái với tôi." },
+      "explanation": "말 = lời nói, 편하게 = thoải mái. Bạn đang mời người lớn tuổi hơn nói thân mật với bạn."
+    }
+  }
+}
