@@ -1,6 +1,6 @@
 // PWA client: service worker registration + update snackbar, install card, offline banner. Kept tiny (page budget).
 import { dismissInstall, loadProgress, saveProgress } from "../lib/progress";
-import { isWaitingUpdate } from "../lib/sw-update";
+import { shouldOfferUpdate } from "../lib/sw-update";
 
 const BASE = import.meta.env.BASE_URL;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel);
@@ -75,12 +75,13 @@ function offerUpdate(worker: ServiceWorker, reg: ServiceWorkerRegistration): voi
   const bar = $("[data-snackbar]");
   if (!bar) return;
   const ch = new MessageChannel();
-  ch.port1.onmessage = (e: MessageEvent<string>) => {
-    // Same lessons: the worker skipped waiting and is already taking over, so there is nothing to refresh.
-    if (!isWaitingUpdate(worker, reg)) return;
+  ch.port1.onmessage = (e: MessageEvent<unknown>) => {
+    // Same lessons: the worker says it is silent (it skips waiting itself), so there is nothing to refresh.
+    const { show: ok, version } = shouldOfferUpdate(e.data, worker, reg);
+    if (!ok || !version) return;
     try {
-      if (localStorage.getItem(SEEN_KEY) === e.data) return;
-      localStorage.setItem(SEEN_KEY, e.data);
+      if (localStorage.getItem(SEEN_KEY) === version) return;
+      localStorage.setItem(SEEN_KEY, version);
     } catch {
       /* storage unavailable: show it this once */
     }

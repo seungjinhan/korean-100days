@@ -7,6 +7,9 @@ const SCOPE = self.registration.scope; // always ends with "/"
 const SCOPE_PATH = new URL(SCOPE).pathname;
 const OFFLINE = `${SCOPE}offline/`;
 
+// Set by install when the lessons are unchanged: the page must not offer a refresh for this worker.
+let silent = false;
+
 // The offline page, and the root so its link works offline.
 const precache = async () =>
   (await caches.open(CACHE)).addAll([OFFLINE, SCOPE].map((u) => new Request(u, { cache: "reload" })));
@@ -31,6 +34,7 @@ self.addEventListener("install", (event) => {
           await caches.delete(CACHE);
           await precache();
         }
+        silent = true;
         await self.skipWaiting();
       }
       // Otherwise new lessons were added: wait, and the page offers a refresh.
@@ -64,7 +68,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("message", (event) => {
   if (event.data?.type === "SKIP_WAITING") self.skipWaiting();
   else if (event.data?.type === "CACHE_URLS") event.waitUntil(cacheUrls(event.data.urls));
-  else if (event.data?.type === "VERSION") event.ports[0]?.postMessage(CACHE);
+  else if (event.data?.type === "VERSION") event.ports[0]?.postMessage({ version: CACHE, silent });
 });
 
 // Pure helpers (declarations, so tests/unit/sw-rules.test.ts can load them from this file in a vm).

@@ -101,7 +101,12 @@ function installHarness(opts: { prev?: string[]; quotaAfter?: number }) {
     await done;
   };
   const cache = () => store.get("k100-__CONTENT_HASH__-__BUILD_HASH__");
-  return { run, cache, store, self };
+  const version = () => {
+    const postMessage = vi.fn();
+    listeners.message({ data: { type: "VERSION" }, ports: [{ postMessage }] });
+    return postMessage.mock.calls[0]?.[0];
+  };
+  return { run, cache, store, self, version };
 }
 
 describe("sw install", () => {
@@ -127,5 +132,14 @@ describe("sw install", () => {
     await expect(h.run()).resolves.toBeUndefined();
     expect([...h.cache()!.keys()].sort()).toEqual([`${O}${S}`, `${O}${S}offline/`].sort());
     expect(h.self.skipWaiting).toHaveBeenCalled();
+  });
+
+  it("VERSION replies { version, silent }: silent after a same-content install, not after a new-content one", async () => {
+    const fresh = installHarness({});
+    await fresh.run();
+    expect(fresh.version()).toEqual({ version: "k100-__CONTENT_HASH__-__BUILD_HASH__", silent: false });
+    const same = installHarness({ prev: [`${O}${S}en/`] });
+    await same.run();
+    expect(same.version()).toEqual({ version: "k100-__CONTENT_HASH__-__BUILD_HASH__", silent: true });
   });
 });
