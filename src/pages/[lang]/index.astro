@@ -4,7 +4,7 @@ import type { GetStaticPaths } from "astro";
 import Base from "../../layouts/Base.astro";
 import { LANGS, altLangPath, type Lang } from "../../i18n/langs";
 import { t } from "../../i18n/t";
-import { loadCurriculum } from "../../lib/content";
+import { listLessonDays, loadCurriculum } from "../../lib/content";
 
 export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
 
@@ -29,6 +29,7 @@ const day1 = titles[1];
     data-progress={t(lang, "home.progress")}
     data-day-label={t(lang, "lesson.day")}
     data-titles={JSON.stringify(titles)}
+    data-published={JSON.stringify(listLessonDays())}
   >
     <h1 id="home-title">{t(lang, "welcome.title")}</h1>
     <div class="today">
@@ -55,7 +56,7 @@ const day1 = titles[1];
 </Base>
 
 <script>
-  import { loadProgress } from "../../lib/progress";
+  import { loadProgress, resumeDay } from "../../lib/progress";
 
   const section = document.querySelector<HTMLElement>(".resume");
   if (section) {
@@ -66,8 +67,8 @@ const day1 = titles[1];
     const total = Number(d.total);
     const p = loadProgress();
 
-    if (p.last) {
-      const day = p.last.day;
+    const day = resumeDay(p, JSON.parse(d.published!) as number[]);
+    if (day) {
       const link = byId("resume-link") as HTMLAnchorElement;
       link.href = `${d.home}learn/day-${day}/`;
       link.textContent = fill(d.resume!, { day });

@@ -75,6 +75,11 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
       expect(bar?.getAttribute("aria-valuemax")).toBe("100");
       expect(en().querySelector("#progress-text")?.text.trim()).toBe("0 / 100 days");
     });
+
+    it("lists the published days for the Continue link (never an unpublished day)", () => {
+      const days = JSON.parse(en().querySelector(".resume")!.getAttribute("data-published")!);
+      expect(days).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+    });
   });
 
   it("/en/learn/ marks only the learn tab aria-current=page", () => {

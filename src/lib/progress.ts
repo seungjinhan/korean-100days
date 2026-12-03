@@ -89,3 +89,10 @@ export const recordTest = (p: Progress, unit: number, score: number, at: string)
 };
 
 export const dismissInstall = (p: Progress): Progress => ({ ...p, installDismissed: true });
+
+/** The day the home "Continue" link opens: the next published day once the last one is finished. */
+export function resumeDay(p: Progress, published: readonly number[]): number | null {
+  if (!p.last) return null;
+  const { day } = p.last;
+  return p.completed.includes(day) && published.includes(day + 1) ? day + 1 : day;
+}
