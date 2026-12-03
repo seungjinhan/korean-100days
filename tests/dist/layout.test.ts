@@ -131,18 +131,25 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
   describe("language picker on /vi/", () => {
     const picker = () => page("vi").querySelector(".lang-picker")!;
 
-    it("lists the 8 native names, each with its own lang attribute and link", () => {
-      const links = picker().querySelectorAll("a");
-      expect(links.map((a) => a.text.trim())).toEqual(LANGS.map(nativeName));
-      expect(links.map((a) => a.getAttribute("lang"))).toEqual(LANGS.map(htmlLang));
-      expect(links.map((a) => a.getAttribute("href"))).toEqual(LANGS.map((l) => `${BASE}${l}/`));
+    const radios = () => picker().querySelectorAll('input[type="radio"][name="lang"]');
+    const label = (r: any) => r.closest("label");
+
+    it("is a radio group of the 8 native names, each with its own lang attribute, and no link list", () => {
+      const r = radios();
+      expect(r.map((x: any) => x.getAttribute("value"))).toEqual([...LANGS]);
+      expect(r.map((x: any) => label(x).getAttribute("lang"))).toEqual(LANGS.map(htmlLang));
+      expect(r.map((x: any) => label(x).text.trim())).toEqual(LANGS.map(nativeName));
+      expect(r.map((x: any) => x.getAttribute("data-href"))).toEqual(LANGS.map((l) => `${BASE}${l}/`));
+      expect(picker().querySelectorAll("a")).toHaveLength(0);
+      expect(picker().querySelector("fieldset > legend")).not.toBeNull();
     });
 
-    it("marks the current language with aria-current=true", () => {
-      const current = picker().querySelectorAll("[aria-current]");
-      expect(current).toHaveLength(1);
-      expect(current[0].getAttribute("aria-current")).toBe("true");
-      expect(current[0].text.trim()).toBe("Tiếng Việt");
+    it("sits in a dialog opened by a button, with the current language checked", () => {
+      expect(picker().querySelector("button.lang-btn[aria-haspopup=dialog]")).not.toBeNull();
+      expect(picker().querySelector("dialog#lang-dialog[aria-labelledby]")).not.toBeNull();
+      const checked = radios().filter((x: any) => x.hasAttribute("checked"));
+      expect(checked).toHaveLength(1);
+      expect(label(checked[0]).text.trim()).toBe("Tiếng Việt");
     });
 
     it("has no flag emoji", () => {
@@ -151,11 +158,14 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
     });
   });
 
-  it("root index.html contains the 8 language choices as links with lang attributes", () => {
-    const links = page(".").querySelectorAll("a[data-lang]");
-    expect(links.map((a) => a.getAttribute("href"))).toEqual(LANGS.map((l) => `${BASE}${l}/`));
-    expect(links.map((a) => a.getAttribute("lang"))).toEqual(LANGS.map(htmlLang));
-    expect(links.map((a) => a.querySelector(".lang-name")?.text.trim())).toEqual(LANGS.map(nativeName));
+  it("root index.html is an inline radio group of the 8 native names with lang attributes, no dialog", () => {
+    const form = page(".").querySelector("form.lang-form")!;
+    const r = form.querySelectorAll('input[type="radio"][name="lang"]');
+    expect(r.map((x: any) => x.getAttribute("data-href"))).toEqual(LANGS.map((l) => `${BASE}${l}/`));
+    expect(r.map((x: any) => x.closest("label").getAttribute("lang"))).toEqual(LANGS.map(htmlLang));
+    expect(r.map((x: any) => x.closest("label").querySelector(".lang-name")?.text.trim())).toEqual(LANGS.map(nativeName));
+    expect(form.querySelectorAll("a")).toHaveLength(0);
+    expect(page(".").querySelector("dialog")).toBeNull();
     expect(REGIONAL_INDICATOR.test(page(".").text)).toBe(false);
   });
 });
