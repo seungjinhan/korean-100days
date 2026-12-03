@@ -29,6 +29,8 @@ const NON_TEXT: [Key, Key][] = [
   ["border", "bg"], ["border", "card"], ["heroAccent", "heroTrack"], ["heroBtnBg", "heroBg"], ["heroBtnBg", "heroBgEnd"],
   // hero focus ring (.today :focus-visible), icon/border uses of success and accent on cards
   ["heroInk", "heroBg"], ["heroInk", "heroBgEnd"], ["success", "card"], ["accent", "card"],
+  // video play icon on its scrim (scrim is semi-transparent over a thumbnail; checked against the opaque colour)
+  ["onScrim", "scrimStrong"],
 ];
 
 describe("palette contrast", () => {

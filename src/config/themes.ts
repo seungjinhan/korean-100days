@@ -27,6 +27,9 @@ export interface Palette {
   heroTrack: string; // progress bar track
   heroBtnBg: string;
   heroBtnInk: string;
+  scrim: string; // dialog backdrop (drawn at 50% alpha)
+  scrimStrong: string; // behind the video play badge (drawn at 65% alpha)
+  onScrim: string; // glyph on scrimStrong
 }
 
 export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: string }> = {
@@ -38,6 +41,7 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
       success: "#2F7A5B", danger: "#B3261E",
       heroBg: "#FFFAF2", heroBgEnd: "#FFF6EA", heroInk: "#1E2433", heroMuted: "#5B6170",
       heroAccent: "#D9582B", heroTrack: "#F1E9DC", heroBtnBg: "#B4441E", heroBtnInk: "#FFFFFF",
+      scrim: "#14110E", scrimStrong: "#14110E", onScrim: "#FFFCF7",
     },
     dark: {
       bg: "#1A1714", card: "#24201C", surface: "#2E2924", ink: "#F2ECE3", muted: "#B8AFA3",
@@ -45,6 +49,7 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
       success: "#6CC39C", danger: "#F2A19B",
       heroBg: "#24201C", heroBgEnd: "#24201C", heroInk: "#F2ECE3", heroMuted: "#B8AFA3",
       heroAccent: "#F08A5D", heroTrack: "#3A332C", heroBtnBg: "#F08A5D", heroBtnInk: "#1A1714",
+      scrim: "#14110E", scrimStrong: "#14110E", onScrim: "#FFFCF7",
     },
     radius: "14px",
   },
@@ -56,6 +61,7 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
       success: "#067856", danger: "#B3261E",
       heroBg: "#2F5BEA", heroBgEnd: "#4064CF", heroInk: "#FFFFFF", heroMuted: "#E8EEFF",
       heroAccent: "#FFFFFF", heroTrack: "#1E3FA8", heroBtnBg: "#FFFFFF", heroBtnInk: "#1F4CD0",
+      scrim: "#0B1220", scrimStrong: "#0B1220", onScrim: "#FBFCFF",
     },
     dark: {
       bg: "#0B1220", card: "#141C2E", surface: "#1C2740", ink: "#E6ECF8", muted: "#9AA8C2",
@@ -63,6 +69,7 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
       success: "#3CCF98", danger: "#F2A19B",
       heroBg: "#1D3980", heroBgEnd: "#2F5BEA", heroInk: "#FFFFFF", heroMuted: "#E3EAFF",
       heroAccent: "#FFFFFF", heroTrack: "#142A66", heroBtnBg: "#E6ECF8", heroBtnInk: "#1D3980",
+      scrim: "#0B1220", scrimStrong: "#0B1220", onScrim: "#FBFCFF",
     },
     radius: "14px",
   },
@@ -74,6 +81,7 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
       success: "#2C6E5A", danger: "#8A4B00",
       heroBg: "#1C2541", heroBgEnd: "#1C2541", heroInk: "#F6F2E9", heroMuted: "#C3C7D4",
       heroAccent: "#E9B949", heroTrack: "#3A4466", heroBtnBg: "#F6F2E9", heroBtnInk: "#B0372E",
+      scrim: "#14161F", scrimStrong: "#14161F", onScrim: "#FFFDF8",
     },
     dark: {
       bg: "#14161F", card: "#1D2130", surface: "#262B3D", ink: "#EDE7DA", muted: "#A9AEBF",
@@ -81,6 +89,7 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
       success: "#5FB59A", danger: "#F2B35E",
       heroBg: "#232A44", heroBgEnd: "#232A44", heroInk: "#EDE7DA", heroMuted: "#B4B9CA",
       heroAccent: "#E9B949", heroTrack: "#3A4466", heroBtnBg: "#EDE7DA", heroBtnInk: "#9E2F27",
+      scrim: "#14161F", scrimStrong: "#14161F", onScrim: "#FFFDF8",
     },
     radius: "6px",
   },

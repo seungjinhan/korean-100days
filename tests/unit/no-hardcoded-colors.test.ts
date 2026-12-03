@@ -5,12 +5,7 @@ import { describe, expect, it } from "vitest";
 const ROOT = join(__dirname, "../..");
 const SKIP = ["src/config/themes.ts", "src/lib/theme-css.ts", "src/content/"];
 // file: trimmed line. Each is marked with an inline comment in the source.
-const ALLOWED = [
-  "src/styles/board.css: fill: rgb(0 0 0 / 0.65); /* scrim behind the play badge: not themed */",
-  "src/styles/board.css: fill: #fff; /* white glyph on the dark video scrim: not themed */",
-  "src/components/ThemePicker.astro: background: rgb(0 0 0 / 0.5); /* dialog backdrop scrim */",
-  "src/pages/admin/index.astro: background: rgb(0 0 0 / 0.5); /* dialog backdrop scrim */",
-];
+const ALLOWED: string[] = [];
 
 function walk(dir: string): string[] {
   return readdirSync(dir).flatMap((n) => {

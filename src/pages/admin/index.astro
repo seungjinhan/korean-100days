@@ -310,7 +310,7 @@ const LANG_KO: Record<string, string> = {
     color: var(--color-ink);
   }
   .dialog::backdrop {
-    background: rgb(0 0 0 / 0.5); /* dialog backdrop scrim */
+    background: color-mix(in srgb, var(--color-scrim) 50%, transparent);
   }
   .toasts {
     position: fixed;

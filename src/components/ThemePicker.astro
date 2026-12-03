@@ -83,7 +83,7 @@ const { lang } = Astro.props;
     box-shadow: var(--shadow-card);
   }
   dialog::backdrop {
-    background: rgb(0 0 0 / 0.5); /* dialog backdrop scrim */
+    background: color-mix(in srgb, var(--color-scrim) 50%, transparent);
   }
   @media (min-width: 768px) {
     dialog {
