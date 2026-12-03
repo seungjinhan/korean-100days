@@ -21,30 +21,53 @@ if (banner) {
   sync();
 }
 
-// nagging: install card, shown at most until the learner says "Not now".
+// nagging: install card, offered once per browser, right after a lesson is finished, never beside the snackbar.
+// "Shown" is recorded on first display (progress.installDismissed), with a session/in-memory fallback.
 const card = $("[data-install]");
-let deferred: (Event & { prompt(): Promise<void>; userChoice: Promise<{ outcome: string }> }) | null = null;
+const SHOWN_KEY = "k100.install.shown";
+let deferred: (Event & { prompt(): Promise<void> }) | null = null;
 if (card) {
-  const hide = () => (card.hidden = true);
-  const dismiss = () => {
-    saveProgress(dismissInstall(loadProgress()));
-    hide();
+  let finished = false;
+  let shown = false;
+  const wasShown = (): boolean => {
+    if (shown || loadProgress().installDismissed) return true;
+    try {
+      return sessionStorage.getItem(SHOWN_KEY) === "1";
+    } catch {
+      return false;
+    }
   };
+  const maybeShow = () => {
+    if (!deferred || !finished || wasShown() || $("[data-snackbar]")?.hidden === false) return;
+    shown = true;
+    saveProgress(dismissInstall(loadProgress()));
+    try {
+      sessionStorage.setItem(SHOWN_KEY, "1");
+    } catch {
+      /* storage unavailable: the in-memory flag covers this page */
+    }
+    card.hidden = false;
+  };
+  const hide = () => (card.hidden = true);
   window.addEventListener("beforeinstallprompt", (e) => {
     e.preventDefault();
-    if (loadProgress().installDismissed) return;
     deferred = e as typeof deferred;
-    card.hidden = false;
+    maybeShow();
+  });
+  // Fired by src/scripts/lesson.ts when the completion screen opens.
+  document.addEventListener("k100:lesson-complete", () => {
+    finished = true;
+    maybeShow();
   });
   window.addEventListener("appinstalled", hide);
   $("[data-install-add]")?.addEventListener("click", () => {
     hide();
     const d = deferred;
     deferred = null;
-    void d?.prompt().then(() => d.userChoice).then((c) => c.outcome === "dismissed" && dismiss()).catch(() => {});
+    void d?.prompt().catch(() => {});
   });
-  $("[data-install-dismiss]")?.addEventListener("click", dismiss);
-  card.addEventListener("keydown", (e) => e.key === "Escape" && dismiss());
+  $("[data-install-dismiss]")?.addEventListener("click", hide);
+  card.addEventListener("keydown", (e) => e.key === "Escape" && hide());
 }
 
 // snackbar: a waiting worker means new lessons were added; offer one refresh, once per version.
@@ -61,6 +84,7 @@ function offerUpdate(worker: ServiceWorker, reg: ServiceWorkerRegistration): voi
     } catch {
       /* storage unavailable: show it this once */
     }
+    if (card) card.hidden = true; // one notice at a time: the snackbar wins
     show(bar, bar.querySelector<HTMLElement>("p")!);
     let timer = 0;
     const arm = () => (timer = window.setTimeout(() => (bar.hidden = true), 15000));

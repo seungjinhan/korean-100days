@@ -83,6 +83,7 @@ function init(root: HTMLElement): void {
     });
     done.hidden = false;
     focusHeading("complete-title");
+    document.dispatchEvent(new Event("k100:lesson-complete")); // src/scripts/pwa.ts may offer install now
     if (done.hasAttribute("data-confetti") && !celebrated) {
       celebrated = true;
       confetti();
