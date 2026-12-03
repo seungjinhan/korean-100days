@@ -1,0 +1,88 @@
+{
+  "day": 15,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Linh", "ko": "민수 씨, 지금 몇 시예요?", "roma": "min-su ssi, ji-geum myeot si-ye-yo" },
+    { "id": "d2", "speaker": "Minsu", "ko": "여섯 시 십오 분이에요.", "roma": "yeo-seot si si-bo bu-ni-e-yo" },
+    { "id": "d3", "speaker": "Linh", "ko": "영화는 몇 시예요?", "roma": "yeong-hwa-neun myeot si-ye-yo" },
+    { "id": "d4", "speaker": "Minsu", "ko": "일곱 시 반이에요. 아직 시간 있어요.", "roma": "il-gop si ba-ni-e-yo. a-jik si-gan i-sseo-yo" },
+    { "id": "d5", "speaker": "Linh", "ko": "그럼 우리 커피 사요!", "roma": "geu-reom u-ri keo-pi sa-yo" },
+    { "id": "d6", "speaker": "Minsu", "ko": "좋아요. 아, 영화는 두 시간이에요. 괜찮아요?", "roma": "jo-a-yo. a, yeong-hwa-neun du si-ga-ni-e-yo. gwaen-cha-na-yo" },
+    { "id": "d7", "speaker": "Linh", "ko": "네, 괜찮아요. 내일은 숙제가 없어요!", "roma": "ne, gwaen-cha-na-yo. nae-i-reun suk-je-ga eop-seo-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "한 시, 두 시… 몇 시예요?",
+      "forms": [
+        { "base": "1:00", "form": "한 시", "roma": "han si" },
+        { "base": "2:00", "form": "두 시", "roma": "du si" },
+        { "base": "3:00", "form": "세 시", "roma": "se si" },
+        { "base": "4:00", "form": "네 시", "roma": "ne si" },
+        { "base": "5:00", "form": "다섯 시", "roma": "da-seot si" },
+        { "base": "6:00", "form": "여섯 시", "roma": "yeo-seot si" },
+        { "base": "7:00", "form": "일곱 시", "roma": "il-gop si" },
+        { "base": "8:00", "form": "여덟 시", "roma": "yeo-deol si" },
+        { "base": "9:00", "form": "아홉 시", "roma": "a-hop si" },
+        { "base": "10:00", "form": "열 시", "roma": "yeol si" },
+        { "base": "11:00", "form": "열한 시", "roma": "yeol-han si" },
+        { "base": "12:00", "form": "열두 시", "roma": "yeol-du si" },
+        { "base": "?", "form": "몇 시", "roma": "myeot si" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "지금 몇 시예요?", "roma": "ji-geum myeot si-ye-yo" },
+        { "id": "g1e2", "ko": "열한 시예요.", "roma": "yeol-han si-ye-yo" },
+        { "id": "g1e3", "ko": "저녁 일곱 시예요.", "roma": "jeo-nyeok il-gop si-ye-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N 시 N 분 · N 시 반",
+      "forms": [
+        { "base": "3:05", "form": "세 시 오 분", "roma": "se si o bun" },
+        { "base": "3:10", "form": "세 시 십 분", "roma": "se si sip bun" },
+        { "base": "3:15", "form": "세 시 십오 분", "roma": "se si si-bo bun" },
+        { "base": "3:30", "form": "세 시 삼십 분 · 세 시 반", "roma": "se si sam-sip bun · se si ban" },
+        { "base": "3:45", "form": "세 시 사십오 분", "roma": "se si sa-si-bo bun" },
+        { "base": "3:50", "form": "세 시 오십 분", "roma": "se si o-sip bun" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "두 시 삼십 분이에요.", "roma": "du si sam-sip bu-ni-e-yo" },
+        { "id": "g2e2", "ko": "두 시 반이에요.", "roma": "du si ba-ni-e-yo" },
+        { "id": "g2e3", "ko": "오후 네 시 사십오 분이에요.", "roma": "o-hu ne si sa-si-bo bu-ni-e-yo" },
+        { "id": "g2e4", "ko": "아침 여덟 시 반이에요.", "roma": "a-chim yeo-deol si ba-ni-e-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "지금", "roma": "ji-geum", "pos": "noun" },
+    { "id": "v2", "ko": "시", "roma": "si", "pos": "noun" },
+    { "id": "v3", "ko": "분", "roma": "bun", "pos": "noun" },
+    { "id": "v4", "ko": "반", "roma": "ban", "pos": "noun" },
+    { "id": "v5", "ko": "몇 시", "roma": "myeot si", "pos": "expr" },
+    { "id": "v6", "ko": "시간", "roma": "si-gan", "pos": "noun" },
+    { "id": "v7", "ko": "오전", "roma": "o-jeon", "pos": "noun" },
+    { "id": "v8", "ko": "오후", "roma": "o-hu", "pos": "noun" },
+    { "id": "v9", "ko": "아침", "roma": "a-chim", "pos": "noun" },
+    { "id": "v10", "ko": "점심", "roma": "jeom-sim", "pos": "noun" },
+    { "id": "v11", "ko": "저녁", "roma": "jeo-nyeok", "pos": "noun" },
+    { "id": "v12", "ko": "아직", "roma": "a-jik", "pos": "adv" },
+    { "id": "v13", "ko": "벌써", "roma": "beol-sseo", "pos": "adv" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "벌써 열두 시예요?", "roma": "beol-sseo yeol-du si-ye-yo" },
+    { "id": "x2", "ko": "늦었어요!", "roma": "neu-jeo-sseo-yo" },
+    { "id": "x3", "ko": "점심 먹었어요?", "roma": "jeom-sim meo-geo-sseo-yo" },
+    { "id": "x4", "ko": "지금 몇 시야?", "roma": "ji-geum myeot si-ya" }
+  ],
+  "review": [
+    { "id": "r1", "type": "listen", "day": 15, "audio": "지금 몇 시예요?", "options": ["지금 몇 시예요?", "지금 시간 있어요?", "몇 개 있어요?"], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 15, "stem": "___ 시예요.", "options": ["삼", "세", "셋"], "answer": 1 },
+    { "id": "r3", "type": "listen", "day": 15, "audio": "일곱 시 반이에요.", "options": [null, null, null], "answer": 0 },
+    { "id": "r4", "type": "blank", "day": 15, "stem": "두 시 삼십 ___이에요.", "options": ["분", "시", "반"], "answer": 0 },
+    { "id": "r5", "type": "choice", "day": 15, "options": [null, null, null], "answer": 0 },
+    { "id": "r6", "type": "listen", "day": 15, "audio": "열한 시 십 분이에요.", "options": [null, null, null], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 15, "options": ["오전 아홉 시", "오후 아홉 시", "오전 구 시"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 15, "options": [null, null, null], "answer": 0 }
+  ]
+}

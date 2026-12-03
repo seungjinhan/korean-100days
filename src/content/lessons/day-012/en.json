@@ -1,0 +1,118 @@
+{
+  "title": "Asking if someone is free",
+  "dialogue": {
+    "d1": "Linh, are you free today? (lit. “Do you have time today?”)",
+    "d2": "Sorry. I don’t have time today. I have a lot of homework.",
+    "d3": "Oh, really? Then how about tomorrow?",
+    "d4": "I’m free tomorrow. Why?",
+    "d5": "Let’s see a movie together. This movie is really fun!",
+    "d6": "Sounds good! See you tomorrow, then."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "N이/가 있어요 / 없어요: I have N / I don’t have N; there is N / there is no N",
+      "explanation": "On Day 3 you learned 질문 있어요 and 숙제 없어요. Now add the subject marker from Day 11: N이/가 있어요 = I have N, or there is N. N이/가 없어요 = I don’t have N, or there is no N. Use 이 after a consonant (시간이) and 가 after a vowel (숙제가). The basic (dictionary) forms are 있다 and 없다. You will see them in dictionaries and in the word list. 많아요 (there’s a lot) works the same way: 숙제가 많아요 = I have a lot of homework.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "시간 있어요? (Do you have time?) is the usual way to ask if someone is free. To say you are busy, say 시간이 없어요 or 바빠요."
+        },
+        {
+          "kind": "note",
+          "text": "Linh says 오늘은 시간이 없어요 and 내일은 시간 있어요. The 은 shows contrast (Day 11): today, no, but tomorrow, yes."
+        },
+        {
+          "kind": "note",
+          "text": "In questions and quick answers, people often drop 이/가: 시간 있어요? 네, 있어요. Both 시간이 있어요 and 시간 있어요 are correct."
+        }
+      ],
+      "examples": {
+        "g1e1": "Are you free? Yes, I am.",
+        "g1e2": "I don’t have an umbrella.",
+        "g1e3": "I don’t have homework tomorrow.",
+        "g1e4": "Linh has a lot of Korean friends."
+      }
+    },
+    "g2": {
+      "meaning": "Words made with 있다 and 없다",
+      "explanation": "Korean builds many describing words from a noun + 있다 or 없다. 맛 means taste, so 맛있어요 = it has taste: it’s delicious, and 맛없어요 = it’s not tasty (Day 9). 재미 means fun, so 재미있어요 = it’s fun or interesting, and 재미없어요 = it’s boring. 멋 means style, so 멋있어요 = it’s cool, or he/she looks great. These are written as one word, with no space.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Listen to the sounds. 맛있어요 sounds like [마시써요] and 멋있어요 like [머시써요]. In 맛없어요 [마덥써요], the ㅅ first changes to its ㄷ sound and then moves over (Day 9)."
+        },
+        {
+          "kind": "note",
+          "text": "멋있어요 is used for people, too: 민수 씨, 정말 멋있어요! = Minsu, you look really cool!"
+        }
+      ],
+      "examples": {
+        "g2e1": "Is your Korean homework fun?",
+        "g2e2": "This kimbap is really delicious.",
+        "g2e3": "That movie is boring.",
+        "g2e4": "Your bag is cool, Minsu!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "time (시간 있어요? = Are you free?)",
+    "v2": "to be there; to have (basic form of 있어요)",
+    "v3": "to not be there; to not have (basic form of 없어요)",
+    "v4": "there’s a lot; (I) have a lot (sounds like [마나요]: the ㅎ is silent)",
+    "v5": "Why?",
+    "v6": "together (sounds like [가치])",
+    "v7": "a movie, a film",
+    "v8": "to see, to watch (봐요 = I see; let’s watch)",
+    "v9": "it’s fun; it’s interesting",
+    "v10": "it’s boring; it’s not fun",
+    "v11": "it’s cool; (he/she) looks great",
+    "v12": "(I’m) busy",
+    "v13": "a moment; for a moment",
+    "v14": "quickly, fast"
+  },
+  "culture": {
+    "title": "빨리빨리: the “hurry, hurry” culture",
+    "body": "One of the first Korean words many visitors learn is 빨리빨리, “quickly, quickly”. Koreans often joke about it themselves. It describes a society that likes things fast.\n\nYou can see it everywhere. Food delivery often arrives in about 30 minutes, even late at night. Many online shops deliver groceries before dawn if you order the evening before. Internet and mobile data are very fast, and many government services can be done online in minutes. In a lift, people often press the “close door” button right away, and in a restaurant, the food can come very quickly after you order.\n\nWhere does it come from? Many people link it to the 1960s–1980s, when Korea grew very fast from a poor country to a rich one. Hard work and speed were needed, and the habit stayed.\n\n빨리빨리 has two sides. It makes daily life very convenient, but it can also feel stressful, and many Koreans say they are always 바빠요.\n\nThis is also why 시간 있어요? is such a common question. Before you invite someone, you ask if they have time. And 시간이 없어요 is a soft way to say no: it doesn’t always mean the person really has no time."
+  },
+  "extra": {
+    "x1": "Do you have a moment? Often the start of something important. In dramas, it comes before a confession or bad news. 잠깐 = a moment.",
+    "x2": "Hurry, hurry! Quick, quick! Said to someone who is too slow. You may hear it in markets, kitchens and offices.",
+    "x3": "There’s no time. Let’s go, quick! 가요 = let’s go (from 가다, Day 7).",
+    "x4": "Are you very busy? A kind way to ask before you ask for help. 많이 = a lot (as in 말씀 많이 들었어요, Day 5)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 시간 있어요? = Are you free? (Do you have time?)"
+    },
+    "r2": {
+      "prompt": "Fill in the blank: “I don’t have time today.”",
+      "explanation": "시간 ends in a consonant (ㄴ), so it takes 이: 시간이 없어요."
+    },
+    "r3": {
+      "prompt": "A friend asks 오늘 시간 있어요? You are busy today. What do you say?",
+      "explanation": "미안해요. 시간이 없어요 = Sorry, I don’t have time."
+    },
+    "r4": {
+      "prompt": "Fill in the blank: “I have a lot of homework.”",
+      "explanation": "숙제 ends in a vowel, so it takes 가: 숙제가 많아요."
+    },
+    "r5": {
+      "prompt": "Which word means “it’s fun”?",
+      "explanation": "재미 = fun, so 재미있어요 = it’s fun. 맛있어요 = it’s delicious, 멋있어요 = it’s cool."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 같이 영화 봐요 = Let’s see a movie together."
+    },
+    "r7": {
+      "prompt": "What is the opposite of 맛있어요?",
+      "explanation": "맛있어요 (it’s delicious) ↔ 맛없어요 (it’s not tasty)."
+    },
+    "r8": {
+      "prompt": "What does 내일은 시간 있어요 mean?",
+      "options": { "0": "I’m free tomorrow.", "1": "I’m busy tomorrow.", "2": "Are you free tomorrow?" },
+      "explanation": "내일은 = tomorrow (as for tomorrow), 시간 있어요 = I have time."
+    }
+  }
+}

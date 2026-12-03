@@ -1,0 +1,78 @@
+{
+  "day": 11,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Jia", "ko": "린 씨, 이 가방은 린 씨 거예요?", "roma": "rin ssi, i ga-bang-eun rin ssi geo-ye-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "아니요, 제 거 아니에요. 제 가방은 이거예요.", "roma": "a-ni-yo, je geo a-ni-e-yo. je ga-bang-eun i-geo-ye-yo" },
+    { "id": "d3", "speaker": "Jia", "ko": "그럼 누구 거예요? 이름이 없어요.", "roma": "geu-reom nu-gu geo-ye-yo? i-reu-mi eop-seo-yo" },
+    { "id": "d4", "speaker": "Minsu", "ko": "아, 이건 제 가방이에요!", "roma": "a, i-geon je ga-bang-i-e-yo" },
+    { "id": "d5", "speaker": "Jia", "ko": "민수 씨 거예요? 그럼 이 우산도 민수 씨 거예요?", "roma": "min-su ssi geo-ye-yo? geu-reom i u-san-do min-su ssi geo-ye-yo" },
+    { "id": "d6", "speaker": "Minsu", "ko": "아니요, 우산은 제 거 아니에요.", "roma": "a-ni-yo, u-sa-neun je geo a-ni-e-yo" },
+    { "id": "d7", "speaker": "Linh", "ko": "아, 그 우산은 제 거예요!", "roma": "a, geu u-sa-neun je geo-ye-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "N은/는",
+      "forms": [
+        { "base": "가방 (받침 ○)", "form": "가방은", "roma": "ga-bang-eun" },
+        { "base": "우산 (받침 ○)", "form": "우산은", "roma": "u-sa-neun" },
+        { "base": "저 (받침 ×)", "form": "저는", "roma": "jeo-neun" },
+        { "base": "친구 (받침 ×)", "form": "친구는", "roma": "chin-gu-neun" },
+        { "base": "이것", "form": "이것은 → 이건", "roma": "i-geo-seun → i-geon" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "이건 제 책이에요.", "roma": "i-geon je chae-gi-e-yo" },
+        { "id": "g1e2", "ko": "수진 씨는 회사원이에요. 저는 학생이에요.", "roma": "su-jin ssi-neun hoe-sa-wo-ni-e-yo. jeo-neun hak-saeng-i-e-yo" },
+        { "id": "g1e3", "ko": "가방은 제 거예요. 우산은 제 거 아니에요.", "roma": "ga-bang-eun je geo-ye-yo. u-sa-neun je geo a-ni-e-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N이/가",
+      "forms": [
+        { "base": "이름 (받침 ○)", "form": "이름이", "roma": "i-reu-mi" },
+        { "base": "지갑 (받침 ○)", "form": "지갑이", "roma": "ji-ga-bi" },
+        { "base": "친구 (받침 ×)", "form": "친구가", "roma": "chin-gu-ga" },
+        { "base": "이것", "form": "이것이 → 이게", "roma": "i-geo-si → i-ge" },
+        { "base": "누구", "form": "누가", "roma": "nu-ga" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "지갑이 없어요.", "roma": "ji-ga-bi eop-seo-yo" },
+        { "id": "g2e2", "ko": "책이 있어요?", "roma": "chae-gi i-sseo-yo" },
+        { "id": "g2e3", "ko": "이게 제 핸드폰이에요.", "roma": "i-ge je haen-deu-po-ni-e-yo" },
+        { "id": "g2e4", "ko": "누가 수진 씨예요?", "roma": "nu-ga su-jin ssi-ye-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "가방", "roma": "ga-bang", "pos": "noun" },
+    { "id": "v2", "ko": "우산", "roma": "u-san", "pos": "noun" },
+    { "id": "v3", "ko": "핸드폰", "roma": "haen-deu-pon", "pos": "noun" },
+    { "id": "v4", "ko": "지갑", "roma": "ji-gap", "pos": "noun" },
+    { "id": "v5", "ko": "책", "roma": "chaek", "pos": "noun" },
+    { "id": "v6", "ko": "거", "roma": "geo", "pos": "noun" },
+    { "id": "v7", "ko": "이", "roma": "i", "pos": "other" },
+    { "id": "v8", "ko": "그", "roma": "geu", "pos": "other" },
+    { "id": "v9", "ko": "이건", "roma": "i-geon", "pos": "other" },
+    { "id": "v10", "ko": "이게", "roma": "i-ge", "pos": "other" },
+    { "id": "v11", "ko": "누가", "roma": "nu-ga", "pos": "other" },
+    { "id": "v12", "ko": "내", "roma": "nae", "pos": "other" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "누구 거예요?", "roma": "nu-gu geo-ye-yo" },
+    { "id": "x2", "ko": "그거 제 거예요!", "roma": "geu-geo je geo-ye-yo" },
+    { "id": "x3", "ko": "이건 내 거야.", "roma": "i-geon nae geo-ya" },
+    { "id": "x4", "ko": "제 핸드폰이 없어요!", "roma": "je haen-deu-po-ni eop-seo-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "blank", "day": 11, "stem": "제 가방___ 이거예요.", "options": ["은", "는"], "answer": 0 },
+    { "id": "r2", "type": "listen", "day": 11, "audio": "이건 제 가방이에요.", "options": ["이건 제 가방이에요.", "이건 제 우산이에요.", "그건 제 가방이에요."], "answer": 0 },
+    { "id": "r3", "type": "choice", "day": 11, "options": ["이거 누구 거예요?", "이거 뭐예요?", "이거 얼마예요?"], "answer": 0 },
+    { "id": "r4", "type": "blank", "day": 11, "stem": "지갑___ 없어요.", "options": ["이", "가"], "answer": 0 },
+    { "id": "r5", "type": "blank", "day": 11, "stem": "___ 수진 씨예요?", "options": ["누구가", "누가", "누구는"], "answer": 1 },
+    { "id": "r6", "type": "listen", "day": 11, "audio": "우산은 제 거 아니에요.", "options": ["우산은 제 거예요.", "우산은 제 거 아니에요.", "가방은 제 거 아니에요."], "answer": 1 },
+    { "id": "r7", "type": "choice", "day": 11, "options": [null, null, null], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 11, "options": ["이게", "이건", "이거"], "answer": 1 }
+  ]
+}

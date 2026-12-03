@@ -1,0 +1,118 @@
+{
+  "title": "Counting things",
+  "dialogue": {
+    "d1": "(Linh and Jia are getting ready for a picnic.) Linh, how many apples do we have?",
+    "d2": "One, two, three… We have three.",
+    "d3": "Three? There are five of us.",
+    "d4": "Oh, then let’s buy two more.",
+    "d5": "Okay. How many triangle kimbap do we have?",
+    "d6": "We have six.",
+    "d7": "Good. Then let’s go!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Native Korean numbers 1–10 (하나, 둘, 셋…)",
+      "explanation": "Yesterday you learned the Sino-Korean numbers (일, 이, 삼). Korean has a second set: the native Korean numbers. You already know one: 하나 (Day 9). Use this set to count things and people, and (on Day 15) for the hours. Learn them in order: 하나 (1), 둘 (2), 셋 (3), 넷 (4), 다섯 (5), 여섯 (6), 일곱 (7), 여덟 (8), 아홉 (9), 열 (10). A number can come right after the thing: 사과가 하나 있어요 = There is one apple.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "11 and up are easy: 열 + the ones. 열하나 (11), 열둘 (12), 열셋 (13). 20 is a new word, 스물."
+        },
+        {
+          "kind": "note",
+          "text": "여덟 is written with ㄼ but sounds like [여덜] (yeo-deol). The ㅂ is silent here."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "There is one apple."
+      }
+    },
+    "g2": {
+      "meaning": "Counting with 개 (things) and 명 (people)",
+      "explanation": "To count something, Korean uses a counter word after the number: thing + number + counter. 개 is the counter for things, and 명 is the counter for people. So 사과 세 개 = three apples, and 다섯 명 = five people. Before a counter, the first four numbers get shorter: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. The others don’t change: 다섯 개, 여섯 개. To ask “how many?”, use 몇 + the counter: 몇 개 있어요? = How many are there? 몇 명이에요? = How many people?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Before a counter, use the short form: 한 개, never 하나 개. 두 명, never 둘 명. 20 changes too: 스물 → 스무 개."
+        },
+        {
+          "kind": "note",
+          "text": "Listen to the sounds before 명. The ㅅ and ㅊ sounds become ㄴ: 다섯 명 sounds like [다선명], and 몇 명 like [면명]."
+        },
+        {
+          "kind": "note",
+          "text": "Korean has many counters, like 잔 (cups) and 권 (books). If you don’t know the right one, 개 is often understood."
+        }
+      ],
+      "examples": {
+        "g2e1": "One apple, please.",
+        "g2e2": "There are two (cartons of) milk.",
+        "g2e3": "How many people? Four.",
+        "g2e4": "Three triangle kimbap and four banana milks, please."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "one (also used for counting: 하나 더 = one more)",
+    "v2": "two (두 before a counter)",
+    "v3": "three (세 before a counter)",
+    "v4": "four (네 before a counter)",
+    "v5": "five",
+    "v6": "six",
+    "v7": "seven",
+    "v8": "eight (sounds like [여덜])",
+    "v9": "nine",
+    "v10": "ten",
+    "v11": "how many (몇 개 = how many things, 몇 명 = how many people)",
+    "v12": "counter for things (also means “dog”, Day 5)",
+    "v13": "counter for people",
+    "v14": "more"
+  },
+  "culture": {
+    "title": "Why Korean has two sets of numbers",
+    "body": "Why does Korean need two sets of numbers? The native numbers (하나, 둘, 셋) are the old Korean words. The Sino-Korean numbers (일, 이, 삼) came with Chinese characters, which Koreans used for writing for many centuries. Both sets stayed, and each one found its own jobs.\n\nNative numbers are for counting things and people with a counter (사과 세 개, 다섯 명), for the hours (세 시, Day 15) and for age (스무 살 = 20 years old). Sino-Korean numbers are for phone numbers, money, dates, minutes, floors and anything big.\n\nNative numbers only go up to 99 (아흔아홉). Old words for 100 and 1000 existed, but nobody uses them today. So for large amounts, Korean switches to Sino-Korean: 백 (100), 천 (1,000), 만 (10,000). Even for counting, many people use Sino-Korean numbers once the amount gets big.\n\nThis is hard for learners, and Koreans know it. Mixing them up (삼 개 instead of 세 개) is one of the most common mistakes, but people will still understand you.\n\nA good tip: when you count things with your fingers, use the native numbers. When you read numbers on paper, like a phone number or a price, use Sino-Korean. You will see both together on Day 15: 세 시 삼십 분 (3:30) uses one of each."
+  },
+  "extra": {
+    "x1": "One, two, three, kimchi! What people say before a photo, like “Say cheese!” You may also hear 하나, 둘, 셋! alone.",
+    "x2": "How many people? (polite) What restaurant staff ask when you walk in. Here 분 is a polite counter for people, used instead of 명.",
+    "x3": "Two people. The answer to 몇 분이세요? Show two fingers, too.",
+    "x4": "One more, please. In a restaurant or a shop. 더 = more."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Which is the native Korean number 3?",
+      "explanation": "셋 = 3 (native). 삼 is the Sino-Korean 3, and 사 is the Sino-Korean 4."
+    },
+    "r2": {
+      "prompt": "Fill in the blank: “We have two apples.”",
+      "explanation": "Before a counter, 둘 becomes 두: 두 개."
+    },
+    "r3": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 몇 개 있어요? = How many are there?"
+    },
+    "r4": {
+      "prompt": "What does 우리는 다섯 명이에요 mean?",
+      "options": { "0": "There are five of us.", "1": "We have five apples.", "2": "We are fifteen." },
+      "explanation": "다섯 = five, 명 = counter for people. 우리는 = as for us."
+    },
+    "r5": {
+      "prompt": "Fill in the blank: “How many people? Four.”",
+      "explanation": "명 is the counter for people. 개 is for things."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 여섯 개 있어요 = There are six."
+    },
+    "r7": {
+      "prompt": "Which number comes after 일곱?",
+      "explanation": "일곱 (7) → 여덟 (8) → 아홉 (9)."
+    },
+    "r8": {
+      "prompt": "You want one more. What do you say?",
+      "explanation": "하나 더 주세요 = One more, please."
+    }
+  }
+}

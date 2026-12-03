@@ -1,0 +1,120 @@
+{
+  "title": "Phone numbers",
+  "dialogue": {
+    "d1": "Linh, what’s your phone number?",
+    "d2": "It’s 010-1234-5678.",
+    "d3": "(Minsu types it in.) 010-1234-5678?",
+    "d4": "Yes, that’s right. What’s your number, Minsu?",
+    "d5": "My number is 010-3759-2468.",
+    "d6": "Thanks. Then I’ll get in touch tomorrow!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Sino-Korean numbers 0–10 (일, 이, 삼…)",
+      "explanation": "Korean has two sets of numbers. Today you learn the first set, the Sino-Korean numbers, which came from Chinese. They are used for phone numbers, money, dates, minutes and floors. Learn the ten words in order: 일 (1), 이 (2), 삼 (3), 사 (4), 오 (5), 육 (6), 칠 (7), 팔 (8), 구 (9), 십 (10). For 0, Koreans say 공 in phone numbers, and 영 in maths and scores. Tomorrow (Day 14) you will learn the other set, the native Korean numbers.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Read a phone number one digit at a time, in its three groups: 010-1234-5678 = 공일공 일이삼사 오육칠팔. Some people add 에 between the groups: 공일공에 일이삼사에 오육칠팔."
+        },
+        {
+          "kind": "note",
+          "text": "The sound rules still work across digits. In 일이 the ㄹ moves over, so 일이삼사 sounds like [이리삼사]. 칠오 sounds like [치로]."
+        },
+        {
+          "kind": "caution",
+          "text": "Several numbers sound like other words you know: 이 (2) and 이 (this), 일 (1) and 일 (work), 사 (4) and 사다 (to buy). The situation tells you which one it is."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "My phone number is 010-2345-6789."
+      }
+    },
+    "g2": {
+      "meaning": "Sino-Korean numbers 11–100: build them like a sum",
+      "explanation": "Bigger numbers are easy: you just put the words together. 11 is 십일 (10 + 1), 12 is 십이 (10 + 2). For the tens, put the number before 십: 20 is 이십 (2 × 10), 30 is 삼십. Then add the ones: 25 is 이십오, 99 is 구십구. 100 is 백. Don’t say 일십 or 일백: 10 is just 십, and 100 is just 백.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Watch the sounds. 십일 sounds like [시빌] and 십오 like [시보], because the ㅂ moves over. 십육 is special: it sounds like [심뉵] (sim-nyuk)."
+        },
+        {
+          "kind": "note",
+          "text": "After the 받침 ㅂ in 십, the next sound is tense: 십삼 [십쌈], 십구 [십꾸]. The romanization doesn’t show this, so listen to the audio."
+        }
+      ],
+      "examples": {
+        "g2e1": "11, 12, 13, 14, 15",
+        "g2e2": "16, 17, 18, 19, 20",
+        "g2e3": "30, 40, 50, 60, 70",
+        "g2e4": "80, 90, 99, 100"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "a phone number (전화 = a phone call, 번호 = a number)",
+    "v2": "zero (in phone numbers)",
+    "v3": "one (also means “work”, Day 8)",
+    "v4": "two",
+    "v5": "three",
+    "v6": "four",
+    "v7": "five",
+    "v8": "six",
+    "v9": "seven",
+    "v10": "eight",
+    "v11": "nine",
+    "v12": "ten",
+    "v13": "a hundred",
+    "v14": "Hello? (only on the phone)",
+    "v15": "contact (연락해요 = I’ll get in touch; let’s keep in touch). Sounds like [열락]."
+  },
+  "culture": {
+    "title": "010 numbers and messenger apps",
+    "body": "Almost every mobile number in Korea starts with 010. It has 11 digits in three groups, like 010-1234-5678. So when Koreans exchange numbers, they often skip the 010 and just say the last eight digits.\n\nA Korean phone number is more than a way to call. Many websites and apps check your identity with a text message to your phone, often to a number in your own name. Without a Korean number, signing up for things like delivery apps or online shopping can be hard. Many foreigners get a Korean SIM card soon after they arrive.\n\nMost Koreans don’t call much, though. They send messages. KakaoTalk (카카오톡, or 카톡 for short) is used by almost everyone in Korea, from students to grandparents. People say 카톡 해요! for “Send me a message!” Classes, offices, families and friends all have group chats, called 단톡방.\n\nWhen you get a new Korean friend, they may ask for your number, then find you on KakaoTalk. Many people add an emoji or a short line to their profile. Don’t be surprised if a teacher or a landlord also writes to you there.\n\nAnd when you do call, remember: the first word is 여보세요?"
+  },
+  "extra": {
+    "x1": "Hello? Only on the phone, when you answer or when you can’t hear the other person. Never say it face to face.",
+    "x2": "Do you have my number? 번호 = number, short for 전화번호 here.",
+    "x3": "Please get in touch. (lit. “Please give me contact.”) A friendly goodbye. In dramas, it is often said with a hopeful look.",
+    "x4": "You have the wrong number. A polite set phrase; learn it as a whole."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Which Sino-Korean number is 3?",
+      "explanation": "삼 = 3. 사 = 4, 십 = 10."
+    },
+    "r2": {
+      "prompt": "Listen and choose the number you hear.",
+      "options": { "0": "010-1234-5678", "1": "010-1234-5687", "2": "010-2134-5678" },
+      "explanation": "You heard 공일공 일이삼사 오육칠팔 = 010-1234-5678."
+    },
+    "r3": {
+      "prompt": "Fill in the blank: “My phone number is 010-3759-2468.”",
+      "explanation": "전화번호 ends in a vowel, so it takes 는: 제 전화번호는…"
+    },
+    "r4": {
+      "prompt": "Your phone rings. What do you say first?",
+      "explanation": "여보세요? = Hello? (on the phone)"
+    },
+    "r5": {
+      "prompt": "Listen and choose the number you hear.",
+      "options": { "0": "16", "1": "60", "2": "6" },
+      "explanation": "You heard 십육 = 16 (10 + 6). It sounds like [심뉵]. 60 is 육십."
+    },
+    "r6": {
+      "prompt": "How do you say 20?",
+      "explanation": "20 = 2 × 10 = 이십. 십이 is 12, and 이백 is 200."
+    },
+    "r7": {
+      "prompt": "Fill in the blank: count from 1 to 5.",
+      "explanation": "일, 이, 삼, 사, 오 = 1, 2, 3, 4, 5. 하나 is also 1, but from the other set (Day 14)."
+    },
+    "r8": {
+      "prompt": "What does 내일 연락해요 mean?",
+      "options": { "0": "I’ll get in touch tomorrow.", "1": "See you tomorrow.", "2": "Call me today." },
+      "explanation": "내일 = tomorrow, 연락해요 = I’ll get in touch."
+    }
+  }
+}

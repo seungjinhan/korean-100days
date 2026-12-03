@@ -1,0 +1,87 @@
+{
+  "day": 14,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Jia", "ko": "린 씨, 사과 몇 개 있어요?", "roma": "rin ssi, sa-gwa myeot gae i-sseo-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "하나, 둘, 셋... 세 개 있어요.", "roma": "ha-na, dul, set... se gae i-sseo-yo" },
+    { "id": "d3", "speaker": "Jia", "ko": "세 개요? 우리는 다섯 명이에요.", "roma": "se gae-yo? u-ri-neun da-seon myeong-i-e-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "아, 그럼 두 개 더 사요.", "roma": "a, geu-reom du gae deo sa-yo" },
+    { "id": "d5", "speaker": "Jia", "ko": "네. 삼각김밥은 몇 개 있어요?", "roma": "ne. sam-gak-gim-ba-beun myeot gae i-sseo-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "여섯 개 있어요.", "roma": "yeo-seot gae i-sseo-yo" },
+    { "id": "d7", "speaker": "Jia", "ko": "좋아요. 그럼 가요!", "roma": "jo-a-yo. geu-reom ga-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "하나, 둘, 셋… (고유어 숫자 1–10)",
+      "forms": [
+        { "base": "1", "form": "하나", "roma": "ha-na" },
+        { "base": "2", "form": "둘", "roma": "dul" },
+        { "base": "3", "form": "셋", "roma": "set" },
+        { "base": "4", "form": "넷", "roma": "net" },
+        { "base": "5", "form": "다섯", "roma": "da-seot" },
+        { "base": "6", "form": "여섯", "roma": "yeo-seot" },
+        { "base": "7", "form": "일곱", "roma": "il-gop" },
+        { "base": "8", "form": "여덟", "roma": "yeo-deol" },
+        { "base": "9", "form": "아홉", "roma": "a-hop" },
+        { "base": "10", "form": "열", "roma": "yeol" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "하나, 둘, 셋, 넷, 다섯", "roma": "ha-na, dul, set, net, da-seot" },
+        { "id": "g1e2", "ko": "여섯, 일곱, 여덟, 아홉, 열", "roma": "yeo-seot, il-gop, yeo-deol, a-hop, yeol" },
+        { "id": "g1e3", "ko": "사과가 하나 있어요.", "roma": "sa-gwa-ga ha-na i-sseo-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N + 숫자 + 개/명 (한 개, 두 명…)",
+      "forms": [
+        { "base": "하나", "form": "한 개 · 한 명", "roma": "han gae · han myeong" },
+        { "base": "둘", "form": "두 개 · 두 명", "roma": "du gae · du myeong" },
+        { "base": "셋", "form": "세 개 · 세 명", "roma": "se gae · se myeong" },
+        { "base": "넷", "form": "네 개 · 네 명", "roma": "ne gae · ne myeong" },
+        { "base": "다섯", "form": "다섯 개 · 다섯 명", "roma": "da-seot gae · da-seon myeong" },
+        { "base": "열", "form": "열 개 · 열 명", "roma": "yeol gae · yeol myeong" },
+        { "base": "몇", "form": "몇 개 · 몇 명", "roma": "myeot gae · myeon myeong" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "사과 한 개 주세요.", "roma": "sa-gwa han gae ju-se-yo" },
+        { "id": "g2e2", "ko": "우유 두 개 있어요.", "roma": "u-yu du gae i-sseo-yo" },
+        { "id": "g2e3", "ko": "몇 명이에요? 네 명이에요.", "roma": "myeon myeong-i-e-yo? ne myeong-i-e-yo" },
+        { "id": "g2e4", "ko": "삼각김밥 세 개, 바나나 우유 네 개 주세요.", "roma": "sam-gak-gim-bap se gae, ba-na-na u-yu ne gae ju-se-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "하나", "roma": "ha-na", "pos": "noun" },
+    { "id": "v2", "ko": "둘", "roma": "dul", "pos": "noun" },
+    { "id": "v3", "ko": "셋", "roma": "set", "pos": "noun" },
+    { "id": "v4", "ko": "넷", "roma": "net", "pos": "noun" },
+    { "id": "v5", "ko": "다섯", "roma": "da-seot", "pos": "noun" },
+    { "id": "v6", "ko": "여섯", "roma": "yeo-seot", "pos": "noun" },
+    { "id": "v7", "ko": "일곱", "roma": "il-gop", "pos": "noun" },
+    { "id": "v8", "ko": "여덟", "roma": "yeo-deol", "pos": "noun" },
+    { "id": "v9", "ko": "아홉", "roma": "a-hop", "pos": "noun" },
+    { "id": "v10", "ko": "열", "roma": "yeol", "pos": "noun" },
+    { "id": "v11", "ko": "몇", "roma": "myeot", "pos": "other" },
+    { "id": "v12", "ko": "개", "roma": "gae", "pos": "noun" },
+    { "id": "v13", "ko": "명", "roma": "myeong", "pos": "noun" },
+    { "id": "v14", "ko": "더", "roma": "deo", "pos": "adv" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "하나, 둘, 셋, 김치!", "roma": "ha-na, dul, set, gim-chi" },
+    { "id": "x2", "ko": "몇 분이세요?", "roma": "myeot bu-ni-se-yo" },
+    { "id": "x3", "ko": "두 명이요.", "roma": "du myeong-i-yo" },
+    { "id": "x4", "ko": "하나 더 주세요.", "roma": "ha-na deo ju-se-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 14, "options": ["삼", "셋", "사"], "answer": 1 },
+    { "id": "r2", "type": "blank", "day": 14, "stem": "사과 ___ 개 있어요.", "options": ["둘", "두", "이"], "answer": 1 },
+    { "id": "r3", "type": "listen", "day": 14, "audio": "몇 개 있어요?", "options": ["몇 개 있어요?", "몇 명이에요?", "뭐 있어요?"], "answer": 0 },
+    { "id": "r4", "type": "choice", "day": 14, "options": [null, null, null], "answer": 0 },
+    { "id": "r5", "type": "blank", "day": 14, "stem": "몇 ___이에요? 네 명이에요.", "options": ["개", "명"], "answer": 1 },
+    { "id": "r6", "type": "listen", "day": 14, "audio": "여섯 개 있어요.", "options": ["여섯 개 있어요.", "여덟 개 있어요.", "열 개 있어요."], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 14, "options": ["여섯", "여덟", "아홉"], "answer": 1 },
+    { "id": "r8", "type": "choice", "day": 14, "options": ["하나 더 주세요.", "한 개 있어요.", "몇 개 있어요?"], "answer": 0 }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "day": 12,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "린 씨, 오늘 시간 있어요?", "roma": "rin ssi, o-neul si-gan i-sseo-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "미안해요. 오늘은 시간이 없어요. 숙제가 많아요.", "roma": "mi-an-hae-yo. o-neu-reun si-ga-ni eop-seo-yo. suk-je-ga ma-na-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "아, 그래요? 그럼 내일은요?", "roma": "a, geu-rae-yo? geu-reom nae-i-reun-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "내일은 시간 있어요. 왜요?", "roma": "nae-i-reun si-gan i-sseo-yo. wae-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "같이 영화 봐요. 이 영화 정말 재미있어요!", "roma": "ga-chi yeong-hwa bwa-yo. i yeong-hwa jeong-mal jae-mi-i-sseo-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "좋아요! 그럼 내일 봐요.", "roma": "jo-a-yo! geu-reom nae-il bwa-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "N이/가 있어요 · N이/가 없어요",
+      "forms": [
+        { "base": "있다 · 없다", "form": "있어요 · 없어요", "roma": "i-sseo-yo · eop-seo-yo" },
+        { "base": "시간 (받침 ○)", "form": "시간이 있어요 · 시간이 없어요", "roma": "si-ga-ni i-sseo-yo · si-ga-ni eop-seo-yo" },
+        { "base": "우산 (받침 ○)", "form": "우산이 있어요 · 우산이 없어요", "roma": "u-sa-ni i-sseo-yo · u-sa-ni eop-seo-yo" },
+        { "base": "숙제 (받침 ×)", "form": "숙제가 있어요 · 숙제가 없어요", "roma": "suk-je-ga i-sseo-yo · suk-je-ga eop-seo-yo" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "시간 있어요? 네, 있어요.", "roma": "si-gan i-sseo-yo? ne, i-sseo-yo" },
+        { "id": "g1e2", "ko": "저는 우산이 없어요.", "roma": "jeo-neun u-sa-ni eop-seo-yo" },
+        { "id": "g1e3", "ko": "내일은 숙제가 없어요.", "roma": "nae-i-reun suk-je-ga eop-seo-yo" },
+        { "id": "g1e4", "ko": "린 씨는 한국 친구가 많아요.", "roma": "rin ssi-neun han-guk chin-gu-ga ma-na-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N있어요 · N없어요 (맛있어요, 재미있어요)",
+      "forms": [
+        { "base": "맛 (taste)", "form": "맛있어요 · 맛없어요", "roma": "ma-si-sseo-yo · ma-deop-seo-yo" },
+        { "base": "재미 (fun)", "form": "재미있어요 · 재미없어요", "roma": "jae-mi-i-sseo-yo · jae-mi-eop-seo-yo" },
+        { "base": "멋 (style)", "form": "멋있어요", "roma": "meo-si-sseo-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "한국어 숙제 재미있어요?", "roma": "han-gu-geo suk-je jae-mi-i-sseo-yo" },
+        { "id": "g2e2", "ko": "이 김밥 정말 맛있어요.", "roma": "i gim-bap jeong-mal ma-si-sseo-yo" },
+        { "id": "g2e3", "ko": "그 영화 재미없어요.", "roma": "geu yeong-hwa jae-mi-eop-seo-yo" },
+        { "id": "g2e4", "ko": "민수 씨 가방 멋있어요!", "roma": "min-su ssi ga-bang meo-si-sseo-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "시간", "roma": "si-gan", "pos": "noun" },
+    { "id": "v2", "ko": "있다", "roma": "it-da", "pos": "verb" },
+    { "id": "v3", "ko": "없다", "roma": "eop-da", "pos": "verb" },
+    { "id": "v4", "ko": "많아요", "roma": "ma-na-yo", "pos": "adj" },
+    { "id": "v5", "ko": "왜요?", "roma": "wae-yo", "pos": "expr" },
+    { "id": "v6", "ko": "같이", "roma": "ga-chi", "pos": "adv" },
+    { "id": "v7", "ko": "영화", "roma": "yeong-hwa", "pos": "noun" },
+    { "id": "v8", "ko": "보다", "roma": "bo-da", "pos": "verb" },
+    { "id": "v9", "ko": "재미있어요", "roma": "jae-mi-i-sseo-yo", "pos": "adj" },
+    { "id": "v10", "ko": "재미없어요", "roma": "jae-mi-eop-seo-yo", "pos": "adj" },
+    { "id": "v11", "ko": "멋있어요", "roma": "meo-si-sseo-yo", "pos": "adj" },
+    { "id": "v12", "ko": "바빠요", "roma": "ba-ppa-yo", "pos": "adj" },
+    { "id": "v13", "ko": "잠깐", "roma": "jam-kkan", "pos": "adv" },
+    { "id": "v14", "ko": "빨리", "roma": "ppal-li", "pos": "adv" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "잠깐 시간 있어요?", "roma": "jam-kkan si-gan i-sseo-yo" },
+    { "id": "x2", "ko": "빨리빨리!", "roma": "ppal-li-ppal-li" },
+    { "id": "x3", "ko": "시간 없어요. 빨리 가요!", "roma": "si-gan eop-seo-yo. ppal-li ga-yo" },
+    { "id": "x4", "ko": "많이 바빠요?", "roma": "ma-ni ba-ppa-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "listen", "day": 12, "audio": "시간 있어요?", "options": ["시간 있어요?", "질문 있어요?", "숙제 있어요?"], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 12, "stem": "오늘은 시간___ 없어요.", "options": ["이", "가"], "answer": 0 },
+    { "id": "r3", "type": "choice", "day": 12, "options": ["네, 있어요.", "미안해요. 시간이 없어요.", "네, 맛있어요."], "answer": 1 },
+    { "id": "r4", "type": "blank", "day": 12, "stem": "숙제___ 많아요.", "options": ["이", "가"], "answer": 1 },
+    { "id": "r5", "type": "choice", "day": 12, "options": ["맛있어요", "재미있어요", "멋있어요"], "answer": 1 },
+    { "id": "r6", "type": "listen", "day": 12, "audio": "같이 영화 봐요.", "options": ["같이 영화 봐요.", "내일 영화 봐요.", "같이 김밥 사요."], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 12, "options": ["맛없어요", "재미없어요", "없어요"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 12, "options": [null, null, null], "answer": 0 }
+  ]
+}

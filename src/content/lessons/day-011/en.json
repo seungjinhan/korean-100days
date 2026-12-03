@@ -1,0 +1,120 @@
+{
+  "title": "My things",
+  "dialogue": {
+    "d1": "(After class, Jia finds a bag on a chair.) Linh, is this bag yours?",
+    "d2": "No, it’s not mine. My bag is this one.",
+    "d3": "Then whose is it? There’s no name on it.",
+    "d4": "(Minsu comes back and picks up the bag.) Oh, this is my bag!",
+    "d5": "It’s yours, Minsu? Then is this umbrella yours too?",
+    "d6": "No, the umbrella isn’t mine.",
+    "d7": "Oh, that umbrella is mine!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Topic marker 은/는: “as for N”, and contrast",
+      "explanation": "You have used 저는 since Day 4. Now let’s look at 은/는 closely. It marks the topic: what the sentence is about. 제 가방은 이거예요 = As for my bag, it’s this one. After a consonant, use 은 (가방은). After a vowel, use 는 (저는). 은/는 also shows contrast. In the dialogue, Minsu says the bag is his, but 우산은 제 거 아니에요: the umbrella, on the other hand, isn’t mine. Linh then answers with the same 은: 그 우산은 제 거예요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "이것 + 은 shrinks to 이건 in speech (Day 9). 이건 제 가방이에요 = This (one) is my bag. The same goes for 그건 and 저건."
+        },
+        {
+          "kind": "note",
+          "text": "N 거 means “N’s thing”, so 제 거 = mine, 민수 씨 거 = Minsu’s, and 누구 거 = whose. 거 is short for 것 (thing, Day 9)."
+        },
+        {
+          "kind": "note",
+          "text": "이 and 그 also go in front of a noun: 이 가방 = this bag, 그 우산 = that umbrella (near you). This works like 이거 and 그거 (Day 9)."
+        }
+      ],
+      "examples": {
+        "g1e1": "This is my book.",
+        "g1e2": "Sujin is an office worker. I’m a student.",
+        "g1e3": "The bag is mine. The umbrella isn’t mine."
+      }
+    },
+    "g2": {
+      "meaning": "Subject marker 이/가: new information, and with 있어요/없어요",
+      "explanation": "이/가 marks the subject. After a consonant, use 이 (이름이). After a vowel, use 가 (친구가). Use 이/가 when the information is new, or when you pick one thing out of several. It is also the usual marker before 있어요 and 없어요: 이름이 없어요 = There’s no name. Question words take 이/가, too. 누구 + 가 becomes 누가: 누가 수진 씨예요? = Which one is Sujin? You met 이/가 on Days 4 and 8 (이름이 뭐예요?, 학생이 아니에요).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "A simple rule to start with: 은/는 = “as for…, (and here’s what I say about it)”. 이/가 = “THIS one, (not another)”. 이건 제 핸드폰이에요 means “This is my phone.” 이게 제 핸드폰이에요 means “THIS one is my phone”, for example when you pick it out from several phones."
+        },
+        {
+          "kind": "caution",
+          "text": "Say 누가, never 누구가. In the same way, 이것이 shrinks to 이게 in speech."
+        },
+        {
+          "kind": "note",
+          "text": "In everyday speech, Koreans often drop 이/가 and 은/는, as Linh does in 제 거 아니에요 (= 제 거가 아니에요). You will hear both."
+        }
+      ],
+      "examples": {
+        "g2e1": "I don’t have my wallet. (lit. “A wallet isn’t there.”)",
+        "g2e2": "Do you have a book?",
+        "g2e3": "THIS is my phone. (this one, not another)",
+        "g2e4": "Which one is Sujin? (lit. “Who is Sujin?”)"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "a bag",
+    "v2": "an umbrella",
+    "v3": "a mobile phone (also 휴대폰)",
+    "v4": "a wallet",
+    "v5": "a book",
+    "v6": "thing; N 거 = N’s (제 거 = mine, 누구 거 = whose); short for 것",
+    "v7": "this (before a noun: 이 가방 = this bag)",
+    "v8": "that (before a noun, near you: 그 우산 = that umbrella)",
+    "v9": "this (as the topic); short for 이것은",
+    "v10": "this (as the subject); short for 이것이",
+    "v11": "who (as the subject); 누구 + 가",
+    "v12": "my (casual: with friends your age); 제 is the polite form"
+  },
+  "culture": {
+    "title": "Names on everything",
+    "body": "In Korea, children learn early to write their names on their things. Kindergartens and primary schools ask parents to label everything: bags, water bottles, pencils, crayons, even each piece of clothing. Many parents buy sheets of small name stickers (네임 스티커) for this. Pens, umbrellas and lunch boxes often look the same, so a name saves a lot of 누구 거예요?\n\nThe habit continues later. In offices, people put their names on cups, chargers and food in the shared fridge.\n\nKorea is also known for something that surprises many visitors. In a café, people often leave a laptop or a phone on the table to keep their seat, and go to order or to the toilet. Most of the time, nothing happens to it.\n\nIf you do lose something, don’t give up. Subway stations and bus companies keep lost items, and the police run a website, LOST112, where you can search for lost things. A name or a phone number on your bag helps a lot.\n\nAnd if you find a wallet or a phone, Koreans usually take it to the police or ask the shop staff to keep it. If someone asks 이거 누구 거예요? in a café, they are probably looking for the owner."
+  },
+  "extra": {
+    "x1": "Whose is it? A short, everyday question when you find something.",
+    "x2": "That’s mine! In dramas, you hear this when someone grabs the wrong bag, or the last piece of food.",
+    "x3": "This is mine. Casual speech (반말), for friends your age: 내 = my (casual), and 거야 = 거예요 without -요. Siblings in dramas say this a lot.",
+    "x4": "My phone is gone! (lit. “My phone isn’t there!”) Said in a panic, while checking every pocket."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Fill in the blank: “My bag is this one.”",
+      "explanation": "가방 ends in a consonant (ㅇ), so it takes 은: 제 가방은 이거예요."
+    },
+    "r2": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 이건 제 가방이에요 = This is my bag."
+    },
+    "r3": {
+      "prompt": "You find something on a table. How do you ask “Whose is this?”",
+      "explanation": "누구 거 = whose (thing). 이거 누구 거예요? = Whose is this?"
+    },
+    "r4": {
+      "prompt": "Fill in the blank: “I don’t have my wallet.”",
+      "explanation": "지갑 ends in a consonant (ㅂ), so it takes 이: 지갑이 없어요."
+    },
+    "r5": {
+      "prompt": "Fill in the blank: “Which one is Sujin?”",
+      "explanation": "누구 + 가 becomes 누가. Never say 누구가."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 우산은 제 거 아니에요 = The umbrella isn’t mine."
+    },
+    "r7": {
+      "prompt": "What does 그 우산은 제 거예요 mean?",
+      "options": { "0": "That umbrella is mine.", "1": "Is that umbrella yours?", "2": "I don’t have an umbrella." },
+      "explanation": "그 우산 = that umbrella, 제 거 = mine. 예요 = (it) is."
+    },
+    "r8": {
+      "prompt": "Which word is the short form of 이것은?",
+      "explanation": "이것은 → 이건. 이게 is the short form of 이것이."
+    }
+  }
+}

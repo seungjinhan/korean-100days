@@ -1,0 +1,89 @@
+{
+  "day": 13,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "린 씨, 전화번호가 뭐예요?", "roma": "rin ssi, jeon-hwa-beon-ho-ga mwo-ye-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "공일공 일이삼사 오육칠팔이에요.", "roma": "gong-il-gong i-ri-sam-sa o-yuk-chil-pa-ri-e-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "공일공 일이삼사 오육칠팔이요?", "roma": "gong-il-gong i-ri-sam-sa o-yuk-chil-pa-ri-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "네, 맞아요. 민수 씨 전화번호는요?", "roma": "ne, ma-ja-yo. min-su ssi jeon-hwa-beon-ho-neun-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "제 번호는 공일공 삼칠오구 이사육팔이에요.", "roma": "je beon-ho-neun gong-il-gong sam-chi-ro-gu i-sa-yuk-pa-ri-e-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "고마워요. 그럼 내일 연락해요!", "roma": "go-ma-wo-yo. geu-reom nae-il yeol-la-kae-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "일, 이, 삼… (한자어 숫자 0–10)",
+      "forms": [
+        { "base": "0", "form": "공 · 영", "roma": "gong · yeong" },
+        { "base": "1", "form": "일", "roma": "il" },
+        { "base": "2", "form": "이", "roma": "i" },
+        { "base": "3", "form": "삼", "roma": "sam" },
+        { "base": "4", "form": "사", "roma": "sa" },
+        { "base": "5", "form": "오", "roma": "o" },
+        { "base": "6", "form": "육", "roma": "yuk" },
+        { "base": "7", "form": "칠", "roma": "chil" },
+        { "base": "8", "form": "팔", "roma": "pal" },
+        { "base": "9", "form": "구", "roma": "gu" },
+        { "base": "10", "form": "십", "roma": "sip" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "일, 이, 삼, 사, 오", "roma": "il, i, sam, sa, o" },
+        { "id": "g1e2", "ko": "육, 칠, 팔, 구, 십", "roma": "yuk, chil, pal, gu, sip" },
+        { "id": "g1e3", "ko": "제 전화번호는 공일공 이삼사오 육칠팔구예요.", "roma": "je jeon-hwa-beon-ho-neun gong-il-gong i-sam-sa-o yuk-chil-pal-gu-ye-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "십일, 이십, 백 (11–100)",
+      "forms": [
+        { "base": "11", "form": "십일", "roma": "si-bil" },
+        { "base": "12", "form": "십이", "roma": "si-bi" },
+        { "base": "15", "form": "십오", "roma": "si-bo" },
+        { "base": "16", "form": "십육", "roma": "sim-nyuk" },
+        { "base": "20", "form": "이십", "roma": "i-sip" },
+        { "base": "30", "form": "삼십", "roma": "sam-sip" },
+        { "base": "99", "form": "구십구", "roma": "gu-sip-gu" },
+        { "base": "100", "form": "백", "roma": "baek" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "십일, 십이, 십삼, 십사, 십오", "roma": "si-bil, si-bi, sip-sam, sip-sa, si-bo" },
+        { "id": "g2e2", "ko": "십육, 십칠, 십팔, 십구, 이십", "roma": "sim-nyuk, sip-chil, sip-pal, sip-gu, i-sip" },
+        { "id": "g2e3", "ko": "삼십, 사십, 오십, 육십, 칠십", "roma": "sam-sip, sa-sip, o-sip, yuk-sip, chil-sip" },
+        { "id": "g2e4", "ko": "팔십, 구십, 구십구, 백", "roma": "pal-sip, gu-sip, gu-sip-gu, baek" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "전화번호", "roma": "jeon-hwa-beon-ho", "pos": "noun" },
+    { "id": "v2", "ko": "공", "roma": "gong", "pos": "noun" },
+    { "id": "v3", "ko": "일", "roma": "il", "pos": "noun" },
+    { "id": "v4", "ko": "이", "roma": "i", "pos": "noun" },
+    { "id": "v5", "ko": "삼", "roma": "sam", "pos": "noun" },
+    { "id": "v6", "ko": "사", "roma": "sa", "pos": "noun" },
+    { "id": "v7", "ko": "오", "roma": "o", "pos": "noun" },
+    { "id": "v8", "ko": "육", "roma": "yuk", "pos": "noun" },
+    { "id": "v9", "ko": "칠", "roma": "chil", "pos": "noun" },
+    { "id": "v10", "ko": "팔", "roma": "pal", "pos": "noun" },
+    { "id": "v11", "ko": "구", "roma": "gu", "pos": "noun" },
+    { "id": "v12", "ko": "십", "roma": "sip", "pos": "noun" },
+    { "id": "v13", "ko": "백", "roma": "baek", "pos": "noun" },
+    { "id": "v14", "ko": "여보세요", "roma": "yeo-bo-se-yo", "pos": "expr" },
+    { "id": "v15", "ko": "연락", "roma": "yeol-lak", "pos": "noun" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "여보세요?", "roma": "yeo-bo-se-yo" },
+    { "id": "x2", "ko": "제 번호 있어요?", "roma": "je beon-ho i-sseo-yo" },
+    { "id": "x3", "ko": "연락 주세요.", "roma": "yeol-lak ju-se-yo" },
+    { "id": "x4", "ko": "전화 잘못 거셨어요.", "roma": "jeon-hwa jal-mot geo-syeo-sseo-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 13, "options": ["사", "삼", "십"], "answer": 1 },
+    { "id": "r2", "type": "listen", "day": 13, "audio": "공일공 일이삼사 오육칠팔", "options": [null, null, null], "answer": 0 },
+    { "id": "r3", "type": "blank", "day": 13, "stem": "제 전화번호___ 공일공 삼칠오구 이사육팔이에요.", "options": ["은", "는"], "answer": 1 },
+    { "id": "r4", "type": "choice", "day": 13, "options": ["여보세요?", "안녕히 계세요.", "잘 부탁드립니다."], "answer": 0 },
+    { "id": "r5", "type": "listen", "day": 13, "audio": "십육", "options": [null, null, null], "answer": 0 },
+    { "id": "r6", "type": "choice", "day": 13, "options": ["이십", "십이", "이백"], "answer": 0 },
+    { "id": "r7", "type": "blank", "day": 13, "stem": "___, 이, 삼, 사, 오", "options": ["일", "하나", "공"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 13, "options": [null, null, null], "answer": 0 }
+  ]
+}
