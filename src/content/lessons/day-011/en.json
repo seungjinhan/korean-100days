@@ -66,7 +66,7 @@
     "v5": "a book",
     "v6": "thing; N 거 = N’s (제 거 = mine, 누구 거 = whose); short for 것",
     "v7": "this (before a noun: 이 가방 = this bag)",
-    "v8": "that (before a noun, near you: 그 우산 = that umbrella)",
+    "v8": "that (before a noun, near you or something already mentioned: 그 우산 = that umbrella)",
     "v9": "this (as the topic); short for 이것은",
     "v10": "this (as the subject); short for 이것이",
     "v11": "who (as the subject); 누구 + 가",
@@ -74,12 +74,12 @@
   },
   "culture": {
     "title": "Names on everything",
-    "body": "In Korea, children learn early to write their names on their things. Kindergartens and primary schools ask parents to label everything: bags, water bottles, pencils, crayons, even each piece of clothing. Many parents buy sheets of small name stickers (네임 스티커) for this. Pens, umbrellas and lunch boxes often look the same, so a name saves a lot of 누구 거예요?\n\nThe habit continues later. In offices, people put their names on cups, chargers and food in the shared fridge.\n\nKorea is also known for something that surprises many visitors. In a café, people often leave a laptop or a phone on the table to keep their seat, and go to order or to the toilet. Most of the time, nothing happens to it.\n\nIf you do lose something, don’t give up. Subway stations and bus companies keep lost items, and the police run a website, LOST112, where you can search for lost things. A name or a phone number on your bag helps a lot.\n\nAnd if you find a wallet or a phone, Koreans usually take it to the police or ask the shop staff to keep it. If someone asks 이거 누구 거예요? in a café, they are probably looking for the owner."
+    "body": "In Korea, children learn early to write their names on their things. Kindergartens and primary schools ask parents to label everything: bags, water bottles, pencils, crayons, even each piece of clothing. Many parents buy sheets of small name stickers (네임 스티커) for this. Pens, umbrellas and lunch boxes often look the same, so a name saves a lot of asking 누구 거예요?\n\nThe habit continues later. In offices, people put their names on cups, chargers and food in the shared fridge.\n\nKorea is also known for something that surprises many visitors. In a café, people often leave a laptop or a phone on the table to keep their seat, and go to order or to the toilet. Most of the time, nothing happens to it.\n\nIf you do lose something, don’t give up. Subway stations and bus companies keep lost items, and the police run a website, LOST112, where you can search for lost things. A name or a phone number on your bag helps a lot.\n\nAnd if you find a wallet or a phone, Koreans usually take it to the police or ask the shop staff to keep it. If someone asks 이거 누구 거예요? in a café, they are probably looking for the owner."
   },
   "extra": {
     "x1": "Whose is it? A short, everyday question when you find something.",
     "x2": "That’s mine! In dramas, you hear this when someone grabs the wrong bag, or the last piece of food.",
-    "x3": "This is mine. Casual speech (반말), for friends your age: 내 = my (casual), and 거야 = 거예요 without -요. Siblings in dramas say this a lot.",
+    "x3": "This is mine. Casual speech (반말), for friends your age: 내 = my (casual). 야 is the casual form of 예요 (이야 after a consonant): 거예요 → 거야, 몇 시예요 → 몇 시야. Siblings in dramas say this a lot.",
     "x4": "My phone is gone! (lit. “My phone isn’t there!”) Said in a panic, while checking every pocket."
   },
   "review": {

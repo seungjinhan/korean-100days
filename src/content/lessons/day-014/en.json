@@ -99,8 +99,8 @@
       "explanation": "다섯 = five, 명 = counter for people. 우리는 = as for us."
     },
     "r5": {
-      "prompt": "Fill in the blank: “How many people? Four.”",
-      "explanation": "명 is the counter for people. 개 is for things."
+      "prompt": "Fill in the blank: “How many apples do we have?”",
+      "explanation": "Apples are things, so the counter is 개: 사과 몇 개 있어요? 명 is the counter for people."
     },
     "r6": {
       "prompt": "Listen and choose what you hear.",

@@ -6,7 +6,7 @@
     "d3": "What time is the movie?",
     "d4": "It’s at 7:30. We still have time.",
     "d5": "Then let’s get some coffee!",
-    "d6": "Sounds good. Oh, the movie is two hours long. Is that okay?",
+    "d6": "Sounds good. Oh, the movie is two hours long. Is it okay to finish late?",
     "d7": "Yes, it’s fine. I have no homework tomorrow!"
   },
   "grammar": {
@@ -76,8 +76,8 @@
   "extra": {
     "x1": "It’s already twelve? When time flies. 벌써 = already.",
     "x2": "I’m late! / We’re late! Learn it as a whole for now. In dramas, someone wakes up, sees the clock and shouts it.",
-    "x3": "Have you had lunch? Often just a friendly greeting at midday, like “How’s it going?” (Day 5).",
-    "x4": "What time is it now? Casual speech (반말), for friends your age: 몇 시야 = 몇 시예요 without -요."
+    "x3": "Have you had lunch? Learn it as a whole for now. Often just a friendly greeting at midday, like “How’s it going?” (Day 5).",
+    "x4": "What time is it now? Casual speech (반말), for friends your age. 야 is the casual form of 예요 (이야 after a consonant): 거예요 → 거야, 몇 시예요 → 몇 시야."
   },
   "review": {
     "r1": {

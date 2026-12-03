@@ -49,7 +49,7 @@
         { "id": "g2e1", "ko": "십일, 십이, 십삼, 십사, 십오", "roma": "si-bil, si-bi, sip-sam, sip-sa, si-bo" },
         { "id": "g2e2", "ko": "십육, 십칠, 십팔, 십구, 이십", "roma": "sim-nyuk, sip-chil, sip-pal, sip-gu, i-sip" },
         { "id": "g2e3", "ko": "삼십, 사십, 오십, 육십, 칠십", "roma": "sam-sip, sa-sip, o-sip, yuk-sip, chil-sip" },
-        { "id": "g2e4", "ko": "팔십, 구십, 구십구, 백", "roma": "pal-sip, gu-sip, gu-sip-gu, baek" }
+        { "id": "g2e4", "ko": "구십구 다음은 백이에요.", "roma": "gu-sip-gu da-eu-meun bae-gi-e-yo" }
       ]
     }
   ],

@@ -3,7 +3,7 @@
   "unit": 2,
   "dialogue": [
     { "id": "d1", "speaker": "Jia", "ko": "린 씨, 사과 몇 개 있어요?", "roma": "rin ssi, sa-gwa myeot gae i-sseo-yo" },
-    { "id": "d2", "speaker": "Linh", "ko": "하나, 둘, 셋... 세 개 있어요.", "roma": "ha-na, dul, set... se gae i-sseo-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "하나, 둘, 셋… 세 개 있어요.", "roma": "ha-na, dul, set… se gae i-sseo-yo" },
     { "id": "d3", "speaker": "Jia", "ko": "세 개요? 우리는 다섯 명이에요.", "roma": "se gae-yo? u-ri-neun da-seon myeong-i-e-yo" },
     { "id": "d4", "speaker": "Linh", "ko": "아, 그럼 두 개 더 사요.", "roma": "a, geu-reom du gae deo sa-yo" },
     { "id": "d5", "speaker": "Jia", "ko": "네. 삼각김밥은 몇 개 있어요?", "roma": "ne. sam-gak-gim-ba-beun myeot gae i-sseo-yo" },
@@ -79,7 +79,7 @@
     { "id": "r2", "type": "blank", "day": 14, "stem": "사과 ___ 개 있어요.", "options": ["둘", "두", "이"], "answer": 1 },
     { "id": "r3", "type": "listen", "day": 14, "audio": "몇 개 있어요?", "options": ["몇 개 있어요?", "몇 명이에요?", "뭐 있어요?"], "answer": 0 },
     { "id": "r4", "type": "choice", "day": 14, "options": [null, null, null], "answer": 0 },
-    { "id": "r5", "type": "blank", "day": 14, "stem": "몇 ___이에요? 네 명이에요.", "options": ["개", "명"], "answer": 1 },
+    { "id": "r5", "type": "blank", "day": 14, "stem": "사과 몇 ___ 있어요?", "options": ["개", "명", "시"], "answer": 0 },
     { "id": "r6", "type": "listen", "day": 14, "audio": "여섯 개 있어요.", "options": ["여섯 개 있어요.", "여덟 개 있어요.", "열 개 있어요."], "answer": 0 },
     { "id": "r7", "type": "choice", "day": 14, "options": ["여섯", "여덟", "아홉"], "answer": 1 },
     { "id": "r8", "type": "choice", "day": 14, "options": ["하나 더 주세요.", "한 개 있어요.", "몇 개 있어요?"], "answer": 0 }
