@@ -1,0 +1,80 @@
+{
+  "day": 18,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "지아 씨, 뭐 마셔요?", "roma": "ji-a ssi, mwo ma-syeo-yo" },
+    { "id": "d2", "speaker": "Jia", "ko": "저는 녹차를 마셔요. 민수 씨는요?", "roma": "jeo-neun nok-cha-reul ma-syeo-yo. min-su ssi-neun-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "저는 커피를 마셔요. 아이스 아메리카노요.", "roma": "jeo-neun keo-pi-reul ma-syeo-yo. a-i-seu a-me-ri-ka-no-yo" },
+    { "id": "d4", "speaker": "Jia", "ko": "또 커피요? 오늘 벌써 세 잔이에요!", "roma": "tto keo-pi-yo? o-neul beol-sseo se ja-ni-e-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "괜찮아요. 저는 커피를 정말 좋아해요.", "roma": "gwaen-cha-na-yo. jeo-neun keo-pi-reul jeong-mal jo-a-hae-yo" },
+    { "id": "d6", "speaker": "Jia", "ko": "그럼 저는 케이크를 먹어요. 같이 먹어요!", "roma": "geu-reom jeo-neun ke-i-keu-reul meo-geo-yo. ga-chi meo-geo-yo" },
+    { "id": "d7", "speaker": "Minsu", "ko": "좋아요. 녹차 한 잔, 아이스 아메리카노 한 잔, 케이크 하나 주세요.", "roma": "jo-a-yo. nok-cha han jan, a-i-seu a-me-ri-ka-no han jan, ke-i-keu ha-na ju-se-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "N을/를",
+      "forms": [
+        { "base": "커피 (받침 ×)", "form": "커피를", "roma": "keo-pi-reul" },
+        { "base": "녹차 (받침 ×)", "form": "녹차를", "roma": "nok-cha-reul" },
+        { "base": "케이크 (받침 ×)", "form": "케이크를", "roma": "ke-i-keu-reul" },
+        { "base": "물 (받침 ○)", "form": "물을", "roma": "mu-reul" },
+        { "base": "빵 (받침 ○)", "form": "빵을", "roma": "ppang-eul" },
+        { "base": "밥 (받침 ○)", "form": "밥을", "roma": "ba-beul" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "커피를 마셔요.", "roma": "keo-pi-reul ma-syeo-yo" },
+        { "id": "g1e2", "ko": "지아 씨는 녹차를 마셔요.", "roma": "ji-a ssi-neun nok-cha-reul ma-syeo-yo" },
+        { "id": "g1e3", "ko": "저는 빵을 먹어요.", "roma": "jeo-neun ppang-eul meo-geo-yo" },
+        { "id": "g1e4", "ko": "린 씨는 한국 드라마를 봐요.", "roma": "rin ssi-neun han-guk deu-ra-ma-reul bwa-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N을/를 좋아해요 · N이/가 좋아요",
+      "forms": [
+        { "base": "좋아하다", "form": "좋아해요", "roma": "jo-a-hae-yo" },
+        { "base": "커피", "form": "커피를 좋아해요 · 커피가 좋아요", "roma": "keo-pi-reul jo-a-hae-yo · keo-pi-ga jo-a-yo" },
+        { "base": "빵", "form": "빵을 좋아해요 · 빵이 좋아요", "roma": "ppang-eul jo-a-hae-yo · ppang-i jo-a-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "민수 씨는 커피를 좋아해요.", "roma": "min-su ssi-neun keo-pi-reul jo-a-hae-yo" },
+        { "id": "g2e2", "ko": "저는 녹차가 좋아요.", "roma": "jeo-neun nok-cha-ga jo-a-yo" },
+        { "id": "g2e3", "ko": "뭐 좋아해요?", "roma": "mwo jo-a-hae-yo" },
+        { "id": "g2e4", "ko": "저는 라면을 좋아해요.", "roma": "jeo-neun ra-myeo-neul jo-a-hae-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "을", "roma": "eul", "pos": "particle" },
+    { "id": "v2", "ko": "를", "roma": "reul", "pos": "particle" },
+    { "id": "v3", "ko": "마시다", "roma": "ma-si-da", "pos": "verb" },
+    { "id": "v4", "ko": "좋아하다", "roma": "jo-a-ha-da", "pos": "verb" },
+    { "id": "v5", "ko": "녹차", "roma": "nok-cha", "pos": "noun" },
+    { "id": "v6", "ko": "아이스 아메리카노", "roma": "a-i-seu a-me-ri-ka-no", "pos": "noun" },
+    { "id": "v7", "ko": "잔", "roma": "jan", "pos": "noun" },
+    { "id": "v8", "ko": "물", "roma": "mul", "pos": "noun" },
+    { "id": "v9", "ko": "차", "roma": "cha", "pos": "noun" },
+    { "id": "v10", "ko": "주스", "roma": "ju-seu", "pos": "noun" },
+    { "id": "v11", "ko": "빵", "roma": "ppang", "pos": "noun" },
+    { "id": "v12", "ko": "라면", "roma": "ra-myeon", "pos": "noun" },
+    { "id": "v13", "ko": "카페", "roma": "ka-pe", "pos": "noun" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "아이스 아메리카노 한 잔 주세요.", "roma": "a-i-seu a-me-ri-ka-no han jan ju-se-yo" },
+    { "id": "x2", "ko": "물 한 잔 주세요.", "roma": "mul han jan ju-se-yo" },
+    { "id": "x3", "ko": "우리 커피 한잔해요!", "roma": "u-ri keo-pi han-jan-hae-yo" },
+    { "id": "x4", "ko": "잘 먹겠습니다!", "roma": "jal meok-get-seum-ni-da" },
+    { "id": "x5", "ko": "잘 먹었습니다!", "roma": "jal meo-geot-seum-ni-da" }
+  ],
+  "review": [
+    { "id": "r1", "type": "listen", "day": 18, "audio": "커피를 마셔요.", "options": ["커피를 마셔요.", "커피를 좋아해요.", "녹차를 마셔요."], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 18, "stem": "저는 녹차___ 마셔요.", "options": ["을", "를"], "answer": 1 },
+    { "id": "r3", "type": "blank", "day": 18, "stem": "저는 빵___ 먹어요.", "options": ["을", "를"], "answer": 0 },
+    { "id": "r4", "type": "choice", "day": 18, "options": ["마시아요", "마셔요", "마사요"], "answer": 1 },
+    { "id": "r5", "type": "blank", "day": 18, "stem": "저는 커피___ 좋아요.", "options": ["를", "가", "을"], "answer": 1 },
+    { "id": "r6", "type": "listen", "day": 18, "audio": "또 커피요? 오늘 벌써 세 잔이에요!", "options": ["또 커피요? 오늘 벌써 세 잔이에요!", "또 커피요? 오늘 벌써 두 잔이에요!", "또 녹차요? 오늘 벌써 세 잔이에요!"], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 18, "options": ["잘 먹겠습니다!", "잘 먹었습니다!", "잘 부탁드립니다."], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 18, "options": [null, null, null], "answer": 0 }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Eating and drinking",
+  "dialogue": {
+    "d1": "(Minsu and Jia are at a café counter in the evening.) Jia, what are you having? (lit. “What do you drink?”)",
+    "d2": "I’m having green tea. What about you, Minsu?",
+    "d3": "I’m having coffee. An iced americano.",
+    "d4": "Coffee again? That’s already your third cup today!",
+    "d5": "It’s fine. I really like coffee.",
+    "d6": "Then I’ll have cake. Let’s share it!",
+    "d7": "Okay. (To the staff.) One green tea, one iced americano and one cake, please."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Object marker 을/를",
+      "explanation": "을/를 marks the object: the thing that you drink, eat, see or buy. After a consonant, use 을 (빵을). After a vowel, use 를 (커피를). The verb comes last, so a Korean sentence goes subject, object, verb: 저는 커피를 마셔요 = I drink coffee (lit. “I coffee drink”). Now you have the three main markers: 은/는 (topic), 이/가 (subject) and 을/를 (object).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "마시다 (to drink) follows Day 17’s rule: the vowel is ㅣ, so add 어요. 시 + 어요 merge into 셔요: 마셔요."
+        },
+        {
+          "kind": "note",
+          "text": "In everyday speech, people often drop 을/를, as on Day 17: 밥 먹어요, 드라마 봐요. Both are correct. With the marker, the sentence sounds a little clearer or more careful."
+        },
+        {
+          "kind": "note",
+          "text": "In 뭐 마셔요? (What are you drinking?), 뭐 is the object. You will also hear 뭘 마셔요?, where 뭘 is short for 뭐를."
+        }
+      ],
+      "examples": {
+        "g1e1": "I drink coffee.",
+        "g1e2": "Jia drinks green tea.",
+        "g1e3": "I eat bread.",
+        "g1e4": "Linh watches Korean dramas."
+      }
+    },
+    "g2": {
+      "meaning": "Two ways to say “I like N”: N을/를 좋아해요 and N이/가 좋아요",
+      "explanation": "좋아하다 means “to like”. It is a verb, so the thing you like takes 을/를: 커피를 좋아해요 = I like coffee. You already know 좋아요 (Day 3). It means “(it) is good”, so the thing takes 이/가: 커피가 좋아요 = Coffee is good to me, I like coffee. Both sentences are everyday Korean and mean almost the same. 좋아하다 is the -하다 type from Day 17: 좋아하다 → 좋아해요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Keep each pair together. 커피를 좋아해요 and 커피가 좋아요 are correct. 커피를 좋아요 and 커피가 좋아해요 are wrong."
+        },
+        {
+          "kind": "note",
+          "text": "To talk about someone else, use 좋아해요: 민수 씨는 커피를 좋아해요 = Minsu likes coffee."
+        }
+      ],
+      "examples": {
+        "g2e1": "Minsu likes coffee.",
+        "g2e2": "I like green tea. (lit. “Green tea is good to me.”)",
+        "g2e3": "What do you like?",
+        "g2e4": "I like ramyeon."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "object marker (after a consonant): 빵을",
+    "v2": "object marker (after a vowel): 커피를",
+    "v3": "to drink (마셔요 = I drink)",
+    "v4": "to like (좋아해요 = I like)",
+    "v5": "green tea",
+    "v6": "an iced americano",
+    "v7": "counter for cups and glasses (커피 한 잔 = a cup of coffee)",
+    "v8": "water",
+    "v9": "tea (also means “car”)",
+    "v10": "juice",
+    "v11": "bread",
+    "v12": "ramyeon, instant noodles",
+    "v13": "a café"
+  },
+  "culture": {
+    "title": "Café culture",
+    "body": "Korea loves cafés. In a big city, you can often see three or four on one street, from large chains to tiny shops run by one barista. Korea has one of the highest numbers of cafés per person in the world.\n\nThe favourite drink is the iced americano, all year round. People drink it even in the middle of winter, and there is a joke word for them: 얼죽아, short for “iced americano, even if I freeze to death”. To order, just say 아이스 아메리카노 한 잔 주세요. Staff may then ask 드시고 가세요? (For here?), so learn that as a whole.\n\nA café is not only for coffee. Students study there for hours, and there is even a word for them: 카공족, the “café study tribe”. Friends meet there instead of at home, and couples go on dates. Many cafés are open late, and some never close.\n\nWhen you order, you often get a buzzer that vibrates when your drink is ready. Then you pick it up at the counter yourself.\n\nThemed cafés are popular too: board game cafés, cafés with cats or dogs, and cafés with beautiful views or interiors made for photos."
+  },
+  "extra": {
+    "x1": "One iced americano, please. The most common order in a Korean café.",
+    "x2": "A glass of water, please. In many restaurants, water is free, and sometimes you serve it yourself.",
+    "x3": "Let’s have a coffee! 한잔하다 = to have a drink together, and here it is written as one word. Without 커피, 한잔해요 usually means alcohol.",
+    "x4": "Thank you for the food. (lit. “I will eat well.”) Learn it as a whole for now. Koreans say it just before they start eating, especially when someone else cooked or paid.",
+    "x5": "Thank you, that was delicious. (lit. “I ate well.”) Learn it as a whole for now. Said after the meal, to the cook or to the person who paid."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 커피를 마셔요 = I drink coffee."
+    },
+    "r2": {
+      "prompt": "Fill in the blank: “I’m having green tea.”",
+      "explanation": "녹차 ends in a vowel, so it takes 를: 녹차를 마셔요."
+    },
+    "r3": {
+      "prompt": "Fill in the blank: “I eat bread.”",
+      "explanation": "빵 ends in a consonant (ㅇ), so it takes 을: 빵을 먹어요."
+    },
+    "r4": {
+      "prompt": "Which is the -아요/어요 form of 마시다 (to drink)?",
+      "explanation": "The vowel of 시 is ㅣ, so add 어요. 시 + 어요 merge into 셔요: 마셔요."
+    },
+    "r5": {
+      "prompt": "Fill in the blank: “I like coffee.”",
+      "explanation": "좋아요 (it is good) takes 이/가: 커피가 좋아요. With 을/를, use 좋아해요: 커피를 좋아해요."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 또 커피요? 오늘 벌써 세 잔이에요! = Coffee again? That’s already your third cup today!"
+    },
+    "r7": {
+      "prompt": "Your friend has cooked dinner for you. What do you say before you start eating?",
+      "explanation": "잘 먹겠습니다 is said before the meal. 잘 먹었습니다 is said after it."
+    },
+    "r8": {
+      "prompt": "What does 녹차 한 잔 주세요 mean?",
+      "options": { "0": "One green tea, please.", "1": "One more green tea, please.", "2": "I like green tea." },
+      "explanation": "녹차 = green tea, 한 잔 = one cup (잔 is the counter for cups), 주세요 = please give me."
+    }
+  }
+}

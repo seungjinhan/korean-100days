@@ -1,0 +1,123 @@
+{
+  "title": "What you’re doing now",
+  "dialogue": {
+    "d1": "(Saturday morning. Minsu calls Linh, who shares a flat with Jia.) Hello? Linh, what are you doing now?",
+    "d2": "I’m at home. I’m doing my Korean homework.",
+    "d3": "Is Jia doing homework too?",
+    "d4": "No, Jia is still asleep.",
+    "d5": "Oh, really? I’m having a meal right now. Linh, what are you doing tomorrow?",
+    "d6": "Tomorrow I’m resting. I’m watching dramas.",
+    "d7": "Then let’s work out together!",
+    "d8": "Work out? Sounds good!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "The polite present: V-아요/어요",
+      "explanation": "In a dictionary, every verb ends in 다: 가다 (to go), 먹다 (to eat). Take off 다 and you have the stem: 가, 먹. Then look at the last vowel of the stem. If it is ㅏ or ㅗ, add 아요: 가 + 아요. Otherwise, add 어요: 먹 + 어요 → 먹어요, 쉬 + 어요 → 쉬어요. When the stem ends in a vowel, the two vowels merge: 가 + 아요 → 가요, 보 + 아요 → 봐요. This one form does a lot: 자요 can mean “I sleep”, “I’m sleeping”, “Do you sleep?” (with a rising voice) or, with 같이, “Let’s…”: 같이 영화 봐요! = Let’s watch a movie together!",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "You already know many of these forms: 좋아요, 사요, 가요, 봐요, 만나요. Until now you learned them as whole chunks. Now you can see the pattern inside them."
+        },
+        {
+          "kind": "note",
+          "text": "The same form is used for plans: 내일은 쉬어요 = I’m resting tomorrow. Words like 내일 (tomorrow) show the time."
+        },
+        {
+          "kind": "note",
+          "text": "In speech, Koreans often say the object with no marker: 밥 먹어요, 책 읽어요, 드라마 봐요. On Day 18 you will learn the marker 을/를."
+        },
+        {
+          "kind": "note",
+          "text": "Linking again: 먹어요 sounds like [머거요]. In 읽어요 [일거요], the ㄱ of ㄺ moves over and the ㄹ stays."
+        }
+      ],
+      "examples": {
+        "g1e1": "Jia is still asleep.",
+        "g1e2": "Minsu is having a meal right now.",
+        "g1e3": "What are you reading now?",
+        "g1e4": "Let’s watch a movie together tomorrow!"
+      }
+    },
+    "g2": {
+      "meaning": "하다 (to do) → 해요",
+      "explanation": "하다 (to do) is special: 하다 becomes 해요. Many verbs are a noun + 하다: 공부 (study) + 하다 = 공부하다 (to study), and 숙제 (homework), 일 (work) and 운동 (exercise) work the same way. All of them end in 해요: 공부해요, 숙제해요, 일해요, 운동해요. The everyday question 뭐 해요? (What are you doing?) uses it too.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "More 하다 words you already know: 미안해요 (Day 2), 잘해요 (Day 6), 연락해요 (Day 13). And 생일 축하해요 (Day 16)."
+        },
+        {
+          "kind": "note",
+          "text": "뭐 해요? can ask about now (What are you doing?) or about plans (내일은 뭐 해요? = What are you doing tomorrow?)."
+        }
+      ],
+      "examples": {
+        "g2e1": "What are you doing? I’m studying.",
+        "g2e2": "Sujin is working today, too.",
+        "g2e3": "Let’s study together tomorrow!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "What are you doing? What do you do?",
+    "v2": "to do (해요 = I do)",
+    "v3": "to study (공부 = study)",
+    "v4": "to do homework",
+    "v5": "to work",
+    "v6": "to exercise, to work out (운동 = exercise)",
+    "v7": "to sleep",
+    "v8": "to rest, to take a break",
+    "v9": "to eat (sounds like [먹따])",
+    "v10": "to read (sounds like [익따]; 읽어요 sounds like [일거요])",
+    "v11": "cooked rice; a meal (밥 먹어요 = I’m having a meal)",
+    "v12": "a house, home",
+    "v13": "a TV drama, a series",
+    "v14": "the weekend"
+  },
+  "culture": {
+    "title": "Weekends in Korea",
+    "body": "For a long time, many Koreans worked or went to school on Saturday mornings. The five-day week arrived step by step in the 2000s, and today 주말 means Saturday and Sunday off for most office workers and students.\n\nSo what do people do? Many just 쉬어요: they sleep late, order delivery food and watch dramas all day. Others go out. Hiking is hugely popular, especially with people in their 40s and older. On a Saturday morning, subway trains to the mountains around Seoul fill up with hikers in bright outdoor jackets. Younger people often meet friends at cafés, go to a movie or go shopping in a big mall.\n\nWeekends are also family time. Many people visit their parents, or take the children to a park or a museum.\n\nNot everyone rests, though. Many students go to a private academy (학원) on weekends too, and people in shops and restaurants work the busiest shifts on Saturdays and Sundays.\n\nOn Friday, coworkers say 주말 잘 보내세요 (Have a good weekend). On Monday morning, the small talk often starts with 주말에 뭐 했어요? (What did you do on the weekend?)"
+  },
+  "extra": {
+    "x1": "What are you doing? Casual speech (반말), for friends your age. With -아요/어요 verbs, you just drop 요: 해요 → 해, 자요 → 자. (Nouns are different: 예요 becomes 야, as in 몇 시야?, Day 15.)",
+    "x2": "Are you asleep? A late-night message in dramas, often before something important.",
+    "x3": "You’re working today, too? Said on a weekend or a holiday, with sympathy. 도 = too.",
+    "x4": "Have a good weekend! Learn it as a whole for now. People say it on Friday when they leave work or school."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 지금 뭐 해요? = What are you doing now?"
+    },
+    "r2": {
+      "prompt": "Fill in the blank: “I’m having a meal right now.”",
+      "explanation": "The last vowel of 먹 is ㅓ, not ㅏ or ㅗ, so add 어요: 먹어요."
+    },
+    "r3": {
+      "prompt": "Fill in the blank: “Linh is doing her Korean homework.”",
+      "explanation": "하다 always becomes 해요: 숙제하다 → 숙제해요."
+    },
+    "r4": {
+      "prompt": "What does 내일은 쉬어요 mean?",
+      "options": { "0": "I’m resting tomorrow.", "1": "I’m working tomorrow.", "2": "Let’s rest now." },
+      "explanation": "쉬다 = to rest. 쉬 + 어요 = 쉬어요. 내일은 = (as for) tomorrow."
+    },
+    "r5": {
+      "prompt": "Which is the -아요/어요 form of 보다 (to see)?",
+      "explanation": "The vowel of 보 is ㅗ, so add 아요, and 보 + 아요 merge into 봐요."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 내일은 쉬어요. 드라마 봐요. = Tomorrow I’m resting. I’m watching dramas."
+    },
+    "r7": {
+      "prompt": "A friend asks 지금 뭐 해요? Which answer fits?",
+      "explanation": "뭐 해요? asks what you are doing: 공부해요 = I’m studying. 세 시예요 answers 몇 시예요?."
+    },
+    "r8": {
+      "prompt": "Which one is casual speech, for a friend your age?",
+      "explanation": "뭐 해? is 뭐 해요? without 요. With friends your age, you can drop the 요 of -아요/어요 verbs."
+    }
+  }
+}

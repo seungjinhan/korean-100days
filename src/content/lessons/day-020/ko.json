@@ -1,0 +1,80 @@
+{
+  "day": 20,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "린 씨, 오늘 뭐 해요?", "roma": "rin ssi, o-neul mwo hae-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "아홉 시에 학교에 가요. 오늘은 수업이 많아요.", "roma": "a-hop si-e hak-gyo-e ga-yo. o-neu-reun su-eo-bi ma-na-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "그럼 저녁에 시간 있어요?", "roma": "geu-reom jeo-nyeo-ge si-gan i-sseo-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "네, 있어요. 왜요?", "roma": "ne, i-sseo-yo. wae-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "오늘이 제 생일이에요. 같이 저녁 먹어요!", "roma": "o-neu-ri je saeng-i-ri-e-yo. ga-chi jeo-nyeok meo-geo-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "정말요? 생일 축하해요! 몇 시에 만나요?", "roma": "jeong-mal-yo? saeng-il chu-ka-hae-yo! myeot si-e man-na-yo" },
+    { "id": "d7", "speaker": "Minsu", "ko": "일곱 시 반에 만나요. 지아 씨도 와요. 우리 세 명이에요.", "roma": "il-gop si ba-ne man-na-yo. ji-a ssi-do wa-yo. u-ri se myeong-i-e-yo" },
+    { "id": "d8", "speaker": "Linh", "ko": "좋아요. 그럼 저는 케이크를 사요!", "roma": "jo-a-yo. geu-reom jeo-neun ke-i-keu-reul sa-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "은/는 · 이/가 · 을/를 · 에",
+      "forms": [
+        { "base": "커피 (받침 ×)", "form": "커피는 · 커피가 · 커피를", "roma": "keo-pi-neun · keo-pi-ga · keo-pi-reul" },
+        { "base": "빵 (받침 ○)", "form": "빵은 · 빵이 · 빵을", "roma": "ppang-eun · ppang-i · ppang-eul" },
+        { "base": "학교 (place)", "form": "학교에", "roma": "hak-gyo-e" },
+        { "base": "세 시 (time)", "form": "세 시에", "roma": "se si-e" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "저는 오늘 수업이 없어요.", "roma": "jeo-neun o-neul su-eo-bi eop-seo-yo" },
+        { "id": "g1e2", "ko": "지아 씨는 녹차를 좋아해요.", "roma": "ji-a ssi-neun nok-cha-reul jo-a-hae-yo" },
+        { "id": "g1e3", "ko": "수진 씨는 여덟 시에 회사에 가요.", "roma": "su-jin ssi-neun yeo-deol si-e hoe-sa-e ga-yo" },
+        { "id": "g1e4", "ko": "이건 제 우산이에요.", "roma": "i-geon je u-sa-ni-e-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "V-아요/어요 · 숫자 두 가지",
+      "forms": [
+        { "base": "가다 · 보다", "form": "가요 · 봐요", "roma": "ga-yo · bwa-yo" },
+        { "base": "먹다 · 마시다", "form": "먹어요 · 마셔요", "roma": "meo-geo-yo · ma-syeo-yo" },
+        { "base": "하다 · 공부하다", "form": "해요 · 공부해요", "roma": "hae-yo · gong-bu-hae-yo" },
+        { "base": "3:30", "form": "세 시 삼십 분", "roma": "se si sam-sip bun" },
+        { "base": "6/16", "form": "유월 십육 일", "roma": "yu-wol sim-nyuk il" },
+        { "base": "셋 + 개 · 명 · 잔", "form": "세 개 · 세 명 · 세 잔", "roma": "se gae · se myeong · se jan" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "저는 매일 아침 커피를 마셔요.", "roma": "jeo-neun mae-il a-chim keo-pi-reul ma-syeo-yo" },
+        { "id": "g2e2", "ko": "오늘은 유월 십육 일 토요일이에요.", "roma": "o-neu-reun yu-wol sim-nyuk il to-yo-i-ri-e-yo" },
+        { "id": "g2e3", "ko": "저녁 일곱 시 반에 만나요.", "roma": "jeo-nyeok il-gop si ba-ne man-na-yo" },
+        { "id": "g2e4", "ko": "커피 두 잔 주세요.", "roma": "keo-pi du jan ju-se-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "하루", "roma": "ha-ru", "pos": "noun" },
+    { "id": "v2", "ko": "매일", "roma": "mae-il", "pos": "adv" },
+    { "id": "v3", "ko": "일어나다", "roma": "i-reo-na-da", "pos": "verb" },
+    { "id": "v4", "ko": "수업", "roma": "su-eop", "pos": "noun" },
+    { "id": "v5", "ko": "끝나다", "roma": "kkeun-na-da", "pos": "verb" },
+    { "id": "v6", "ko": "학교", "roma": "hak-gyo", "pos": "noun" },
+    { "id": "v7", "ko": "저녁", "roma": "jeo-nyeok", "pos": "noun" },
+    { "id": "v8", "ko": "생일 축하해요", "roma": "saeng-il chu-ka-hae-yo", "pos": "expr" },
+    { "id": "v9", "ko": "먹다", "roma": "meok-da", "pos": "verb" },
+    { "id": "v10", "ko": "마시다", "roma": "ma-si-da", "pos": "verb" },
+    { "id": "v11", "ko": "만나다", "roma": "man-na-da", "pos": "verb" },
+    { "id": "v12", "ko": "몇 시", "roma": "myeot si", "pos": "expr" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "오늘 하루 어땠어요?", "roma": "o-neul ha-ru eo-ttae-sseo-yo" },
+    { "id": "x2", "ko": "저는 매일 일곱 시에 일어나요.", "roma": "jeo-neun mae-il il-gop si-e i-reo-na-yo" },
+    { "id": "x3", "ko": "수업이 몇 시에 끝나요?", "roma": "su-eo-bi myeot si-e kkeun-na-yo" },
+    { "id": "x4", "ko": "오늘도 수고했어요.", "roma": "o-neul-do su-go-hae-sseo-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "listen", "day": 20, "audio": "아홉 시에 학교에 가요.", "options": ["아홉 시에 학교에 가요.", "아홉 시에 회사에 가요.", "일곱 시에 학교에 가요."], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 20, "stem": "오늘___ 제 생일이에요.", "options": ["이", "을", "에"], "answer": 0 },
+    { "id": "r3", "type": "blank", "day": 20, "stem": "저는 케이크___ 사요.", "options": ["를", "가", "에"], "answer": 0 },
+    { "id": "r4", "type": "choice", "day": 20, "options": ["일곱 시 반", "칠 시 삼십 분", "일곱 시 삼 분"], "answer": 0 },
+    { "id": "r5", "type": "listen", "day": 20, "audio": "저녁 일곱 시 반에 만나요.", "options": [null, null, null], "answer": 0 },
+    { "id": "r6", "type": "choice", "day": 20, "options": ["생일 축하해요!", "잘 먹겠습니다!", "안녕히 계세요."], "answer": 0 },
+    { "id": "r7", "type": "blank", "day": 20, "stem": "저는 매일 아침 커피를 ___.", "options": ["마셔요", "먹어요", "읽어요"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 20, "options": [null, null, null], "answer": 0 }
+  ]
+}

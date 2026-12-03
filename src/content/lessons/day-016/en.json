@@ -1,0 +1,130 @@
+{
+  "title": "Dates and birthdays",
+  "dialogue": {
+    "d1": "(Linh and Jia are chatting after class.) Jia, when is your birthday?",
+    "d2": "It’s June 16. What about you, Linh?",
+    "d3": "Mine is October 9. Oh, what’s the date today?",
+    "d4": "Today? It’s June 15.",
+    "d5": "Then tomorrow is your birthday, Jia! What day of the week is it tomorrow?",
+    "d6": "It’s Saturday.",
+    "d7": "Great. Then let’s buy a cake together tomorrow!",
+    "d8": "Really? Thank you!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Dates: Sino-Korean number + 월 (month) + Sino-Korean number + 일 (day)",
+      "explanation": "Dates use the Sino-Korean numbers (Day 13). A month is a number + 월: 삼월 = March (the 3rd month). A day is a number + 일: 구 일 = the 9th. Say the month first, then the day: 시월 구 일 = October 9. To ask the date, say 오늘 며칠이에요? (What’s the date today?) or, for the month too, 몇 월 며칠이에요? To ask when something is, use 언제 (when): 생일이 언제예요? = When is your birthday?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Two months are irregular. June is 유월, not 육월, and October is 시월, not 십월: the last sound drops so they are easier to say. All the other months are regular: 십일월 (November), 십이월 (December)."
+        },
+        {
+          "kind": "caution",
+          "text": "“Which day of the month” is written 며칠, never 몇 일, even though it comes from 몇 + 일."
+        },
+        {
+          "kind": "note",
+          "text": "Korean dates go from big to small: year, month, day, then the day of the week. 유월 십육 일 토요일 = Saturday, June 16."
+        },
+        {
+          "kind": "note",
+          "text": "Watch the linking: 일월 sounds like [이뤌], 삼월 like [사뭘], 칠월 like [치뤌], 일이에요 like [이리에요]. 몇 월 sounds like [며둴]. And 십육 일 starts with [심뉵] (Day 13)."
+        }
+      ],
+      "examples": {
+        "g1e1": "When is your birthday?",
+        "g1e2": "My birthday is October 9.",
+        "g1e3": "Today is June 15.",
+        "g1e4": "What’s the date today? (lit. “What month, what day is it today?”)"
+      }
+    },
+    "g2": {
+      "meaning": "Days of the week: 월요일 … 일요일",
+      "explanation": "Every day of the week ends in 요일 (day of the week). The first syllable is an old Chinese-character word, shown in the table: 월요일 (Monday, moon), 화요일 (Tuesday, fire), 수요일 (Wednesday, water), 목요일 (Thursday, wood), 금요일 (Friday, gold), 토요일 (Saturday, earth), 일요일 (Sunday, sun). To ask the day of the week, say 무슨 요일이에요? (What day is it?). The answer ends in 이에요, because 요일 ends in a consonant: 금요일이에요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "A trick for remembering the order: 월화수목금토일. Many Koreans say the whole week this way, like one long word."
+        },
+        {
+          "kind": "note",
+          "text": "The same 월 (moon) gives 월 (month), and the same 일 (sun) gives 일 (day). So 일요일 = Sunday, and 일 일 = the 1st."
+        },
+        {
+          "kind": "note",
+          "text": "The 받침 links into 요일: 목요일 sounds like [모교일], 금요일 like [그묘일], 일요일 like [이료일]."
+        }
+      ],
+      "examples": {
+        "g2e1": "What day of the week is it today?",
+        "g2e2": "It’s Friday.",
+        "g2e3": "Tomorrow is Saturday.",
+        "g2e4": "My birthday is on a Sunday."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "a birthday",
+    "v2": "when",
+    "v3": "month (삼월 = March)",
+    "v4": "day of the month (구 일 = the 9th); also “one” (Day 13) and “work” (Day 8)",
+    "v5": "which day of the month (오늘 며칠이에요? = What’s the date today?)",
+    "v6": "day of the week (무슨 요일 = what day of the week)",
+    "v7": "Monday",
+    "v8": "Tuesday",
+    "v9": "Wednesday",
+    "v10": "Thursday",
+    "v11": "Friday",
+    "v12": "Saturday",
+    "v13": "Sunday",
+    "v14": "a cake",
+    "v15": "Happy birthday! (lit. “I congratulate your birthday.”) Learn it as a whole for now."
+  },
+  "culture": {
+    "title": "Birthdays and seaweed soup",
+    "body": "On a Korean birthday, the first thing on the table is often a bowl of seaweed soup, 미역국. Why seaweed? After giving birth, Korean mothers traditionally eat 미역국 for weeks, because it is light and full of minerals. So on your birthday, the soup is a way to remember the day you were born, and the mother who had you. A common question on someone’s birthday is 미역국 먹었어요? (Did you have your seaweed soup?)\n\nBut students avoid 미역국 before a big exam. Seaweed is slippery, and “to slip” is also slang for failing a test.\n\nThe rest looks familiar: a cake with candles and the birthday song. In Korean, it is 생일 축하합니다 to the same tune as “Happy Birthday to You”. Friends send coffee or cake gift cards through KakaoTalk, and the birthday person often treats close friends to a meal.\n\nSome older Koreans still celebrate their birthday by the lunar calendar, so the date moves every year.\n\nDates are written from big to small: year, month, day. You will see 6월 16일 on forms and screens, but people say 유월 십육 일."
+  },
+  "extra": {
+    "x1": "Happy birthday! Learn it as a whole for now. 축하해요 = congratulations. You can say it alone for any good news: 축하해요!",
+    "x2": "What’s the date? (lit. “What month, what day?”) Asking for the full date.",
+    "x3": "It’s already Friday! Said happily at the end of a busy week. 벌써 = already (Day 15).",
+    "x4": "It’s Monday again… The Monday blues, in two words. 또 = again (Day 7)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 생일이 언제예요? = When is your birthday?"
+    },
+    "r2": {
+      "prompt": "Fill in the blank: “My birthday is June 16.”",
+      "explanation": "June is irregular: 유월, never 육월."
+    },
+    "r3": {
+      "prompt": "How do you say October?",
+      "explanation": "October is irregular: 시월, never 십월. Months use Sino-Korean numbers, so 열월 is wrong too."
+    },
+    "r4": {
+      "prompt": "Listen and choose the date you hear.",
+      "options": { "0": "June 15", "1": "June 5", "2": "July 15" },
+      "explanation": "You heard 유월 십오 일 = June 15. July is 칠월."
+    },
+    "r5": {
+      "prompt": "Fill in the blank: “What’s the date today?” (which day of the month)",
+      "explanation": "며칠 asks which day of the month. It is always written 며칠, never 몇 일. 몇 월 asks which month."
+    },
+    "r6": {
+      "prompt": "Which day comes after 수요일 (Wednesday)?",
+      "explanation": "월화수목금토일: after 수요일 (Wednesday) comes 목요일 (Thursday)."
+    },
+    "r7": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 토요일이에요 = It’s Saturday."
+    },
+    "r8": {
+      "prompt": "What does 생일 축하해요! mean?",
+      "options": { "0": "Happy birthday!", "1": "When is your birthday?", "2": "Let’s buy a cake!" },
+      "explanation": "생일 = birthday, 축하해요 = congratulations. 생일 축하해요! = Happy birthday!"
+    }
+  }
+}

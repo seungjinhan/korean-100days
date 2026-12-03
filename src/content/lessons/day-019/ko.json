@@ -1,0 +1,81 @@
+{
+  "day": 19,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Linh", "ko": "수진 씨, 어디에 가요?", "roma": "su-jin ssi, eo-di-e ga-yo" },
+    { "id": "d2", "speaker": "Sujin", "ko": "찜질방에 가요. 린 씨도 같이 가요!", "roma": "jjim-jil-bang-e ga-yo. rin ssi-do ga-chi ga-yo" },
+    { "id": "d3", "speaker": "Linh", "ko": "찜질방이요? 찜질방이 뭐예요?", "roma": "jjim-jil-bang-i-yo? jjim-jil-bang-i mwo-ye-yo" },
+    { "id": "d4", "speaker": "Sujin", "ko": "한국 사우나예요. 정말 좋아요!", "roma": "han-guk sa-u-na-ye-yo. jeong-mal jo-a-yo" },
+    { "id": "d5", "speaker": "Linh", "ko": "미안해요. 저는 세 시에 도서관에 가요.", "roma": "mi-an-hae-yo. jeo-neun se si-e do-seo-gwa-ne ga-yo" },
+    { "id": "d6", "speaker": "Sujin", "ko": "그럼 내일 같이 가요. 내일은 일요일이에요.", "roma": "geu-reom nae-il ga-chi ga-yo. nae-i-reun i-ryo-i-ri-e-yo" },
+    { "id": "d7", "speaker": "Linh", "ko": "좋아요! 몇 시에 가요?", "roma": "jo-a-yo! myeot si-e ga-yo" },
+    { "id": "d8", "speaker": "Sujin", "ko": "열한 시에 린 씨 집에 가요!", "roma": "yeol-han si-e rin ssi ji-be ga-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "N에 가요 · N에 와요",
+      "forms": [
+        { "base": "오다", "form": "와요", "roma": "wa-yo" },
+        { "base": "학교", "form": "학교에 가요", "roma": "hak-gyo-e ga-yo" },
+        { "base": "도서관", "form": "도서관에 가요", "roma": "do-seo-gwa-ne ga-yo" },
+        { "base": "집", "form": "집에 와요", "roma": "ji-be wa-yo" },
+        { "base": "어디", "form": "어디에 가요?", "roma": "eo-di-e ga-yo" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "도서관에 가요.", "roma": "do-seo-gwa-ne ga-yo" },
+        { "id": "g1e2", "ko": "수진 씨는 회사에 가요.", "roma": "su-jin ssi-neun hoe-sa-e ga-yo" },
+        { "id": "g1e3", "ko": "화장실에 가요.", "roma": "hwa-jang-si-re ga-yo" },
+        { "id": "g1e4", "ko": "린 씨, 내일 학교에 와요?", "roma": "rin ssi, nae-il hak-gyo-e wa-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "시간 + 에 (세 시에, 토요일에)",
+      "forms": [
+        { "base": "세 시", "form": "세 시에", "roma": "se si-e" },
+        { "base": "일곱 시 반", "form": "일곱 시 반에", "roma": "il-gop si ba-ne" },
+        { "base": "토요일", "form": "토요일에", "roma": "to-yo-i-re" },
+        { "base": "주말", "form": "주말에", "roma": "ju-ma-re" },
+        { "base": "몇 시", "form": "몇 시에", "roma": "myeot si-e" },
+        { "base": "오늘 · 내일 · 지금", "form": "오늘 · 내일 · 지금 (에 ×)", "roma": "o-neul · nae-il · ji-geum" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "몇 시에 만나요?", "roma": "myeot si-e man-na-yo" },
+        { "id": "g2e2", "ko": "아홉 시에 학교에 가요.", "roma": "a-hop si-e hak-gyo-e ga-yo" },
+        { "id": "g2e3", "ko": "토요일에 찜질방에 가요.", "roma": "to-yo-i-re jjim-jil-bang-e ga-yo" },
+        { "id": "g2e4", "ko": "주말에 뭐 해요?", "roma": "ju-ma-re mwo hae-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "어디", "roma": "eo-di", "pos": "noun" },
+    { "id": "v2", "ko": "에", "roma": "e", "pos": "particle" },
+    { "id": "v3", "ko": "가다", "roma": "ga-da", "pos": "verb" },
+    { "id": "v4", "ko": "오다", "roma": "o-da", "pos": "verb" },
+    { "id": "v5", "ko": "학교", "roma": "hak-gyo", "pos": "noun" },
+    { "id": "v6", "ko": "회사", "roma": "hoe-sa", "pos": "noun" },
+    { "id": "v7", "ko": "도서관", "roma": "do-seo-gwan", "pos": "noun" },
+    { "id": "v8", "ko": "화장실", "roma": "hwa-jang-sil", "pos": "noun" },
+    { "id": "v9", "ko": "영화관", "roma": "yeong-hwa-gwan", "pos": "noun" },
+    { "id": "v10", "ko": "찜질방", "roma": "jjim-jil-bang", "pos": "noun" },
+    { "id": "v11", "ko": "사우나", "roma": "sa-u-na", "pos": "noun" },
+    { "id": "v12", "ko": "목욕탕", "roma": "mo-gyok-tang", "pos": "noun" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "어디 가요?", "roma": "eo-di ga-yo" },
+    { "id": "x2", "ko": "화장실이 어디예요?", "roma": "hwa-jang-si-ri eo-di-ye-yo" },
+    { "id": "x3", "ko": "지금 어디야?", "roma": "ji-geum eo-di-ya" },
+    { "id": "x4", "ko": "집에 가고 싶어요.", "roma": "ji-be ga-go si-peo-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "listen", "day": 19, "audio": "어디에 가요?", "options": ["어디에 가요?", "어디예요?", "언제 가요?"], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 19, "stem": "저는 도서관___ 가요.", "options": ["에", "이", "도"], "answer": 0 },
+    { "id": "r3", "type": "blank", "day": 19, "stem": "세 시___ 만나요.", "options": ["에", "가", "를"], "answer": 0 },
+    { "id": "r4", "type": "choice", "day": 19, "options": ["내일에 가요.", "내일 가요.", "내일을 가요."], "answer": 1 },
+    { "id": "r5", "type": "listen", "day": 19, "audio": "토요일에 찜질방에 가요.", "options": ["토요일에 찜질방에 가요.", "토요일에 도서관에 가요.", "일요일에 찜질방에 가요."], "answer": 0 },
+    { "id": "r6", "type": "choice", "day": 19, "options": [null, null, null], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 19, "options": ["오아요", "와요", "오요"], "answer": 1 },
+    { "id": "r8", "type": "listen", "day": 19, "audio": "열한 시에 린 씨 집에 가요!", "options": [null, null, null], "answer": 0 }
+  ]
+}

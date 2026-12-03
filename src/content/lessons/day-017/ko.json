@@ -1,0 +1,82 @@
+{
+  "day": 17,
+  "unit": 2,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "여보세요? 린 씨, 지금 뭐 해요?", "roma": "yeo-bo-se-yo? rin ssi, ji-geum mwo hae-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "집이에요. 한국어 숙제해요.", "roma": "ji-bi-e-yo. han-gu-geo suk-je-hae-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "지아 씨도 숙제해요?", "roma": "ji-a ssi-do suk-je-hae-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "아니요, 지아 씨는 아직 자요.", "roma": "a-ni-yo, ji-a ssi-neun a-jik ja-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "아, 그래요? 저는 지금 밥 먹어요. 린 씨, 내일은 뭐 해요?", "roma": "a, geu-rae-yo? jeo-neun ji-geum bap meo-geo-yo. rin ssi, nae-i-reun mwo hae-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "내일은 쉬어요. 드라마 봐요.", "roma": "nae-i-reun swi-eo-yo. deu-ra-ma bwa-yo" },
+    { "id": "d7", "speaker": "Minsu", "ko": "그럼 같이 운동해요!", "roma": "geu-reom ga-chi un-dong-hae-yo" },
+    { "id": "d8", "speaker": "Linh", "ko": "운동이요? 좋아요!", "roma": "un-dong-i-yo? jo-a-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "V-아요/어요",
+      "forms": [
+        { "base": "가다", "form": "가요", "roma": "ga-yo" },
+        { "base": "자다", "form": "자요", "roma": "ja-yo" },
+        { "base": "보다", "form": "봐요", "roma": "bwa-yo" },
+        { "base": "먹다", "form": "먹어요", "roma": "meo-geo-yo" },
+        { "base": "읽다", "form": "읽어요", "roma": "il-geo-yo" },
+        { "base": "쉬다", "form": "쉬어요", "roma": "swi-eo-yo" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "지아 씨는 아직 자요.", "roma": "ji-a ssi-neun a-jik ja-yo" },
+        { "id": "g1e2", "ko": "민수 씨는 지금 밥 먹어요.", "roma": "min-su ssi-neun ji-geum bap meo-geo-yo" },
+        { "id": "g1e3", "ko": "지금 뭐 읽어요?", "roma": "ji-geum mwo il-geo-yo" },
+        { "id": "g1e4", "ko": "내일 같이 영화 봐요!", "roma": "nae-il ga-chi yeong-hwa bwa-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "하다 → 해요 (공부해요, 일해요)",
+      "forms": [
+        { "base": "하다", "form": "해요", "roma": "hae-yo" },
+        { "base": "공부하다", "form": "공부해요", "roma": "gong-bu-hae-yo" },
+        { "base": "숙제하다", "form": "숙제해요", "roma": "suk-je-hae-yo" },
+        { "base": "일하다", "form": "일해요", "roma": "il-hae-yo" },
+        { "base": "운동하다", "form": "운동해요", "roma": "un-dong-hae-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "뭐 해요? 공부해요.", "roma": "mwo hae-yo? gong-bu-hae-yo" },
+        { "id": "g2e2", "ko": "수진 씨는 오늘도 일해요.", "roma": "su-jin ssi-neun o-neul-do il-hae-yo" },
+        { "id": "g2e3", "ko": "내일 같이 공부해요!", "roma": "nae-il ga-chi gong-bu-hae-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "뭐 해요?", "roma": "mwo hae-yo", "pos": "expr" },
+    { "id": "v2", "ko": "하다", "roma": "ha-da", "pos": "verb" },
+    { "id": "v3", "ko": "공부하다", "roma": "gong-bu-ha-da", "pos": "verb" },
+    { "id": "v4", "ko": "숙제하다", "roma": "suk-je-ha-da", "pos": "verb" },
+    { "id": "v5", "ko": "일하다", "roma": "il-ha-da", "pos": "verb" },
+    { "id": "v6", "ko": "운동하다", "roma": "un-dong-ha-da", "pos": "verb" },
+    { "id": "v7", "ko": "자다", "roma": "ja-da", "pos": "verb" },
+    { "id": "v8", "ko": "쉬다", "roma": "swi-da", "pos": "verb" },
+    { "id": "v9", "ko": "먹다", "roma": "meok-da", "pos": "verb" },
+    { "id": "v10", "ko": "읽다", "roma": "ik-da", "pos": "verb" },
+    { "id": "v11", "ko": "밥", "roma": "bap", "pos": "noun" },
+    { "id": "v12", "ko": "집", "roma": "jip", "pos": "noun" },
+    { "id": "v13", "ko": "드라마", "roma": "deu-ra-ma", "pos": "noun" },
+    { "id": "v14", "ko": "주말", "roma": "ju-mal", "pos": "noun" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "뭐 해?", "roma": "mwo hae" },
+    { "id": "x2", "ko": "지금 자요?", "roma": "ji-geum ja-yo" },
+    { "id": "x3", "ko": "오늘도 일해요?", "roma": "o-neul-do il-hae-yo" },
+    { "id": "x4", "ko": "주말 잘 보내세요!", "roma": "ju-mal jal bo-nae-se-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "listen", "day": 17, "audio": "지금 뭐 해요?", "options": ["지금 뭐 해요?", "지금 몇 시예요?", "지금 뭐 먹어요?"], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 17, "stem": "저는 지금 밥 ___.", "options": ["먹아요", "먹어요", "먹요"], "answer": 1 },
+    { "id": "r3", "type": "blank", "day": 17, "stem": "린 씨는 한국어 숙제___.", "options": ["하요", "하어요", "해요"], "answer": 2 },
+    { "id": "r4", "type": "choice", "day": 17, "options": [null, null, null], "answer": 0 },
+    { "id": "r5", "type": "choice", "day": 17, "options": ["보어요", "봐요", "보요"], "answer": 1 },
+    { "id": "r6", "type": "listen", "day": 17, "audio": "내일은 쉬어요. 드라마 봐요.", "options": ["내일은 쉬어요. 드라마 봐요.", "내일은 일해요. 드라마 봐요.", "내일은 쉬어요. 영화 봐요."], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 17, "options": ["공부해요.", "세 시예요.", "네, 있어요."], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 17, "options": ["뭐 해?", "뭐 해요?", "뭐예요?"], "answer": 0 }
+  ]
+}
