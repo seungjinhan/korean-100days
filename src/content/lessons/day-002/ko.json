@@ -1,0 +1,89 @@
+{
+  "day": 2,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Linh", "ko": "아, 죄송합니다!", "roma": "a, joe-song-ham-ni-da" },
+    { "id": "d2", "speaker": "Minsu", "ko": "괜찮아요.", "roma": "gwaen-cha-na-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "저기요! 여기요.", "roma": "jeo-gi-yo! yeo-gi-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "아, 감사합니다.", "roma": "a, gam-sa-ham-ni-da" },
+    { "id": "d5", "speaker": "Minsu", "ko": "아니에요.", "roma": "a-ni-e-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "정말 감사합니다.", "roma": "jeong-mal gam-sa-ham-ni-da" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ",
+      "forms": [
+        { "base": "ㄱ", "form": "가", "roma": "ga" },
+        { "base": "ㄴ", "form": "나", "roma": "na" },
+        { "base": "ㄷ", "form": "다", "roma": "da" },
+        { "base": "ㄹ", "form": "라", "roma": "ra" },
+        { "base": "ㅁ", "form": "마", "roma": "ma" },
+        { "base": "ㅂ", "form": "바", "roma": "ba" },
+        { "base": "ㅅ", "form": "사", "roma": "sa" },
+        { "base": "ㅇ", "form": "아", "roma": "a" },
+        { "base": "ㅈ", "form": "자", "roma": "ja" },
+        { "base": "ㅎ", "form": "하", "roma": "ha" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "나무", "roma": "na-mu" },
+        { "id": "g1e2", "ko": "바다", "roma": "ba-da" },
+        { "id": "g1e3", "ko": "고기", "roma": "go-gi" },
+        { "id": "g1e4", "ko": "사자", "roma": "sa-ja" },
+        { "id": "g1e5", "ko": "하루", "roma": "ha-ru" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "-ㅂ니다 / -습니다",
+      "forms": [
+        { "base": "감사하다", "form": "감사합니다", "roma": "gam-sa-ham-ni-da" },
+        { "base": "죄송하다", "form": "죄송합니다", "roma": "joe-song-ham-ni-da" },
+        { "base": "미안하다", "form": "미안합니다", "roma": "mi-an-ham-ni-da" },
+        { "base": "고맙다", "form": "고맙습니다", "roma": "go-map-seum-ni-da" },
+        { "base": "반갑다", "form": "반갑습니다", "roma": "ban-gap-seum-ni-da" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "정말 고맙습니다.", "roma": "jeong-mal go-map-seum-ni-da" },
+        { "id": "g2e2", "ko": "정말 죄송합니다.", "roma": "jeong-mal joe-song-ham-ni-da" },
+        { "id": "g2e3", "ko": "미안합니다.", "roma": "mi-an-ham-ni-da" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "감사합니다", "roma": "gam-sa-ham-ni-da", "pos": "expr" },
+    { "id": "v2", "ko": "고맙습니다", "roma": "go-map-seum-ni-da", "pos": "expr" },
+    { "id": "v3", "ko": "고마워요", "roma": "go-ma-wo-yo", "pos": "expr" },
+    { "id": "v4", "ko": "죄송합니다", "roma": "joe-song-ham-ni-da", "pos": "expr" },
+    { "id": "v5", "ko": "미안합니다", "roma": "mi-an-ham-ni-da", "pos": "expr" },
+    { "id": "v6", "ko": "미안해요", "roma": "mi-an-hae-yo", "pos": "expr" },
+    { "id": "v7", "ko": "괜찮아요", "roma": "gwaen-cha-na-yo", "pos": "expr" },
+    { "id": "v8", "ko": "저기요", "roma": "jeo-gi-yo", "pos": "expr" },
+    { "id": "v9", "ko": "여기요", "roma": "yeo-gi-yo", "pos": "expr" },
+    { "id": "v10", "ko": "아니에요", "roma": "a-ni-e-yo", "pos": "expr" },
+    { "id": "v11", "ko": "정말", "roma": "jeong-mal", "pos": "adv" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "괜찮아요?", "roma": "gwaen-cha-na-yo" },
+    { "id": "x2", "ko": "정말 고마워요.", "roma": "jeong-mal go-ma-wo-yo" },
+    { "id": "x3", "ko": "미안해요.", "roma": "mi-an-hae-yo" },
+    { "id": "x4", "ko": "아니에요, 괜찮아요.", "roma": "a-ni-e-yo, gwaen-cha-na-yo" }
+  ],
+  "review": [
+    {
+      "id": "r1",
+      "type": "listen",
+      "day": 2,
+      "audio": "감사합니다.",
+      "options": ["죄송합니다.", "괜찮아요.", "감사합니다."],
+      "answer": 2
+    },
+    { "id": "r2", "type": "choice", "day": 2, "options": ["감사합니다.", "죄송합니다.", "여기요."], "answer": 1 },
+    { "id": "r3", "type": "choice", "day": 2, "options": ["아니에요.", "저기요.", "죄송합니다."], "answer": 0 },
+    { "id": "r4", "type": "blank", "day": 2, "stem": "감사___.", "options": ["습니다", "아요", "합니다"], "answer": 2 },
+    { "id": "r5", "type": "choice", "day": 2, "options": ["ㅁ", "ㄱ", "ㅅ", "ㄴ"], "answer": 0 },
+    { "id": "r6", "type": "listen", "day": 2, "audio": "바다", "options": ["나무", "바다", "하루", "고기"], "answer": 1 },
+    { "id": "r7", "type": "blank", "day": 2, "stem": "고맙___.", "options": ["합니다", "습니다"], "answer": 1 },
+    { "id": "r8", "type": "choice", "day": 2, "options": [null, null, null, null], "answer": 3 }
+  ]
+}

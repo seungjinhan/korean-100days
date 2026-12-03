@@ -1,0 +1,111 @@
+{
+  "title": "Asking someone's name",
+  "dialogue": {
+    "d1": "What's your name?",
+    "d2": "I'm Linh.",
+    "d3": "Sorry? Linh?",
+    "d4": "Yes, that's right. What's your name?",
+    "d5": "I'm Kim Minsu.",
+    "d6": "Minsu, I look forward to getting to know you."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Aspirated and tense consonants",
+      "explanation": "Korean has three kinds of k, t, p and ch sounds. Plain: ㄱ ㄷ ㅂ ㅈ, which you learned on Day 2. They are soft, with a little air. Aspirated (거센소리): ㅋ ㅌ ㅍ ㅊ. Each one adds a stroke to the plain letter, and you say it with a strong puff of air. Tense (된소리): ㄲ ㄸ ㅃ ㅉ ㅆ. Each one doubles the plain letter. Make your throat tight and let out almost no air. ㅅ has only two kinds: ㅅ and ㅆ. Try this: hold a piece of paper in front of your mouth. With ㅋ it moves a lot, with ㄱ a little, and with ㄲ almost not at all.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "These sounds change the meaning: 달 (moon), 탈 (mask) and 딸 (daughter) are three different words. Listen to the examples many times."
+        },
+        {
+          "kind": "note",
+          "text": "You already know one tense sound: the 씨 in 민수 씨. With ㅋ ㅌ ㅍ ㅊ, you now know all 14 basic consonants, plus the 5 double ones."
+        }
+      ],
+      "examples": {
+        "g1e1": "moon, mask, daughter",
+        "g1e2": "fire, grass, horn",
+        "g1e3": "to sleep, to be cold, to be salty",
+        "g1e4": "to buy, to be cheap"
+      }
+    },
+    "g2": {
+      "meaning": "I am N; it is N",
+      "explanation": "이름이 뭐예요? means \"What is your name?\" 이름 = name, 뭐 = what, and 예요 = is. The 이 after 이름 marks the subject: \"name\" is what the question is about. To answer, say 저는 + your name + 이에요 or 예요. 저는 means \"I\" or \"as for me\". If the name ends in a consonant (it has a 받침), add 이에요: 린 → 린이에요. If it ends in a vowel, add 예요: 민수 → 민수예요. You will study 이에요/예요 more on Day 8.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "With 이에요, the 받침 moves over, as you learned on Day 3: 린이에요 sounds like ri-ni-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "Koreans rarely say \"your\". 이름이 뭐예요? already means \"What is your name?\""
+        },
+        {
+          "kind": "caution",
+          "text": "With older people or in formal places, 이름이 뭐예요? can sound too direct. Look at the polite question in More phrases."
+        }
+      ],
+      "examples": {
+        "g2e1": "I'm Jia.",
+        "g2e2": "I'm Park Jihun.",
+        "g2e3": "What is it?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "name",
+    "v2": "what",
+    "v3": "am, is, are (after a consonant)",
+    "v4": "am, is, are (after a vowel)",
+    "v5": "topic marker (after a vowel): 저는 = as for me, I",
+    "v6": "Mr., Ms. (after a name: 민수 씨)",
+    "v7": "family name",
+    "v8": "name (very polite)",
+    "v9": "who"
+  },
+  "culture": {
+    "title": "How Korean names work",
+    "body": "Most Korean names have three syllables, like 김민수. The family name (성) comes first: 김. The given name comes after it: 민수. Most family names have one syllable, and most given names have two.\n\nA few family names are very common. About one in five Koreans is a 김 (Kim). 이 (Lee) and 박 (Park) come next. Together, these three cover almost half of the country. That is one reason Koreans rarely call people by their family name alone.\n\nSo how should you call someone? With people your age or younger, use the full name or the given name, plus 씨: 김민수 씨 or 민수 씨. Don't call someone you respect 김 씨. It can sound rude. For older people, a teacher or a boss, Koreans use a title instead, like 선생님 (teacher), often with the family name: 김 선생님.\n\nIn Korea, women usually keep their own family name after they marry. Children usually take their father's family name.\n\nWhen you tell a Korean your name, say it slowly. Foreign names are written in Hangul by their sound, so Linh becomes 린 and Tom becomes 톰."
+  },
+  "extra": {
+    "x1": "May I ask your name? Very polite. Use it with older people and customers. 성함 = name (polite).",
+    "x2": "What's your name? Casual: for children, or between young friends. Don't use it with adults you don't know.",
+    "x3": "Who is it? / Who are you? Said at the door, or when a stranger appears. You hear it in dramas all the time.",
+    "x4": "Are you Linh? (lit. \"Linh, right?\") Use it to check someone's name when you meet, for example at a meeting place."
+  },
+  "review": {
+    "r1": {
+      "prompt": "How do you ask \"What is your name?\"",
+      "explanation": "이름이 뭐예요? = What is your name? 이름 = name, 뭐 = what."
+    },
+    "r2": {
+      "prompt": "Fill in the blank: \"I'm Linh.\"",
+      "explanation": "린 ends in a consonant (ㄴ), so add 이에요: 린이에요."
+    },
+    "r3": {
+      "prompt": "Fill in the blank: \"I'm Jia.\"",
+      "explanation": "지아 ends in a vowel, so add 예요: 지아예요."
+    },
+    "r4": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 저는 김민수예요 = I'm Kim Minsu."
+    },
+    "r5": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 딸 (ttal, daughter). ㄸ is tense: a tight throat and almost no air."
+    },
+    "r6": {
+      "prompt": "Which one is a tense (double) consonant?",
+      "explanation": "ㄲ is tense. ㅋ is aspirated (a strong puff of air), and ㄱ is plain."
+    },
+    "r7": {
+      "prompt": "In 김민수, which part is the family name?",
+      "explanation": "The family name comes first: 김. 민수 is the given name."
+    },
+    "r8": {
+      "prompt": "Which one is NOT a polite way to call Kim Minsu?",
+      "explanation": "Family name + 씨 (김 씨) can sound rude. Use 민수 씨 or 김민수 씨."
+    }
+  }
+}

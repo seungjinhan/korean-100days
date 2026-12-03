@@ -1,0 +1,120 @@
+{
+  "title": "Greeting someone for the first time",
+  "dialogue": {
+    "d1": "Hello!",
+    "d2": "Oh, hello.",
+    "d3": "Nice to meet you.",
+    "d4": "Nice to meet you.",
+    "d5": "I look forward to getting to know you.",
+    "d6": "I look forward to it, too."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "How Hangul works: letters make syllable blocks",
+      "explanation": "King Sejong created Hangul in 1443 and gave it to the people in 1446, so that everyone could learn to read. Hangul is an alphabet: each letter is one sound. But Korean does not write the letters in a long line. It puts them together in blocks, and each block is one syllable. A block starts with a consonant, then a vowel. Some blocks also have a consonant at the bottom. Tall vowels like ㅏ go on the right of the consonant. Flat vowels like ㅗ go under it. The table shows how 안녕하세요 is built, block by block.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "The circle ㅇ has no sound at the start of a block. It only fills the empty consonant place, so 아 is just \"a\". At the bottom of a block, ㅇ says \"ng\", as in 안녕 (an-nyeong)."
+        },
+        {
+          "kind": "note",
+          "text": "Each consonant is drawn from the shape of the mouth, tongue or throat when you say it. You will learn the consonants (like ㄴ, ㅎ and ㅅ in the table) on Day 2, and vowels like ㅔ on Day 5."
+        }
+      ],
+      "examples": {
+        "g1e1": "child",
+        "g1e2": "cucumber",
+        "g1e3": "hi (casual)"
+      }
+    },
+    "g2": {
+      "meaning": "The 10 basic vowels",
+      "explanation": "All Korean vowels come from three simple shapes: a dot (ㆍ) for the sky, a flat line (ㅡ) for the earth, and a standing line (ㅣ) for a person. Today the dot is written as a short stroke. Put one short stroke on ㅣ or ㅡ, and you get ㅏ, ㅓ, ㅗ and ㅜ. Add a second short stroke, and a \"y\" sound comes first: ㅑ ya, ㅕ yeo, ㅛ yo, ㅠ yu. Together with ㅡ and ㅣ, these are the 10 basic vowels. A vowel never stands alone in a block, so we write it with the silent ㅇ: 아, 야, 어, 여 and so on.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅓ (eo) and ㅡ (eu) are single sounds. For ㅓ, open your mouth as for \"aw\", but keep your lips relaxed, not round. For ㅡ, say \"oo\" with flat lips, as if you are smiling."
+        },
+        {
+          "kind": "note",
+          "text": "ㅗ and ㅜ need round lips. ㅗ is like a short \"o\" in \"go\". ㅜ is like the \"oo\" in \"moon\"."
+        },
+        {
+          "kind": "caution",
+          "text": "Romanization is only a guide. Always listen to the audio and copy the sound."
+        }
+      ],
+      "examples": {
+        "g2e1": "milk",
+        "g2e2": "fox",
+        "g2e3": "reason",
+        "g2e4": "Ouch!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "hello (polite; any time of day)",
+    "v2": "hi; bye (casual: for friends and children)",
+    "v3": "hello (very formal)",
+    "v4": "oh, ah (a small sound when you notice something)",
+    "v5": "the first time; the beginning",
+    "v6": "nice to meet you (formal; lit. \"I see you for the first time\")",
+    "v7": "well, nicely",
+    "v8": "a request, a favor",
+    "v9": "I look forward to knowing you (lit. \"I ask you to treat me well\")",
+    "v10": "I, me (polite)",
+    "v11": "too, also (after a word: 저도 = me too)",
+    "v12": "from now on"
+  },
+  "culture": {
+    "title": "Bowing when you say hello",
+    "body": "In Korea, people usually bow a little when they say 안녕하세요. The bow shows respect, and it matters as much as the words.\n\nHow deep should you bow? For everyday greetings, a small nod of the head is enough. Use it with neighbors, coworkers and shop staff. At a first meeting, or with a teacher, an older person or a boss, bend a little more from the waist. Very deep bows are for special moments, like a serious apology. On New Year's Day, children kneel and bow all the way to the floor in front of their grandparents. This bow is called 세배.\n\nA few tips: keep your back straight, with your hands at your sides or together in front of you. Look down during the bow, not into the other person's eyes. The younger person usually bows first. In business, people often shake hands and bow a little at the same time. With friends your own age, a smile and 안녕! are enough.\n\n안녕 means \"peace\" or \"being well\". So 안녕하세요? really asks, \"Are you well?\" That is why it is often written with a question mark. You can use it in the morning, the afternoon and the evening. Korean does not need a separate \"good morning\"."
+  },
+  "extra": {
+    "x1": "Hi! / Bye! Casual: only for close friends and children. In dramas, friends say it both when they meet and when they part.",
+    "x2": "Hello. Very formal. You hear it from news anchors and soldiers, and from new workers greeting the boss in office dramas.",
+    "x3": "Me too. A short, polite reply: 저 + 도 + 요.",
+    "x4": "I look forward to working with you from now on. New workers often say this with a bow on their first day. 앞으로 = from now on."
+  },
+  "review": {
+    "r1": {
+      "prompt": "You meet someone for the first time. What do you say first?",
+      "explanation": "안녕하세요? = Hello. You can use it at any time of day."
+    },
+    "r2": {
+      "prompt": "What does 처음 뵙겠습니다 mean?",
+      "options": { "0": "Goodbye.", "1": "Thank you.", "2": "Nice to meet you." },
+      "explanation": "처음 뵙겠습니다 is a formal \"nice to meet you\". You say it only when you meet someone for the first time."
+    },
+    "r3": {
+      "prompt": "Fill in the blank: \"I look forward to it, too.\"",
+      "explanation": "저 + 도 = me too. 저도 잘 부탁드립니다."
+    },
+    "r4": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 잘 부탁드립니다 (I look forward to knowing you). There was no 저도 at the start."
+    },
+    "r5": {
+      "prompt": "Which vowel is read \"o\"?",
+      "explanation": "ㅗ = o. The short stroke is above the flat line. In ㅜ (u), it is below."
+    },
+    "r6": {
+      "prompt": "Listen and choose the word.",
+      "explanation": "우유 (u-yu) = milk."
+    },
+    "r7": {
+      "prompt": "In 아, what does the circle ㅇ do?",
+      "options": {
+        "0": "It says \"ng\".",
+        "1": "Nothing. It is silent and only fills the empty consonant place.",
+        "2": "It says \"h\"."
+      },
+      "explanation": "At the start of a block, ㅇ is silent. At the bottom of a block, it says \"ng\"."
+    },
+    "r8": {
+      "prompt": "How do you read 여우 (fox)?",
+      "explanation": "ㅕ = yeo and ㅜ = u, so 여우 is yeo-u."
+    }
+  }
+}

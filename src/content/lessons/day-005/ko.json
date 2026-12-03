@@ -1,0 +1,79 @@
+{
+  "day": 5,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "린 씨, 안녕하세요!", "roma": "rin ssi, an-nyeong-ha-se-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "아, 민수 씨! 안녕하세요.", "roma": "a, min-su ssi! an-nyeong-ha-se-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "이쪽은 제 친구 지아예요.", "roma": "i-jjo-geun je chin-gu ji-a-ye-yo" },
+    { "id": "d4", "speaker": "Jia", "ko": "안녕하세요. 만나서 반갑습니다.", "roma": "an-nyeong-ha-se-yo. man-na-seo ban-gap-seum-ni-da" },
+    { "id": "d5", "speaker": "Linh", "ko": "저도 만나서 반갑습니다. 저는 린이에요.", "roma": "jeo-do man-na-seo ban-gap-seum-ni-da. jeo-neun ri-ni-e-yo" },
+    { "id": "d6", "speaker": "Jia", "ko": "반가워요, 린 씨.", "roma": "ban-ga-wo-yo, rin ssi" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "ㅐ ㅔ ㅒ ㅖ",
+      "forms": [
+        { "base": "ㅐ (ㅏ + ㅣ)", "form": "애", "roma": "ae" },
+        { "base": "ㅔ (ㅓ + ㅣ)", "form": "에", "roma": "e" },
+        { "base": "ㅒ (ㅑ + ㅣ)", "form": "얘", "roma": "yae" },
+        { "base": "ㅖ (ㅕ + ㅣ)", "form": "예", "roma": "ye" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "개", "roma": "gae" },
+        { "id": "g1e2", "ko": "게", "roma": "ge" },
+        { "id": "g1e3", "ko": "예", "roma": "ye" },
+        { "id": "g1e4", "ko": "얘기", "roma": "yae-gi" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ",
+      "forms": [
+        { "base": "ㅘ (ㅗ + ㅏ)", "form": "와", "roma": "wa" },
+        { "base": "ㅙ (ㅗ + ㅐ)", "form": "왜", "roma": "wae" },
+        { "base": "ㅚ (ㅗ + ㅣ)", "form": "외", "roma": "oe" },
+        { "base": "ㅝ (ㅜ + ㅓ)", "form": "워", "roma": "wo" },
+        { "base": "ㅞ (ㅜ + ㅔ)", "form": "웨", "roma": "we" },
+        { "base": "ㅟ (ㅜ + ㅣ)", "form": "위", "roma": "wi" },
+        { "base": "ㅢ (ㅡ + ㅣ)", "form": "의", "roma": "ui" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "사과", "roma": "sa-gwa" },
+        { "id": "g2e2", "ko": "왜?", "roma": "wae" },
+        { "id": "g2e3", "ko": "회사", "roma": "hoe-sa" },
+        { "id": "g2e4", "ko": "귀", "roma": "gwi" },
+        { "id": "g2e5", "ko": "의사", "roma": "ui-sa" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "만나서 반갑습니다", "roma": "man-na-seo ban-gap-seum-ni-da", "pos": "expr" },
+    { "id": "v2", "ko": "반갑습니다", "roma": "ban-gap-seum-ni-da", "pos": "expr" },
+    { "id": "v3", "ko": "반가워요", "roma": "ban-ga-wo-yo", "pos": "expr" },
+    { "id": "v4", "ko": "반가워", "roma": "ban-ga-wo", "pos": "expr" },
+    { "id": "v5", "ko": "만나다", "roma": "man-na-da", "pos": "verb" },
+    { "id": "v6", "ko": "이쪽", "roma": "i-jjok", "pos": "noun" },
+    { "id": "v7", "ko": "제", "roma": "je", "pos": "other" },
+    { "id": "v8", "ko": "친구", "roma": "chin-gu", "pos": "noun" },
+    { "id": "v9", "ko": "은", "roma": "eun", "pos": "particle" },
+    { "id": "v10", "ko": "다시", "roma": "da-si", "pos": "adv" },
+    { "id": "v11", "ko": "말씀 많이 들었어요", "roma": "mal-sseum ma-ni deu-reo-sseo-yo", "pos": "expr" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "다시 만나서 반가워요.", "roma": "da-si man-na-seo ban-ga-wo-yo" },
+    { "id": "x2", "ko": "만나서 반가웠어요.", "roma": "man-na-seo ban-ga-wo-sseo-yo" },
+    { "id": "x3", "ko": "반가워!", "roma": "ban-ga-wo" },
+    { "id": "x4", "ko": "말씀 많이 들었어요.", "roma": "mal-sseum ma-ni deu-reo-sseo-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 5, "options": ["괜찮아요.", "만나서 반갑습니다.", "죄송합니다."], "answer": 1 },
+    { "id": "r2", "type": "listen", "day": 5, "audio": "반가워요.", "options": ["반가워요.", "반갑습니다.", "고마워요."], "answer": 0 },
+    { "id": "r3", "type": "blank", "day": 5, "stem": "저___ 만나서 반갑습니다.", "options": ["는", "도", "은"], "answer": 1 },
+    { "id": "r4", "type": "choice", "day": 5, "options": [null, null, null, null], "answer": 3 },
+    { "id": "r5", "type": "choice", "day": 5, "options": ["ㅘ", "ㅝ", "ㅚ"], "answer": 0 },
+    { "id": "r6", "type": "listen", "day": 5, "audio": "사과", "options": ["사자", "회사", "사과"], "answer": 2 },
+    { "id": "r7", "type": "choice", "day": 5, "options": ["회사", "반가워요", "개"], "answer": 1 },
+    { "id": "r8", "type": "blank", "day": 5, "stem": "___ 친구예요.", "options": ["제", "저는", "저도"], "answer": 0 }
+  ]
+}

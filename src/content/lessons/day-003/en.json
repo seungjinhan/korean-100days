@@ -1,0 +1,119 @@
+{
+  "title": "Answering yes or no",
+  "dialogue": {
+    "d1": "Do you understand?",
+    "d2": "Yes, I understand.",
+    "d3": "Do you have any questions?",
+    "d4": "No, I don't.",
+    "d5": "Good. There is homework.",
+    "d6": "What? Homework?",
+    "d7": "Yes, homework."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Final consonants (받침): only 7 sounds",
+      "explanation": "A consonant at the bottom of a block is called 받침 (bat-chim). You saw one on Day 1: the ㄴ in 안. Many letters can sit at the bottom, but at the end of a syllable Korean has only 7 sounds: ㄱ (k), ㄴ (n), ㄷ (t), ㄹ (l), ㅁ (m), ㅂ (p) and ㅇ (ng). Other letters change to one of these 7. For example, ㅅ, ㅈ and ㅎ at the bottom all sound like ㄷ (t), so 옷 (clothes) is read ot. The table shows which letters share each sound. You will meet ㅋ, ㅌ, ㅍ, ㅊ, ㄲ and ㅆ on Day 4.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Final ㄱ, ㄷ and ㅂ are not released. Close your throat, tongue or lips and stop, with no puff of air. 집 (house) ends with your lips closed."
+        },
+        {
+          "kind": "note",
+          "text": "When the next block starts with the silent ㅇ, the 받침 moves over and starts that block: 있어요 sounds like 이써요 (i-sseo-yo), and 맞아요 sounds like 마자요 (ma-ja-yo). You will practice this more on Day 6."
+        },
+        {
+          "kind": "note",
+          "text": "ㅎ at the bottom is usually silent before a vowel: 좋아요 sounds like 조아요 (jo-a-yo)."
+        }
+      ],
+      "examples": {
+        "g1e1": "soup",
+        "g1e2": "mountain",
+        "g1e3": "clothes",
+        "g1e4": "water",
+        "g1e5": "night",
+        "g1e6": "house",
+        "g1e7": "river"
+      }
+    },
+    "g2": {
+      "meaning": "There is N / There is no N (I have N / I don't have N)",
+      "explanation": "있어요 means \"there is\" or \"I have\". 없어요 is the opposite: \"there isn't\" or \"I don't have\". Put the thing first: 질문 있어요 = I have a question. To ask, say the same words with a rising voice: 질문 있어요? Then answer 네, 있어요 or 아니요, 없어요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Korean often leaves out \"I\" and \"you\". 질문 있어요? can mean \"Do you have a question?\" or \"I have a question.\" The situation tells you who."
+        },
+        {
+          "kind": "note",
+          "text": "A statement and a question can use the very same words. Only your voice changes: it goes up at the end for a question."
+        }
+      ],
+      "examples": {
+        "g2e1": "Is there any water? / Do you have water?",
+        "g2e2": "Yes, there is.",
+        "g2e3": "There is no homework.",
+        "g2e4": "I have a question."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "yes; Pardon? (네? with a rising voice)",
+    "v2": "no",
+    "v3": "I understand; got it",
+    "v4": "I don't know; I don't understand",
+    "v5": "a question",
+    "v6": "homework",
+    "v7": "there is; (I) have",
+    "v8": "there isn't; (I) don't have",
+    "v9": "good; okay",
+    "v10": "that's right",
+    "v11": "a polite ending you can add to a word: 숙제요? = Homework?"
+  },
+  "culture": {
+    "title": "네 means more than \"yes\"",
+    "body": "네 means \"yes\", but Koreans use it in many other ways too.\n\nFirst, 네 shows that you are listening. When someone talks to you, especially on the phone, you will hear 네, 네 again and again. It does not always mean \"I agree\". It means \"I'm following you. Go on.\" Koreans call this kind of reply 맞장구. If you stay silent, the speaker may think you are not listening.\n\nSecond, 네? with a rising voice means \"Pardon?\" or \"What?\" Use it when you didn't hear, or when you are surprised.\n\nThird, 네 is how you answer when someone calls your name, like \"Here!\" or \"Yes?\" in English.\n\nFourth, 네 can mean \"Okay, I will\" when someone asks you to do something.\n\nOne more thing: in Korean, 네 means \"What you said is right.\" So the answer to a negative question can surprise you. If someone asks 숙제 없어요? (No homework?) and there is none, Koreans say 네, 없어요: \"Right, there isn't.\" In English you would say \"No.\"\n\nYou may also hear 예. It means the same as 네 and sounds a little more formal."
+  },
+  "extra": {
+    "x1": "No, thank you. / No, I'm fine. A polite way to say no when someone offers you something.",
+    "x2": "Right, right! Say it twice to agree strongly. Very common in dramas when friends agree with each other.",
+    "x3": "I'm not sure. A soft way to say you don't know. 잘 = well.",
+    "x4": "Yes, understood. The formal form of 알겠어요. In dramas, workers say it to the boss, and soldiers to their officer."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Your teacher asks 질문 있어요? You have no questions. What do you say?",
+      "explanation": "아니요, 없어요 = No, I don't (have any)."
+    },
+    "r2": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 알겠어요 = I understand."
+    },
+    "r3": {
+      "prompt": "What does 네? (with a rising voice) mean?",
+      "options": { "0": "No.", "1": "Thank you.", "2": "Pardon? / What?" },
+      "explanation": "With a rising voice, 네? asks the person to say it again. It can also show surprise."
+    },
+    "r4": {
+      "prompt": "Fill in the blank: \"There is homework.\"",
+      "explanation": "있어요 = there is. 숙제 있어요 = There is homework."
+    },
+    "r5": {
+      "prompt": "How do you read 옷 (clothes)?",
+      "explanation": "ㅅ at the bottom sounds like ㄷ (t), so 옷 is read ot."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 밥 (bap, rice). It ends with your lips closed."
+    },
+    "r7": {
+      "prompt": "How many final consonant sounds does Korean have?",
+      "explanation": "Only 7: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ."
+    },
+    "r8": {
+      "prompt": "Fill in the blank: \"Yes, I understand.\"",
+      "explanation": "알겠어요 = I understand; got it."
+    }
+  }
+}

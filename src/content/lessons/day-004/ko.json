@@ -1,0 +1,81 @@
+{
+  "day": 4,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "이름이 뭐예요?", "roma": "i-reu-mi mwo-ye-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "저는 린이에요.", "roma": "jeo-neun ri-ni-e-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "네? 린 씨요?", "roma": "ne? rin ssi-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "네, 맞아요. 이름이 뭐예요?", "roma": "ne, ma-ja-yo. i-reu-mi mwo-ye-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "저는 김민수예요.", "roma": "jeo-neun gim-min-su-ye-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "민수 씨, 잘 부탁드립니다.", "roma": "min-su ssi, jal bu-tak-deu-rim-ni-da" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "ㅋ ㅌ ㅍ ㅊ / ㄲ ㄸ ㅃ ㅉ ㅆ",
+      "forms": [
+        { "base": "ㄱ · ㅋ · ㄲ", "form": "가 · 카 · 까", "roma": "ga · ka · kka" },
+        { "base": "ㄷ · ㅌ · ㄸ", "form": "다 · 타 · 따", "roma": "da · ta · tta" },
+        { "base": "ㅂ · ㅍ · ㅃ", "form": "바 · 파 · 빠", "roma": "ba · pa · ppa" },
+        { "base": "ㅈ · ㅊ · ㅉ", "form": "자 · 차 · 짜", "roma": "ja · cha · jja" },
+        { "base": "ㅅ · ㅆ", "form": "사 · 싸", "roma": "sa · ssa" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "달, 탈, 딸", "roma": "dal, tal, ttal" },
+        { "id": "g1e2", "ko": "불, 풀, 뿔", "roma": "bul, pul, ppul" },
+        { "id": "g1e3", "ko": "자다, 차다, 짜다", "roma": "ja-da, cha-da, jja-da" },
+        { "id": "g1e4", "ko": "사다, 싸다", "roma": "sa-da, ssa-da" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N이에요 / N예요",
+      "forms": [
+        { "base": "린", "form": "린이에요", "roma": "ri-ni-e-yo" },
+        { "base": "지훈", "form": "지훈이에요", "roma": "ji-hu-ni-e-yo" },
+        { "base": "민수", "form": "민수예요", "roma": "min-su-ye-yo" },
+        { "base": "지아", "form": "지아예요", "roma": "ji-a-ye-yo" },
+        { "base": "뭐", "form": "뭐예요", "roma": "mwo-ye-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "저는 지아예요.", "roma": "jeo-neun ji-a-ye-yo" },
+        { "id": "g2e2", "ko": "저는 박지훈이에요.", "roma": "jeo-neun bak-ji-hu-ni-e-yo" },
+        { "id": "g2e3", "ko": "뭐예요?", "roma": "mwo-ye-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "이름", "roma": "i-reum", "pos": "noun" },
+    { "id": "v2", "ko": "뭐", "roma": "mwo", "pos": "noun" },
+    { "id": "v3", "ko": "이에요", "roma": "i-e-yo", "pos": "other" },
+    { "id": "v4", "ko": "예요", "roma": "ye-yo", "pos": "other" },
+    { "id": "v5", "ko": "는", "roma": "neun", "pos": "particle" },
+    { "id": "v6", "ko": "씨", "roma": "ssi", "pos": "noun" },
+    { "id": "v7", "ko": "성", "roma": "seong", "pos": "noun" },
+    { "id": "v8", "ko": "성함", "roma": "seong-ham", "pos": "noun" },
+    { "id": "v9", "ko": "누구", "roma": "nu-gu", "pos": "noun" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "성함이 어떻게 되세요?", "roma": "seong-ha-mi eo-tteo-ke doe-se-yo" },
+    { "id": "x2", "ko": "이름이 뭐야?", "roma": "i-reu-mi mwo-ya" },
+    { "id": "x3", "ko": "누구세요?", "roma": "nu-gu-se-yo" },
+    { "id": "x4", "ko": "린 씨 맞아요?", "roma": "rin ssi ma-ja-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 4, "options": ["누구세요?", "저는 민수예요.", "이름이 뭐예요?"], "answer": 2 },
+    { "id": "r2", "type": "blank", "day": 4, "stem": "저는 린___.", "options": ["이에요", "예요"], "answer": 0 },
+    { "id": "r3", "type": "blank", "day": 4, "stem": "저는 지아___.", "options": ["이에요", "예요"], "answer": 1 },
+    {
+      "id": "r4",
+      "type": "listen",
+      "day": 4,
+      "audio": "저는 김민수예요.",
+      "options": ["저는 민수예요.", "저는 린이에요.", "저는 김지훈이에요.", "저는 김민수예요."],
+      "answer": 3
+    },
+    { "id": "r5", "type": "listen", "day": 4, "audio": "딸", "options": ["탈", "딸", "달"], "answer": 1 },
+    { "id": "r6", "type": "choice", "day": 4, "options": ["ㄲ", "ㅋ", "ㄱ"], "answer": 0 },
+    { "id": "r7", "type": "choice", "day": 4, "options": ["민", "김", "수", "민수"], "answer": 1 },
+    { "id": "r8", "type": "choice", "day": 4, "options": ["민수 씨", "김민수 씨", "김 씨"], "answer": 2 }
+  ]
+}

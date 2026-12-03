@@ -1,0 +1,112 @@
+{
+  "title": "Nice to meet you",
+  "dialogue": {
+    "d1": "Hello, Linh!",
+    "d2": "Oh, Minsu! Hello.",
+    "d3": "This is my friend Jia.",
+    "d4": "Hello. Nice to meet you.",
+    "d5": "Nice to meet you, too. I'm Linh.",
+    "d6": "Good to meet you, Linh."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Vowels with ㅣ added: ㅐ ㅔ ㅒ ㅖ",
+      "explanation": "Korean makes more vowels by joining the basic ones. Add ㅣ to ㅏ, and you get ㅐ (ae). Add ㅣ to ㅓ, and you get ㅔ (e). With the y-vowels, ㅑ + ㅣ = ㅒ (yae) and ㅕ + ㅣ = ㅖ (ye). You already know some of them: 네 (yes), the 세 in 안녕하세요, the 예 in 뭐예요, and the 제 in 제 친구.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Today most Koreans say ㅐ and ㅔ the same way, like the \"e\" in \"bed\". So 개 (dog) and 게 (crab) sound alike. The situation tells you which word it is, but you still need to learn the spelling."
+        },
+        {
+          "kind": "note",
+          "text": "ㅒ and ㅖ also sound alike: \"ye\", as in \"yes\". After a consonant, ㅖ is often said like ㅔ."
+        }
+      ],
+      "examples": {
+        "g1e1": "dog",
+        "g1e2": "crab",
+        "g1e3": "yes (formal)",
+        "g1e4": "a talk, a story"
+      }
+    },
+    "g2": {
+      "meaning": "Vowels that glide: ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ",
+      "explanation": "When ㅗ or ㅜ joins another vowel, the two sounds glide into one, with a \"w\" at the start. ㅗ + ㅏ = ㅘ (wa), ㅗ + ㅐ = ㅙ (wae), ㅗ + ㅣ = ㅚ (oe), ㅜ + ㅓ = ㅝ (wo), ㅜ + ㅔ = ㅞ (we), ㅜ + ㅣ = ㅟ (wi). The last one is ㅡ + ㅣ = ㅢ (ui): say ㅡ and slide quickly to ㅣ. You know some already: 뭐 (what), 죄송합니다, 괜찮아요, and 반가워요 from today's dialogue.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㅙ, ㅚ and ㅞ sound almost the same in everyday speech, like the \"we\" in \"wet\". ㅚ is written oe, but don't say o + e. Learn the spelling with each word."
+        },
+        {
+          "kind": "note",
+          "text": "ㅢ changes with its place. At the start of a word, it is ui: 의사 (ui-sa). After a consonant, it sounds like ㅣ: 희 sounds like 히. As the small word 의 (of), it often sounds like 에."
+        }
+      ],
+      "examples": {
+        "g2e1": "apple",
+        "g2e2": "Why?",
+        "g2e3": "company",
+        "g2e4": "ear",
+        "g2e5": "doctor"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "Nice to meet you. (lit. \"Meeting you, I'm glad.\")",
+    "v2": "(I'm) glad to see you (formal)",
+    "v3": "nice to meet you; good to see you (polite, softer)",
+    "v4": "good to see you (casual: for friends)",
+    "v5": "to meet",
+    "v6": "this way; this person (polite, when you introduce someone)",
+    "v7": "my (polite)",
+    "v8": "friend",
+    "v9": "topic marker (after a consonant): 이쪽은 = this person (is)",
+    "v10": "again",
+    "v11": "I've heard a lot about you."
+  },
+  "culture": {
+    "title": "Questions Koreans ask at a first meeting",
+    "body": "After 만나서 반갑습니다, a Korean may ask you some questions that feel very personal. Don't be surprised. They are a normal way to get to know you.\n\nThe most common ones are: Where are you from? (어느 나라 사람이에요?) What do you do? (무슨 일 하세요?) How old are you? (몇 살이에요?) Some people also ask if you are married.\n\nWhy ask about age? In Korean, age decides how people talk to each other. Someone who is even one year older gets more polite speech, and is often called by a title like 언니 or 형 (older sister, older brother) instead of by name. So people want to know your age early, to choose the right words. Some ask for your year of birth instead.\n\nYou don't have to answer everything. A smile and a short answer are fine. If you don't want to say your age, you can laugh and say it's a secret. You can also ask the same question back. It shows interest and keeps the talk going.\n\nOne more common question is 밥 먹었어요? (Have you eaten?) It is often just a friendly greeting, like \"How are you?\" It is not always an invitation to eat."
+  },
+  "extra": {
+    "x1": "Nice to see you again. For someone you have met before. 다시 = again.",
+    "x2": "It was nice to meet you. Say it when you leave. 반가웠어요 is the past form of 반가워요.",
+    "x3": "Good to see you! Casual: between friends. In dramas, old friends say it with a big smile.",
+    "x4": "I've heard a lot about you. A polite set phrase. In dramas, you hear it when someone meets a partner's family or a new boss. Learn it as one chunk."
+  },
+  "review": {
+    "r1": {
+      "prompt": "You meet someone new. How do you say \"Nice to meet you\"?",
+      "explanation": "만나서 반갑습니다 = Nice to meet you."
+    },
+    "r2": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 반가워요, the softer form of 반갑습니다."
+    },
+    "r3": {
+      "prompt": "Fill in the blank: \"Nice to meet you, too.\"",
+      "explanation": "저 + 도 = me too. 저도 만나서 반갑습니다."
+    },
+    "r4": {
+      "prompt": "What does 이쪽은 제 친구 지아예요 mean?",
+      "options": { "0": "I am Jia.", "1": "Jia is my teacher.", "2": "Where is Jia?", "3": "This is my friend Jia." },
+      "explanation": "이쪽 = this person, 제 = my, 친구 = friend."
+    },
+    "r5": {
+      "prompt": "ㅗ + ㅏ makes which vowel?",
+      "explanation": "ㅗ + ㅏ = ㅘ (wa), as in 사과 (apple)."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 사과 (sa-gwa, apple)."
+    },
+    "r7": {
+      "prompt": "Which word has the vowel ㅝ?",
+      "explanation": "반가워요 has 워 (wo): ㅜ + ㅓ."
+    },
+    "r8": {
+      "prompt": "Fill in the blank: \"This is my friend.\"",
+      "explanation": "제 = my (polite). 제 친구예요 = (This is) my friend."
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Saying thank you and sorry",
+  "dialogue": {
+    "d1": "Oh, I'm sorry!",
+    "d2": "That's okay.",
+    "d3": "Excuse me! Here you are. (He hands back something she dropped.)",
+    "d4": "Oh, thank you.",
+    "d5": "Not at all.",
+    "d6": "Thank you so much."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Basic consonants",
+      "explanation": "Korean has 14 basic consonants. Five key shapes copy the mouth when you make the sound. ㄱ shows the back of the tongue rising to touch the top of the mouth. ㄴ shows the tip of the tongue touching the gums behind the upper teeth. ㅁ is the shape of the mouth. ㅅ is the shape of a tooth. ㅇ is the round throat. Other letters add a stroke to these shapes for a stronger sound: ㄴ becomes ㄷ, ㅁ becomes ㅂ, ㅅ becomes ㅈ, and ㅇ gets strokes on top to become ㅎ. ㄹ has its own shape. Today you learn the 10 plain consonants in the table. The other four, ㅋ ㅌ ㅍ ㅊ, come on Day 4. To read a consonant, put a vowel with it: ㄱ + ㅏ = 가 (ga).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "ㄱ, ㄷ, ㅂ and ㅈ are soft sounds. At the start of a word they are close to k, t, p and ch, with only a little air. Between vowels they sound like g, d, b and j. Listen to 고기 (meat): the first ㄱ is lighter than the second. The romanization writes g, d, b, j in both places."
+        },
+        {
+          "kind": "note",
+          "text": "ㄹ is between r and l. Between vowels it is a quick tap of the tongue, like the \"tt\" in American English \"better\". At the end of a syllable it is l."
+        },
+        {
+          "kind": "note",
+          "text": "ㅅ before ㅣ sounds like \"sh\": 시 is close to \"shi\"."
+        }
+      ],
+      "examples": {
+        "g1e1": "tree",
+        "g1e2": "sea",
+        "g1e3": "meat",
+        "g1e4": "lion",
+        "g1e5": "one day"
+      }
+    },
+    "g2": {
+      "meaning": "The formal polite ending",
+      "explanation": "Look at today's phrases: 감사합니다 and 죄송합니다. From Day 1, you also know 처음 뵙겠습니다 and 잘 부탁드립니다. They all end in -ㅂ니다 or -습니다. This is the formal polite ending. Use it with strangers, at work, in shops and in public. If the word ends in a vowel, add ㅂ니다, and the ㅂ goes under the last block: 감사하 + ㅂ니다 = 감사합니다. If it ends in a consonant, add 습니다: 고맙 + 습니다 = 고맙습니다. For now, learn these phrases as whole chunks. The rule will help you later.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "The ㅂ in 합니다 is said like ㅁ, because ㄴ comes right after it. So 감사합니다 sounds like gam-sa-ham-ni-da, and 습니다 sounds like seum-ni-da."
+        },
+        {
+          "kind": "note",
+          "text": "Words that end in -요, like 괜찮아요 and 고마워요, are also polite, but softer and more everyday. Both styles are safe with people you don't know."
+        }
+      ],
+      "examples": {
+        "g2e1": "Thank you so much.",
+        "g2e2": "I'm really sorry.",
+        "g2e3": "I'm sorry."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "thank you (formal)",
+    "v2": "thank you (formal; a native Korean word)",
+    "v3": "thanks (polite, softer)",
+    "v4": "I'm sorry (formal, very polite)",
+    "v5": "I'm sorry (formal, a little less humble than 죄송합니다)",
+    "v6": "sorry (polite, softer)",
+    "v7": "it's okay; I'm fine",
+    "v8": "excuse me (to get someone's attention)",
+    "v9": "here you are; over here",
+    "v10": "not at all; it's nothing (a reply to thanks)",
+    "v11": "really, truly"
+  },
+  "culture": {
+    "title": "Thank you and sorry, many times a day",
+    "body": "Koreans say 감사합니다 many times a day: to shop staff, to the taxi driver, to the person who holds the door. Some people even say it to the bus driver when they get off. When you pay in a shop, the staff say 감사합니다, and you can say it back.\n\n감사합니다 and 고맙습니다 both mean \"thank you\", and both are polite. 감사합니다 comes from Chinese characters and sounds a little more formal. 고맙습니다 is a native Korean word and sounds a little warmer. You can use either one.\n\nFor apologies, think about the person. 죄송합니다 is the safest: use it with strangers, older people, customers and your boss. 미안해요 is for small mistakes with people you know. Koreans often bow a little when they apologize. For a big mistake, they bow deeply and say it again: 정말 죄송합니다.\n\nPeople also say sorry for small things that are not really their fault, like standing in someone's way. It keeps things smooth and friendly.\n\nWith very close friends and family, it is different. Too many words of thanks can sound distant. Close friends often show thanks with actions instead, for example by paying for the next meal."
+  },
+  "extra": {
+    "x1": "Are you okay? Say it with a rising voice. In dramas, you hear it when someone falls down or looks sad.",
+    "x2": "Thank you so much. Warm and friendly. 고마워요 is softer than 고맙습니다.",
+    "x3": "I'm sorry. Softer than 죄송합니다. For small mistakes, with people you know.",
+    "x4": "No, no, it's fine. A kind reply when someone thanks you or says sorry."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 감사합니다 = thank you."
+    },
+    "r2": {
+      "prompt": "You bump into someone on the street. What do you say?",
+      "explanation": "죄송합니다 = I'm sorry. It is the safest apology with people you don't know."
+    },
+    "r3": {
+      "prompt": "Someone says 감사합니다 to you. What is a kind reply?",
+      "explanation": "아니에요 = not at all. It is a modest reply to thanks."
+    },
+    "r4": {
+      "prompt": "Fill in the blank: \"Thank you.\"",
+      "explanation": "감사하 + ㅂ니다 = 감사합니다."
+    },
+    "r5": {
+      "prompt": "Which letter has the shape of the mouth?",
+      "explanation": "ㅁ is the shape of the mouth. ㅅ is a tooth, and ㄱ and ㄴ show the tongue."
+    },
+    "r6": {
+      "prompt": "Listen and choose the word.",
+      "explanation": "바다 (ba-da) = sea."
+    },
+    "r7": {
+      "prompt": "Fill in the blank: \"Thank you.\"",
+      "explanation": "고맙 ends in a consonant (ㅂ), so add 습니다: 고맙습니다."
+    },
+    "r8": {
+      "prompt": "What does 괜찮아요 mean?",
+      "options": { "0": "Thank you.", "1": "Excuse me.", "2": "Here you are.", "3": "It's okay." },
+      "explanation": "괜찮아요 = it's okay. With a rising voice, 괜찮아요? asks \"Are you okay?\""
+    }
+  }
+}

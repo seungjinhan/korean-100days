@@ -1,0 +1,80 @@
+{
+  "day": 3,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Jia", "ko": "알겠어요?", "roma": "al-ge-sseo-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "네, 알겠어요.", "roma": "ne, al-ge-sseo-yo" },
+    { "id": "d3", "speaker": "Jia", "ko": "질문 있어요?", "roma": "jil-mun i-sseo-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "아니요, 없어요.", "roma": "a-ni-yo, eop-seo-yo" },
+    { "id": "d5", "speaker": "Jia", "ko": "좋아요. 숙제 있어요.", "roma": "jo-a-yo. suk-je i-sseo-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "네? 숙제요?", "roma": "ne? suk-je-yo" },
+    { "id": "d7", "speaker": "Jia", "ko": "네, 숙제요.", "roma": "ne, suk-je-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "받침: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ",
+      "forms": [
+        { "base": "ㄱ (ㄲ ㅋ)", "form": "악", "roma": "ak" },
+        { "base": "ㄴ", "form": "안", "roma": "an" },
+        { "base": "ㄷ (ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ)", "form": "앋", "roma": "at" },
+        { "base": "ㄹ", "form": "알", "roma": "al" },
+        { "base": "ㅁ", "form": "암", "roma": "am" },
+        { "base": "ㅂ (ㅍ)", "form": "압", "roma": "ap" },
+        { "base": "ㅇ", "form": "앙", "roma": "ang" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "국", "roma": "guk" },
+        { "id": "g1e2", "ko": "산", "roma": "san" },
+        { "id": "g1e3", "ko": "옷", "roma": "ot" },
+        { "id": "g1e4", "ko": "물", "roma": "mul" },
+        { "id": "g1e5", "ko": "밤", "roma": "bam" },
+        { "id": "g1e6", "ko": "집", "roma": "jip" },
+        { "id": "g1e7", "ko": "강", "roma": "gang" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N 있어요 / N 없어요",
+      "forms": [
+        { "base": "있다", "form": "있어요", "roma": "i-sseo-yo" },
+        { "base": "없다", "form": "없어요", "roma": "eop-seo-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "물 있어요?", "roma": "mul i-sseo-yo" },
+        { "id": "g2e2", "ko": "네, 있어요.", "roma": "ne, i-sseo-yo" },
+        { "id": "g2e3", "ko": "숙제 없어요.", "roma": "suk-je eop-seo-yo" },
+        { "id": "g2e4", "ko": "저 질문 있어요.", "roma": "jeo jil-mun i-sseo-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "네", "roma": "ne", "pos": "expr" },
+    { "id": "v2", "ko": "아니요", "roma": "a-ni-yo", "pos": "expr" },
+    { "id": "v3", "ko": "알겠어요", "roma": "al-ge-sseo-yo", "pos": "expr" },
+    { "id": "v4", "ko": "모르겠어요", "roma": "mo-reu-ge-sseo-yo", "pos": "expr" },
+    { "id": "v5", "ko": "질문", "roma": "jil-mun", "pos": "noun" },
+    { "id": "v6", "ko": "숙제", "roma": "suk-je", "pos": "noun" },
+    { "id": "v7", "ko": "있어요", "roma": "i-sseo-yo", "pos": "adj" },
+    { "id": "v8", "ko": "없어요", "roma": "eop-seo-yo", "pos": "adj" },
+    { "id": "v9", "ko": "좋아요", "roma": "jo-a-yo", "pos": "adj" },
+    { "id": "v10", "ko": "맞아요", "roma": "ma-ja-yo", "pos": "verb" },
+    { "id": "v11", "ko": "요", "roma": "yo", "pos": "particle" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "아니요, 괜찮아요.", "roma": "a-ni-yo, gwaen-cha-na-yo" },
+    { "id": "x2", "ko": "맞아요, 맞아요.", "roma": "ma-ja-yo, ma-ja-yo" },
+    { "id": "x3", "ko": "잘 모르겠어요.", "roma": "jal mo-reu-ge-sseo-yo" },
+    { "id": "x4", "ko": "네, 알겠습니다.", "roma": "ne, al-get-seum-ni-da" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 3, "options": ["네, 있어요.", "아니요, 없어요.", "네, 알겠어요."], "answer": 1 },
+    { "id": "r2", "type": "listen", "day": 3, "audio": "알겠어요.", "options": ["알겠어요.", "없어요.", "있어요."], "answer": 0 },
+    { "id": "r3", "type": "choice", "day": 3, "options": [null, null, null], "answer": 2 },
+    { "id": "r4", "type": "blank", "day": 3, "stem": "숙제 ___.", "options": ["없어요", "있어요", "좋아요"], "answer": 1 },
+    { "id": "r5", "type": "choice", "day": 3, "options": ["ot", "os", "o-seu"], "answer": 0 },
+    { "id": "r6", "type": "listen", "day": 3, "audio": "밥", "options": ["밤", "방", "밥"], "answer": 2 },
+    { "id": "r7", "type": "choice", "day": 3, "options": ["5", "7", "10", "14"], "answer": 1 },
+    { "id": "r8", "type": "blank", "day": 3, "stem": "네, ___.", "options": ["맞아요", "없어요", "알겠어요"], "answer": 2 }
+  ]
+}
