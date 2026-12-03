@@ -1,6 +1,8 @@
 // Language picker (Atlas: language-picker + radio-group). One radio group of the 8 native names, in the header
-// dialog and inline on the welcome page. Arrow keys only move the selection. A pointer tap navigates at once;
-// on the keyboard Enter or Space confirms through a form submit.
+// dialog and inline on the welcome page. Arrow keys only move the selection. Any other click on a radio (mouse, touch,
+// or a screen-reader activation, which sends a click with no pointer or key event) navigates at once; browsers also fire
+// a click after an arrow key changes the selection, so a keydown flag skips exactly that one. Enter or Space confirms
+// through a form submit.
 import { isLang } from "../i18n/langs";
 import { loadProgress, saveProgress, setLang } from "../lib/progress";
 
@@ -12,24 +14,23 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
 
   const btn = root.querySelector<HTMLElement>(".lang-btn");
   const dlg = root.querySelector<HTMLDialogElement>("#lang-dialog");
-  let pointer = false;
+  let arrowNav = false; // an arrow key moved the selection; the click the browser fires next is not a choice
 
   const go = (radio: HTMLInputElement) => {
+    const lang = radio.value;
+    // Remember the choice before leaving; the 8 URLs and the stored value are unchanged.
+    if (isLang(lang)) saveProgress(setLang(loadProgress(), lang));
     // The current language: nothing to load, so just close the dialog.
     if (dlg?.hasAttribute("open") && radio.hasAttribute("checked")) {
       dlg.close();
       return;
     }
-    const lang = radio.value;
-    // Remember the choice before leaving; the 8 URLs and the stored value are unchanged.
-    if (isLang(lang)) saveProgress(setLang(loadProgress(), lang));
     navigate(radio.dataset.href!);
   };
 
-  form.addEventListener("pointerdown", () => (pointer = true), true);
   form.addEventListener("keydown", (e) => {
-    pointer = false;
     const k = (e as KeyboardEvent).key;
+    if (isRadio(e.target) && (k === "ArrowUp" || k === "ArrowDown" || k === "ArrowLeft" || k === "ArrowRight")) arrowNav = true;
     if ((k === "Enter" || k === " ") && isRadio(e.target)) {
       e.preventDefault(); // Space would only re-check; confirm instead
       e.target.checked = true;
@@ -37,10 +38,16 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
     }
   });
   form.addEventListener("keyup", (e) => {
+    arrowNav = false;
     if ((e as KeyboardEvent).key === " ") e.preventDefault();
   });
   form.addEventListener("click", (e) => {
-    if (pointer && isRadio(e.target)) go(e.target);
+    if (!isRadio(e.target)) return;
+    if (arrowNav) {
+      arrowNav = false;
+      return;
+    }
+    go(e.target);
   });
   form.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -53,7 +60,7 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
 
   btn.addEventListener("click", () => {
     // Open on the current language (the one rendered checked), even if an earlier arrow press moved the selection.
-    pointer = false; // a screen-reader activation must not take a stale pointer path
+    arrowNav = false; // a stale flag must never swallow a later activation
     for (const r of radios()) r.checked = r === initial;
     dlg.showModal();
     initial?.focus(); // showModal focuses the first radio
@@ -66,7 +73,7 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
   });
   dlg.addEventListener("close", () => {
-    pointer = false;
+    arrowNav = false;
     btn.focus();
   });
   // Back/forward cache restores the page as it was left: do not show a stale open dialog.

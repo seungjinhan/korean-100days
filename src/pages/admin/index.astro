@@ -296,6 +296,10 @@ const LANG_KO: Record<string, string> = {
     background: var(--color-danger);
     color: var(--color-on-accent);
   }
+  .btn--danger:active:not(:disabled):not([aria-disabled="true"]) {
+    background: var(--color-danger); /* keep the danger pair: the accent press fill would drop on-accent contrast */
+    color: var(--color-on-accent);
+  }
   .btn[aria-busy="true"],
   .btn[aria-disabled="true"] {
     border-color: var(--color-border);

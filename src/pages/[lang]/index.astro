@@ -240,7 +240,8 @@ const day1 = titles[1];
     background: var(--color-surface);
   }
   .today__action:active {
-    opacity: 0.85;
+    background: var(--hero-btn-ink);
+    color: var(--hero-btn-bg); /* inverted pair: same contrast as the resting button */
   }
   .sections__link[aria-current="step"] {
     border-color: var(--color-accent);

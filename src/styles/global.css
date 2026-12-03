@@ -168,6 +168,10 @@ main:focus {
 .btn:active:not(:disabled):not([aria-disabled="true"]) {
   background: color-mix(in srgb, var(--color-accent), var(--color-ink) 22%);
 }
+.btn--quiet:active:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
 .btn:disabled {
   border-color: var(--color-border);
   background: var(--color-surface);
@@ -186,6 +190,8 @@ main:focus {
   .today__action:active,
   .theme-btn:active,
   .theme-close:active,
+  .lang-btn:active,
+  .lang-close:active,
   .pg:active:not(:disabled) {
     transform: scale(0.98);
   }

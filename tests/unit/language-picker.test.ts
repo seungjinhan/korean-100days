@@ -100,13 +100,47 @@ describe("language picker", () => {
     expect(t.dlg.hasAttribute("open")).toBe(false);
   });
 
-  it("clears the pointer flag when the dialog opens", () => {
+  it("a click with no preceding pointerdown or keydown (screen-reader activation) navigates", () => {
     const t = setup();
-    t.form.dispatchEvent(t.ev("pointerdown"));
     t.btn.dispatchEvent(t.ev("click"));
     t.radio("vi").checked = true;
-    t.radio("vi").dispatchEvent(t.ev("click")); // no pointerdown since opening: not a pointer path
+    t.radio("vi").dispatchEvent(t.ev("click"));
+    expect(t.nav).toEqual(["/base/vi/page/"]);
+  });
+
+  it("an arrow keydown's synthetic click does not navigate, but a later plain click does", () => {
+    const t = setup();
+    t.btn.dispatchEvent(t.ev("click"));
+    arrowTo(t, "vi");
     expect(t.nav).toEqual([]);
+    t.radio("ja").checked = true;
+    t.radio("ja").dispatchEvent(t.ev("click"));
+    expect(t.nav).toEqual(["/base/ja/page/"]);
+  });
+
+  it("a stale arrow flag is cleared by keyup and by reopening the dialog", () => {
+    const t = setup();
+    t.btn.dispatchEvent(t.ev("click"));
+    t.radio("en").dispatchEvent(t.ev("keydown", { key: "ArrowDown" }));
+    t.radio("en").dispatchEvent(t.ev("keyup", { key: "ArrowDown" }));
+    t.radio("vi").dispatchEvent(t.ev("click"));
+    expect(t.nav).toEqual(["/base/vi/page/"]);
+    const u = setup();
+    u.btn.dispatchEvent(u.ev("click"));
+    u.radio("en").dispatchEvent(u.ev("keydown", { key: "ArrowDown" }));
+    u.dlg.close();
+    u.btn.dispatchEvent(u.ev("click"));
+    u.radio("ja").dispatchEvent(u.ev("click"));
+    expect(u.nav).toEqual(["/base/ja/page/"]);
+  });
+
+  it("choosing the current language saves it before closing", () => {
+    const t = setup();
+    t.store[STORAGE_KEY] = JSON.stringify({ lang: "vi" });
+    t.btn.dispatchEvent(t.ev("click"));
+    t.radio("en").dispatchEvent(t.ev("click"));
+    expect(t.nav).toEqual([]);
+    expect(JSON.parse(t.store[STORAGE_KEY]).lang).toBe("en");
   });
 
   it("closes an open dialog when the page is restored from the back/forward cache", () => {

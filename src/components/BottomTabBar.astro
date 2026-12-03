@@ -80,6 +80,9 @@ const home = altLangPath(import.meta.env.BASE_URL, lang);
   a:active {
     background: var(--color-surface);
   }
+  a[aria-current="page"]:active {
+    background: transparent; /* accent on surface is 4.36:1 in hanji-dark; keep the unpressed pair */
+  }
   a[aria-current="page"] {
     color: var(--color-accent);
     font-weight: 700;

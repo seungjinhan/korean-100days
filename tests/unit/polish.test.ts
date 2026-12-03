@@ -29,6 +29,17 @@ describe("hallmark polish: global.css", () => {
     expect(css).toMatch(/\n\.pg:active:not\(:disabled\):not\(\[aria-current\]\)\s*\{/);
     expect(css).not.toMatch(/transition:\s*all/);
   });
+  it("pressed quiet buttons keep ink on surface, declared after .btn:active", () => {
+    const base = css.indexOf('.btn:active:not(:disabled):not([aria-disabled="true"])');
+    const quiet = css.search(/\n\.btn--quiet:active:not\(:disabled\):not\(\[aria-disabled="true"\]\)\s*\{[^}]*surface[^}]*ink/);
+    expect(base).toBeGreaterThan(-1);
+    expect(quiet).toBeGreaterThan(base);
+    expect(css).toMatch(/\.lang-btn:active,\s*\.lang-close:active/);
+  });
+  it("pressed admin danger buttons keep the danger fill, declared after .btn:active", () => {
+    const admin = readFileSync("src/pages/admin/index.astro", "utf8");
+    expect(admin).toMatch(/\.btn--danger:active:not\(:disabled\):not\(\[aria-disabled="true"\]\)\s*\{[^}]*var\(--color-danger\)/);
+  });
 });
 
 describe("hallmark polish: theme swatches", () => {
