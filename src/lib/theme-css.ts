@@ -11,6 +11,17 @@ const SHADOW: Record<Theme, Record<Mode, string>> = {
   hanji: { light: "0 1px 0 rgb(28 37 65/.12)", dark: "0 1px 0 rgb(0 0 0/.5)" },
 };
 
+/** One faint atmosphere per theme (body background-image). Noise is neutral: its alpha is <= 6%, so the plain bg token stays the contrast reference. */
+const grain = (freq: string, alpha: number, light: boolean) =>
+  `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='${freq}' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 ${light ? 0 : 1} 0 0 0 0 ${light ? 0 : 1} 0 0 0 0 ${light ? 0 : 1} 0 0 0 ${alpha} 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`;
+const wash = (pct: number) =>
+  `radial-gradient(ellipse 120% 60% at 50% 0%,color-mix(in srgb,var(--color-accent) ${pct}%,transparent),transparent)`;
+const TEXTURE: Record<Theme, Record<Mode, string>> = {
+  hanji: { light: grain(".02 .9", 0.06, true), dark: grain(".02 .9", 0.04, false) },
+  paper: { light: grain(".8", 0.06, true), dark: grain(".8", 0.035, false) },
+  sky: { light: wash(6), dark: wash(8) },
+};
+
 /** `heroBtnInk` -> `--hero-btn-ink`, `onAccent` -> `--color-on-accent`. */
 const varName = (key: string) =>
   `--${key.startsWith("hero") ? "" : "color-"}${key.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}`;
@@ -18,7 +29,7 @@ const varName = (key: string) =>
 function rule(theme: Theme, mode: Mode): string {
   const p: Palette = PALETTES[theme][mode];
   const vars = Object.entries(p).map(([k, v]) => `${varName(k)}:${v};`).join("");
-  return `html[data-theme="${theme}"]{color-scheme:${mode};${vars}--shadow-card:${SHADOW[theme][mode]};}`;
+  return `html[data-theme="${theme}"]{color-scheme:${mode};${vars}--shadow-card:${SHADOW[theme][mode]};--bg-texture:${TEXTURE[theme][mode]};}`;
 }
 
 /** Picker swatch colours (bg, accent, ink of each light palette) as tokens plus classes, so the markup carries no inline styles. */

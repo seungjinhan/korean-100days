@@ -57,6 +57,7 @@ html {
 body {
   margin: 0;
   background: var(--color-bg);
+  background-image: var(--bg-texture);
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: var(--step-0);
@@ -190,7 +191,26 @@ main:focus {
   }
 }
 
+/* The one entrance: scripts/entrance.ts adds .enter-item (and --i) to the elements that appear; nothing is hidden without it. */
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.enter-item {
+  animation: enter 220ms ease-out both;
+  animation-delay: calc(var(--i, 0) * 40ms);
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .enter-item {
+    animation: none;
+  }
   *,
   *::before,
   *::after {

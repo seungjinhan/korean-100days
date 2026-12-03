@@ -3,6 +3,7 @@ import { completeDay, loadProgress, saveProgress, visit, type Progress, type Sec
 import { SECTIONS, isSection, nextSection, prevSection, sectionFromHash, sectionIndex } from "../lib/lesson-nav";
 import { initSpeedControls, wireAudioButtons } from "./audio-buttons";
 import { initPracticeQuiz } from "./quiz";
+import { enter } from "./entrance";
 
 const root = document.querySelector<HTMLElement>(".lesson");
 if (root) init(root);
@@ -42,6 +43,7 @@ function init(root: HTMLElement): void {
     done.hidden = true;
     actionBar.hidden = false;
     SECTIONS.forEach((s) => (byId(s).hidden = s !== id));
+    enter(Array.from(byId(id).children) as HTMLElement[]);
 
     const n = sectionIndex(id) + 1;
     const text = fill(d.step!, { n, total: SECTIONS.length, section: labels[id] });

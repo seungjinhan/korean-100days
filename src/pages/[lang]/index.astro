@@ -76,9 +76,11 @@ const day1 = titles[1];
 <script>
   import { loadProgress, resumeDay, SECTION_IDS } from "../../lib/progress";
   import { sectionMarks } from "../../lib/home";
+  import { enter } from "../../scripts/entrance";
 
   const section = document.querySelector<HTMLElement>(".resume");
   if (section) {
+    enter([section.querySelector<HTMLElement>(".today")!, document.getElementById("sections")!]);
     const d = section.dataset;
     const fill = (tpl: string, vars: Record<string, number>) =>
       tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));
