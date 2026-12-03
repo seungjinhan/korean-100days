@@ -6,13 +6,14 @@
 #   Output: public/audio/<sha1(NFC text)[:16]>.mp3 (same naming as src/lib/audio-name.ts).
 #
 # One-time setup: install ffmpeg (`brew install ffmpeg`) and uv. Nothing else by hand:
-# `npm run audio` installs the pinned packages; on first run the script downloads the
-# unidic dictionary (~500 MB), NLTK data and the MeloTTS model weights (Hugging Face).
+# `npm run audio` installs the packages pinned in requirements-audio.txt (MeloTTS at an exact commit); on first run the script downloads the
+# unidic dictionary (~500 MB), python-mecab-ko (melo pip-installs it itself; do not pin it, its `mecab` package collides with MeCab on case-insensitive macOS), NLTK data and the MeloTTS model weights (Hugging Face).
 import os
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 import argparse
 import hashlib
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -27,7 +28,10 @@ def file_name(text: str) -> str:
 
 
 def load(p: Path):
-    return json.loads(p.read_text(encoding="utf-8"))
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        sys.exit(f"error: cannot read {p}: {e}")
 
 
 def korean_texts(root: Path) -> list[str]:
@@ -68,27 +72,34 @@ def main() -> int:
     root = (REPO / env) if env else REPO / "src/content"  # Path join keeps an absolute env as is
     out = Path(args.out) if Path(args.out).is_absolute() else REPO / args.out
 
+    if not (root / "lessons").is_dir():
+        sys.exit(f"error: {root / 'lessons'} does not exist (check CONTENT_ROOT)")
     names: dict[str, str] = {}
     for t in korean_texts(root):
         names.setdefault(file_name(t), unicodedata.normalize("NFC", t))
+    if args.prune and not names:
+        sys.exit("error: no Korean texts found; refusing to --prune")
     out.mkdir(parents=True, exist_ok=True)
 
     todo = {n: t for n, t in names.items() if not (out / n).exists()}
     skipped = len(names) - len(todo)
     if todo:
+        if not shutil.which("ffmpeg"):
+            sys.exit("error: ffmpeg not found on PATH (brew install ffmpeg)")
         ensure_dictionaries()
         from melo.api import TTS
-        import soundfile as sf
         model = TTS(language="KR", device="auto")
         speaker = model.hps.data.spk2id["KR"]
         with tempfile.TemporaryDirectory() as tmp:
             for n, text in todo.items():
                 wav = Path(tmp) / (n[:-4] + ".wav")
                 model.tts_to_file(text, speaker, str(wav), speed=0.9, quiet=True)
+                part = Path(tmp) / n
                 subprocess.run(
-                    ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "32k", str(out / n)],
+                    ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "32k", str(part)],
                     check=True,
                 )
+                shutil.move(str(part), str(out / n))  # only complete files appear in out
     removed = 0
     if args.prune:
         for f in out.glob("*.mp3"):

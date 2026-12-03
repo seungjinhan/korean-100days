@@ -1,3 +1,2 @@
-melotts @ git+https://github.com/myshell-ai/MeloTTS.git
+melotts @ git+https://github.com/myshell-ai/MeloTTS.git@209145371cff8fc3bd60d7be902ea69cbdb7965a
 setuptools<81
-python-mecab-ko
