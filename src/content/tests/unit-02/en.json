@@ -1,0 +1,88 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Fill in the blank: “Whose bag is this?” (lit. “As for this bag, whose is it?”)",
+      "explanation": "가방 ends in a consonant (ㅇ), so it takes 은: 이 가방은 누구 거예요?"
+    },
+    "t2": {
+      "prompt": "Which word is the short form of 이것이?",
+      "explanation": "이것이 → 이게. 이건 is the short form of 이것은, and 이거 of 이것."
+    },
+    "t3": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 오늘은 시간이 없어요 = I don’t have time today."
+    },
+    "t4": {
+      "prompt": "What does 이 영화 정말 재미있어요 mean?",
+      "options": { "0": "This movie is really boring.", "1": "This movie is really fun.", "2": "This movie is two hours long." },
+      "explanation": "재미있어요 = it’s fun. Its opposite is 재미없어요 (it’s boring)."
+    },
+    "t5": {
+      "prompt": "Listen and choose the phone number you hear.",
+      "options": { "0": "010-2345-6798", "1": "010-3245-6789", "2": "010-2345-6789" },
+      "explanation": "You heard 공일공 이삼사오 육칠팔구 = 010-2345-6789. Phone numbers are read one digit at a time with Sino-Korean numbers."
+    },
+    "t6": {
+      "prompt": "Fill in the blank: 20, 30, ___, 50",
+      "explanation": "40 = 4 × 10 = 사십. 십사 is 14, and 사백 is 400."
+    },
+    "t7": {
+      "prompt": "Fill in the blank: “Three apples, please.”",
+      "explanation": "Things are counted with native numbers, and 셋 becomes 세 before a counter: 세 개."
+    },
+    "t8": {
+      "prompt": "How do you ask how many people there are?",
+      "explanation": "명 is the counter for people: 몇 명이에요? 몇 개 asks about things, and 몇 시 asks the time."
+    },
+    "t9": {
+      "prompt": "Listen and choose the time you hear.",
+      "options": { "0": "4:15 p.m.", "1": "4:45 p.m.", "2": "5:45 p.m." },
+      "explanation": "You heard 오후 네 시 사십오 분 = 4:45 p.m. 네 시 (native) = 4 o’clock, 사십오 분 (Sino-Korean) = 45 minutes."
+    },
+    "t10": {
+      "prompt": "How do you say 3:30?",
+      "explanation": "Hours use native numbers: 세 시. 반 = half past, so 세 시 반 = 3:30. 세 시 삼 분 would be 3:03."
+    },
+    "t11": {
+      "prompt": "Fill in the blank: “What day of the week is it today?”",
+      "explanation": "무슨 요일이에요? asks the day of the week. Use 몇 with numbers (몇 시, 몇 월), and 언제 alone means “when”."
+    },
+    "t12": {
+      "prompt": "Listen and choose the date you hear.",
+      "options": { "0": "October 9", "1": "September 10", "2": "October 19" },
+      "explanation": "You heard 시월 구 일 = October 9. October is irregular: 시월, not 십월."
+    },
+    "t13": {
+      "prompt": "Fill in the blank: “What are you doing now?”",
+      "explanation": "하다 always becomes 해요: 지금 뭐 해요?"
+    },
+    "t14": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 지아 씨는 아직 자요 = Jia is still asleep."
+    },
+    "t15": {
+      "prompt": "Fill in the blank: “I drink water.”",
+      "explanation": "물 ends in a consonant (ㄹ), so the object marker is 을: 물을 마셔요."
+    },
+    "t16": {
+      "prompt": "Which sentence is correct? (“I like coffee.”)",
+      "explanation": "좋아하다 takes 을/를: 커피를 좋아해요. 좋아요 takes 이/가: 커피가 좋아요. Don’t mix the two."
+    },
+    "t17": {
+      "prompt": "Fill in the blank: “I go to the jjimjilbang on Saturday.”",
+      "explanation": "에 after a time means “on” or “at”: 토요일에. The same 에 after a place means “to”: 찜질방에."
+    },
+    "t18": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 화장실이 어디예요? = Where is the toilet?"
+    },
+    "t19": {
+      "prompt": "Fill in the blank: “What time does the class end?”",
+      "explanation": "끝나다 = to end → 끝나요. 일어나요 = I get up, 마셔요 = I drink."
+    },
+    "t20": {
+      "prompt": "Minsu asks 오늘 뭐 해요? (What are you doing today?) Which answer fits?",
+      "explanation": "The question asks what you are doing: 아홉 시에 학교에 가요 = I go to school at nine. 아홉 시예요 answers 몇 시예요?."
+    }
+  }
+}
