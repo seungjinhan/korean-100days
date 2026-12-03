@@ -47,7 +47,7 @@
         "g2e2": "¿Por qué?",
         "g2e3": "empresa",
         "g2e4": "oreja",
-        "g2e5": "médico o médica"
+        "g2e5": "médico/a"
       }
     }
   },
@@ -59,7 +59,7 @@
     "v5": "encontrarse; conocer a alguien",
     "v6": "por aquí; esta persona (cortés, al presentar a alguien)",
     "v7": "mi (cortés)",
-    "v8": "amigo o amiga",
+    "v8": "amigo/a",
     "v9": "partícula de tema (después de consonante): 이쪽은 = esta persona (es)",
     "v10": "otra vez",
     "v11": "He oído hablar mucho de ti."
@@ -90,7 +90,7 @@
     "r4": {
       "prompt": "¿Qué significa 이쪽은 제 친구 지아예요?",
       "options": { "0": "Soy Jia.", "1": "Jia es mi profesora.", "2": "¿Dónde está Jia?", "3": "Esta es mi amiga Jia." },
-      "explanation": "이쪽 = esta persona, 제 = mi, 친구 = amigo o amiga."
+      "explanation": "이쪽 = esta persona, 제 = mi, 친구 = amigo/a."
     },
     "r5": {
       "prompt": "¿Qué vocal forma ㅗ + ㅏ?",

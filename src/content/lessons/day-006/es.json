@@ -47,13 +47,13 @@
         },
         {
           "kind": "note",
-          "text": "La mayoría de los nombres de países vienen de su propia lengua: 베트남 (Vietnam), 인도네시아 (Indonesia), 스페인 (España), 멕시코 (México). Otros son palabras coreanas: 한국 (Corea), 중국 (China), 미국 (EE. UU.)."
+          "text": "Muchos nombres de países se escriben según su sonido, a menudo a partir del nombre en inglés: 베트남 (Vietnam), 인도네시아 (Indonesia), 스페인 (España), 멕시코 (México). Otros son palabras sino-coreanas, de caracteres chinos: 한국 (Corea), 중국 (China), 미국 (EE. UU.)."
         }
       ],
       "examples": {
         "g2e1": "¿De qué país eres?",
-        "g2e2": "Soy japonés o japonesa.",
-        "g2e3": "Mi amigo o amiga es tailandés o tailandesa.",
+        "g2e2": "Soy japonés/esa.",
+        "g2e3": "Mi amigo/a es tailandés/esa.",
         "g2e4": "Jia, ¿tú también eres coreana?"
       }
     }
@@ -76,12 +76,12 @@
   },
   "culture": {
     "title": "Personas extranjeras que viven en Corea",
-    "body": "Hace no mucho, casi todas las personas en Corea eran coreanas. Hoy viven allí más de dos millones y medio de residentes extranjeros (2024), cerca de una de cada veinte personas. Los grupos más grandes vienen de China, Vietnam y Tailandia. Muchas otras vienen de Estados Unidos, Uzbekistán, Filipinas, Indonesia, Japón y más.\n\nVienen por muchas razones. Algunas trabajan en fábricas, granjas y pueblos pesqueros. Otras estudian en universidades. Muchas se casan con coreanos y crían a sus hijos allí. Los coreanos llaman a estas familias 다문화 가정 (familias multiculturales). En lugares como Ansan, cerca de Seúl, calles enteras tienen tiendas y restaurantes de Vietnam, China, Uzbekistán y otros países.\n\nCuando los coreanos saben que eres extranjero o extranjera, a menudo preguntan 어느 나라 사람이에요? Suele ser solo interés amistoso. Y si dices aunque sea una frase en coreano, probablemente oirás 한국어 정말 잘해요! (¡Hablas muy bien coreano!). Sonríe y di 감사합니다.\n\nBuenas noticias para quienes aprenden: muchas ciudades de Corea ofrecen clases de coreano gratuitas o de bajo costo para residentes extranjeros, por ejemplo en los centros de familia locales (가족센터). Si vives en Corea, pregunta en la oficina de tu ciudad."
+    "body": "Hace no mucho, casi todas las personas en Corea eran coreanas. Hoy viven allí más de dos millones y medio de residentes extranjeros (2024), cerca de una de cada veinte personas. Los grupos más grandes vienen de China, Vietnam y Tailandia. Muchas otras vienen de Estados Unidos, Uzbekistán, Filipinas, Indonesia, Japón y más.\n\nVienen por muchas razones. Algunas trabajan en fábricas, granjas y pueblos pesqueros. Otras estudian en universidades. Muchas se casan con coreanos y crían a sus hijos allí. Los coreanos llaman a estas familias 다문화 가정 (familias multiculturales). En lugares como Ansan, cerca de Seúl, calles enteras tienen tiendas y restaurantes de Vietnam, China, Uzbekistán y otros países.\n\nCuando los coreanos saben que eres extranjero/a, a menudo preguntan 어느 나라 사람이에요? Suele ser solo interés amistoso. Y si dices aunque sea una frase en coreano, probablemente oirás 한국어 정말 잘해요! (¡Hablas muy bien coreano!). Sonríe y di 감사합니다.\n\nBuenas noticias para quienes aprenden: muchas ciudades de Corea ofrecen clases de coreano gratuitas o de bajo costo para residentes extranjeros, por ejemplo en los centros de familia locales (가족센터). Si vives en Corea, pregunta en la oficina de tu ciudad."
   },
   "extra": {
     "x1": "¡Hablas muy bien coreano! Lo oirás a menudo, incluso después de una sola frase. Una respuesta modesta es 아니에요, 감사합니다.",
-    "x2": "¿No eres coreano o coreana? Se le dice a alguien que parece coreano pero no lo es, o a coreanos que crecieron en el extranjero. Aquí 아니에요 significa \"no es\". Lo aprenderás en el Día 8.",
-    "x3": "Yo también soy extranjero o extranjera. 외국인 + 이에요, y 도 = también.",
+    "x2": "¿No eres coreano/a? Se le dice a alguien que parece coreano pero no lo es, o a coreanos que crecieron en el extranjero. Aquí 아니에요 significa \"no es\". Lo aprenderás en el Día 8.",
+    "x3": "Yo también soy extranjero/a. 외국인 + 이에요, y 도 = también.",
     "x4": "¿Tienes amigos extranjeros? Una pregunta común cuando los coreanos conocen a alguien de otro país."
   },
   "review": {
@@ -116,7 +116,7 @@
     },
     "r8": {
       "prompt": "Después de que dices una frase en coreano, alguien te dice 한국어 정말 잘해요! ¿Qué significa?",
-      "options": { "0": "¡Hablas muy bien coreano!", "1": "¿Eres coreano o coreana?", "2": "¿Hablas coreano?" },
+      "options": { "0": "¡Hablas muy bien coreano!", "1": "¿Eres coreano/a?", "2": "¿Hablas coreano?" },
       "explanation": "한국어 = coreano, 정말 = muy, 잘해요 = lo haces bien."
     }
   }

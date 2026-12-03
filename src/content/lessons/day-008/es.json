@@ -29,8 +29,8 @@
       "examples": {
         "g1e1": "Soy oficinista.",
         "g1e2": "Jia es cantante.",
-        "g1e3": "Mi amigo o amiga es cocinero o cocinera.",
-        "g1e4": "¿Eres profesor o profesora?"
+        "g1e3": "Mi amigo/a es cocinero/a.",
+        "g1e4": "¿Eres profesor/a?"
       }
     },
     "g2": {
@@ -53,17 +53,17 @@
       "examples": {
         "g2e1": "No soy estudiante.",
         "g2e2": "Minsu no es médico.",
-        "g2e3": "No, no soy coreano ni coreana."
+        "g2e3": "No, no soy coreano/a."
       }
     }
   },
   "vocab": {
     "v1": "estudiante",
-    "v2": "estudiante universitario o universitaria",
+    "v2": "estudiante universitario/a",
     "v3": "oficinista",
-    "v4": "médico o médica",
-    "v5": "profesor o profesora (cortés, con 님: úsalo para llamar o hablar de un profesor; de sí mismo, un profesor dice 교사; hablando con sus propios alumnos, los profesores sí se llaman a sí mismos 선생님)",
-    "v6": "cocinero o cocinera, chef",
+    "v4": "médico/a",
+    "v5": "profesor/a (cortés, con 님). Úsalo para llamar o hablar de un profesor. Para tu propia profesión, di 교사: 저는 교사예요. (Los profesores sí se llaman a sí mismos 선생님 cuando hablan con sus propios alumnos.)",
+    "v6": "cocinero/a, chef",
     "v7": "cantante",
     "v8": "ama o amo de casa (quien se encarga del hogar)",
     "v9": "trabajo, empleo",
@@ -80,7 +80,7 @@
   "extra": {
     "x1": "¿A qué te dedicas (de trabajo)? Una forma cortés de preguntar por el trabajo de alguien. -세요 muestra respeto, así que no lo uses para hablar de ti.",
     "x2": "No soy estudiante. En el habla diaria, los coreanos a menudo omiten 는 y 이/가. Este estilo se oye todo el tiempo en los dramas.",
-    "x3": "¿Eres estudiante universitario o universitaria? Una pregunta común para jóvenes. 대 = grande, así que 대학 = universidad.",
+    "x3": "¿Eres estudiante universitario/a? Una pregunta común para jóvenes. 대 = grande, así que 대학 = universidad.",
     "x4": "Yo también soy oficinista. 도 = también."
   },
   "review": {
@@ -110,7 +110,7 @@
     },
     "r7": {
       "prompt": "¿Qué palabra significa \"oficinista\"?",
-      "explanation": "회사원 = oficinista. 요리사 = cocinero o cocinera, 주부 = ama o amo de casa, 선생님 = profesor o profesora."
+      "explanation": "회사원 = oficinista. 요리사 = cocinero/a, 주부 = ama o amo de casa, 선생님 = profesor/a."
     },
     "r8": {
       "prompt": "Un nuevo amigo coreano te pregunta 무슨 일 하세요? ¿Qué quiere saber?",

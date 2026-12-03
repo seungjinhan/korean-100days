@@ -25,7 +25,7 @@
       "explanation": "없어요 = no hay. 숙제 없어요 = No hay tarea."
     },
     "t7": {
-      "prompt": "¿Cómo le preguntas el nombre a un compañero o compañera nueva?",
+      "prompt": "¿Cómo le preguntas el nombre a un compañero/a nuevo/a?",
       "explanation": "이름이 뭐예요? = ¿Cómo te llamas? 누구세요? significa \"¿Quién es?\" y 이거 뭐예요? significa \"¿Qué es esto?\"."
     },
     "t8": {

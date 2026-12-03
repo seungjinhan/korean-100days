@@ -1,7 +1,7 @@
 {
   "title": "Despedirse",
   "dialogue": {
-    "d1": "Minsu, muchas gracias por hoy. Adiós. (Linh se va; Minsu se queda en casa.)",
+    "d1": "(Linh se va; Minsu se queda en casa.) Minsu, muchas gracias por hoy. Adiós.",
     "d2": "Está bien, Linh. Adiós.",
     "d3": "Minsu, adiós.",
     "d4": "Igualmente, Jia. ¡Llega bien a casa!",
@@ -32,7 +32,7 @@
       ],
       "examples": {
         "g1e1": "No hay tarea. Suena [숙쩨 업써요].",
-        "g1e2": "Soy coreano o coreana. Suena [한국싸라미에요].",
+        "g1e2": "Soy coreano/a. Suena [한국싸라미에요].",
         "g1e3": "Gracias. Suena [고맙씀니다]: un sonido tenso y un sonido nasal.",
         "g1e4": "Adiós (a quien se queda). En el habla rápida, [안녕이 계세요]."
       }
@@ -121,7 +121,7 @@
       "explanation": "Oíste 안녕히 계세요, que se dice a quien se queda."
     },
     "r8": {
-      "prompt": "Tú y un compañero o compañera salen juntos de la escuela y luego van por caminos distintos. ¿Qué dicen los dos?",
+      "prompt": "Tú y un compañero/a salen juntos de la escuela y luego van por caminos distintos. ¿Qué dicen los dos?",
       "explanation": "Los dos se van, así que los dos dicen 안녕히 가세요."
     }
   }

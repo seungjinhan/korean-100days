@@ -6,7 +6,7 @@
     "d3": "À, Việt Nam à! Còn bạn thì sao, Tom?",
     "d4": "Mình là người Mỹ.",
     "d5": "Minsu, bạn là người Hàn Quốc à?",
-    "d6": "Ừ, đúng rồi. Mình là người Hàn Quốc."
+    "d6": "Vâng, đúng rồi. Mình là người Hàn Quốc."
   },
   "grammar": {
     "g1": {
@@ -47,7 +47,7 @@
         },
         {
           "kind": "note",
-          "text": "Phần lớn tên nước được phiên theo âm gốc của nước đó: 베트남 (Việt Nam), 인도네시아 (Indonesia), 스페인 (Tây Ban Nha), 멕시코 (Mexico). Một số khác là từ Hán-Hàn, giống từ Hán Việt: 한국 (Hàn Quốc), 중국 (Trung Quốc), 미국 (Mỹ quốc, tức nước Mỹ)."
+          "text": "Nhiều tên nước được phiên theo âm, thường theo tên tiếng Anh: 베트남 (Việt Nam), 인도네시아 (Indonesia), 스페인 (Tây Ban Nha), 멕시코 (Mexico). Một số khác là từ Hán-Hàn, giống từ Hán Việt: 한국 (Hàn Quốc), 중국 (Trung Quốc), 미국 (Mỹ quốc, tức nước Mỹ)."
         }
       ],
       "examples": {

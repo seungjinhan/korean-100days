@@ -47,7 +47,7 @@
       "notes": [
         {
           "kind": "note",
-          "text": "El coreano suele omitir \"yo\" y \"tú\". 질문 있어요? puede significar \"¿Tienes una pregunta?\" o \"Tengo una pregunta\". La situación te dice quién habla."
+          "text": "El coreano suele omitir \"yo\" y \"tú\". 질문 있어요? puede significar \"¿Tienes una pregunta?\" o \"Tengo una pregunta\". La situación te dice de quién se trata."
         },
         {
           "kind": "note",
@@ -83,12 +83,12 @@
   "extra": {
     "x1": "No, gracias. / No, estoy bien. Una forma cortés de decir que no cuando alguien te ofrece algo.",
     "x2": "¡Eso, eso! Dilo dos veces para estar muy de acuerdo. Muy común en los dramas cuando los amigos se dan la razón.",
-    "x3": "No estoy seguro o segura. Una forma suave de decir que no sabes. 잘 = bien.",
+    "x3": "No estoy seguro/a. Una forma suave de decir que no sabes. 잘 = bien.",
     "x4": "Sí, entendido. La forma formal de 알겠어요. En los dramas, los empleados se lo dicen al jefe y los soldados a su oficial."
   },
   "review": {
     "r1": {
-      "prompt": "Tu profesor o profesora pregunta 질문 있어요? No tienes preguntas. ¿Qué dices?",
+      "prompt": "Tu profesor/a pregunta 질문 있어요? No tienes preguntas. ¿Qué dices?",
       "explanation": "아니요, 없어요 = No, no tengo."
     },
     "r2": {

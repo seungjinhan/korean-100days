@@ -4,7 +4,7 @@
     "d1": "Bạn hiểu chưa?",
     "d2": "Vâng, tôi hiểu rồi.",
     "d3": "Bạn có câu hỏi nào không?",
-    "d4": "Vâng, không có.",
+    "d4": "Không, tôi không có.",
     "d5": "Tốt. Hôm nay bạn có bài tập về nhà.",
     "d6": "Gì cơ? Bài tập ạ?",
     "d7": "Vâng, bài tập."
@@ -47,7 +47,7 @@
       "notes": [
         {
           "kind": "note",
-          "text": "Tiếng Hàn thường bỏ \"tôi\" và \"bạn\". 질문 있어요? có thể nghĩa là \"Bạn có câu hỏi không?\" hoặc \"Tôi có câu hỏi.\" Tình huống sẽ cho bạn biết ai là người nói."
+          "text": "Tiếng Hàn thường bỏ \"tôi\" và \"bạn\". 질문 있어요? có thể nghĩa là \"Bạn có câu hỏi không?\" hoặc \"Tôi có câu hỏi.\" Tình huống sẽ cho bạn biết ai có câu hỏi."
         },
         {
           "kind": "note",

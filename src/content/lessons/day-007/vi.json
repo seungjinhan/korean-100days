@@ -1,12 +1,12 @@
 {
   "title": "Nói lời tạm biệt",
   "dialogue": {
-    "d1": "Minsu, hôm nay cảm ơn bạn nhiều lắm. Tạm biệt nhé. (Linh ra về; Minsu ở lại nhà.)",
-    "d2": "Ừ, Linh. Tạm biệt.",
+    "d1": "(Linh ra về; Minsu ở lại nhà.) Minsu, hôm nay cảm ơn bạn nhiều lắm. Tạm biệt nhé.",
+    "d2": "Vâng, Linh. Tạm biệt.",
     "d3": "Minsu, tạm biệt nhé.",
     "d4": "Jia cũng vậy nhé. Về nhà cẩn thận!",
     "d5": "(Ra ngoài, Linh và Jia đi hai hướng khác nhau.) Tạm biệt Jia. Hẹn gặp lại!",
-    "d6": "Ừ. Linh cũng về nhé, tạm biệt!"
+    "d6": "Vâng. Linh cũng về nhé, tạm biệt!"
   },
   "grammar": {
     "g1": {
