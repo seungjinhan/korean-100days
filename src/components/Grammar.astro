@@ -58,6 +58,13 @@ const { lang, points } = Astro.props;
   .point + .point {
     margin-top: var(--space-6);
   }
+  .point {
+    padding: var(--space-4);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius);
+    background: var(--color-card);
+    box-shadow: var(--shadow-card);
+  }
   .point__meaning {
     font-weight: 700;
   }

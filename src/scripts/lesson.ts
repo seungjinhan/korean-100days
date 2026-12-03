@@ -153,7 +153,7 @@ function init(root: HTMLElement): void {
 function confetti(): void {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const css = getComputedStyle(document.documentElement);
-  const colors = ["--color-accent", "--color-success", "--hero-accent", "--color-danger"].map((v) => css.getPropertyValue(v).trim());
+  const colors = ["--color-accent", "--color-success", "--hero-accent", "--color-ink"].map((v) => css.getPropertyValue(v).trim());
   const box = document.createElement("div");
   box.className = "confetti";
   box.setAttribute("aria-hidden", "true");
