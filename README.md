@@ -5,3 +5,13 @@ Explanations in English, Vietnamese, Japanese, Traditional Chinese, Simplified C
 
 - Site: https://seungjinhan.github.io/korean-100days/
 - Design: [docs/superpowers/specs/2026-12-03-korean-100days-design.md](docs/superpowers/specs/2026-12-03-korean-100days-design.md)
+
+## Adding a day
+
+1. Add the day to `src/content/curriculum.json` (`days` entry; add a `units` entry for a new unit).
+2. Create `src/content/lessons/day-NNN/` with `ko.json` plus one file per UI language: `en`, `vi`, `ja`, `zh-hant`, `zh-hans`, `th`, `es`, `id`. Schemas are in `src/content/schema.ts`; copy an existing day as a template. Unit tests (every 10 days) go in `src/content/tests/unit-NN/` in the same layout.
+3. Generate audio: `npm run audio` (MeloTTS via `uv`; writes `public/audio/<sha1 of NFC text>.mp3`, skips existing files). Add `-- --prune` to delete mp3s no text refers to. Commit the new mp3s.
+4. Check: `npm test`. CI also runs `npm run typecheck`, `npm run build`, `npm run test:dist` and `npm run check:weight`. Firestore rules tests need Java: `PATH="/opt/homebrew/opt/openjdk@21/bin:$PATH" npm run test:rules`.
+5. Push to `main`; GitHub Actions builds and deploys to GitHub Pages.
+
+Korean review: publish every 10 days; the owner reviews the Korean on screen and corrections are fixed before the next batch.
