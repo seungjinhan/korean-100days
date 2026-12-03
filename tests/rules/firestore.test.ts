@@ -10,10 +10,14 @@ import {
 import { deleteDoc, doc, getDoc, setDoc, updateDoc } from "firebase/firestore";
 
 const ADMIN = "test-admin-uid";
-const rules = readFileSync(resolve(process.cwd(), "firestore.rules"), "utf8").replace(
-  "ADMIN_UID_HERE",
-  ADMIN,
-);
+
+/** Swap whatever uid literal isAdmin() compares against (placeholder or the real UID) for the test admin. */
+function withTestAdmin(src: string, uid: string): string {
+  const re = /(function isAdmin\(\)[^}]*request\.auth\.uid == ")[^"]*(")/;
+  if (!re.test(src)) throw new Error('firestore.rules: isAdmin() has no `request.auth.uid == "…"` to replace');
+  return src.replace(re, `$1${uid}$2`);
+}
+const rules = withTestAdmin(readFileSync(resolve(process.cwd(), "firestore.rules"), "utf8"), ADMIN);
 
 let env: RulesTestEnvironment;
 
