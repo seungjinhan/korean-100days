@@ -1,5 +1,6 @@
 // PWA client: service worker registration + update snackbar, install card, offline banner. Kept tiny (page budget).
 import { dismissInstall, loadProgress, saveProgress } from "../lib/progress";
+import { isWaitingUpdate } from "../lib/sw-update";
 
 const BASE = import.meta.env.BASE_URL;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel);
@@ -47,11 +48,13 @@ if (card) {
 }
 
 // snackbar: a waiting worker means new lessons were added; offer one refresh, once per version.
-function offerUpdate(worker: ServiceWorker): void {
+function offerUpdate(worker: ServiceWorker, reg: ServiceWorkerRegistration): void {
   const bar = $("[data-snackbar]");
   if (!bar) return;
   const ch = new MessageChannel();
   ch.port1.onmessage = (e: MessageEvent<string>) => {
+    // Same lessons: the worker skipped waiting and is already taking over, so there is nothing to refresh.
+    if (!isWaitingUpdate(worker, reg)) return;
     try {
       if (localStorage.getItem(SEEN_KEY) === e.data) return;
       localStorage.setItem(SEEN_KEY, e.data);
@@ -80,7 +83,7 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
     .register(`${BASE}sw.js`, { scope: BASE })
     .then((reg) => {
       // No controller yet means first install: nothing to refresh.
-      const check = () => reg.waiting && navigator.serviceWorker.controller && offerUpdate(reg.waiting);
+      const check = () => reg.waiting && navigator.serviceWorker.controller && offerUpdate(reg.waiting, reg);
       check();
       // The first load happens before the worker controls the page: have it cache this page and its assets.
       void navigator.serviceWorker.ready.then((r) =>
