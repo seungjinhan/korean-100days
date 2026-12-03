@@ -1,0 +1,12 @@
+---
+// Pattern: snackbar. One action (Refresh) for a waiting service worker; text goes in a polite live region.
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<div class="notice snackbar" data-snackbar hidden>
+  <p role="status" aria-live="polite" data-text={t(lang, "update.message")}></p>
+  <button type="button" class="btn">{t(lang, "update.refresh")}</button>
+</div>

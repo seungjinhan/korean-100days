@@ -1,0 +1,9 @@
+---
+// Pattern: offline-state. A role=status line, filled by src/scripts/pwa.ts on the offline event.
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<p class="notice offline-banner" role="status" data-offline-banner data-text={t(lang, "offline.banner")} hidden></p>

@@ -6,6 +6,9 @@ import NavBar from "../components/NavBar.astro";
 import LanguagePicker from "../components/LanguagePicker.astro";
 import Footer from "../components/Footer.astro";
 import BottomTabBar from "../components/BottomTabBar.astro";
+import OfflineBanner from "../components/OfflineBanner.astro";
+import Snackbar from "../components/Snackbar.astro";
+import InstallPrompt from "../components/InstallPrompt.astro";
 import type { Tab } from "../components/nav-tabs";
 
 interface Props {
@@ -47,6 +50,14 @@ const path = Astro.url.pathname;
     </main>
     <Footer lang={lang} />
     <BottomTabBar lang={lang} active={active} />
+    <div class="notices">
+      <OfflineBanner lang={lang} />
+      <InstallPrompt lang={lang} />
+      <Snackbar lang={lang} />
+    </div>
+    <script>
+      import "../scripts/pwa";
+    </script>
   </body>
 </html>
 

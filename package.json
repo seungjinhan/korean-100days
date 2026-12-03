@@ -15,7 +15,7 @@
     "test": "vitest run tests/unit tests/content.test.ts --passWithNoTests",
     "test:dist": "vitest run tests/dist",
     "audio": "uv run --python 3.11 --with-requirements scripts/requirements-audio.txt scripts/gen_audio.py",
-    "check:weight": "echo \"check:weight not defined yet\""
+    "check:weight": "node scripts/check-weight.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

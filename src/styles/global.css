@@ -183,3 +183,54 @@ main:focus {
     scroll-behavior: auto !important;
   }
 }
+
+/* Notices (offline banner, update snackbar, install card): a fixed stack above the tab bar and the lesson action bar.
+   --actionbar-h is only set on lesson pages (src/scripts/lesson.ts). */
+.notices {
+  position: fixed;
+  inset: auto 0 calc(var(--tabbar-h) + var(--actionbar-h, 0px) + env(safe-area-inset-bottom) + var(--space-2)) 0;
+  z-index: 11;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-inline: max(var(--space-4), env(safe-area-inset-right)) max(var(--space-4), env(safe-area-inset-left));
+  pointer-events: none;
+}
+@media (min-width: 768px) {
+  .notices {
+    bottom: calc(var(--space-4) + env(safe-area-inset-bottom));
+  }
+}
+.notice {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  max-width: var(--measure);
+  width: 100%;
+  margin-inline: auto;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+.notice[hidden] {
+  display: none;
+}
+.notice p {
+  margin: 0;
+}
+.install {
+  flex-wrap: wrap;
+}
+.install__actions {
+  display: flex;
+  gap: var(--space-2);
+}
+.btn--quiet {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-ink);
+}

@@ -1,11 +1,13 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+import { BASE } from "./scripts/base.mjs";
+import pwa from "./scripts/pwa-integration.mjs";
 
 export default defineConfig({
   site: "https://seungjinhan.github.io",
-  base: "/korean-100days",
+  base: BASE,
   trailingSlash: "always",
   output: "static",
-  integrations: [sitemap()],
+  integrations: [sitemap(), pwa()],
 });
