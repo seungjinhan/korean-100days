@@ -122,6 +122,43 @@ What we take:
   - Check in ego-browser that each step change shows one quick entrance, and that reduced-motion emulation shows none.
   - Take screenshots of the 3 themes × light/dark to confirm the texture is subtle and text reads the same.
 
+### Task 1c: UI Pattern Atlas conformance
+
+On 2026-12-03 the user restated that UI components must follow UI Pattern Atlas (spec §4.10). Where Atlas disagrees with Hallmark or frontend-slides, Atlas wins. Guides live at `github.com/ydj515/ui-pattern-atlas` `src/entities/pattern/catalog/<slug>/guide.ts`. The audit of Tasks 1/1b against them found these items:
+
+1. **`disabled-button` / `color-contrast`.** `.pg:disabled` (`src/styles/board.css`) uses muted text plus `opacity: 0.6`, which is about 2.4:1. Remove the opacity. A disabled control keeps text contrast ≥ 4.5:1, using muted on surface with the not-allowed cursor, the same as `.btn:disabled`.
+2. **`fade-up` whenNotToUse "이미 읽고 있는 글이 바뀔 때" / `fade`.** On a lesson section change, replace the rise with an opacity-only `fade`: 160ms, no `translateY`, no stagger.
+3. **`fade-up` on first open** (home hero and section list): the stagger is 120ms between elements, and the travel comes from a CSS variable `--rise: 12px`.
+4. **`fade-up` accessibility "동작 줄이기에서는 이동 없이 투명도만" / `reduced-motion` "160ms 페이드만".** Under `prefers-reduced-motion: reduce`, every entrance becomes a 160ms opacity-only fade. It is not removed entirely. `entrance.ts` must not return early.
+5. **Pressed opacity.** `NavBar` `a:active { opacity: 0.7 }` drops the label contrast. Use a surface background change instead, so the text keeps ≥ 4.5:1.
+6. **`language-picker`**, header plus the welcome/root page. Accessibility: "선택지는 라디오 버튼이라 방향키로 옮겨 다닙니다"; "언어 이름마다 lang 속성"; no flags.
+   - Rebuild the picker as a radio group of the 8 native names, each with `lang`, inside the same `<dialog>` pattern as the theme picker: a bottom sheet under 768px, centred at 768px and above.
+   - Arrow keys move the selection without navigating.
+   - Choosing navigates to the same page in the chosen language. A pointer tap on an option navigates at once. On the keyboard, the arrows move and Enter/Space confirms (a form submit).
+   - The current language is checked when the dialog opens and gets focus.
+   - The same component serves the root welcome page.
+   - The remembered-language behaviour and the URLs stay unchanged.
+7. **Verify and fix if missing:**
+   - `pagination` is wrapped in `<nav aria-label>` (translated);
+   - `segmented-control` filters use `fieldset` + `legend`, with a visible focus ring;
+   - the admin delete dialog uses `showModal`, with focus starting on Cancel and returning to the opener;
+   - `overflow-x: clip` hides nothing at 320 CSS px width, the WCAG reflow width, on home, a lesson, a test and a board page.
+
+- [ ] **Step 1:** Failing tests:
+  - `.pg:disabled` has no opacity rule;
+  - the lesson section change uses the opacity-only keyframe;
+  - the reduced-motion block keeps a 160ms opacity keyframe;
+  - `--rise` and the 120ms stagger exist;
+  - the language picker dist test checks a radio group of 8 with `lang` on each, the current one checked, and no `<a>` list;
+  - the pagination test checks `nav[aria-label]`.
+- [ ] **Step 2:** Implement 1–7. Read each named Atlas guide first.
+- [ ] **Step 3:** `npm test && npm run typecheck && npm run build && npm run test:dist && npm run check:weight` all pass.
+- [ ] **Step 4:** Commit `fix: ui pattern atlas conformance (fade, disabled contrast, language picker)`.
+- [ ] **Step 5 (controller):** in ego-browser:
+  - the language dialog: arrows move without navigating, Enter goes to the chosen language, a tap goes at once, Esc closes and focus returns;
+  - the lesson step fade; reduced-motion shows the fade only;
+  - no clipping at 320px.
+
 ### Task 2: Content: Days 11–15 (Korean + English) and their audio
 
 **Files:** `src/content/lessons/day-011` … `day-015` / `ko.json`, `en.json`; `public/audio/*.mp3`. Optionally `src/content/curriculum.json`, only if a title must change.
