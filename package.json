@@ -10,6 +10,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "typecheck": "astro check",
     "astro": "astro",
     "test": "vitest run tests/unit tests/content.test.ts --passWithNoTests",
     "test:dist": "echo \"test:dist not defined yet\"",
@@ -20,7 +21,9 @@
     "astro": "^7.4.1"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
     "node-html-parser": "^9.0.10",
+    "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
   }

@@ -1,0 +1,17 @@
+{
+  "title": "Hello and introductions",
+  "dialogue": {"d1":"Hello?","d2":"Hello. I am Minsu.","d3":"I am Sujin.","d4":"Nice to meet you."},
+  "grammar": {"g1":{"meaning":"I am (a/an) N","explanation":"Use 이에요 after a final consonant and 예요 after a vowel.",
+    "notes":[{"kind":"note","text":"저 is the polite word for I."}],
+    "examples":{"g1e1":"I am a student.","g1e2":"I am Minsu.","g1e3":"I am a teacher."}}},
+  "vocab": {"v1":"hello","v2":"I (polite)","v3":"name","v4":"student","v5":"teacher","v6":"yes","v7":"no","v8":"thank you"},
+  "culture": {"title":"Greetings","body":"Koreans often greet with a small bow."},
+  "extra": {"x1":"Please take care of me.","x2":"Nice to meet you (formal).","x3":"Nice to meet you."},
+  "review": {
+    "r1":{"prompt":"Which means \"hello\"?","options":{"0":"안녕하세요","1":"감사합니다","2":"아니요"},"explanation":"안녕하세요 means hello."},
+    "r2":{"prompt":"Listen and choose what you hear.","explanation":"You heard 안녕하세요."},
+    "r3":{"prompt":"Fill in the blank.","explanation":"학생 ends in a consonant, so 이에요."},
+    "r4":{"prompt":"Which means \"no\"?","options":{"2":"hello"},"explanation":"아니요 means no."},
+    "r5":{"prompt":"Fill in the blank.","explanation":"민수 ends in a vowel, so 예요."}
+  }
+}

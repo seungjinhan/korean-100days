@@ -1,0 +1,38 @@
+{
+  "day": 1, "unit": 1,
+  "dialogue": [
+    {"id":"d1","speaker":"A","ko":"안녕하세요?","roma":"an-nyeong-ha-se-yo"},
+    {"id":"d2","speaker":"B","ko":"안녕하세요. 저는 민수예요.","roma":"an-nyeong-ha-se-yo. jeo-neun min-su-ye-yo"},
+    {"id":"d3","speaker":"A","ko":"저는 수진이에요.","roma":"jeo-neun su-ji-ni-e-yo"},
+    {"id":"d4","speaker":"B","ko":"만나서 반갑습니다.","roma":"man-na-seo ban-gap-seum-ni-da"}
+  ],
+  "grammar": [
+    {"id":"g1","pattern":"저는 N이에요/예요","examples":[
+      {"id":"g1e1","ko":"저는 학생이에요.","roma":"jeo-neun hak-saeng-i-e-yo"},
+      {"id":"g1e2","ko":"저는 민수예요.","roma":"jeo-neun min-su-ye-yo"},
+      {"id":"g1e3","ko":"저는 선생님이에요.","roma":"jeo-neun seon-saeng-ni-mi-e-yo"}
+    ]}
+  ],
+  "vocab": [
+    {"id":"v1","ko":"안녕하세요","roma":"an-nyeong-ha-se-yo","pos":"expr"},
+    {"id":"v2","ko":"저","roma":"jeo","pos":"noun"},
+    {"id":"v3","ko":"이름","roma":"i-reum","pos":"noun"},
+    {"id":"v4","ko":"학생","roma":"hak-saeng","pos":"noun"},
+    {"id":"v5","ko":"선생님","roma":"seon-saeng-nim","pos":"noun"},
+    {"id":"v6","ko":"네","roma":"ne","pos":"expr"},
+    {"id":"v7","ko":"아니요","roma":"a-ni-yo","pos":"expr"},
+    {"id":"v8","ko":"감사합니다","roma":"gam-sa-ham-ni-da","pos":"expr"}
+  ],
+  "extra": [
+    {"id":"x1","ko":"잘 부탁드립니다.","roma":"jal bu-tak-deu-rim-ni-da"},
+    {"id":"x2","ko":"처음 뵙겠습니다.","roma":"cheo-eum boep-get-seum-ni-da"},
+    {"id":"x3","ko":"반갑습니다.","roma":"ban-gap-seum-ni-da"}
+  ],
+  "review": [
+    {"id":"r1","type":"choice","day":1,"options":[null,null,null],"answer":0},
+    {"id":"r2","type":"listen","day":1,"audio":"안녕하세요","options":["안녕하세요","감사합니다","아니요"],"answer":0},
+    {"id":"r3","type":"blank","day":1,"stem":"저는 학생___.","options":["이에요","예요"],"answer":0},
+    {"id":"r4","type":"choice","day":1,"options":["네","아니요",null],"answer":1},
+    {"id":"r5","type":"blank","day":1,"stem":"저는 민수___.","options":["이에요","예요"],"answer":1}
+  ]
+}
