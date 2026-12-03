@@ -1,0 +1,108 @@
+import { describe, expect, it } from "vitest";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { parse, type HTMLElement } from "node-html-parser";
+import { LANGS } from "../../src/i18n/langs";
+import { listLessonDays, loadLesson } from "../../src/lib/content";
+import { audioFileName } from "../../src/lib/audio-name";
+import { SECTION_IDS } from "../../src/lib/progress";
+
+// Lesson pages exist only for days with content. Until real lessons land, run against fixtures:
+//   CONTENT_ROOT=tests/fixtures npm run build && CONTENT_ROOT=tests/fixtures npm run test:dist
+const DIST = resolve(__dirname, "../../dist");
+const BASE = "/korean-100days/";
+const missing = !existsSync(resolve(DIST, "index.html"));
+if (missing) console.warn("tests/dist skipped: dist/ not found. Run `npm run build` first.");
+const days = listLessonDays();
+
+const builtDays = (lang: string): string[] => {
+  const dir = resolve(DIST, lang, "learn");
+  return existsSync(dir) ? readdirSync(dir).filter((n) => n.startsWith("day-")) : [];
+};
+
+describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
+  it("builds a page for exactly the days with content, in every language", () => {
+    for (const lang of LANGS) {
+      expect(builtDays(lang).sort(), lang).toEqual(days.map((d) => `day-${d}`).sort());
+    }
+  });
+
+  describe.each(days)("/en/learn/day-%i/", (day) => {
+    const lesson = loadLesson(day, "en");
+    let cached: HTMLElement | undefined;
+    const doc = () => (cached ??= parse(readFileSync(resolve(DIST, `en/learn/day-${day}/index.html`), "utf8")));
+    const main = () => doc().querySelector("main")!;
+
+    it("has 7 section elements with ids in spec order", () => {
+      expect(main().querySelectorAll("section").map((s) => s.id)).toEqual([...SECTION_IDS]);
+    });
+
+    it("h1 contains the day title", () => {
+      expect(doc().querySelector("h1")?.text).toContain(lesson.title);
+    });
+
+    it("every PlayButton points at the hashed mp3 for its Korean text", () => {
+      const buttons = main().querySelectorAll("button[data-audio]");
+      expect(buttons.length).toBeGreaterThan(0);
+      for (const b of buttons) {
+        const audio = b.getAttribute("data-audio")!;
+        expect(audio).toMatch(/\/audio\/[0-9a-f]{16}\.mp3$/);
+        expect(audio).toBe(`${BASE}audio/${audioFileName(b.getAttribute("data-say")!)}`);
+      }
+      // Dialogue lines, grammar examples, vocab and extra phrases all have a play button.
+      const expected = [
+        ...lesson.dialogue, ...lesson.grammar.flatMap((g) => g.examples), ...lesson.vocab, ...lesson.extra,
+      ].map((x) => x.ko);
+      const says = new Set(buttons.map((b) => b.getAttribute("data-say")));
+      for (const ko of expected) expect(says.has(ko), ko).toBe(true);
+    });
+
+    it("quiz options are radios inside a fieldset with a legend", () => {
+      const radios = main().querySelectorAll("input[type=radio]");
+      const items = lesson.review.length + lesson.prevReview.length;
+      expect(main().querySelectorAll("fieldset")).toHaveLength(items);
+      expect(radios.length).toBe(
+        [...lesson.review, ...lesson.prevReview].reduce((n, q) => n + q.options.length, 0),
+      );
+      for (const r of radios) {
+        const fs = r.closest("fieldset");
+        expect(fs).not.toBeNull();
+        expect(fs!.querySelector("legend")?.text.trim()).toBeTruthy();
+        expect(r.closest("label")).not.toBeNull();
+      }
+    });
+
+    it("has a progressbar, one action button and a Previous link", () => {
+      const bar = main().querySelector("[role=progressbar]");
+      expect(bar?.getAttribute("aria-valuemax")).toBe("7");
+      expect(main().querySelector("#lesson-step")?.text.trim()).toBe("1 / 7 · Recap");
+      expect(main().querySelector("#lesson-next")?.text.trim()).toBe("Next: Dialogue");
+      expect(main().querySelector("#lesson-prev")?.text.trim()).toBe("Previous");
+    });
+
+    it("renders the completion screen hidden, with the right next step", () => {
+      const done = main().querySelector("#lesson-complete");
+      expect(done?.getAttribute("hidden")).not.toBeUndefined();
+      expect(done?.querySelector("h2")?.text.trim()).toBe(`Day ${day} complete!`);
+      expect(done?.querySelector("h2")?.getAttribute("tabindex")).toBe("-1");
+      const action = done!.querySelector("a.btn")!;
+      if (days.includes(day + 1)) {
+        expect(action.text.trim()).toBe(`Start Day ${day + 1}`);
+        expect(action.getAttribute("href")).toBe(`${BASE}en/learn/day-${day + 1}/`);
+      } else {
+        expect(action.getAttribute("href")).toBe(`${BASE}en/learn/`);
+      }
+      expect(done!.hasAttribute("data-confetti")).toBe(day % 10 === 0);
+    });
+
+    it("recap shows the welcome text when there is no previous day", () => {
+      const recap = main().querySelector("section#prev-review")!;
+      if (lesson.prevReview.length === 0) {
+        expect(recap.text).toContain("Welcome!");
+        expect(recap.querySelectorAll("fieldset")).toHaveLength(0);
+      } else {
+        expect(recap.querySelectorAll("fieldset")).toHaveLength(lesson.prevReview.length);
+      }
+    });
+  });
+});

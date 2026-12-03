@@ -1,0 +1,58 @@
+---
+// Lesson progress. Patterns: progress-bar inside a sticky-header ("3 / 7 · Grammar").
+interface Props {
+  /** Visible text, e.g. "1 / 7 · Recap". */
+  text: string;
+  now: number;
+  max: number;
+  labelledby: string;
+}
+const { text, now, max, labelledby } = Astro.props;
+---
+
+<div class="lesson-bar">
+  <p class="lesson-bar__text" id="lesson-step">{text}</p>
+  <div
+    class="lesson-bar__track"
+    id="lesson-progress"
+    role="progressbar"
+    aria-labelledby={labelledby}
+    aria-valuemin="0"
+    aria-valuemax={max}
+    aria-valuenow={now}
+    aria-valuetext={text}
+  >
+    <span class="lesson-bar__fill" style={`width:${(now / max) * 100}%`}></span>
+  </div>
+</div>
+
+<style>
+  .lesson-bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    margin-inline: calc(-1 * var(--space-4));
+    margin-bottom: var(--space-5);
+    padding: var(--space-2) var(--space-4);
+    border-bottom: 1px solid var(--color-line);
+    background: var(--color-bg);
+  }
+  .lesson-bar__text {
+    margin: 0 0 var(--space-1);
+    font-size: var(--step--1);
+    font-weight: 700;
+  }
+  .lesson-bar__track {
+    height: var(--space-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    overflow: hidden;
+  }
+  .lesson-bar__fill {
+    display: block;
+    height: 100%;
+    background: var(--color-accent);
+    transition: width 0.2s;
+  }
+</style>

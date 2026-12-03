@@ -1,0 +1,47 @@
+---
+// Grammar points: pattern, meaning, explanation, callout notes, examples with audio.
+import type { Lang } from "../i18n/langs";
+import type { Lesson } from "../lib/content";
+import Callout from "./Callout.astro";
+import KoRow from "./KoRow.astro";
+
+interface Props {
+  lang: Lang;
+  points: Lesson["grammar"];
+}
+const { lang, points } = Astro.props;
+---
+
+{
+  points.map((g) => (
+    <article class="point">
+      <h3 class="ko" lang="ko">{g.pattern}</h3>
+      <p class="point__meaning">{g.meaning}</p>
+      <p>{g.explanation}</p>
+      {g.notes.map((n) => (
+        <Callout lang={lang} kind={n.kind}>
+          <p>{n.text}</p>
+        </Callout>
+      ))}
+      <ul class="rows">
+        {g.examples.map((e) => (
+          <KoRow lang={lang} ko={e.ko} roma={e.roma} t={e.t} />
+        ))}
+      </ul>
+    </article>
+  ))
+}
+
+<style>
+  .point + .point {
+    margin-top: var(--space-6);
+  }
+  .point__meaning {
+    font-weight: 700;
+  }
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>

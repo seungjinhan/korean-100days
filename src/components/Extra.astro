@@ -1,0 +1,30 @@
+---
+// More phrases (pattern: list). A source title is shown only when the content names one (spec §4.6).
+import type { Lang } from "../i18n/langs";
+import type { Lesson } from "../lib/content";
+import KoRow from "./KoRow.astro";
+
+interface Props {
+  lang: Lang;
+  phrases: Lesson["extra"];
+}
+const { lang, phrases } = Astro.props;
+---
+
+<ul class="rows">
+  {
+    phrases.map((x) => (
+      <KoRow lang={lang} ko={x.ko} roma={x.roma} t={x.t}>
+        {x.source && <cite class="muted">{x.source.title}</cite>}
+      </KoRow>
+    ))
+  }
+</ul>
+
+<style>
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>

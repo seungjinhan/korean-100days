@@ -1,0 +1,12 @@
+---
+// Culture note: a title and a short text; blank lines separate paragraphs.
+import type { Lesson } from "../lib/content";
+
+interface Props {
+  culture: Lesson["culture"];
+}
+const { culture } = Astro.props;
+---
+
+<h3>{culture.title}</h3>
+{culture.body.split(/\n\s*\n/).map((p) => <p>{p}</p>)}

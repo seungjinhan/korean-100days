@@ -1,0 +1,58 @@
+---
+// Plays one Korean text via src/lib/speech.ts (wired in src/scripts/lesson.ts).
+// With slot content the whole content is the button (dialogue lines); otherwise an icon button.
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+import { audioFileName } from "../lib/audio-name";
+
+interface Props {
+  lang: Lang;
+  ko: string;
+  /** Accessible name is just "Play" (listening quizzes must not give away the answer). */
+  plain?: boolean;
+  class?: string;
+}
+const { lang, ko, plain = false, class: cls } = Astro.props;
+const audio = `${import.meta.env.BASE_URL}audio/${audioFileName(ko)}`;
+const custom = Astro.slots.has("default");
+---
+
+<button type="button" class:list={[!custom && "play", cls]} data-say={ko} data-audio={audio}>
+  {
+    custom ? (
+      <slot />
+    ) : (
+      <>
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+          <path d="M8 5v14l11-7z" fill="currentColor" />
+        </svg>
+        <span class="sr-only">
+          {t(lang, "audio.play")}
+          {!plain && <> <span lang="ko">{ko}</span></>}
+        </span>
+      </>
+    )
+  }
+</button>
+
+<style>
+  .play {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: var(--tap);
+    height: var(--tap);
+    padding: 0;
+    border: 2px solid var(--color-border);
+    border-radius: 50%;
+    background: var(--color-bg);
+    color: var(--color-accent);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .play[aria-current="true"] {
+    border-color: var(--color-accent);
+    background: var(--color-surface);
+  }
+</style>

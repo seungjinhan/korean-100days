@@ -1,0 +1,45 @@
+---
+// One list row: Korean / romanization / translation, with a play button (pattern: list).
+import type { Lang } from "../i18n/langs";
+import PlayButton from "./PlayButton.astro";
+
+interface Props {
+  lang: Lang;
+  ko: string;
+  roma: string;
+  t: string;
+}
+const { lang, ko, roma, t } = Astro.props;
+---
+
+<li class="ko-row">
+  <div class="ko-row__text">
+    <span class="ko-row__ko ko" lang="ko">{ko}</span>
+    <span class="ko-row__roma muted">{roma}</span>
+    <span>{t}</span>
+    <slot />
+  </div>
+  <PlayButton lang={lang} ko={ko} />
+</li>
+
+<style>
+  .ko-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .ko-row__text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .ko-row__ko {
+    font-weight: 700;
+  }
+  .ko-row__roma {
+    font-size: var(--step--1);
+  }
+</style>

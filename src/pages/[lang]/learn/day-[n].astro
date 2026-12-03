@@ -1,0 +1,164 @@
+---
+// Lesson page. Patterns: progress-bar + sticky-header, progressive-disclosure (one section at a time),
+// sticky-action-bar + safe-area, success-screen. Client logic: src/scripts/lesson.ts.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import ProgressBar from "../../../components/ProgressBar.astro";
+import Dialogue from "../../../components/Dialogue.astro";
+import Grammar from "../../../components/Grammar.astro";
+import Vocab from "../../../components/Vocab.astro";
+import Culture from "../../../components/Culture.astro";
+import Extra from "../../../components/Extra.astro";
+import Quiz from "../../../components/Quiz.astro";
+import LessonComplete from "../../../components/LessonComplete.astro";
+import { LANGS, type Lang } from "../../../i18n/langs";
+import { t } from "../../../i18n/t";
+import { listLessonDays, loadLesson, type Lesson } from "../../../lib/content";
+import { SECTIONS } from "../../../lib/lesson-nav";
+
+export const getStaticPaths = (() => {
+  const days = listLessonDays();
+  return LANGS.flatMap((lang) =>
+    days.map((day) => ({
+      params: { lang, n: String(day) },
+      props: { lang, lesson: loadLesson(day, lang), hasNext: days.includes(day + 1) },
+    })),
+  );
+}) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+  lesson: Lesson;
+  hasNext: boolean;
+}
+const { lang, lesson, hasNext } = Astro.props;
+const TOTAL_DAYS = 100;
+const label = (id: (typeof SECTIONS)[number]) => t(lang, `section.${id}`);
+const labels = Object.fromEntries(SECTIONS.map((id) => [id, label(id)]));
+const stepText = t(lang, "lesson.step", { n: 1, total: SECTIONS.length, section: label(SECTIONS[0]) });
+const dayLabel = t(lang, "lesson.day", { day: lesson.day });
+---
+
+<Base lang={lang} title={`${dayLabel} · ${lesson.title}`} description={lesson.title} active="learn">
+  <div
+    class="lesson"
+    data-day={lesson.day}
+    data-labels={JSON.stringify(labels)}
+    data-step={t(lang, "lesson.step")}
+    data-next={t(lang, "lesson.next")}
+    data-finish={t(lang, "lesson.finish")}
+    data-unavailable={t(lang, "audio.unavailable")}
+  >
+    <h1 id="lesson-title"><span class="lesson__day">{dayLabel}</span> {lesson.title}</h1>
+    <ProgressBar text={stepText} now={1} max={SECTIONS.length} labelledby="lesson-title" />
+
+    {
+      SECTIONS.map((id, i) => (
+        <section class="lesson-section" id={id} aria-labelledby={`${id}-title`} hidden={i !== 0}>
+          <h2 id={`${id}-title`} tabindex="-1">
+            {label(id)}
+          </h2>
+          {id === "prev-review" &&
+            (lesson.prevReview.length ? (
+              <Quiz lang={lang} items={lesson.prevReview} idPrefix="prev" mode="practice" />
+            ) : (
+              <p class="lesson__intro">{t(lang, "lesson.intro")}</p>
+            ))}
+          {id === "dialogue" && <Dialogue lang={lang} lines={lesson.dialogue} />}
+          {id === "grammar" && <Grammar lang={lang} points={lesson.grammar} />}
+          {id === "vocab" && <Vocab lang={lang} words={lesson.vocab} />}
+          {id === "culture" && <Culture culture={lesson.culture} />}
+          {id === "extra" && <Extra lang={lang} phrases={lesson.extra} />}
+          {id === "review" && <Quiz lang={lang} items={lesson.review} idPrefix="review" mode="practice" />}
+        </section>
+      ))
+    }
+
+    <p class="lesson__prev"><a id="lesson-prev" href="#prev-review" hidden>{t(lang, "lesson.prev")}</a></p>
+
+    <LessonComplete lang={lang} lesson={lesson} hasNext={hasNext} totalDays={TOTAL_DAYS} />
+
+    <div class="action-bar">
+      <div class="action-bar__inner">
+        <p class="action-bar__status" id="audio-status" role="status"></p>
+        <button type="button" class="btn action-bar__btn" id="lesson-next">
+          {t(lang, "lesson.next", { section: label(SECTIONS[1]) })}
+        </button>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <style is:inline>
+      .lesson-section[hidden] { display: block; }
+      .action-bar { display: none; }
+    </style>
+  </noscript>
+</Base>
+
+<script>
+  import "../../../scripts/lesson";
+</script>
+
+<style>
+  .lesson {
+    /* Room for the fixed action bar so the last content is never hidden behind it. */
+    padding-bottom: calc(var(--tap) + 2 * var(--space-3) + var(--space-4));
+  }
+  .lesson__day {
+    display: block;
+    color: var(--color-muted);
+    font-size: var(--step-0);
+  }
+  /* Keep focused or scrolled-to content clear of the sticky progress bar and the fixed bottom bars. */
+  :global(html) {
+    scroll-padding: 4rem 0 calc(var(--tabbar-h) + var(--tap) + 2 * var(--space-3) + env(safe-area-inset-bottom));
+  }
+  .lesson__prev {
+    margin: var(--space-6) 0 0;
+  }
+  .lesson__prev a:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap);
+  }
+  .action-bar {
+    position: fixed;
+    inset: auto 0 calc(var(--tabbar-h) + env(safe-area-inset-bottom)) 0;
+    z-index: 9;
+    border-top: 1px solid var(--color-line);
+    background: var(--color-bg);
+  }
+  .action-bar__inner {
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding: var(--space-3) max(var(--space-4), env(safe-area-inset-right)) var(--space-3)
+      max(var(--space-4), env(safe-area-inset-left));
+  }
+  .action-bar__status:not(:empty) {
+    margin-bottom: var(--space-2);
+  }
+  .action-bar__status {
+    margin: 0;
+    font-size: var(--step--1);
+  }
+  .action-bar__btn {
+    width: 100%;
+  }
+  @media (min-width: 768px) {
+    /* Wide screens: no fixed bar (sticky-action-bar guide), the button follows the content. */
+    .lesson {
+      padding-bottom: 0;
+    }
+    :global(html) {
+      scroll-padding-bottom: 0;
+    }
+    .action-bar {
+      position: static;
+      margin-top: var(--space-5);
+      border-top: 0;
+    }
+    .action-bar__inner {
+      padding-inline: 0;
+    }
+  }
+</style>

@@ -1,0 +1,24 @@
+---
+// Pattern: list. Korean / romanization / meaning / play button.
+import type { Lang } from "../i18n/langs";
+import type { Lesson } from "../lib/content";
+import KoRow from "./KoRow.astro";
+
+interface Props {
+  lang: Lang;
+  words: Lesson["vocab"];
+}
+const { lang, words } = Astro.props;
+---
+
+<ul class="rows">
+  {words.map((w) => <KoRow lang={lang} ko={w.ko} roma={w.roma} t={w.t} />)}
+</ul>
+
+<style>
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>

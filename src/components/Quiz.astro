@@ -1,0 +1,188 @@
+---
+// Patterns: radio-group (card radios in fieldset + legend), response-feedback, shake-on-error.
+// mode "practice": a Check button per item, feedback right away (src/scripts/quiz.ts).
+// mode "exam": no per-item button; the page grades everything on submit and can call revealItem().
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+import type { QuizItem } from "../lib/content";
+import PlayButton from "./PlayButton.astro";
+
+interface Props {
+  lang: Lang;
+  items: QuizItem[];
+  idPrefix: string;
+  mode: "practice" | "exam";
+}
+const { lang, items, idPrefix, mode } = Astro.props;
+const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힣]/;
+---
+
+<ol class="quiz" data-quiz={mode} data-correct={t(lang, "quiz.correct")} data-incorrect={t(lang, "quiz.incorrect")}>
+  {
+    items.map((q) => {
+      const id = `${idPrefix}-${q.id}`;
+      return (
+        <li class="quiz-item" id={id} data-id={q.id} data-day={q.day} data-answer={q.answer}>
+          <fieldset aria-describedby={`${id}-result`}>
+            <legend>
+              <span class="quiz-item__prompt">{q.prompt}</span>
+              {q.type === "blank" && q.stem && (
+                <span class="quiz-item__stem ko" lang="ko">
+                  {q.stem.split("___").map((part, i) => (
+                    <>
+                      {i > 0 && (
+                        <span class="blank">
+                          <span class="sr-only">___</span>
+                        </span>
+                      )}
+                      {part}
+                    </>
+                  ))}
+                </span>
+              )}
+            </legend>
+            {q.type === "listen" && q.audio && <PlayButton lang={lang} ko={q.audio} plain />}
+            <div class="quiz-item__options">
+              {q.options.map((o, j) => (
+                <label class="option">
+                  <input type="radio" name={id} value={j} />
+                  <span class:list={["option__text", HANGUL.test(o) && "ko"]} lang={HANGUL.test(o) ? "ko" : undefined}>
+                    {o}
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          {mode === "practice" && (
+            <button type="button" class="btn quiz-item__check">
+              {t(lang, "quiz.check")}
+            </button>
+          )}
+          <div class="quiz-item__feedback" role="status">
+            <p class="quiz-item__result" id={`${id}-result`}></p>
+            <p class="quiz-item__explanation" hidden>
+              {q.explanation}
+            </p>
+          </div>
+        </li>
+      );
+    })
+  }
+</ol>
+
+<style>
+  .quiz {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .quiz-item + .quiz-item {
+    margin-top: var(--space-6);
+  }
+  fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  legend {
+    padding: 0;
+    margin-bottom: var(--space-3);
+    font-weight: 700;
+  }
+  .quiz-item__prompt,
+  .quiz-item__stem {
+    display: block;
+  }
+  .quiz-item__stem {
+    margin-top: var(--space-2);
+    font-weight: 400;
+  }
+  .blank {
+    display: inline-block;
+    width: 3em;
+    height: 1.1em;
+    margin-inline: 0.15em;
+    border-bottom: 2px solid currentColor;
+    vertical-align: baseline;
+    background: var(--color-surface);
+  }
+  fieldset > :global(.play) {
+    margin-bottom: var(--space-3);
+  }
+  .quiz-item__options {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .option:has(input:checked) {
+    border: 2px solid var(--color-accent);
+    padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);
+  }
+  .option input {
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+    accent-color: var(--color-accent);
+  }
+  .option__text {
+    flex: 1;
+    color: var(--color-ink);
+  }
+  .option :global(.mark) {
+    display: inline-flex;
+    flex: none;
+  }
+  .option.option--correct {
+    border: 2px solid var(--color-accent);
+    padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);
+    background: var(--color-surface);
+  }
+  .option.option--wrong {
+    border-style: dashed;
+  }
+  .quiz-item__check {
+    margin-top: var(--space-3);
+  }
+  .quiz-item__check[aria-disabled="true"] {
+    border-color: var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-muted);
+    cursor: default;
+  }
+  .quiz-item__feedback p {
+    margin: var(--space-3) 0 0;
+  }
+  .quiz-item__result:empty {
+    display: none;
+  }
+  .quiz-item__result {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    font-weight: 700;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .option.shake {
+      animation: shake 0.3s;
+    }
+  }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    50% { transform: translateX(6px); }
+    75% { transform: translateX(-3px); }
+  }
+</style>
