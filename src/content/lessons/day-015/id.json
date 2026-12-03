@@ -1,0 +1,120 @@
+{
+  "title": "Menyebut waktu",
+  "dialogue": {
+    "d1": "(Di bioskop.) Minsu, sekarang jam berapa?",
+    "d2": "Jam 6.15.",
+    "d3": "Filmnya jam berapa?",
+    "d4": "Jam 7.30. Kita masih punya waktu.",
+    "d5": "Kalau begitu, ayo minum kopi!",
+    "d6": "Boleh. Oh, filmnya dua jam. Tidak apa-apa selesai larut?",
+    "d7": "Ya, tidak apa-apa. Besok aku tidak ada PR!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Jam: angka asli + 시",
+      "explanation": "Untuk menyebut jam, pakai angka asli Korea (Hari 14) + 시 (pukul). Seperti sebelum 개 dan 명, angka 1–4 memakai bentuk pendeknya: 한 시, 두 시, 세 시, 네 시. 11 dan 12 adalah 열한 시 dan 열두 시. Untuk menanyakan waktu, ucapkan 지금 몇 시예요? (Sekarang jam berapa?). Jawabannya berakhir dengan 이에요/예요 seperti kata benda lain: 시 berakhir dengan vokal, jadi 세 시예요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Jam selalu memakai angka asli. Ucapkan 세 시, jangan pernah 삼 시."
+        },
+        {
+          "kind": "note",
+          "text": "Untuk pagi dan sore/malam, letakkan 오전 (pagi, sebelum tengah hari) atau 오후 (sesudah tengah hari) di depan: 오전 아홉 시 = jam 9 pagi. Dalam percakapan sehari-hari, 아침 (pagi), 점심 (siang), dan 저녁 (malam) juga bisa dipakai: 저녁 일곱 시 = jam 7 malam."
+        },
+        {
+          "kind": "note",
+          "text": "시 adalah titik waktu, dan 시간 adalah lamanya waktu: 두 시 = pukul dua, tetapi 두 시간 = dua jam. Dalam percakapan, 영화는 두 시간이에요 = Filmnya berdurasi dua jam."
+        }
+      ],
+      "examples": {
+        "g1e1": "Sekarang jam berapa?",
+        "g1e2": "Jam sebelas.",
+        "g1e3": "Jam tujuh malam."
+      }
+    },
+    "g2": {
+      "meaning": "Menit: angka Sino-Korea + 분, dan 반 (setengah)",
+      "explanation": "Untuk menit, beralih ke angka Sino-Korea (Hari 13) + 분 (menit). Jadi waktu memakai kedua set: 세 시 (asli) 삼십 분 (Sino-Korea) = 3.30. Beberapa contoh lagi: 세 시 오 분 = 3.05, 세 시 십오 분 = 3.15, 세 시 사십오 분 = 3.45. Untuk setengah jam, kamu bisa mengucapkan 반 (setengah) sebagai ganti 삼십 분: 세 시 반 = jam setengah empat.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Ingat: jam = asli, menit = Sino-Korea. 일곱 시 이십 분 = 7.20."
+        },
+        {
+          "kind": "note",
+          "text": "Perhatikan penyambungannya: 분이에요 terdengar seperti [부니에요], 반이에요 seperti [바니에요], dan 십오 분 seperti [시보 분]."
+        }
+      ],
+      "examples": {
+        "g2e1": "Jam 2.30.",
+        "g2e2": "Jam dua lewat tiga puluh menit (setengah tiga).",
+        "g2e3": "Jam 4.45 sore.",
+        "g2e4": "Jam 8.30 pagi."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "sekarang",
+    "v2": "pukul (세 시 = pukul tiga)",
+    "v3": "menit (십 분 = sepuluh menit)",
+    "v4": "setengah (세 시 반 = pukul tiga tiga puluh)",
+    "v5": "jam berapa",
+    "v6": "jam, lamanya (두 시간 = dua jam); juga \"waktu\" (Hari 12)",
+    "v7": "pagi (sebelum tengah hari)",
+    "v8": "sore (sesudah tengah hari)",
+    "v9": "pagi; juga \"sarapan\"",
+    "v10": "siang; juga \"makan siang\"",
+    "v11": "malam; juga \"makan malam\"",
+    "v12": "masih; (belum)",
+    "v13": "sudah"
+  },
+  "culture": {
+    "title": "Sehari di Korea",
+    "body": "Seperti apa hari biasa di Korea? Banyak orang memulai hari lebih awal. Pekerja kantoran sering berangkat dari rumah sekitar jam 7 atau 8 pagi, dan di kota besar perjalanan satu jam atau lebih dengan kereta bawah tanah itu hal biasa.\n\nBanyak kantor bekerja dari jam 9 pagi sampai jam 6 sore. Makan siang biasanya jam 12 sampai jam 1, jadi restoran dekat kantor sangat ramai tepat jam 12.00, dan kamu mungkin harus mengantre. Setelah makan siang, banyak pekerja membeli kopi sebelum kembali ke kantor.\n\nBagi pelajar, harinya bisa lebih panjang lagi. Sepulang sekolah, banyak yang pergi ke bimbingan belajar swasta (학원) untuk kelas tambahan, dan sebagian siswa SMA belajar sampai jam 10 malam atau lebih.\n\nMakan malam sering sekitar jam 6 atau 7 malam. Kadang ada makan malam kantor (회식) bersama tim. Kota-kota tetap hidup hingga larut: banyak kafe, toko, dan restoran buka sampai jam 10 malam atau lebih, dan minimarket buka sepanjang malam.\n\nSaat membuat janji, orang Korea biasanya menyebut waktu dengan 오전 atau 오후, atau dengan 아침, 점심, dan 저녁, bukan dengan sistem 24 jam. Kamu mungkin melihat 18:00 di layar, tetapi orang akan mengatakan 저녁 여섯 시 atau 오후 여섯 시.\n\nDan sapaan yang umum di siang hari adalah 점심 먹었어요? (Sudah makan siang?)"
+  },
+  "extra": {
+    "x1": "Sudah jam dua belas? Saat waktu terasa berlalu begitu cepat. 벌써 = sudah.",
+    "x2": "Aku terlambat! / Kita terlambat! Hafalkan sebagai satu kesatuan untuk saat ini. Di drama, seseorang bangun, melihat jam, dan berteriak begini.",
+    "x3": "Sudah makan siang? Hafalkan sebagai satu kesatuan untuk saat ini. Sering hanya sapaan ramah di siang hari, seperti \"Apa kabar?\" (Hari 5).",
+    "x4": "Sekarang jam berapa? Bahasa santai (반말), untuk teman seusia. 야 adalah bentuk santai dari 예요 (이야 setelah konsonan): 거예요 → 거야, 몇 시예요 → 몇 시야."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 지금 몇 시예요? = Sekarang jam berapa?"
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Jam tiga.\"",
+      "explanation": "Jam memakai angka asli, dan 셋 menjadi 세 sebelum 시: 세 시예요."
+    },
+    "r3": {
+      "prompt": "Dengarkan dan pilih waktu yang kamu dengar.",
+      "options": { "0": "7.30", "1": "7.00", "2": "1.30" },
+      "explanation": "Kamu mendengar 일곱 시 반 = 7.30. 반 = setengah (30 menit)."
+    },
+    "r4": {
+      "prompt": "Isi bagian kosong: \"Jam 2.30.\"",
+      "explanation": "분 = menit. 두 시 삼십 분이에요 = Jam 2.30. Kamu juga bisa mengucapkan 두 시 반이에요."
+    },
+    "r5": {
+      "prompt": "Apa arti 영화는 두 시간이에요?",
+      "options": { "0": "Filmnya berdurasi dua jam.", "1": "Filmnya jam dua.", "2": "Filmnya jam 2.30." },
+      "explanation": "두 시간 = dua jam (lamanya waktu). Pukul dua adalah 두 시."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih waktu yang kamu dengar.",
+      "options": { "0": "11.10", "1": "10.11", "2": "1.10" },
+      "explanation": "Kamu mendengar 열한 시 십 분 = 11.10. 열한 시 (asli) = pukul 11, 십 분 (Sino-Korea) = 10 menit."
+    },
+    "r7": {
+      "prompt": "Bagaimana cara mengucapkan jam 9 pagi?",
+      "explanation": "오전 = pagi, dan jam memakai angka asli: 오전 아홉 시. Jangan pernah 구 시."
+    },
+    "r8": {
+      "prompt": "Angka apa yang dipakai untuk jam?",
+      "options": { "0": "Angka asli Korea (한, 두, 세...)", "1": "Angka Sino-Korea (일, 이, 삼...)", "2": "Boleh keduanya: 일 시 dan 한 시 sama-sama benar." },
+      "explanation": "Jam memakai angka asli (세 시), dan menit memakai angka Sino-Korea (삼십 분)."
+    }
+  }
+}

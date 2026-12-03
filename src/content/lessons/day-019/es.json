@@ -1,0 +1,123 @@
+{
+  "title": "Adónde vas",
+  "dialogue": {
+    "d1": "(Sábado por la tarde. En la calle, Linh se encuentra con Sujin, que lleva una bolsa grande.) Sujin, ¿adónde vas?",
+    "d2": "Voy a un jjimjilbang. ¡Ven conmigo, Linh!",
+    "d3": "¿Un jjimjilbang? ¿Qué es un jjimjilbang?",
+    "d4": "Es un sauna coreano. ¡Es buenísimo!",
+    "d5": "Lo siento. A las tres voy a la biblioteca.",
+    "d6": "Entonces vayamos juntas mañana. Mañana es domingo.",
+    "d7": "¡Buena idea! ¿A qué hora vamos?",
+    "d8": "¡A las once voy a tu casa! (lit. \"¡A las once voy a la casa de Linh!\")"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Lugar + 에 con 가요 / 와요: ir a un lugar y venir a un lugar",
+      "explanation": "에 después de un lugar significa \"a\". Úsalo con 가다 (ir) y 오다 (venir): 도서관에 가요 = Voy a la biblioteca. 학교에 와요? = ¿Vienes a la escuela? Para preguntar adónde, di 어디에 가요? (¿Adónde vas?). 에 nunca cambia: es igual después de consonante y de vocal.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "오다 (venir) sigue la regla del Día 17: la vocal es ㅗ, así que agrega 아요, y 오 + 아요 se funden en 와요."
+        },
+        {
+          "kind": "note",
+          "text": "에 también marca dónde está alguien o algo, con 있어요 y 없어요: 린 씨는 집에 있어요 = Linh está en casa."
+        },
+        {
+          "kind": "note",
+          "text": "En el habla diaria, la gente a menudo omite 에: 어디 가요? (¿Adónde vas?). Es una de las preguntas más comunes en Corea."
+        },
+        {
+          "kind": "caution",
+          "text": "Cuando vas a la casa de alguien, el coreano dice 가요 (ir), no 와요 (venir): 열한 시에 린 씨 집에 가요 = A las once voy a tu casa. Usa 와요 cuando la otra persona viene adonde estás tú."
+        }
+      ],
+      "examples": {
+        "g1e1": "Voy a la biblioteca.",
+        "g1e2": "Sujin va a la oficina.",
+        "g1e3": "Voy al baño.",
+        "g1e4": "Linh, ¿vienes mañana a la escuela?"
+      }
+    },
+    "g2": {
+      "meaning": "Tiempo + 에: a las tres, el sábado",
+      "explanation": "에 después de un tiempo significa \"a\" o \"el\": 세 시에 = a las tres, 토요일에 = el sábado, 주말에 = el fin de semana. Para preguntar cuándo, di 몇 시에…? (¿A qué hora…?). Una oración suele tener las dos cosas: primero el tiempo y luego el lugar. 아홉 시에 학교에 가요 = Voy a la escuela a las nueve.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "오늘 (hoy), 내일 (mañana) y 지금 (ahora) nunca llevan 에. Di 내일 가요, nunca 내일에 가요."
+        },
+        {
+          "kind": "note",
+          "text": "Con 에, el 받침 se enlaza: 반에 suena [바네], 토요일에 suena [토요이레], 주말에 suena [주마레]."
+        }
+      ],
+      "examples": {
+        "g2e1": "¿A qué hora quedamos?",
+        "g2e2": "Voy a la escuela a las nueve.",
+        "g2e3": "Los sábados voy al jjimjilbang.",
+        "g2e4": "¿Qué haces el fin de semana?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "dónde, adónde (어디예요? = ¿Dónde está?)",
+    "v2": "a (un lugar); a las, el (un tiempo)",
+    "v3": "ir (가요 = voy; vamos; Día 7)",
+    "v4": "venir (와요 = vengo)",
+    "v5": "escuela (suena [학꾜])",
+    "v6": "empresa, oficina (회사원 = oficinista, Día 8)",
+    "v7": "biblioteca",
+    "v8": "baño, servicio",
+    "v9": "cine",
+    "v10": "jjimjilbang, sauna coreano con salas calientes",
+    "v11": "sauna",
+    "v12": "baño público"
+  },
+  "culture": {
+    "title": "Baños públicos y jjimjilbang",
+    "body": "La mayoría de los barrios coreanos tiene un baño público, 목욕탕. Los hombres y las mujeres se bañan por separado. Antes de entrar en las piscinas calientes, te lavas bien en un asiento con ducha. Muchas personas también se frotan la piel con una toalla verde áspera, y algunas pagan a un profesional para que lo haga. Las familias suelen ir juntas, y antes ir al 목욕탕 era un ritual de fin de semana.\n\nUn 찜질방 es más grande. Después de la zona de baño, todos se ponen la misma camiseta y los mismos pantalones cortos sencillos, y van a un gran salón compartido por hombres y mujeres. Hay salas calientes de distintas temperaturas, algunas hechas de arcilla, sal o piedra, y a menudo también una sala fría. La gente se tumba en el suelo tibio, ve la tele, lee, duerme la siesta y conversa durante horas.\n\nLos bocadillos clásicos son los huevos asados en las salas calientes y el 식혜, una bebida de arroz dulce y fría. Quizá veas gente con una toalla doblada en la cabeza en forma de orejas de oveja, un estilo que hizo famoso un drama de TV.\n\nMuchos 찜질방 abren las 24 horas, y algunos viajeros incluso duermen allí porque es más barato que un hotel. Es un lugar tranquilo para pasar un fin de semana frío de invierno."
+  },
+  "extra": {
+    "x1": "¿Adónde vas? En el habla diaria se omite 에. Los vecinos suelen decirlo como saludo, como \"¿Vas a algún lado?\", y no siempre esperan una respuesta real.",
+    "x2": "¿Dónde está el baño? Una de las preguntas más útiles para los viajeros. 화장실 + 이 + 어디예요.",
+    "x3": "¿Dónde estás ahora? Habla informal (반말), para amigos de tu edad. 야 es la forma informal de 예요 (이야 después de consonante): 어디예요 → 어디야. En los dramas, es la primera frase de muchas llamadas.",
+    "x4": "Quiero ir a casa. Por ahora, apréndela como un bloque completo. Se dice en un día largo y agotador, en la escuela o en el trabajo."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 어디에 가요? = ¿Adónde vas?"
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Voy a la biblioteca.\"",
+      "explanation": "에 después de un lugar significa \"a\": 도서관에 가요. 도서관이 가요 significaría \"La biblioteca va\"."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Quedemos a las tres.\"",
+      "explanation": "에 después de un tiempo significa \"a las\": 세 시에 만나요."
+    },
+    "r4": {
+      "prompt": "¿Qué oración es correcta? (\"Voy mañana.\")",
+      "explanation": "내일 nunca lleva 에: 내일 가요. Lo mismo vale para 오늘 y 지금."
+    },
+    "r5": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 토요일에 찜질방에 가요 = Los sábados voy al jjimjilbang."
+    },
+    "r6": {
+      "prompt": "¿Qué significa 화장실이 어디예요?",
+      "options": { "0": "¿Vas al baño?", "1": "¿Dónde está el baño?", "2": "¿Hay un baño?" },
+      "explanation": "화장실 = baño, 어디 = dónde, 예요 = es."
+    },
+    "r7": {
+      "prompt": "¿Cuál es la forma -아요/어요 de 오다 (venir)?",
+      "explanation": "La vocal de 오 es ㅗ, así que agrega 아요, y 오 + 아요 se funden en 와요."
+    },
+    "r8": {
+      "prompt": "Escucha y elige la hora que oyes.",
+      "options": { "0": "12:00", "1": "10:00", "2": "11:00" },
+      "explanation": "Oíste 열한 시에 린 씨 집에 가요! = ¡A las once voy a tu casa! 열한 시 = las 11."
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "title": "Bạn đi đâu",
+  "dialogue": {
+    "d1": "(Chiều thứ Bảy. Trên phố, Linh gặp Sujin, người đang xách một chiếc túi lớn.) Sujin, bạn đi đâu vậy?",
+    "d2": "Mình đi jjimjilbang. Đi với mình đi, Linh!",
+    "d3": "Jjimjilbang hả? Jjimjilbang là gì vậy?",
+    "d4": "Là nhà tắm xông hơi của Hàn Quốc. Thích lắm!",
+    "d5": "Xin lỗi nhé. Ba giờ mình đi thư viện.",
+    "d6": "Vậy mai mình đi cùng nhau nhé. Ngày mai là Chủ nhật.",
+    "d7": "Nghe hay đó! Mình đi lúc mấy giờ?",
+    "d8": "Mười một giờ mình sang nhà bạn nhé! (nghĩa đen: \"Lúc mười một giờ mình đi đến nhà Linh!\")"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Nơi chốn + 에 với 가요 / 와요: đi đến và đến một nơi",
+      "explanation": "에 sau một địa điểm nghĩa là \"đến\". Dùng với 가다 (đi) và 오다 (đến): 도서관에 가요 = Tôi đi đến thư viện. 학교에 와요? = Bạn đến trường không? Để hỏi ở đâu, nói 어디에 가요? (Bạn đi đâu?). 에 không bao giờ thay đổi: nó giống nhau sau phụ âm và sau nguyên âm.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "오다 (đến) theo quy tắc của Ngày 17: nguyên âm là ㅗ, nên thêm 아요, và 오 + 아요 gộp thành 와요."
+        },
+        {
+          "kind": "note",
+          "text": "에 cũng đánh dấu nơi ai đó hoặc cái gì đó ở, với 있어요 và 없어요: 린 씨는 집에 있어요 = Linh đang ở nhà."
+        },
+        {
+          "kind": "note",
+          "text": "Trong lời nói hằng ngày, người ta thường bỏ 에: 어디 가요? (Bạn đi đâu đấy?). Đây là một trong những câu hỏi phổ biến nhất ở Hàn Quốc."
+        },
+        {
+          "kind": "caution",
+          "text": "Khi bạn đến nhà ai đó, tiếng Hàn nói 가요 (đi), không phải 와요 (đến): 열한 시에 린 씨 집에 가요 = Mười một giờ tôi sang nhà Linh. Dùng 와요 khi người kia đang đến chỗ bạn đang ở."
+        }
+      ],
+      "examples": {
+        "g1e1": "Tôi đi đến thư viện.",
+        "g1e2": "Sujin đi đến văn phòng.",
+        "g1e3": "Tôi đi vệ sinh.",
+        "g1e4": "Linh, ngày mai bạn có đến trường không?"
+      }
+    },
+    "g2": {
+      "meaning": "Thời gian + 에: lúc ba giờ, vào thứ Bảy",
+      "explanation": "에 sau một thời điểm nghĩa là \"lúc\" hoặc \"vào\": 세 시에 = lúc ba giờ, 토요일에 = vào thứ Bảy, 주말에 = vào cuối tuần. Để hỏi khi nào, nói 몇 시에…? (Lúc mấy giờ…?). Một câu thường có cả hai: thời gian trước, rồi đến địa điểm. 아홉 시에 학교에 가요 = Tôi đi học lúc chín giờ.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "오늘 (hôm nay), 내일 (ngày mai) và 지금 (bây giờ) không bao giờ đi với 에. Hãy nói 내일 가요, không bao giờ nói 내일에 가요."
+        },
+        {
+          "kind": "note",
+          "text": "Với 에, âm 받침 được nối sang: 반에 nghe như [바네], 토요일에 như [토요이레], 주말에 như [주마레]."
+        }
+      ],
+      "examples": {
+        "g2e1": "Mình gặp nhau lúc mấy giờ?",
+        "g2e2": "Tôi đi học lúc chín giờ.",
+        "g2e3": "Tôi đi jjimjilbang vào các thứ Bảy.",
+        "g2e4": "Cuối tuần bạn làm gì?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "ở đâu (어디예요? = Nó ở đâu?)",
+    "v2": "đến (một nơi); lúc, vào (một thời điểm)",
+    "v3": "đi (가요 = tôi đi; mình đi nhé; Ngày 7)",
+    "v4": "đến (와요 = tôi đến)",
+    "v5": "trường học (nghe như [학꾜])",
+    "v6": "công ty, văn phòng (회사원 = nhân viên văn phòng, Ngày 8)",
+    "v7": "thư viện",
+    "v8": "nhà vệ sinh",
+    "v9": "rạp chiếu phim",
+    "v10": "jjimjilbang, nhà tắm xông hơi Hàn Quốc có các phòng sưởi ấm",
+    "v11": "phòng xông hơi",
+    "v12": "nhà tắm công cộng"
+  },
+  "culture": {
+    "title": "Nhà tắm công cộng và jjimjilbang",
+    "body": "Hầu hết các khu dân cư ở Hàn Quốc đều có một nhà tắm công cộng, 목욕탕. Nam và nữ tắm riêng. Trước khi vào các bồn nước nóng, bạn phải rửa người thật kỹ ở ghế tắm vòi sen. Nhiều người còn chà da bằng một chiếc khăn nhám màu xanh, và có người trả tiền cho người chuyên chà lưng. Cả gia đình thường đi cùng nhau, và trước đây, đi 목욕탕 là một nghi thức cuối tuần.\n\n찜질방 thì lớn hơn. Sau khu tắm, mọi người mặc cùng một bộ áo thun và quần short đơn giản, rồi vào một đại sảnh chung cho cả nam và nữ. Có các phòng sưởi với nhiệt độ khác nhau, một số làm bằng đất sét, muối hoặc đá, và thường có cả phòng lạnh. Mọi người nằm trên sàn ấm, xem TV, đọc sách, ngủ trưa và trò chuyện hàng giờ.\n\nMón ăn vặt kinh điển là trứng nướng trong phòng nóng và 식혜, một loại nước gạo ngọt, uống lạnh. Bạn có thể thấy người ta quấn khăn quanh đầu thành hình tai cừu, một kiểu nổi tiếng nhờ một bộ phim truyền hình.\n\nNhiều 찜질방 mở cửa 24 giờ, và một số du khách còn ngủ lại đó vì rẻ hơn khách sạn. Đây là nơi thư giãn để trải qua một cuối tuần mùa đông lạnh giá."
+  },
+  "extra": {
+    "x1": "Bạn đi đâu đấy? 에 bị bỏ trong lời nói hằng ngày. Hàng xóm thường nói câu này như một lời chào, giống \"Đi đâu đấy?\", và không phải lúc nào cũng mong một câu trả lời thật.",
+    "x2": "Nhà vệ sinh ở đâu? Một trong những câu hỏi hữu ích nhất cho du khách. 화장실 + 이 + 어디예요.",
+    "x3": "Bây giờ bạn ở đâu? Lối nói thân mật (반말), dùng với bạn bè cùng tuổi. 야 là dạng thân mật của 예요 (이야 sau phụ âm): 어디예요 → 어디야. Trong phim, đây là câu đầu tiên của nhiều cuộc gọi.",
+    "x4": "Mình muốn về nhà. Tạm thời hãy học như một cụm nguyên khối. Nói vào một ngày dài, mệt mỏi, ở trường hoặc ở chỗ làm."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 어디에 가요? = Bạn đi đâu?"
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Tôi đi đến thư viện.\"",
+      "explanation": "에 sau địa điểm nghĩa là \"đến\": 도서관에 가요. 도서관이 가요 sẽ có nghĩa là \"Thư viện đi.\""
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Mình gặp nhau lúc ba giờ nhé.\"",
+      "explanation": "에 sau thời điểm nghĩa là \"lúc\": 세 시에 만나요."
+    },
+    "r4": {
+      "prompt": "Câu nào đúng? (\"Ngày mai tôi đi.\")",
+      "explanation": "내일 không bao giờ đi với 에: 내일 가요. 오늘 và 지금 cũng vậy."
+    },
+    "r5": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 토요일에 찜질방에 가요 = Tôi đi jjimjilbang vào các thứ Bảy."
+    },
+    "r6": {
+      "prompt": "화장실이 어디예요? nghĩa là gì?",
+      "options": { "0": "Bạn đang đi vệ sinh à?", "1": "Nhà vệ sinh ở đâu?", "2": "Có nhà vệ sinh không?" },
+      "explanation": "화장실 = nhà vệ sinh, 어디 = ở đâu, 예요 = (nó) là."
+    },
+    "r7": {
+      "prompt": "Đâu là dạng -아요/어요 của 오다 (đến)?",
+      "explanation": "Nguyên âm của 오 là ㅗ, nên thêm 아요, và 오 + 아요 gộp thành 와요."
+    },
+    "r8": {
+      "prompt": "Nghe và chọn giờ bạn nghe được.",
+      "options": { "0": "12:00", "1": "10:00", "2": "11:00" },
+      "explanation": "Bạn đã nghe 열한 시에 린 씨 집에 가요! = Mười một giờ tôi sang nhà Linh! 열한 시 = 11 giờ."
+    }
+  }
+}

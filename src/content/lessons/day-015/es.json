@@ -1,0 +1,120 @@
+{
+  "title": "Decir la hora",
+  "dialogue": {
+    "d1": "(En el cine.) Minsu, ¿qué hora es ahora?",
+    "d2": "Son las 6:15.",
+    "d3": "¿A qué hora es la película?",
+    "d4": "A las 7:30. Todavía tenemos tiempo.",
+    "d5": "¡Entonces tomemos un café!",
+    "d6": "Buena idea. Ah, la película dura dos horas. ¿Está bien terminar tarde?",
+    "d7": "Sí, no hay problema. ¡Mañana no tengo tarea!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Las horas: número nativo + 시",
+      "explanation": "Para decir la hora, usa un número coreano nativo (Día 14) + 시 (en punto). Igual que antes de 개 y 명, del 1 al 4 se usan las formas cortas: 한 시, 두 시, 세 시, 네 시. 11 y 12 son 열한 시 y 열두 시. Para preguntar la hora, di 지금 몇 시예요? (¿Qué hora es ahora?). La respuesta termina en 이에요/예요 como cualquier sustantivo: 시 termina en vocal, así que 세 시예요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Las horas siempre usan números nativos. Di 세 시, nunca 삼 시."
+        },
+        {
+          "kind": "note",
+          "text": "Para a. m. y p. m., pon antes 오전 (a. m.) u 오후 (p. m.): 오전 아홉 시 = 9 a. m. En el habla diaria, también sirven 아침 (mañana), 점심 (mediodía) y 저녁 (tarde-noche): 저녁 일곱 시 = 7 de la tarde."
+        },
+        {
+          "kind": "note",
+          "text": "시 es un punto en el tiempo, y 시간 es una cantidad de tiempo: 두 시 = las dos, pero 두 시간 = dos horas. En el diálogo, 영화는 두 시간이에요 = La película dura dos horas."
+        }
+      ],
+      "examples": {
+        "g1e1": "¿Qué hora es ahora?",
+        "g1e2": "Son las once.",
+        "g1e3": "Son las siete de la tarde."
+      }
+    },
+    "g2": {
+      "meaning": "Los minutos: número sino-coreano + 분, y 반 (media)",
+      "explanation": "Para los minutos, cambia a los números sino-coreanos (Día 13) + 분 (minuto). Así, una hora usa las dos series: 세 시 (nativo) 삼십 분 (sino-coreano) = 3:30. Otros ejemplos: 세 시 오 분 = 3:05, 세 시 십오 분 = 3:15, 세 시 사십오 분 = 3:45. Para \"y media\", puedes decir 반 (media) en lugar de 삼십 분: 세 시 반 = las tres y media.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Recuerda: hora = nativo, minuto = sino-coreano. 일곱 시 이십 분 = 7:20."
+        },
+        {
+          "kind": "note",
+          "text": "Atención al enlace: 분이에요 suena [부니에요], 반이에요 suena [바니에요], y 십오 분 suena [시보 분]."
+        }
+      ],
+      "examples": {
+        "g2e1": "Son las 2:30.",
+        "g2e2": "Son las dos y media.",
+        "g2e3": "Son las 4:45 de la tarde.",
+        "g2e4": "Son las 8:30 de la mañana."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "ahora",
+    "v2": "en punto (세 시 = las tres en punto)",
+    "v3": "minuto (십 분 = diez minutos)",
+    "v4": "media (세 시 반 = las tres y media)",
+    "v5": "qué hora",
+    "v6": "hora(s) (두 시간 = dos horas); también \"tiempo\" (Día 12)",
+    "v7": "a. m., mañana",
+    "v8": "p. m., tarde",
+    "v9": "mañana; también \"desayuno\"",
+    "v10": "mediodía; también \"almuerzo\"",
+    "v11": "tarde-noche; también \"cena\"",
+    "v12": "todavía; (aún) no",
+    "v13": "ya"
+  },
+  "culture": {
+    "title": "Un día en Corea",
+    "body": "¿Cómo es un día normal en Corea? Mucha gente empieza temprano. Los oficinistas suelen salir de casa hacia las 7 u 8 de la mañana, y en las grandes ciudades es normal viajar una hora o más en metro.\n\nMuchas oficinas trabajan de 9 a. m. a 6 p. m. El almuerzo suele ser de 12 a 1, así que los restaurantes cerca de las oficinas están llenísimos a las 12:00 en punto, y quizá tengas que hacer fila. Después de almorzar, muchos trabajadores compran un café antes de volver a la oficina.\n\nPara los estudiantes, el día puede ser aún más largo. Después de la escuela, muchos van a una academia privada (학원) para clases extra, y algunos estudiantes de secundaria estudian hasta las 10 de la noche o más.\n\nLa cena suele ser hacia las 6 o 7 de la tarde. A veces hay una cena de trabajo (회식) con el equipo. Las ciudades se mantienen despiertas hasta tarde: muchos cafés, tiendas y restaurantes abren hasta las 10 de la noche o más, y las tiendas de conveniencia abren toda la noche.\n\nCuando haces planes, los coreanos suelen decir la hora con 오전 u 오후, o con 아침, 점심 y 저녁, no con el reloj de 24 horas. Puedes ver 18:00 en una pantalla, pero la gente dirá 저녁 여섯 시 o 오후 여섯 시.\n\nY un saludo común al mediodía es 점심 먹었어요? (¿Ya almorzaste?)"
+  },
+  "extra": {
+    "x1": "¿Ya son las doce? Cuando el tiempo vuela. 벌써 = ya.",
+    "x2": "¡Llego tarde! / ¡Llegamos tarde! Por ahora, apréndela como un bloque completo. En los dramas, alguien despierta, mira el reloj y la grita.",
+    "x3": "¿Ya almorzaste? Por ahora, apréndela como un bloque completo. A menudo es solo un saludo amistoso al mediodía, como \"¿Qué tal?\" (Día 5).",
+    "x4": "¿Qué hora es ahora? Habla informal (반말), para amigos de tu edad. 야 es la forma informal de 예요 (이야 después de consonante): 거예요 → 거야, 몇 시예요 → 몇 시야."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 지금 몇 시예요? = ¿Qué hora es ahora?"
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Son las tres.\"",
+      "explanation": "Las horas usan números nativos, y 셋 se vuelve 세 antes de 시: 세 시예요."
+    },
+    "r3": {
+      "prompt": "Escucha y elige la hora que oyes.",
+      "options": { "0": "7:30", "1": "7:00", "2": "1:30" },
+      "explanation": "Oíste 일곱 시 반 = 7:30. 반 = media (30 minutos)."
+    },
+    "r4": {
+      "prompt": "Completa el espacio: \"Son las 2:30.\"",
+      "explanation": "분 = minuto. 두 시 삼십 분이에요 = Son las 2:30. También puedes decir 두 시 반이에요."
+    },
+    "r5": {
+      "prompt": "¿Qué significa 영화는 두 시간이에요?",
+      "options": { "0": "La película dura dos horas.", "1": "La película es a las dos.", "2": "La película es a las 2:30." },
+      "explanation": "두 시간 = dos horas (una cantidad de tiempo). Las dos en punto es 두 시."
+    },
+    "r6": {
+      "prompt": "Escucha y elige la hora que oyes.",
+      "options": { "0": "11:10", "1": "10:11", "2": "1:10" },
+      "explanation": "Oíste 열한 시 십 분 = 11:10. 열한 시 (nativo) = las 11, 십 분 (sino-coreano) = 10 minutos."
+    },
+    "r7": {
+      "prompt": "¿Cómo se dicen las 9 a. m.?",
+      "explanation": "오전 = a. m., y las horas usan números nativos: 오전 아홉 시. Nunca 구 시."
+    },
+    "r8": {
+      "prompt": "¿Qué números usas para las horas?",
+      "options": { "0": "Números coreanos nativos (한, 두, 세…)", "1": "Números sino-coreanos (일, 이, 삼…)", "2": "Cualquiera: 일 시 y 한 시 están bien." },
+      "explanation": "Las horas usan números nativos (세 시), y los minutos usan números sino-coreanos (삼십 분)."
+    }
+  }
+}

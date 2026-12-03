@@ -1,0 +1,123 @@
+{
+  "title": "Pergi ke mana",
+  "dialogue": {
+    "d1": "(Sabtu siang. Di jalan, Linh bertemu Sujin yang membawa tas besar.) Sujin, kamu mau ke mana?",
+    "d2": "Aku mau ke jjimjilbang. Ikut aku, Linh!",
+    "d3": "Jjimjilbang? Jjimjilbang itu apa?",
+    "d4": "Itu sauna Korea. Enak sekali!",
+    "d5": "Maaf. Jam tiga aku mau ke perpustakaan.",
+    "d6": "Kalau begitu, besok kita pergi bareng. Besok hari Minggu.",
+    "d7": "Boleh! Kita pergi jam berapa?",
+    "d8": "Jam sebelas aku ke rumahmu! (harfiah \"Jam sebelas aku pergi ke rumah Linh!\")"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tempat + 에 dengan 가요 / 와요: pergi ke dan datang ke suatu tempat",
+      "explanation": "에 setelah tempat berarti \"ke\". Pakai dengan 가다 (pergi) dan 오다 (datang): 도서관에 가요 = Saya pergi ke perpustakaan. 학교에 와요? = Kamu datang ke sekolah? Untuk menanyakan tempat, ucapkan 어디에 가요? (Kamu mau ke mana?). 에 tidak pernah berubah: sama setelah konsonan maupun setelah vokal.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "오다 (datang) mengikuti aturan Hari 17: vokalnya ㅗ, jadi tambahkan 아요, dan 오 + 아요 menyatu menjadi 와요."
+        },
+        {
+          "kind": "note",
+          "text": "에 juga menandai di mana seseorang atau sesuatu berada, bersama 있어요 dan 없어요: 린 씨는 집에 있어요 = Linh ada di rumah."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam percakapan sehari-hari, orang sering menghilangkan 에: 어디 가요? (Mau ke mana?). Ini salah satu pertanyaan paling umum di Korea."
+        },
+        {
+          "kind": "caution",
+          "text": "Saat kamu pergi ke rumah seseorang, bahasa Korea memakai 가요 (pergi), bukan 와요 (datang): 열한 시에 린 씨 집에 가요 = Jam sebelas aku ke rumahmu. Pakai 와요 jika orang lain datang ke tempat kamu berada."
+        }
+      ],
+      "examples": {
+        "g1e1": "Saya pergi ke perpustakaan.",
+        "g1e2": "Sujin pergi ke kantor.",
+        "g1e3": "Saya pergi ke toilet.",
+        "g1e4": "Linh, besok kamu datang ke sekolah?"
+      }
+    },
+    "g2": {
+      "meaning": "Waktu + 에: pada jam tiga, pada hari Sabtu",
+      "explanation": "에 setelah waktu berarti \"pada\" atau \"pukul\": 세 시에 = pukul tiga, 토요일에 = pada hari Sabtu, 주말에 = pada akhir pekan. Untuk menanyakan waktu, ucapkan 몇 시에...? (Pukul berapa...?). Satu kalimat sering memuat keduanya: waktu dulu, lalu tempat. 아홉 시에 학교에 가요 = Saya pergi ke sekolah pukul sembilan.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "오늘 (hari ini), 내일 (besok), dan 지금 (sekarang) tidak pernah memakai 에. Ucapkan 내일 가요, jangan pernah 내일에 가요."
+        },
+        {
+          "kind": "note",
+          "text": "Dengan 에, 받침 tersambung ke suku kata berikutnya: 반에 terdengar seperti [바네], 토요일에 seperti [토요이레], 주말에 seperti [주마레]."
+        }
+      ],
+      "examples": {
+        "g2e1": "Kita bertemu jam berapa?",
+        "g2e2": "Saya pergi ke sekolah pukul sembilan.",
+        "g2e3": "Saya pergi ke jjimjilbang setiap hari Sabtu.",
+        "g2e4": "Kamu mau ngapain pada akhir pekan?"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "di mana, ke mana (어디예요? = Di mana itu?)",
+    "v2": "ke (tempat); pada, pukul (waktu)",
+    "v3": "pergi (가요 = saya pergi; ayo pergi; Hari 7)",
+    "v4": "datang (와요 = saya datang)",
+    "v5": "sekolah (terdengar [학꾜])",
+    "v6": "perusahaan, kantor (회사원 = karyawan kantoran, Hari 8)",
+    "v7": "perpustakaan",
+    "v8": "toilet, kamar kecil",
+    "v9": "bioskop",
+    "v10": "jjimjilbang, sauna Korea dengan ruangan-ruangan berpemanas",
+    "v11": "sauna",
+    "v12": "pemandian umum"
+  },
+  "culture": {
+    "title": "Pemandian umum dan jjimjilbang",
+    "body": "Sebagian besar lingkungan di Korea punya pemandian umum, 목욕탕. Laki-laki dan perempuan mandi terpisah. Sebelum masuk ke kolam air panas, kamu membersihkan badan dengan saksama di kursi pancuran. Banyak orang juga menggosok kulit dengan handuk hijau kasar, dan sebagian membayar tukang gosok profesional. Keluarga sering pergi bersama, dan dulu, pergi ke 목욕탕 adalah ritual akhir pekan.\n\n찜질방 lebih besar. Setelah area mandi, semua orang memakai kaus dan celana pendek sederhana yang sama, lalu menuju aula besar bersama untuk laki-laki dan perempuan. Ada ruangan berpemanas dengan suhu berbeda, sebagian dibuat dari tanah liat, garam, atau batu, dan sering juga ada ruangan dingin. Orang berbaring di lantai hangat, menonton TV, membaca, tidur siang, dan mengobrol berjam-jam.\n\nCamilan klasiknya adalah telur panggang di ruangan panas dan 식혜, minuman beras yang dingin dan manis. Kamu mungkin melihat orang dengan handuk dilipat di kepala berbentuk telinga domba, gaya yang terkenal berkat sebuah drama TV.\n\nBanyak 찜질방 buka 24 jam, dan sebagian wisatawan bahkan tidur di sana karena lebih murah daripada hotel. Tempat ini santai untuk menghabiskan akhir pekan musim dingin yang dingin."
+  },
+  "extra": {
+    "x1": "Mau ke mana? 에 dihilangkan dalam percakapan sehari-hari. Tetangga sering mengucapkannya sebagai sapaan, seperti \"Mau ke mana, nih?\", dan tidak selalu mengharapkan jawaban sungguhan.",
+    "x2": "Toilet di mana? Salah satu pertanyaan paling berguna bagi wisatawan. 화장실 + 이 + 어디예요.",
+    "x3": "Kamu sekarang di mana? Bahasa santai (반말), untuk teman seusia. 야 adalah bentuk santai dari 예요 (이야 setelah konsonan): 어디예요 → 어디야. Di drama, ini kalimat pertama banyak percakapan telepon.",
+    "x4": "Aku mau pulang. Hafalkan sebagai satu kesatuan untuk saat ini. Diucapkan pada hari yang panjang dan melelahkan, di sekolah atau di kantor."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 어디에 가요? = Kamu mau ke mana?"
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Saya pergi ke perpustakaan.\"",
+      "explanation": "에 setelah tempat berarti \"ke\": 도서관에 가요. 도서관이 가요 akan berarti \"Perpustakaannya yang pergi.\""
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Ayo bertemu jam tiga.\"",
+      "explanation": "에 setelah waktu berarti \"pukul\": 세 시에 만나요."
+    },
+    "r4": {
+      "prompt": "Kalimat mana yang benar? (\"Saya pergi besok.\")",
+      "explanation": "내일 tidak pernah memakai 에: 내일 가요. Begitu juga 오늘 dan 지금."
+    },
+    "r5": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 토요일에 찜질방에 가요 = Saya pergi ke jjimjilbang setiap hari Sabtu."
+    },
+    "r6": {
+      "prompt": "Apa arti 화장실이 어디예요?",
+      "options": { "0": "Kamu mau ke toilet?", "1": "Toilet di mana?", "2": "Ada toilet?" },
+      "explanation": "화장실 = toilet, 어디 = di mana, 예요 = (itu) adalah."
+    },
+    "r7": {
+      "prompt": "Mana bentuk -아요/어요 dari 오다 (datang)?",
+      "explanation": "Vokal 오 adalah ㅗ, jadi tambahkan 아요, dan 오 + 아요 menyatu menjadi 와요."
+    },
+    "r8": {
+      "prompt": "Dengarkan dan pilih waktu yang kamu dengar.",
+      "options": { "0": "12.00", "1": "10.00", "2": "11.00" },
+      "explanation": "Kamu mendengar 열한 시에 린 씨 집에 가요! = Jam sebelas aku ke rumahmu! 열한 시 = pukul 11."
+    }
+  }
+}

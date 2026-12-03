@@ -1,0 +1,120 @@
+{
+  "title": "Nomor telepon",
+  "dialogue": {
+    "d1": "Linh, berapa nomor teleponmu?",
+    "d2": "010-1234-5678.",
+    "d3": "(Minsu mengetiknya.) 010-1234-5678?",
+    "d4": "Ya, betul. Kalau nomormu, Minsu?",
+    "d5": "Nomorku 010-3759-2468.",
+    "d6": "Terima kasih. Kalau begitu, besok aku hubungi ya!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Angka Sino-Korea 0–10 (일, 이, 삼...)",
+      "explanation": "Bahasa Korea punya dua set angka. Hari ini kamu belajar set pertama, angka Sino-Korea, yang berasal dari bahasa Tionghoa. Angka ini dipakai untuk nomor telepon, uang, tanggal, menit, dan lantai. Hafalkan sepuluh kata ini secara berurutan: 일 (1), 이 (2), 삼 (3), 사 (4), 오 (5), 육 (6), 칠 (7), 팔 (8), 구 (9), 십 (10). Untuk 0, orang Korea mengatakan 공 dalam nomor telepon, dan 영 dalam matematika dan skor. Besok (Hari 14) kamu akan belajar set yang lain, angka asli Korea.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Bacalah nomor telepon satu angka demi satu angka, dalam tiga kelompoknya: 010-1234-5678 = 공일공 일이삼사 오육칠팔. Sebagian orang menambahkan 에 di antara kelompok: 공일공에 일이삼사에 오육칠팔."
+        },
+        {
+          "kind": "note",
+          "text": "Aturan bunyi tetap berlaku di antara angka. Pada 일이, ㄹ berpindah ke suku kata berikutnya, jadi 일이삼사 terdengar seperti [이리삼사]. 칠오 terdengar seperti [치로]."
+        },
+        {
+          "kind": "caution",
+          "text": "Beberapa angka terdengar seperti kata lain yang sudah kamu kenal: 이 (2) dan 이 (ini), 일 (1) dan 일 (pekerjaan), 사 (4) dan 사다 (membeli). Situasinya akan menunjukkan yang mana."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "Nomor teleponku 010-2345-6789."
+      }
+    },
+    "g2": {
+      "meaning": "Angka Sino-Korea 11–100: susun seperti penjumlahan",
+      "explanation": "Angka yang lebih besar mudah: kamu tinggal menggabungkan kata-katanya. 11 adalah 십일 (10 + 1), 12 adalah 십이 (10 + 2). Untuk puluhan, letakkan angkanya sebelum 십: 20 adalah 이십 (2 × 10), 30 adalah 삼십. Lalu tambahkan satuannya: 25 adalah 이십오, 99 adalah 구십구. 100 adalah 백. Jangan ucapkan 일십 atau 일백: 10 cukup 십, dan 100 cukup 백.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Perhatikan bunyinya. 십일 terdengar seperti [시빌] dan 십오 seperti [시보], karena ㅂ berpindah ke suku kata berikutnya. 십육 istimewa: terdengar seperti [심뉵] (sim-nyuk)."
+        },
+        {
+          "kind": "note",
+          "text": "Setelah 받침 ㅂ pada 십, bunyi berikutnya menjadi tegang: 십삼 [십쌈], 십구 [십꾸]. Romanisasi tidak menunjukkan hal ini, jadi dengarkan audionya."
+        }
+      ],
+      "examples": {
+        "g2e1": "11, 12, 13, 14, 15",
+        "g2e2": "16, 17, 18, 19, 20",
+        "g2e3": "30, 40, 50, 60, 70",
+        "g2e4": "Setelah 99 datang 100. (harfiah \"Yang berikutnya setelah 99 adalah 100.\")"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "nomor telepon (전화 = panggilan telepon, 번호 = nomor)",
+    "v2": "nol (dalam nomor telepon)",
+    "v3": "satu (juga berarti \"pekerjaan\", Hari 8)",
+    "v4": "dua",
+    "v5": "tiga",
+    "v6": "empat",
+    "v7": "lima",
+    "v8": "enam",
+    "v9": "tujuh",
+    "v10": "delapan",
+    "v11": "sembilan",
+    "v12": "sepuluh",
+    "v13": "seratus",
+    "v14": "Halo? (hanya di telepon)",
+    "v15": "kontak (연락해요 = saya akan menghubungi; mari tetap berhubungan). Terdengar [열락]."
+  },
+  "culture": {
+    "title": "Nomor 010 dan aplikasi pesan",
+    "body": "Hampir semua nomor ponsel di Korea diawali 010. Nomornya terdiri dari 11 angka dalam tiga kelompok, seperti 010-1234-5678. Jadi saat orang Korea bertukar nomor, mereka sering melewatkan 010 dan hanya menyebut delapan angka terakhir.\n\nNomor telepon Korea lebih dari sekadar alat untuk menelepon. Banyak situs web dan aplikasi memverifikasi identitasmu lewat pesan teks ke ponselmu, sering ke nomor atas namamu sendiri. Tanpa nomor Korea, mendaftar ke aplikasi pesan antar atau belanja daring bisa sulit. Banyak orang asing membeli kartu SIM Korea tak lama setelah tiba.\n\nNamun, kebanyakan orang Korea tidak banyak menelepon. Mereka mengirim pesan. KakaoTalk (카카오톡, atau singkatnya 카톡) dipakai hampir semua orang di Korea, dari pelajar hingga kakek-nenek. Orang berkata 카톡 주세요! untuk \"Kirimi saya pesan!\" Kelas, kantor, keluarga, dan teman semuanya punya grup obrolan, yang disebut 단톡방.\n\nSaat kamu punya teman Korea baru, mereka mungkin meminta nomormu, lalu mencarimu di KakaoTalk. Banyak orang menambahkan emoji atau kalimat pendek di profil mereka. Jangan heran jika guru atau pemilik kos juga menulis kepadamu di sana.\n\nDan saat kamu menelepon, ingatlah: kata pertamanya adalah 여보세요?"
+  },
+  "extra": {
+    "x1": "Halo? Hanya di telepon, saat kamu menjawab atau saat tidak bisa mendengar lawan bicara. Jangan pernah mengucapkannya secara langsung bertatap muka.",
+    "x2": "Kamu punya nomorku? 번호 = nomor, di sini singkatan dari 전화번호.",
+    "x3": "Tolong hubungi saya. (harfiah \"Tolong beri saya kontak.\") Salam perpisahan yang ramah. Di drama, ini sering diucapkan dengan tatapan penuh harap.",
+    "x4": "Anda salah sambung. Ungkapan baku yang sopan; hafalkan sebagai satu kesatuan."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Angka Sino-Korea yang mana yang berarti 3?",
+      "explanation": "삼 = 3. 사 = 4, 십 = 10."
+    },
+    "r2": {
+      "prompt": "Dengarkan dan pilih angka yang kamu dengar.",
+      "options": { "0": "010-1234-5678", "1": "010-1234-5687", "2": "010-2134-5678" },
+      "explanation": "Kamu mendengar 공일공 일이삼사 오육칠팔 = 010-1234-5678."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Nomor teleponku 010-3759-2468.\"",
+      "explanation": "전화번호 berakhir dengan vokal, jadi memakai 는: 제 전화번호는…"
+    },
+    "r4": {
+      "prompt": "Teleponmu berdering. Apa yang pertama kali kamu ucapkan?",
+      "explanation": "여보세요? = Halo? (di telepon)"
+    },
+    "r5": {
+      "prompt": "Dengarkan dan pilih angka yang kamu dengar.",
+      "options": { "0": "16", "1": "60", "2": "6" },
+      "explanation": "Kamu mendengar 십육 = 16 (10 + 6). Terdengar seperti [심뉵]. 60 adalah 육십."
+    },
+    "r6": {
+      "prompt": "Bagaimana cara mengucapkan 20?",
+      "explanation": "20 = 2 × 10 = 이십. 십이 adalah 12, dan 이백 adalah 200."
+    },
+    "r7": {
+      "prompt": "Isi bagian kosong: hitung dari 1 sampai 5.",
+      "explanation": "일, 이, 삼, 사, 오 = 1, 2, 3, 4, 5. 하나 juga berarti 1, tetapi dari set yang lain (Hari 14)."
+    },
+    "r8": {
+      "prompt": "Apa arti 내일 연락해요?",
+      "options": { "0": "Besok aku hubungi.", "1": "Sampai besok.", "2": "Telepon aku hari ini." },
+      "explanation": "내일 = besok, 연락해요 = saya akan menghubungi."
+    }
+  }
+}

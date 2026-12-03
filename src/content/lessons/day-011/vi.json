@@ -1,0 +1,120 @@
+{
+  "title": "Đồ của tôi",
+  "dialogue": {
+    "d1": "(Sau giờ học, Jia thấy một chiếc túi trên ghế.) Linh, cái túi này là của bạn à?",
+    "d2": "Không, không phải của mình. Túi của mình là cái này.",
+    "d3": "Vậy là của ai? Trên túi không có tên.",
+    "d4": "(Minsu quay lại và cầm chiếc túi lên.) Ồ, đây là túi của mình!",
+    "d5": "Của bạn hả, Minsu? Vậy cái ô này cũng là của bạn à?",
+    "d6": "Không, cái ô không phải của mình.",
+    "d7": "Ồ, cái ô đó là của mình!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tiểu từ chủ đề 은/는: \"còn N thì\", và sự đối lập",
+      "explanation": "Bạn đã dùng 저는 từ Ngày 4. Giờ hãy xem kỹ 은/는. Nó đánh dấu chủ đề: điều mà câu đang nói tới. 제 가방은 이거예요 = Còn túi của tôi thì là cái này. Sau phụ âm, dùng 은 (가방은). Sau nguyên âm, dùng 는 (저는). 은/는 cũng thể hiện sự đối lập. Trong đoạn hội thoại, Minsu nói chiếc túi là của anh ấy, nhưng 우산은 제 거 아니에요: còn cái ô thì không phải của mình. Sau đó Linh đáp lại bằng cùng chữ 은: 그 우산은 제 거예요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "이것 + 은 rút gọn thành 이건 khi nói (Ngày 9). 이건 제 가방이에요 = Đây là túi của tôi. 그건 và 저건 cũng vậy."
+        },
+        {
+          "kind": "note",
+          "text": "N 거 nghĩa là \"đồ của N\", nên 제 거 = của tôi, 민수 씨 거 = của Minsu, và 누구 거 = của ai. 거 là dạng rút gọn của 것 (đồ vật, Ngày 9)."
+        },
+        {
+          "kind": "note",
+          "text": "이 và 그 cũng đứng trước danh từ: 이 가방 = cái túi này, 그 우산 = cái ô đó (gần bạn). Cách dùng giống 이거 và 그거 (Ngày 9)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Đây là sách của tôi.",
+        "g1e2": "Sujin là nhân viên văn phòng. Tôi là học sinh.",
+        "g1e3": "Cái túi là của tôi. Cái ô không phải của tôi."
+      }
+    },
+    "g2": {
+      "meaning": "Tiểu từ chủ ngữ 이/가: thông tin mới, và khi đi với 있어요/없어요",
+      "explanation": "이/가 đánh dấu chủ ngữ. Sau phụ âm, dùng 이 (이름이). Sau nguyên âm, dùng 가 (친구가). Dùng 이/가 khi thông tin là mới, hoặc khi bạn chọn ra một thứ trong nhiều thứ. Đây cũng là tiểu từ thường đứng trước 있어요 và 없어요: 이름이 없어요 = Không có tên. Từ để hỏi cũng đi với 이/가. 누구 + 가 thành 누가: 누가 수진 씨예요? = Ai là Sujin? Bạn đã gặp 이/가 ở Ngày 4 và 8 (이름이 뭐예요?, 학생이 아니에요).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Một quy tắc đơn giản để bắt đầu: 은/는 = \"còn… thì (và đây là điều tôi nói về nó)\". 이/가 = \"chính cái NÀY (không phải cái khác)\". 이건 제 핸드폰이에요 nghĩa là \"Đây là điện thoại của tôi.\" 이게 제 핸드폰이에요 nghĩa là \"Chính CÁI NÀY là điện thoại của tôi\", ví dụ khi bạn chọn ra từ nhiều chiếc điện thoại."
+        },
+        {
+          "kind": "caution",
+          "text": "Hãy nói 누가, không bao giờ nói 누구가. Tương tự, 이것이 rút gọn thành 이게 khi nói."
+        },
+        {
+          "kind": "note",
+          "text": "Trong lời nói hằng ngày, người Hàn thường bỏ 이/가 và 은/는, như Linh nói 제 거 아니에요 (= 제 거가 아니에요). Bạn sẽ nghe cả hai cách."
+        }
+      ],
+      "examples": {
+        "g2e1": "Tôi không có ví. (nghĩa đen: \"Ví không có.\")",
+        "g2e2": "Bạn có sách không?",
+        "g2e3": "CÁI NÀY là điện thoại của tôi. (cái này, không phải cái khác)",
+        "g2e4": "Ai là Sujin? (nghĩa đen: \"Ai là Sujin?\")"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "cái túi",
+    "v2": "cái ô",
+    "v3": "điện thoại di động (cũng nói 휴대폰)",
+    "v4": "cái ví",
+    "v5": "quyển sách",
+    "v6": "đồ vật; N 거 = đồ của N (제 거 = của tôi, 누구 거 = của ai); dạng rút gọn của 것",
+    "v7": "này (trước danh từ: 이 가방 = cái túi này)",
+    "v8": "đó (trước danh từ, ở gần bạn hoặc thứ vừa được nhắc đến: 그 우산 = cái ô đó)",
+    "v9": "cái này (làm chủ đề); dạng rút gọn của 이것은",
+    "v10": "cái này (làm chủ ngữ); dạng rút gọn của 이것이",
+    "v11": "ai (làm chủ ngữ); 누구 + 가",
+    "v12": "của tôi (thân mật: với bạn bè cùng tuổi); 제 là dạng lịch sự"
+  },
+  "culture": {
+    "title": "Tên trên mọi thứ",
+    "body": "Ở Hàn Quốc, trẻ em học rất sớm cách viết tên lên đồ của mình. Trường mầm non và tiểu học yêu cầu phụ huynh ghi tên lên mọi thứ: cặp, bình nước, bút chì, bút sáp, thậm chí từng món quần áo. Nhiều bố mẹ mua cả tờ nhãn dán tên nhỏ (네임 스티커) để làm việc này. Bút, ô và hộp cơm thường trông giống nhau, nên một cái tên giúp đỡ phải hỏi 누구 거예요? rất nhiều lần.\n\nThói quen này còn tiếp tục khi lớn lên. Ở văn phòng, mọi người ghi tên lên cốc, sạc điện thoại và cả đồ ăn trong tủ lạnh chung.\n\nHàn Quốc cũng nổi tiếng vì một điều khiến nhiều du khách ngạc nhiên. Ở quán cà phê, mọi người thường để laptop hoặc điện thoại trên bàn để giữ chỗ, rồi đi gọi đồ hoặc đi vệ sinh. Phần lớn thời gian, chẳng có chuyện gì xảy ra với chúng.\n\nNếu bạn làm mất đồ, đừng bỏ cuộc. Các ga tàu điện ngầm và công ty xe buýt giữ lại đồ thất lạc, và cảnh sát có một trang web tên LOST112 để bạn tìm đồ bị mất. Một cái tên hoặc số điện thoại trên túi sẽ giúp ích rất nhiều.\n\nCòn nếu bạn nhặt được ví hoặc điện thoại, người Hàn thường mang đến đồn cảnh sát hoặc nhờ nhân viên cửa hàng giữ hộ. Nếu ai đó hỏi 이거 누구 거예요? trong quán cà phê, có lẽ họ đang tìm chủ của món đồ."
+  },
+  "extra": {
+    "x1": "Của ai vậy? Một câu hỏi ngắn, thường ngày khi bạn nhặt được thứ gì đó.",
+    "x2": "Của mình đó! Trong phim, bạn nghe câu này khi ai đó giật nhầm túi, hoặc miếng đồ ăn cuối cùng.",
+    "x3": "Cái này của mình. Lối nói thân mật (반말), dùng với bạn bè cùng tuổi: 내 = của tôi (thân mật). 야 là dạng thân mật của 예요 (이야 sau phụ âm): 거예요 → 거야, 몇 시예요 → 몇 시야. Anh chị em trong phim hay nói câu này.",
+    "x4": "Điện thoại của mình mất rồi! (nghĩa đen: \"Điện thoại của mình không có!\") Nói khi hoảng hốt, vừa nói vừa lục từng túi áo."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Điền vào chỗ trống: \"Túi của tôi là cái này.\"",
+      "explanation": "가방 kết thúc bằng phụ âm (ㅇ), nên thêm 은: 제 가방은 이거예요."
+    },
+    "r2": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 이건 제 가방이에요 = Đây là túi của tôi."
+    },
+    "r3": {
+      "prompt": "Bạn thấy một món đồ trên bàn. Bạn hỏi \"Cái này của ai?\" thế nào?",
+      "explanation": "누구 거 = của ai. 이거 누구 거예요? = Cái này của ai?"
+    },
+    "r4": {
+      "prompt": "Điền vào chỗ trống: \"Tôi không có ví.\"",
+      "explanation": "지갑 kết thúc bằng phụ âm (ㅂ), nên thêm 이: 지갑이 없어요."
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống: \"Ai là Sujin?\"",
+      "explanation": "누구 + 가 thành 누가. Không bao giờ nói 누구가."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 우산은 제 거 아니에요 = Cái ô không phải của tôi."
+    },
+    "r7": {
+      "prompt": "그 우산은 제 거예요 nghĩa là gì?",
+      "options": { "0": "Cái ô đó là của tôi.", "1": "Cái ô đó là của bạn à?", "2": "Tôi không có ô." },
+      "explanation": "그 우산 = cái ô đó, 제 거 = của tôi. 예요 = là."
+    },
+    "r8": {
+      "prompt": "Từ nào là dạng rút gọn của 이것은?",
+      "explanation": "이것은 → 이건. 이게 là dạng rút gọn của 이것이."
+    }
+  }
+}

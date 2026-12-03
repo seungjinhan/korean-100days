@@ -1,0 +1,123 @@
+{
+  "title": "Rangkuman: Hariku",
+  "dialogue": {
+    "d1": "(Pagi hari kerja. Minsu bertemu Linh di jalan menuju kampus.) Linh, hari ini kamu ngapain?",
+    "d2": "Aku ke sekolah jam sembilan. Hari ini kelasku banyak.",
+    "d3": "Kalau begitu, nanti malam kamu punya waktu?",
+    "d4": "Ada. Kenapa?",
+    "d5": "Hari ini ulang tahunku. Ayo makan malam bareng!",
+    "d6": "Serius? Selamat ulang tahun! Kita bertemu jam berapa?",
+    "d7": "Ayo bertemu jam 7.30. Jia juga ikut. Kita bertiga.",
+    "d8": "Bagus. Kalau begitu, aku yang beli kuenya!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Ulasan Unit 2: empat partikel",
+      "explanation": "Di Unit 2 kamu belajar empat partikel yang menjalankan sebagian besar tugas dalam kalimat bahasa Korea. 은/는 menandai topik, hal yang sedang dibicarakan, dan menunjukkan kontras (Hari 11): 저는, 오늘은. 이/가 menandai subjek dan informasi baru, dan dipakai sebelum 있어요/없어요 (Hari 11–12): 수업이 많아요, 오늘이 제 생일이에요. 을/를 menandai objek kata kerja (Hari 18): 케이크를 사요. 에 menandai tempat tujuan dan waktu (Hari 19): 학교에 가요, 아홉 시에. Tiga yang pertama punya dua bentuk: setelah konsonan 은, 이, 을; setelah vokal 는, 가, 를. 에 tidak pernah berubah.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Minsu mengatakan 오늘이 제 생일이에요 dengan 이, karena ini informasi baru bagi Linh. Linh mengatakan 오늘은 수업이 많아요 dengan 은: kalau soal hari ini (dibandingkan hari lain), kelasku banyak."
+        },
+        {
+          "kind": "note",
+          "text": "Sebuah partikel bisa mengikuti 에: 저녁에는 = pada malam hari (kalau soal malam). Kamu akan semakin sering melihat pasangan seperti ini."
+        },
+        {
+          "kind": "caution",
+          "text": "Beberapa bentuk singkat yang perlu diingat: 누구 + 가 → 누가, 이것 + 은 → 이건, 이것 + 이 → 이게 (Hari 11). Dan 오늘, 내일, 지금 tidak pernah memakai 에 (Hari 19)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Hari ini saya tidak ada kelas.",
+        "g1e2": "Jia suka teh hijau.",
+        "g1e3": "Sujin pergi ke kantor pukul delapan.",
+        "g1e4": "Ini payungku."
+      }
+    },
+    "g2": {
+      "meaning": "Ulasan Unit 2: kata kerja -아요/어요, dan dua set angka",
+      "explanation": "Di Hari 17 kamu belajar membentuk bentuk sopan masa kini. Hilangkan 다, lalu tambahkan 아요 setelah ㅏ atau ㅗ (가요, 봐요) dan 어요 setelah vokal lain (먹어요, 마셔요). 하다 menjadi 해요. Bentuk yang sama bisa berupa pernyataan, pertanyaan, atau \"ayo\". Kamu juga belajar dua set angka dalam bahasa Korea. Angka asli (하나, 둘, 셋) menghitung benda dan orang dengan penggolong (세 개 dan 세 명 di Hari 14, 세 잔 di Hari 18) dan menyebut jam (세 시; Hari 15). Angka Sino-Korea (일, 이, 삼) dipakai untuk nomor telepon (Hari 13), menit (삼십 분; Hari 15), dan tanggal (유월 십육 일; Hari 16).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Waktu memakai kedua set: 세 (asli) 시 삼십 (Sino-Korea) 분 = 3.30. Atau ucapkan 세 시 반."
+        },
+        {
+          "kind": "note",
+          "text": "Ingat perubahan bunyinya: 십육 [심뉵], 세 명 tetapi 몇 명 [면명], 일요일 [이료일]. Dan bulan tak beraturan 유월 dan 시월."
+        },
+        {
+          "kind": "note",
+          "text": "Berikutnya adalah tes Unit 2. Tes ini berisi 20 soal dari Hari 11–20. Jika kamu salah menjawab, tes akan menunjukkan Hari mana yang perlu kamu ulang."
+        }
+      ],
+      "examples": {
+        "g2e1": "Setiap pagi saya minum kopi.",
+        "g2e2": "Hari ini Sabtu, 16 Juni.",
+        "g2e3": "Ayo bertemu pukul 7.30 malam.",
+        "g2e4": "Dua kopi, ya."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "hari (오늘 하루 = sepanjang hari ini)",
+    "v2": "setiap hari",
+    "v3": "bangun (일어나요 = saya bangun)",
+    "v4": "kelas, pelajaran",
+    "v5": "berakhir, selesai (끝나요 = selesai; terdengar [끈나요])",
+    "v6": "sekolah (Hari 19)",
+    "v7": "malam; makan malam (Hari 15)",
+    "v8": "Selamat ulang tahun! (Hari 16)",
+    "v9": "makan (먹어요; Hari 17)",
+    "v10": "minum (마셔요; Hari 18)",
+    "v11": "bertemu (만나요; Hari 5)",
+    "v12": "jam berapa (몇 시에 = pukul berapa; Hari 15 dan 19)"
+  },
+  "culture": {
+    "title": "Sehari dalam kehidupan mahasiswa Korea",
+    "body": "Masuk universitas yang bagus adalah tujuan besar bagi siswa SMA Korea, sehingga kehidupan kuliah bisa terasa seperti istirahat yang pantas didapat. Tetapi kuliah juga sibuk.\n\nHari yang khas mungkin dimulai dengan kelas jam 9 pagi. Di sela kelas, mahasiswa makan di kantin kampus (학식), tempat makan lengkap harganya murah, atau membeli kimbap segitiga di minimarket. Banyak yang belajar di perpustakaan pada siang hari, dan menjelang ujian, perpustakaan bisa penuh sampai larut malam. Kafe dekat kampus juga penuh dengan mahasiswa berlaptop.\n\nPada malam hari, ada kegiatan klub (동아리): musik, olahraga, tari, kerja sukarela, dan lainnya. Banyak mahasiswa juga bekerja paruh waktu (아르바이트, atau singkatnya 알바) di kafe, restoran, atau minimarket, atau menjadi tutor siswa SMA.\n\nLalu ada sisi pergaulan. Mahasiswa sering makan malam bersama setelah kelas, dan tahun ajaran dimulai pada bulan Maret dengan pesta penyambutan mahasiswa baru. Mahasiswa yang lebih senior disebut 선배 dan yang lebih junior 후배, dan 선배 sering mentraktir makan 후배.\n\nBanyak laki-laki juga cuti kuliah sekitar satu setengah tahun untuk wajib militer, lalu kembali menyelesaikan gelarnya."
+  },
+  "extra": {
+    "x1": "Bagaimana harimu hari ini? Hafalkan sebagai satu kesatuan untuk saat ini. Pertanyaan hangat di penghujung hari, antara teman, pasangan, dan keluarga.",
+    "x2": "Aku bangun jam tujuh setiap hari. 일어나다 → 일어나요: vokalnya ㅏ, jadi 나 + 아요 menyatu menjadi 나요 (Hari 17).",
+    "x3": "Kelasmu selesai jam berapa? 끝나다 → 끝나요. Pertanyaan berguna saat membuat janji dengan mahasiswa.",
+    "x4": "Kerja bagus hari ini. Hafalkan sebagai satu kesatuan untuk saat ini. Diucapkan di akhir hari kerja atau sekolah kepada orang yang bekerja bersamamu. Kepada yang lebih tua atau senior, ucapkan 수고하셨어요."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 아홉 시에 학교에 가요 = Saya pergi ke sekolah pukul sembilan."
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Hari ini ulang tahunku.\" (informasi baru bagi pendengar)",
+      "explanation": "Informasi baru memakai 이/가: 오늘이 제 생일이에요. 오늘 tidak pernah memakai 에 (Hari 19)."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Saya yang beli kuenya.\"",
+      "explanation": "Kue adalah benda yang dibeli, jadi menjadi objek: 케이크를 사요. 케이크 berakhir dengan vokal, jadi memakai 를."
+    },
+    "r4": {
+      "prompt": "Bagaimana cara mengucapkan 7.30?",
+      "explanation": "Jam memakai angka asli (일곱 시), dan 반 = setengah. 일곱 시 삼십 분 juga benar, tetapi jangan pernah 칠 시."
+    },
+    "r5": {
+      "prompt": "Dengarkan dan pilih kapan kalian bertemu.",
+      "options": { "0": "Jam 7.00 malam", "1": "Jam 7.30 malam", "2": "Jam 7.30 pagi" },
+      "explanation": "Kamu mendengar 저녁 일곱 시 반에 만나요 = Ayo bertemu jam 7.30 malam."
+    },
+    "r6": {
+      "prompt": "Seorang teman berkata 오늘이 제 생일이에요! Apa yang kamu ucapkan?",
+      "explanation": "생일 축하해요! = Selamat ulang tahun! (Hari 16)"
+    },
+    "r7": {
+      "prompt": "Isi bagian kosong: \"Setiap pagi saya minum kopi.\"",
+      "explanation": "마시다 = minum → 마셔요. 먹어요 = saya makan, 읽어요 = saya membaca."
+    },
+    "r8": {
+      "prompt": "Apa arti 우리 세 명이에요?",
+      "options": { "0": "Kita bertemu jam tiga.", "1": "Kita bertiga.", "2": "Kita punya tiga kue." },
+      "explanation": "세 명 = tiga orang (명 adalah penggolong untuk orang). Pukul tiga adalah 세 시."
+    }
+  }
+}

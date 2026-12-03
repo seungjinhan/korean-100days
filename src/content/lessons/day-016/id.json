@@ -1,0 +1,130 @@
+{
+  "title": "Tanggal dan ulang tahun",
+  "dialogue": {
+    "d1": "(Linh dan Jia mengobrol sepulang kelas.) Jia, kapan ulang tahunmu?",
+    "d2": "16 Juni. Kalau kamu, Linh?",
+    "d3": "Aku 9 Oktober. Oh, hari ini tanggal berapa?",
+    "d4": "Hari ini? 15 Juni.",
+    "d5": "Berarti besok ulang tahunmu, Jia! Besok hari apa?",
+    "d6": "Hari Sabtu.",
+    "d7": "Bagus. Kalau begitu, besok kita beli kue bareng!",
+    "d8": "Serius? Terima kasih!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tanggal: angka Sino-Korea + 월 (bulan) + angka Sino-Korea + 일 (hari)",
+      "explanation": "Tanggal memakai angka Sino-Korea (Hari 13). Bulan adalah angka + 월: 삼월 = Maret (bulan ke-3). Tanggal adalah angka + 일: 구 일 = tanggal 9. Sebutkan bulan lebih dulu, lalu tanggal: 시월 구 일 = 9 Oktober. Untuk menanyakan tanggal, ucapkan 오늘 며칠이에요? (Hari ini tanggal berapa?) atau, dengan bulannya juga, 몇 월 며칠이에요? Untuk menanyakan kapan sesuatu terjadi, pakai 언제 (kapan): 생일이 언제예요? = Kapan ulang tahunmu?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Dua bulan tidak beraturan. Juni adalah 유월, bukan 육월, dan Oktober adalah 시월, bukan 십월: bunyi terakhirnya hilang agar lebih mudah diucapkan. Bulan-bulan lain beraturan: 십일월 (November), 십이월 (Desember)."
+        },
+        {
+          "kind": "caution",
+          "text": "\"Tanggal berapa\" ditulis 며칠, jangan pernah 몇 일, meskipun berasal dari 몇 + 일."
+        },
+        {
+          "kind": "note",
+          "text": "Tanggal dalam bahasa Korea berurutan dari besar ke kecil: tahun, bulan, tanggal, lalu hari. 유월 십육 일 토요일 = Sabtu, 16 Juni."
+        },
+        {
+          "kind": "note",
+          "text": "Perhatikan penyambungannya: 일월 terdengar seperti [이뤌], 삼월 seperti [사뭘], 칠월 seperti [치뤌], 일이에요 seperti [이리에요]. 몇 월 terdengar seperti [며둴]. Dan 십육 일 diawali [심뉵] (Hari 13)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Kapan ulang tahunmu?",
+        "g1e2": "Ulang tahunku 9 Oktober.",
+        "g1e3": "Hari ini 15 Juni.",
+        "g1e4": "Hari ini tanggal berapa? (harfiah \"Hari ini bulan apa, tanggal berapa?\")"
+      }
+    },
+    "g2": {
+      "meaning": "Nama hari: 월요일 ... 일요일",
+      "explanation": "Setiap nama hari berakhir dengan 요일 (hari dalam seminggu). Suku kata pertama berasal dari kata lama beraksara Tionghoa, seperti pada tabel: 월요일 (Senin, bulan), 화요일 (Selasa, api), 수요일 (Rabu, air), 목요일 (Kamis, kayu), 금요일 (Jumat, emas), 토요일 (Sabtu, tanah), 일요일 (Minggu, matahari). Untuk menanyakan hari, ucapkan 무슨 요일이에요? (Hari apa?). Jawabannya berakhir dengan 이에요, karena 요일 berakhir dengan konsonan: 금요일이에요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Trik untuk mengingat urutannya: 월화수목금토일. Banyak orang Korea menyebut seluruh hari dalam seminggu dengan cara ini, seperti satu kata panjang."
+        },
+        {
+          "kind": "note",
+          "text": "월 (bulan, benda langit) yang sama menjadi 월 (bulan kalender), dan 일 (matahari) yang sama menjadi 일 (hari). Jadi 일요일 = Minggu, dan 일 일 = tanggal 1."
+        },
+        {
+          "kind": "note",
+          "text": "받침 tersambung ke 요일: 목요일 terdengar seperti [모교일], 금요일 seperti [그묘일], 일요일 seperti [이료일]. 무슨 요일 terdengar seperti [무슨뇨일]: ada bunyi ㄴ yang ditambahkan."
+        }
+      ],
+      "examples": {
+        "g2e1": "Hari ini hari apa?",
+        "g2e2": "Hari Jumat.",
+        "g2e3": "Besok hari Sabtu.",
+        "g2e4": "Ulang tahunku jatuh pada hari Minggu."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "ulang tahun",
+    "v2": "kapan",
+    "v3": "bulan (삼월 = Maret)",
+    "v4": "tanggal (구 일 = tanggal 9); juga \"satu\" (Hari 13) dan \"pekerjaan\" (Hari 8)",
+    "v5": "tanggal berapa (오늘 며칠이에요? = Hari ini tanggal berapa?)",
+    "v6": "hari dalam seminggu (무슨 요일 = hari apa)",
+    "v7": "Senin",
+    "v8": "Selasa",
+    "v9": "Rabu",
+    "v10": "Kamis",
+    "v11": "Jumat",
+    "v12": "Sabtu",
+    "v13": "Minggu",
+    "v14": "kue",
+    "v15": "Selamat ulang tahun! (harfiah \"Saya memberi ucapan selamat atas ulang tahunmu.\") Hafalkan sebagai satu kesatuan untuk saat ini."
+  },
+  "culture": {
+    "title": "Ulang tahun dan sup rumput laut",
+    "body": "Di hari ulang tahun orang Korea, hal pertama di meja sering kali semangkuk sup rumput laut, 미역국. Mengapa rumput laut? Setelah melahirkan, ibu-ibu Korea secara tradisional makan 미역국 selama berminggu-minggu, karena ringan dan kaya mineral. Jadi di hari ulang tahunmu, sup ini menjadi cara mengingat hari kelahiranmu, dan ibu yang melahirkanmu. Pertanyaan umum di hari ulang tahun seseorang adalah 미역국 먹었어요? (Sudah makan sup rumput laut?)\n\nNamun para pelajar menghindari 미역국 sebelum ujian besar. Rumput laut itu licin, dan \"tergelincir\" juga menjadi bahasa gaul untuk gagal ujian.\n\nSisanya terasa familier: kue dengan lilin dan lagu ulang tahun. Dalam bahasa Korea, liriknya 생일 축하합니다 dengan melodi yang sama seperti \"Selamat Ulang Tahun\". Teman-teman mengirim voucer kopi atau kue lewat KakaoTalk, dan yang berulang tahun sering mentraktir teman dekat makan.\n\nBeberapa orang Korea yang lebih tua masih merayakan ulang tahun menurut kalender lunar, jadi tanggalnya bergeser setiap tahun.\n\nTanggal ditulis dari besar ke kecil: tahun, bulan, tanggal. Kamu akan melihat 6월 16일 di formulir dan layar, tetapi orang mengucapkannya 유월 십육 일."
+  },
+  "extra": {
+    "x1": "Selamat ulang tahun! Hafalkan sebagai satu kesatuan untuk saat ini. 축하해요 = selamat. Kamu bisa mengucapkannya sendiri untuk kabar baik apa pun: 축하해요!",
+    "x2": "Tanggal berapa? (harfiah \"Bulan apa, tanggal berapa?\") Menanyakan tanggal lengkap.",
+    "x3": "Sudah hari Jumat! Diucapkan dengan gembira di akhir minggu yang sibuk. 벌써 = sudah (Hari 15).",
+    "x4": "Senin lagi... Perasaan malas hari Senin, dalam dua kata. 또 = lagi (Hari 7)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 생일이 언제예요? = Kapan ulang tahunmu?"
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Ulang tahunku 16 Juni.\"",
+      "explanation": "Juni tidak beraturan: 유월, jangan pernah 육월."
+    },
+    "r3": {
+      "prompt": "Bagaimana cara mengucapkan Oktober?",
+      "explanation": "Oktober tidak beraturan: 시월, jangan pernah 십월. Bulan memakai angka Sino-Korea, jadi 열월 juga salah."
+    },
+    "r4": {
+      "prompt": "Dengarkan dan pilih tanggal yang kamu dengar.",
+      "options": { "0": "15 Juli", "1": "5 Juni", "2": "15 Juni" },
+      "explanation": "Kamu mendengar 유월 십오 일 = 15 Juni. Juli adalah 칠월."
+    },
+    "r5": {
+      "prompt": "Isi bagian kosong: \"Hari ini tanggal berapa?\" (tanggal dalam bulan)",
+      "explanation": "며칠 menanyakan tanggal. Selalu ditulis 며칠, jangan pernah 몇 일. 몇 월 menanyakan bulan."
+    },
+    "r6": {
+      "prompt": "Hari apa yang datang setelah 수요일 (Rabu)?",
+      "explanation": "월화수목금토일: setelah 수요일 (Rabu) datang 목요일 (Kamis)."
+    },
+    "r7": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 토요일이에요 = Hari Sabtu."
+    },
+    "r8": {
+      "prompt": "Apa arti 생일 축하해요!?",
+      "options": { "0": "Kapan ulang tahunmu?", "1": "Selamat ulang tahun!", "2": "Ayo beli kue!" },
+      "explanation": "생일 = ulang tahun, 축하해요 = selamat. 생일 축하해요! = Selamat ulang tahun!"
+    }
+  }
+}

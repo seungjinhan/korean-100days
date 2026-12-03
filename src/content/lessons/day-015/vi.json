@@ -1,0 +1,120 @@
+{
+  "title": "Xem giờ",
+  "dialogue": {
+    "d1": "(Ở rạp chiếu phim.) Minsu, bây giờ là mấy giờ rồi?",
+    "d2": "Là 6 giờ 15.",
+    "d3": "Phim chiếu lúc mấy giờ?",
+    "d4": "Lúc 7 giờ 30. Mình vẫn còn thời gian.",
+    "d5": "Vậy mình đi uống cà phê nhé!",
+    "d6": "Được đó. Ồ, phim dài hai tiếng. Kết thúc muộn có sao không?",
+    "d7": "Không sao đâu. Ngày mai mình không có bài tập!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Giờ: số thuần Hàn + 시",
+      "explanation": "Để nói giờ, dùng số thuần Hàn (Ngày 14) + 시 (giờ). Giống như trước 개 và 명, các số 1–4 dùng dạng ngắn: 한 시, 두 시, 세 시, 네 시. 11 và 12 là 열한 시 và 열두 시. Để hỏi giờ, nói 지금 몇 시예요? (Bây giờ là mấy giờ?). Câu trả lời kết thúc bằng 이에요/예요 như mọi danh từ: 시 kết thúc bằng nguyên âm, nên là 세 시예요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Giờ luôn dùng số thuần Hàn. Hãy nói 세 시, không bao giờ 삼 시."
+        },
+        {
+          "kind": "note",
+          "text": "Để phân biệt sáng và chiều, đặt 오전 (sáng) hoặc 오후 (chiều) lên trước: 오전 아홉 시 = 9 giờ sáng. Trong lời nói hằng ngày, 아침 (buổi sáng), 점심 (buổi trưa) và 저녁 (buổi tối) cũng dùng được: 저녁 일곱 시 = 7 giờ tối."
+        },
+        {
+          "kind": "note",
+          "text": "시 là một thời điểm, còn 시간 là một khoảng thời gian: 두 시 = hai giờ (thời điểm), nhưng 두 시간 = hai tiếng. Trong đoạn hội thoại, 영화는 두 시간이에요 = Phim dài hai tiếng."
+        }
+      ],
+      "examples": {
+        "g1e1": "Bây giờ là mấy giờ?",
+        "g1e2": "Là mười một giờ.",
+        "g1e3": "Là bảy giờ tối."
+      }
+    },
+    "g2": {
+      "meaning": "Phút: số Hán-Hàn + 분, và 반 (rưỡi)",
+      "explanation": "Với phút, chuyển sang số Hán-Hàn (Ngày 13) + 분 (phút). Vậy một mốc giờ dùng cả hai bộ số: 세 시 (thuần Hàn) 삼십 분 (Hán-Hàn) = 3 giờ 30. Thêm vài ví dụ: 세 시 오 분 = 3 giờ 5 phút, 세 시 십오 분 = 3 giờ 15, 세 시 사십오 분 = 3 giờ 45. Để nói rưỡi, bạn có thể dùng 반 (một nửa) thay cho 삼십 분: 세 시 반 = ba giờ rưỡi.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Hãy nhớ: giờ = thuần Hàn, phút = Hán-Hàn. 일곱 시 이십 분 = 7 giờ 20."
+        },
+        {
+          "kind": "note",
+          "text": "Chú ý cách nối âm: 분이에요 nghe như [부니에요], 반이에요 như [바니에요], và 십오 분 như [시보 분]."
+        }
+      ],
+      "examples": {
+        "g2e1": "Là 2 giờ 30.",
+        "g2e2": "Là hai giờ rưỡi.",
+        "g2e3": "Là 4 giờ 45 chiều.",
+        "g2e4": "Là 8 giờ 30 sáng."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "bây giờ",
+    "v2": "giờ (세 시 = ba giờ)",
+    "v3": "phút (십 분 = mười phút)",
+    "v4": "một nửa; rưỡi (세 시 반 = ba giờ rưỡi)",
+    "v5": "mấy giờ",
+    "v6": "tiếng, giờ (두 시간 = hai tiếng); cũng là \"thời gian\" (Ngày 12)",
+    "v7": "sáng, buổi sáng",
+    "v8": "chiều, buổi chiều",
+    "v9": "buổi sáng; cũng là \"bữa sáng\"",
+    "v10": "buổi trưa; cũng là \"bữa trưa\"",
+    "v11": "buổi tối; cũng là \"bữa tối\"",
+    "v12": "vẫn còn; (chưa)",
+    "v13": "đã, đã... rồi"
+  },
+  "culture": {
+    "title": "Một ngày ở Hàn Quốc",
+    "body": "Một ngày bình thường ở Hàn Quốc diễn ra thế nào? Nhiều người bắt đầu rất sớm. Nhân viên văn phòng thường ra khỏi nhà khoảng 7 hoặc 8 giờ sáng, và ở các thành phố lớn, đi tàu điện ngầm một tiếng hoặc hơn là chuyện bình thường.\n\nNhiều văn phòng làm việc từ 9 giờ sáng đến 6 giờ chiều. Bữa trưa thường từ 12 đến 1 giờ, nên các quán ăn gần văn phòng rất đông đúng 12 giờ, và bạn có thể phải xếp hàng chờ. Sau bữa trưa, nhiều người mua một ly cà phê trước khi quay lại văn phòng.\n\nVới học sinh, ngày còn dài hơn nữa. Sau giờ học, nhiều em đến học viện tư (학원) để học thêm, và một số học sinh cấp ba học đến 10 giờ tối hoặc muộn hơn.\n\nBữa tối thường vào khoảng 6 hoặc 7 giờ tối. Đôi khi có bữa tối công ty (회식) cùng cả nhóm. Các thành phố thức khuya: nhiều quán cà phê, cửa hàng và nhà hàng mở đến 10 giờ tối hoặc muộn hơn, và cửa hàng tiện lợi mở cả đêm.\n\nKhi hẹn nhau, người Hàn thường nói giờ với 오전 hoặc 오후, hay với 아침, 점심 và 저녁, chứ không dùng đồng hồ 24 giờ. Bạn có thể thấy 18:00 trên màn hình, nhưng mọi người sẽ nói 저녁 여섯 시 hoặc 오후 여섯 시.\n\nVà một lời chào phổ biến vào buổi trưa là 점심 먹었어요? (Bạn ăn trưa chưa?)"
+  },
+  "extra": {
+    "x1": "Đã mười hai giờ rồi sao? Khi thời gian trôi nhanh. 벌써 = đã... rồi.",
+    "x2": "Trễ rồi! / Mình trễ rồi! Tạm thời hãy học như một cụm nguyên khối. Trong phim, có người thức dậy, nhìn đồng hồ rồi hét lên câu này.",
+    "x3": "Bạn ăn trưa chưa? Tạm thời hãy học như một cụm nguyên khối. Thường chỉ là lời chào thân thiện vào buổi trưa, giống như \"Dạo này sao rồi?\" (Ngày 5).",
+    "x4": "Bây giờ mấy giờ rồi? Lối nói thân mật (반말), dùng với bạn bè cùng tuổi. 야 là dạng thân mật của 예요 (이야 sau phụ âm): 거예요 → 거야, 몇 시예요 → 몇 시야."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 지금 몇 시예요? = Bây giờ là mấy giờ?"
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Là ba giờ.\"",
+      "explanation": "Giờ dùng số thuần Hàn, và 셋 thành 세 trước 시: 세 시예요."
+    },
+    "r3": {
+      "prompt": "Nghe và chọn thời gian bạn nghe được.",
+      "options": { "0": "7:30", "1": "7:00", "2": "1:30" },
+      "explanation": "Bạn đã nghe 일곱 시 반 = 7:30. 반 = một nửa (30 phút)."
+    },
+    "r4": {
+      "prompt": "Điền vào chỗ trống: \"Là 2 giờ 30.\"",
+      "explanation": "분 = phút. 두 시 삼십 분이에요 = Là 2 giờ 30. Bạn cũng có thể nói 두 시 반이에요."
+    },
+    "r5": {
+      "prompt": "영화는 두 시간이에요 nghĩa là gì?",
+      "options": { "0": "Phim dài hai tiếng.", "1": "Phim chiếu lúc hai giờ.", "2": "Phim chiếu lúc 2 giờ 30." },
+      "explanation": "두 시간 = hai tiếng (một khoảng thời gian). Hai giờ (thời điểm) là 두 시."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn thời gian bạn nghe được.",
+      "options": { "0": "11:10", "1": "10:11", "2": "1:10" },
+      "explanation": "Bạn đã nghe 열한 시 십 분 = 11:10. 열한 시 (thuần Hàn) = 11 giờ, 십 분 (Hán-Hàn) = 10 phút."
+    },
+    "r7": {
+      "prompt": "Nói 9 giờ sáng như thế nào?",
+      "explanation": "오전 = sáng, và giờ dùng số thuần Hàn: 오전 아홉 시. Không bao giờ 구 시."
+    },
+    "r8": {
+      "prompt": "Bạn dùng bộ số nào cho giờ?",
+      "options": { "0": "Số thuần Hàn (한, 두, 세…)", "1": "Số Hán-Hàn (일, 이, 삼…)", "2": "Bộ nào cũng được: 일 시 và 한 시 đều đúng." },
+      "explanation": "Giờ dùng số thuần Hàn (세 시), còn phút dùng số Hán-Hàn (삼십 분)."
+    }
+  }
+}

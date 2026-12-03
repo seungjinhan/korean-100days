@@ -1,0 +1,123 @@
+{
+  "title": "Repaso: mi día",
+  "dialogue": {
+    "d1": "(Una mañana entre semana. Minsu se encuentra con Linh camino al campus.) Linh, ¿qué haces hoy?",
+    "d2": "A las nueve voy a la escuela. Hoy tengo muchas clases.",
+    "d3": "Entonces, ¿estás libre por la tarde?",
+    "d4": "Sí, lo estoy. ¿Por qué?",
+    "d5": "Hoy es mi cumpleaños. ¡Cenemos juntos!",
+    "d6": "¿En serio? ¡Feliz cumpleaños! ¿A qué hora quedamos?",
+    "d7": "Quedemos a las 7:30. Jia también viene. Somos tres.",
+    "d8": "Genial. ¡Entonces yo compro el pastel!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Repaso de la Unidad 2: las cuatro partículas",
+      "explanation": "En la Unidad 2 aprendiste las cuatro partículas que hacen la mayor parte del trabajo en una oración coreana. 은/는 marca el tema, de lo que hablas, y muestra contraste (Día 11): 저는, 오늘은. 이/가 marca el sujeto y la información nueva, y va antes de 있어요/없어요 (Días 11–12): 수업이 많아요, 오늘이 제 생일이에요. 을/를 marca el objeto de un verbo (Día 18): 케이크를 사요. 에 marca el lugar adonde vas y el tiempo (Día 19): 학교에 가요, 아홉 시에. Las tres primeras tienen dos formas: después de consonante 은, 이, 을; después de vocal 는, 가, 를. 에 nunca cambia.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Minsu dice 오늘이 제 생일이에요 con 이, porque es información nueva para Linh. Linh dice 오늘은 수업이 많아요 con 은: en cuanto a hoy (comparado con otros días), tengo muchas clases."
+        },
+        {
+          "kind": "note",
+          "text": "Una partícula puede ir después de 에: 저녁에는 = por la tarde (en cuanto a la tarde). Verás cada vez más estas parejas."
+        },
+        {
+          "kind": "caution",
+          "text": "Algunas formas cortas para recordar: 누구 + 가 → 누가, 이것 + 은 → 이건, 이것 + 이 → 이게 (Día 11). Y 오늘, 내일, 지금 nunca llevan 에 (Día 19)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Hoy no tengo clase.",
+        "g1e2": "A Jia le gusta el té verde.",
+        "g1e3": "Sujin va a la oficina a las ocho.",
+        "g1e4": "Este es mi paraguas."
+      }
+    },
+    "g2": {
+      "meaning": "Repaso de la Unidad 2: verbos en -아요/어요 y las dos series de números",
+      "explanation": "En el Día 17 aprendiste a formar el presente cortés. Quita 다 y agrega 아요 después de ㅏ o ㅗ (가요, 봐요) y 어요 después de otras vocales (먹어요, 마셔요). 하다 se vuelve 해요. La misma forma es una afirmación, una pregunta o \"vamos a…\". También aprendiste las dos series de números del coreano. Los números nativos (하나, 둘, 셋) cuentan cosas y personas con un contador (세 개 y 세 명 en el Día 14, 세 잔 en el Día 18) y dicen la hora (세 시; Día 15). Los números sino-coreanos (일, 이, 삼) se usan para teléfonos (Día 13), minutos (삼십 분; Día 15) y fechas (유월 십육 일; Día 16).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Una hora usa las dos series: 세 (nativo) 시 삼십 (sino-coreano) 분 = 3:30. O di 세 시 반."
+        },
+        {
+          "kind": "note",
+          "text": "Recuerda los cambios de sonido: 십육 [심뉵], 세 명 pero 몇 명 [면명], 일요일 [이료일]. Y los meses irregulares 유월 y 시월."
+        },
+        {
+          "kind": "note",
+          "text": "Lo siguiente es el examen de la Unidad 2. Tiene 20 preguntas de los Días 11–20. Si fallas una, el examen te indica a qué Día volver."
+        }
+      ],
+      "examples": {
+        "g2e1": "Bebo café todas las mañanas.",
+        "g2e2": "Hoy es sábado 16 de junio.",
+        "g2e3": "Quedemos a las 7:30 de la tarde.",
+        "g2e4": "Dos cafés, por favor."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "un día (오늘 하루 = todo el día de hoy)",
+    "v2": "todos los días",
+    "v3": "levantarse, despertarse (일어나요 = me levanto)",
+    "v4": "clase, lección",
+    "v5": "terminar, acabar (끝나요 = termina; suena [끈나요])",
+    "v6": "escuela (Día 19)",
+    "v7": "tarde-noche; cena (Día 15)",
+    "v8": "¡Feliz cumpleaños! (Día 16)",
+    "v9": "comer (먹어요; Día 17)",
+    "v10": "beber (마셔요; Día 18)",
+    "v11": "encontrarse, quedar con alguien (만나요; Día 5)",
+    "v12": "qué hora (몇 시에 = a qué hora; Días 15 y 19)"
+  },
+  "culture": {
+    "title": "Un día en la vida de un universitario coreano",
+    "body": "Entrar a una buena universidad es una meta enorme para los estudiantes de secundaria coreanos, así que la vida universitaria puede sentirse como un descanso bien merecido. Pero también es ajetreada.\n\nUn día típico puede empezar con una clase a las 9 de la mañana. Entre clases, los estudiantes comen en la cafetería de la universidad (학식), donde una comida completa es barata, o compran un triángulo de kimbap en una tienda de conveniencia. Muchos estudian en la biblioteca por la tarde, y antes de los exámenes la biblioteca puede estar llena hasta altas horas de la noche. Las cafeterías cerca del campus también están llenas de estudiantes con laptops.\n\nPor la tarde hay actividades de clubes (동아리): música, deportes, baile, voluntariado y más. Muchos estudiantes también trabajan a tiempo parcial (아르바이트, o 알바 para abreviar) en cafeterías, restaurantes o tiendas de conveniencia, o dan clases particulares a estudiantes de secundaria.\n\nY luego está el lado social. Los estudiantes suelen cenar juntos después de clase, y el año escolar empieza en marzo con fiestas de bienvenida para los nuevos. A los mayores se les llama 선배 y a los menores 후배, y un 선배 suele pagar la comida de un 후배.\n\nMuchos hombres también hacen una pausa de año y medio en sus estudios para cumplir el servicio militar, y luego vuelven a terminar la carrera."
+  },
+  "extra": {
+    "x1": "¿Cómo te fue hoy? Por ahora, apréndela como un bloque completo. Una pregunta cálida al final del día, entre amigos, parejas y familia.",
+    "x2": "Me levanto a las siete todos los días. 일어나다 → 일어나요: la vocal es ㅏ, así que 나 + 아요 se funden en 나요 (Día 17).",
+    "x3": "¿A qué hora termina tu clase? 끝나다 → 끝나요. Una pregunta útil al hacer planes con un estudiante.",
+    "x4": "Buen trabajo hoy. Por ahora, apréndela como un bloque completo. Se dice al final de un día de trabajo o de clase a quienes trabajaron contigo. A alguien mayor o de rango superior, di 수고하셨어요."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 아홉 시에 학교에 가요 = Voy a la escuela a las nueve."
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Hoy es mi cumpleaños.\" (información nueva para quien escucha)",
+      "explanation": "La información nueva lleva 이/가: 오늘이 제 생일이에요. 오늘 nunca lleva 에 (Día 19)."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Yo compro el pastel.\"",
+      "explanation": "El pastel es lo que compras, así que es el objeto: 케이크를 사요. 케이크 termina en vocal, así que lleva 를."
+    },
+    "r4": {
+      "prompt": "¿Cómo se dice 7:30?",
+      "explanation": "Las horas usan números nativos (일곱 시), y 반 = y media. 일곱 시 삼십 분 también es correcto, pero nunca 칠 시."
+    },
+    "r5": {
+      "prompt": "Escucha y elige cuándo quedan.",
+      "options": { "0": "7:00 de la tarde", "1": "7:30 de la tarde", "2": "7:30 de la mañana" },
+      "explanation": "Oíste 저녁 일곱 시 반에 만나요 = Quedemos a las 7:30 de la tarde."
+    },
+    "r6": {
+      "prompt": "Un amigo dice 오늘이 제 생일이에요! ¿Qué le dices?",
+      "explanation": "생일 축하해요! = ¡Feliz cumpleaños! (Día 16)"
+    },
+    "r7": {
+      "prompt": "Completa el espacio: \"Bebo café todas las mañanas.\"",
+      "explanation": "마시다 = beber → 마셔요. 먹어요 = como, 읽어요 = leo."
+    },
+    "r8": {
+      "prompt": "¿Qué significa 우리 세 명이에요?",
+      "options": { "0": "Quedamos a las tres.", "1": "Somos tres.", "2": "Tenemos tres pasteles." },
+      "explanation": "세 명 = tres personas (명 es el contador de personas). Las tres en punto sería 세 시."
+    }
+  }
+}

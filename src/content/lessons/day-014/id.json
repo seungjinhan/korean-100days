@@ -1,0 +1,118 @@
+{
+  "title": "Menghitung benda",
+  "dialogue": {
+    "d1": "(Linh dan Jia bersiap-siap untuk piknik.) Linh, kita punya berapa apel?",
+    "d2": "Satu, dua, tiga... Kita punya tiga.",
+    "d3": "Tiga? Kita berlima.",
+    "d4": "Oh, kalau begitu ayo beli dua lagi.",
+    "d5": "Oke. Kita punya berapa kimbap segitiga?",
+    "d6": "Kita punya enam.",
+    "d7": "Bagus. Kalau begitu, ayo berangkat!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Angka asli Korea 1–10 (하나, 둘, 셋...)",
+      "explanation": "Kemarin kamu belajar angka Sino-Korea (일, 이, 삼). Bahasa Korea punya set kedua: angka asli Korea. Kamu sudah mengenal satu: 하나 (Hari 9). Pakai set ini untuk menghitung benda dan orang, dan (di Hari 15) untuk jam. Hafalkan secara berurutan: 하나 (1), 둘 (2), 셋 (3), 넷 (4), 다섯 (5), 여섯 (6), 일곱 (7), 여덟 (8), 아홉 (9), 열 (10). Angka bisa diletakkan tepat setelah bendanya: 사과가 하나 있어요 = Ada satu apel.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "11 ke atas mudah: 열 + satuannya. 열하나 (11), 열둘 (12), 열셋 (13). 20 adalah kata baru, 스물."
+        },
+        {
+          "kind": "note",
+          "text": "여덟 ditulis dengan ㄼ tetapi terdengar seperti [여덜] (yeo-deol). ㅂ di sini tidak berbunyi."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "Ada satu apel."
+      }
+    },
+    "g2": {
+      "meaning": "Menghitung dengan 개 (benda) dan 명 (orang)",
+      "explanation": "Untuk menghitung sesuatu, bahasa Korea memakai kata penggolong setelah angka: benda + angka + penggolong. 개 adalah penggolong untuk benda, dan 명 untuk orang. Jadi 사과 세 개 = tiga apel, dan 다섯 명 = lima orang. Sebelum penggolong, empat angka pertama menjadi lebih pendek: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. Yang lain tidak berubah: 다섯 개, 여섯 개. Untuk bertanya \"berapa?\", pakai 몇 + penggolong: 몇 개 있어요? = Ada berapa? 몇 명이에요? = Berapa orang?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Sebelum penggolong, pakai bentuk pendek: 한 개, jangan pernah 하나 개. 두 명, jangan pernah 둘 명. 20 juga berubah: 스물 → 스무 개."
+        },
+        {
+          "kind": "note",
+          "text": "Dengarkan bunyi sebelum 명. Bunyi ㅅ dan ㅊ berubah menjadi ㄴ: 다섯 명 terdengar seperti [다선명], dan 몇 명 seperti [면명]."
+        },
+        {
+          "kind": "note",
+          "text": "Bahasa Korea punya banyak penggolong, seperti 잔 (cangkir) dan 권 (buku). Jika kamu tidak tahu yang tepat, 개 sering tetap dimengerti."
+        }
+      ],
+      "examples": {
+        "g2e1": "Satu apel, ya.",
+        "g2e2": "Ada dua (karton) susu.",
+        "g2e3": "Berapa orang? Empat.",
+        "g2e4": "Tiga kimbap segitiga dan empat susu pisang, ya."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "satu (juga untuk menghitung: 하나 더 = satu lagi)",
+    "v2": "dua (두 sebelum penggolong)",
+    "v3": "tiga (세 sebelum penggolong)",
+    "v4": "empat (네 sebelum penggolong)",
+    "v5": "lima",
+    "v6": "enam",
+    "v7": "tujuh",
+    "v8": "delapan (terdengar [여덜])",
+    "v9": "sembilan",
+    "v10": "sepuluh",
+    "v11": "berapa (몇 개 = berapa benda, 몇 명 = berapa orang)",
+    "v12": "penggolong untuk benda (juga berarti \"anjing\", Hari 5)",
+    "v13": "penggolong untuk orang",
+    "v14": "lagi, lebih"
+  },
+  "culture": {
+    "title": "Mengapa bahasa Korea punya dua set angka",
+    "body": "Mengapa bahasa Korea butuh dua set angka? Angka asli (하나, 둘, 셋) adalah kata-kata Korea yang lama. Angka Sino-Korea (일, 이, 삼) datang bersama aksara Tionghoa, yang dipakai orang Korea untuk menulis selama berabad-abad. Kedua set bertahan, dan masing-masing menemukan tugasnya sendiri.\n\nAngka asli dipakai untuk menghitung benda dan orang dengan penggolong (사과 세 개, 다섯 명), untuk jam (세 시, Hari 15), dan untuk umur (스무 살 = 20 tahun). Angka Sino-Korea dipakai untuk nomor telepon, uang, tanggal, menit, lantai, dan segala yang besar.\n\nAngka asli hanya sampai 99 (아흔아홉). Dulu ada kata kuno untuk 100 dan 1000, tetapi sekarang tidak ada yang memakainya. Jadi untuk jumlah besar, bahasa Korea beralih ke Sino-Korea: 백 (100), 천 (1.000), 만 (10.000). Bahkan saat menghitung, banyak orang memakai angka Sino-Korea begitu jumlahnya besar.\n\nIni sulit bagi pelajar, dan orang Korea tahu itu. Tertukar (삼 개 alih-alih 세 개) adalah salah satu kesalahan paling umum, tetapi orang tetap akan mengerti maksudmu.\n\nSatu tips: saat kamu menghitung benda dengan jari, pakai angka asli. Saat kamu membaca angka di kertas, seperti nomor telepon atau harga, pakai Sino-Korea. Kamu akan melihat keduanya bersama di Hari 15: 세 시 삼십 분 (3:30) memakai masing-masing satu."
+  },
+  "extra": {
+    "x1": "Satu, dua, tiga, kimchi! Yang diucapkan orang sebelum foto, seperti \"Cheese!\" Kamu juga bisa mendengar 하나, 둘, 셋! saja.",
+    "x2": "Berapa orang? (sopan) Yang ditanyakan staf restoran saat kamu masuk. Di sini 분 adalah penggolong sopan untuk orang, dipakai sebagai ganti 명.",
+    "x3": "Dua orang. Jawaban untuk 몇 분이세요? Tunjukkan dua jari juga.",
+    "x4": "Tambah satu lagi, ya. Di restoran atau toko. 더 = lagi, tambah."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Mana yang merupakan angka asli Korea untuk 3?",
+      "explanation": "셋 = 3 (asli). 삼 adalah 3 Sino-Korea, dan 사 adalah 4 Sino-Korea."
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Kita punya dua apel.\"",
+      "explanation": "Sebelum penggolong, 둘 menjadi 두: 두 개."
+    },
+    "r3": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 몇 개 있어요? = Ada berapa?"
+    },
+    "r4": {
+      "prompt": "Apa arti 우리는 다섯 명이에요?",
+      "options": { "0": "Kita berlima.", "1": "Kita punya lima apel.", "2": "Kita berlima belas." },
+      "explanation": "다섯 = lima, 명 = penggolong untuk orang. 우리는 = kalau soal kita."
+    },
+    "r5": {
+      "prompt": "Isi bagian kosong: \"Kita punya berapa apel?\"",
+      "explanation": "Apel adalah benda, jadi penggolongnya 개: 사과 몇 개 있어요? 명 adalah penggolong untuk orang."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 여섯 개 있어요 = Ada enam."
+    },
+    "r7": {
+      "prompt": "Angka apa yang datang setelah 일곱?",
+      "explanation": "일곱 (7) → 여덟 (8) → 아홉 (9)."
+    },
+    "r8": {
+      "prompt": "Kamu ingin tambah satu lagi. Apa yang kamu katakan?",
+      "explanation": "하나 더 주세요 = Tambah satu lagi, ya."
+    }
+  }
+}

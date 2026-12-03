@@ -1,0 +1,118 @@
+{
+  "title": "Đếm đồ vật",
+  "dialogue": {
+    "d1": "(Linh và Jia đang chuẩn bị đi dã ngoại.) Linh, mình có bao nhiêu quả táo?",
+    "d2": "Một, hai, ba… Mình có ba quả.",
+    "d3": "Ba quả hả? Mình có năm người mà.",
+    "d4": "Ồ, vậy mình mua thêm hai quả nữa nhé.",
+    "d5": "Được. Mình có bao nhiêu cái kimbap tam giác?",
+    "d6": "Mình có sáu cái.",
+    "d7": "Tốt. Vậy mình đi thôi!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Số thuần Hàn 1–10 (하나, 둘, 셋…)",
+      "explanation": "Hôm qua bạn đã học số Hán-Hàn (일, 이, 삼). Tiếng Hàn còn có bộ số thứ hai: số thuần Hàn. Bạn đã biết một số: 하나 (Ngày 9). Dùng bộ số này để đếm đồ vật và người, và (ở Ngày 15) để nói giờ. Hãy học theo thứ tự: 하나 (1), 둘 (2), 셋 (3), 넷 (4), 다섯 (5), 여섯 (6), 일곱 (7), 여덟 (8), 아홉 (9), 열 (10). Số có thể đứng ngay sau vật được đếm: 사과가 하나 있어요 = Có một quả táo.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Từ 11 trở lên rất dễ: 열 + hàng đơn vị. 열하나 (11), 열둘 (12), 열셋 (13). 20 là một từ mới, 스물."
+        },
+        {
+          "kind": "note",
+          "text": "여덟 được viết với ㄼ nhưng đọc là [여덜] (yeo-deol). Âm ㅂ câm ở đây."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "Có một quả táo."
+      }
+    },
+    "g2": {
+      "meaning": "Đếm với 개 (đồ vật) và 명 (người)",
+      "explanation": "Để đếm một thứ gì đó, tiếng Hàn dùng một từ đơn vị (loại từ) sau số: vật + số + loại từ. 개 là loại từ cho đồ vật, và 명 là loại từ cho người. Vì vậy 사과 세 개 = ba quả táo, và 다섯 명 = năm người. Trước loại từ, bốn số đầu được rút ngắn: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. Các số còn lại không đổi: 다섯 개, 여섯 개. Để hỏi \"bao nhiêu?\", dùng 몇 + loại từ: 몇 개 있어요? = Có bao nhiêu cái? 몇 명이에요? = Có bao nhiêu người?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Trước loại từ, dùng dạng ngắn: 한 개, không bao giờ 하나 개. 두 명, không bao giờ 둘 명. 20 cũng đổi: 스물 → 스무 개."
+        },
+        {
+          "kind": "note",
+          "text": "Hãy nghe âm thanh trước 명. Âm ㅅ và ㅊ trở thành ㄴ: 다섯 명 nghe như [다선명], và 몇 명 như [면명]."
+        },
+        {
+          "kind": "note",
+          "text": "Tiếng Hàn có nhiều loại từ, như 잔 (cốc) và 권 (sách). Nếu bạn không biết loại từ đúng, 개 thường vẫn được hiểu."
+        }
+      ],
+      "examples": {
+        "g2e1": "Cho tôi một quả táo.",
+        "g2e2": "Có hai (hộp) sữa.",
+        "g2e3": "Mấy người ạ? Bốn người.",
+        "g2e4": "Cho tôi ba cái kimbap tam giác và bốn hộp sữa chuối."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "một (cũng dùng khi đếm: 하나 더 = thêm một cái nữa)",
+    "v2": "hai (두 trước loại từ)",
+    "v3": "ba (세 trước loại từ)",
+    "v4": "bốn (네 trước loại từ)",
+    "v5": "năm",
+    "v6": "sáu",
+    "v7": "bảy",
+    "v8": "tám (nghe như [여덜])",
+    "v9": "chín",
+    "v10": "mười",
+    "v11": "bao nhiêu (몇 개 = bao nhiêu cái, 몇 명 = bao nhiêu người)",
+    "v12": "loại từ cho đồ vật (cũng có nghĩa là \"con chó\", Ngày 5)",
+    "v13": "loại từ cho người",
+    "v14": "thêm, nữa"
+  },
+  "culture": {
+    "title": "Vì sao tiếng Hàn có hai bộ số",
+    "body": "Tại sao tiếng Hàn cần hai bộ số? Số thuần Hàn (하나, 둘, 셋) là những từ Hàn cổ. Số Hán-Hàn (일, 이, 삼) đến cùng chữ Hán, thứ mà người Hàn dùng để viết suốt nhiều thế kỷ. Cả hai bộ cùng tồn tại, và mỗi bộ tìm được vai trò riêng. Người Việt cũng có tình huống tương tự: \"một, hai, ba\" là số thuần Việt, còn \"nhất, nhị, tam\" là số Hán-Việt.\n\nSố thuần Hàn dùng để đếm đồ vật và người với loại từ (사과 세 개, 다섯 명), để nói giờ (세 시, Ngày 15) và tuổi (스무 살 = 20 tuổi). Số Hán-Hàn dùng cho số điện thoại, tiền, ngày tháng, phút, tầng lầu và những số lớn.\n\nSố thuần Hàn chỉ đến 99 (아흔아홉). Từng có những từ cổ chỉ 100 và 1000, nhưng ngày nay không ai dùng. Vì vậy với số lượng lớn, tiếng Hàn chuyển sang số Hán-Hàn: 백 (100), 천 (1.000), 만 (10.000). Ngay cả khi đếm, nhiều người cũng dùng số Hán-Hàn khi số lượng lớn.\n\nĐiều này khó với người học, và người Hàn biết điều đó. Nhầm lẫn giữa hai bộ (삼 개 thay vì 세 개) là một trong những lỗi phổ biến nhất, nhưng người ta vẫn hiểu bạn.\n\nMột mẹo hay: khi bạn đếm đồ vật bằng ngón tay, hãy dùng số thuần Hàn. Khi bạn đọc số trên giấy, như số điện thoại hay giá tiền, hãy dùng số Hán-Hàn. Bạn sẽ thấy cả hai cùng xuất hiện ở Ngày 15: 세 시 삼십 분 (3:30) dùng mỗi bộ một lần."
+  },
+  "extra": {
+    "x1": "Một, hai, ba, kimchi! Câu người ta nói trước khi chụp ảnh, giống như \"Cheese!\" Bạn cũng có thể nghe chỉ 하나, 둘, 셋!",
+    "x2": "Mấy vị ạ? (lịch sự) Câu nhân viên nhà hàng hỏi khi bạn bước vào. Ở đây 분 là loại từ lịch sự cho người, dùng thay 명.",
+    "x3": "Hai người. Câu trả lời cho 몇 분이세요? Hãy giơ hai ngón tay nữa.",
+    "x4": "Cho thêm một cái nữa. Ở nhà hàng hoặc cửa hàng. 더 = thêm."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Số thuần Hàn nào là 3?",
+      "explanation": "셋 = 3 (thuần Hàn). 삼 là số 3 Hán-Hàn, và 사 là số 4 Hán-Hàn."
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Chúng tôi có hai quả táo.\"",
+      "explanation": "Trước loại từ, 둘 thành 두: 두 개."
+    },
+    "r3": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 몇 개 있어요? = Có bao nhiêu cái?"
+    },
+    "r4": {
+      "prompt": "우리는 다섯 명이에요 nghĩa là gì?",
+      "options": { "0": "Chúng tôi có năm người.", "1": "Chúng tôi có năm quả táo.", "2": "Chúng tôi mười lăm tuổi." },
+      "explanation": "다섯 = năm, 명 = loại từ cho người. 우리는 = còn chúng tôi thì."
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống: \"Chúng ta có bao nhiêu quả táo?\"",
+      "explanation": "Táo là đồ vật, nên loại từ là 개: 사과 몇 개 있어요? 명 là loại từ cho người."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 여섯 개 있어요 = Có sáu cái."
+    },
+    "r7": {
+      "prompt": "Số nào đứng sau 일곱?",
+      "explanation": "일곱 (7) → 여덟 (8) → 아홉 (9)."
+    },
+    "r8": {
+      "prompt": "Bạn muốn thêm một cái nữa. Bạn nói gì?",
+      "explanation": "하나 더 주세요 = Cho tôi thêm một cái nữa."
+    }
+  }
+}

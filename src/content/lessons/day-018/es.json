@@ -1,0 +1,119 @@
+{
+  "title": "Comer y beber",
+  "dialogue": {
+    "d1": "(Minsu y Jia están en el mostrador de una cafetería por la tarde.) Jia, ¿qué vas a tomar? (lit. \"¿Qué bebes?\")",
+    "d2": "Voy a tomar té verde. ¿Y tú, Minsu?",
+    "d3": "Yo, café. Un americano helado.",
+    "d4": "¿Otra vez café? ¡Ya es tu tercera taza de hoy!",
+    "d5": "No pasa nada. Me gusta mucho el café.",
+    "d6": "Entonces yo tomo pastel. ¡Compartámoslo!",
+    "d7": "Vale. (Al personal.) Un té verde, un americano helado y un pastel, por favor."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Partícula de objeto 을/를",
+      "explanation": "을/를 marca el objeto: lo que bebes, comes, ves o compras. Después de consonante, usa 을 (빵을). Después de vocal, usa 를 (커피를). El verbo va al final, así que una oración coreana va sujeto, objeto, verbo: 저는 커피를 마셔요 = Bebo café (lit. \"Yo café bebo\"). Ya tienes las tres partículas principales: 은/는 (tema), 이/가 (sujeto) y 을/를 (objeto).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "마시다 (beber) sigue la regla del Día 17: la vocal es ㅣ, así que agrega 어요. 시 + 어요 se funden en 셔요: 마셔요."
+        },
+        {
+          "kind": "note",
+          "text": "En el habla diaria, la gente a menudo omite 을/를, como en el Día 17: 밥 먹어요, 드라마 봐요. Las dos formas son correctas. Con la partícula, la oración suena un poco más clara o cuidadosa."
+        },
+        {
+          "kind": "note",
+          "text": "En 뭐 마셔요? (¿Qué bebes?), 뭐 es el objeto. También oirás 뭘 마셔요?, donde 뭘 es la forma corta de 뭐를."
+        }
+      ],
+      "examples": {
+        "g1e1": "Bebo café.",
+        "g1e2": "Jia bebe té verde.",
+        "g1e3": "Como pan.",
+        "g1e4": "Linh ve dramas coreanos."
+      }
+    },
+    "g2": {
+      "meaning": "Dos formas de decir \"me gusta N\": N을/를 좋아해요 y N이/가 좋아요",
+      "explanation": "좋아하다 significa \"gustar\" (tener afición). Es un verbo, así que lo que te gusta lleva 을/를: 커피를 좋아해요 = Me gusta el café. Ya conoces 좋아요 (Día 3). Significa \"(está) bien, es bueno\", así que lo que te gusta lleva 이/가: 커피가 좋아요 = El café me parece bueno, me gusta el café. Las dos oraciones son coreano de todos los días y significan casi lo mismo. 좋아하다 es del tipo -하다 del Día 17: 좋아하다 → 좋아해요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Mantén cada pareja unida. 커피를 좋아해요 y 커피가 좋아요 son correctas. 커피를 좋아요 y 커피가 좋아해요 son incorrectas."
+        },
+        {
+          "kind": "note",
+          "text": "Para hablar de otra persona, usa 좋아해요: 민수 씨는 커피를 좋아해요 = A Minsu le gusta el café."
+        }
+      ],
+      "examples": {
+        "g2e1": "A Minsu le gusta el café.",
+        "g2e2": "Me gusta el té verde. (lit. \"El té verde es bueno para mí.\")",
+        "g2e3": "¿Qué te gusta?",
+        "g2e4": "Me gusta el ramyeon."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "partícula de objeto (después de consonante): 빵을",
+    "v2": "partícula de objeto (después de vocal): 커피를",
+    "v3": "beber (마셔요 = bebo)",
+    "v4": "gustar (좋아해요 = me gusta)",
+    "v5": "té verde",
+    "v6": "americano helado",
+    "v7": "contador de tazas y vasos (커피 한 잔 = una taza de café)",
+    "v8": "agua",
+    "v9": "té (también significa \"coche\")",
+    "v10": "jugo, zumo",
+    "v11": "pan",
+    "v12": "ramyeon, fideos instantáneos",
+    "v13": "cafetería"
+  },
+  "culture": {
+    "title": "La cultura de las cafeterías",
+    "body": "A Corea le encantan las cafeterías. En una gran ciudad, a menudo ves tres o cuatro en una sola calle, desde grandes cadenas hasta locales diminutos atendidos por un solo barista. Corea tiene uno de los números más altos de cafeterías por habitante del mundo.\n\nLa bebida favorita es el americano helado, todo el año. La gente lo toma incluso en pleno invierno, y hay una palabra de broma para ellos: 얼죽아, abreviatura de \"americano helado, aunque me muera de frío\". Para pedir, solo di 아이스 아메리카노 한 잔 주세요. Es posible que el personal pregunte 드시고 가세요? (¿Para tomar aquí?), así que apréndelo como un bloque completo.\n\nUna cafetería no es solo para el café. Los estudiantes estudian allí durante horas, y hay hasta una palabra para ellos: 카공족, la \"tribu del estudio en cafetería\". Los amigos quedan allí en vez de en casa, y las parejas tienen citas. Muchas cafeterías abren hasta tarde, y algunas nunca cierran.\n\nAl pedir, a menudo te dan un buscapersonas que vibra cuando tu bebida está lista. Luego la recoges tú mismo en el mostrador.\n\nLas cafeterías temáticas también son populares: de juegos de mesa, con gatos o perros, y con vistas hermosas o interiores pensados para las fotos."
+  },
+  "extra": {
+    "x1": "Un americano helado, por favor. El pedido más común en una cafetería coreana.",
+    "x2": "Un vaso de agua, por favor. En muchos restaurantes el agua es gratis, y a veces te la sirves tú mismo.",
+    "x3": "¡Tomemos un café! 한잔하다 = tomar algo juntos, y aquí se escribe como una sola palabra. Sin 커피, 한잔해요 suele referirse al alcohol.",
+    "x4": "Gracias por la comida. (lit. \"Voy a comer bien.\") Por ahora, apréndela como un bloque completo. Los coreanos la dicen justo antes de empezar a comer, sobre todo cuando otra persona cocinó o pagó.",
+    "x5": "Gracias, estaba delicioso. (lit. \"Comí bien.\") Por ahora, apréndela como un bloque completo. Se dice después de la comida, a quien cocinó o a quien pagó."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 커피를 마셔요 = Bebo café."
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Voy a tomar té verde.\"",
+      "explanation": "녹차 termina en vocal, así que lleva 를: 녹차를 마셔요."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Como pan.\"",
+      "explanation": "빵 termina en consonante (ㅇ), así que lleva 을: 빵을 먹어요."
+    },
+    "r4": {
+      "prompt": "¿Cuál es la forma -아요/어요 de 마시다 (beber)?",
+      "explanation": "La vocal de 시 es ㅣ, así que agrega 어요. 시 + 어요 se funden en 셔요: 마셔요."
+    },
+    "r5": {
+      "prompt": "Completa el espacio: \"Me gusta el café.\"",
+      "explanation": "좋아요 (es bueno) lleva 이/가: 커피가 좋아요. Con 을/를, usa 좋아해요: 커피를 좋아해요."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 또 커피요? 오늘 벌써 세 잔이에요! = ¿Otra vez café? ¡Ya es tu tercera taza de hoy!"
+    },
+    "r7": {
+      "prompt": "Tu amigo te preparó la cena. ¿Qué dices antes de empezar a comer?",
+      "explanation": "잘 먹겠습니다 se dice antes de la comida. 잘 먹었습니다 se dice después."
+    },
+    "r8": {
+      "prompt": "¿Qué significa 녹차 한 잔 주세요?",
+      "options": { "0": "Me gusta el té verde.", "1": "Otro té verde, por favor.", "2": "Un té verde, por favor." },
+      "explanation": "녹차 = té verde, 한 잔 = una taza (잔 es el contador de tazas), 주세요 = deme, por favor."
+    }
+  }
+}

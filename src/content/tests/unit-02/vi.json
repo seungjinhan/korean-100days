@@ -1,0 +1,88 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Điền vào chỗ trống: \"Cái túi này của ai?\" (nghĩa đen: \"Còn cái túi này thì của ai?\")",
+      "explanation": "가방 kết thúc bằng phụ âm (ㅇ), nên thêm 은: 이 가방은 누구 거예요?"
+    },
+    "t2": {
+      "prompt": "Từ nào là dạng rút gọn của 이것이?",
+      "explanation": "이것이 → 이게. 이건 là dạng rút gọn của 이것은, và 이거 của 이것."
+    },
+    "t3": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 오늘은 시간이 없어요 = Hôm nay tôi không có thời gian."
+    },
+    "t4": {
+      "prompt": "이 영화 정말 재미있어요 nghĩa là gì?",
+      "options": { "0": "Bộ phim này thật sự vui.", "1": "Bộ phim này thật sự chán.", "2": "Bộ phim này dài hai tiếng." },
+      "explanation": "재미있어요 = nó vui. Từ trái nghĩa là 재미없어요 (nó chán)."
+    },
+    "t5": {
+      "prompt": "Nghe và chọn số điện thoại bạn nghe được.",
+      "options": { "0": "010-2345-6798", "1": "010-3245-6789", "2": "010-2345-6789" },
+      "explanation": "Bạn đã nghe 공일공 이삼사오 육칠팔구 = 010-2345-6789. Số điện thoại được đọc từng chữ số một bằng số Hán-Hàn."
+    },
+    "t6": {
+      "prompt": "Điền vào chỗ trống: 20, 30, ___, 50",
+      "explanation": "40 = 4 × 10 = 사십. 십사 là 14, và 사백 là 400."
+    },
+    "t7": {
+      "prompt": "Điền vào chỗ trống: \"Cho tôi ba quả táo.\"",
+      "explanation": "Đồ vật được đếm bằng số thuần Hàn, và 셋 thành 세 trước loại từ: 세 개."
+    },
+    "t8": {
+      "prompt": "Hỏi có bao nhiêu người như thế nào?",
+      "explanation": "명 là loại từ cho người: 몇 명이에요? 몇 개 hỏi về đồ vật, và 몇 시 hỏi giờ."
+    },
+    "t9": {
+      "prompt": "Nghe và chọn giờ bạn nghe được.",
+      "options": { "0": "4 giờ 15 chiều", "1": "4 giờ 45 chiều", "2": "5 giờ 45 chiều" },
+      "explanation": "Bạn đã nghe 오후 네 시 사십오 분 = 4 giờ 45 chiều. 네 시 (thuần Hàn) = 4 giờ, 사십오 분 (Hán-Hàn) = 45 phút."
+    },
+    "t10": {
+      "prompt": "Nói 3:30 như thế nào?",
+      "explanation": "Giờ dùng số thuần Hàn: 세 시. 반 = rưỡi, nên 세 시 반 = 3:30. 세 시 삼 분 sẽ là 3:03."
+    },
+    "t11": {
+      "prompt": "Điền vào chỗ trống: \"Hôm nay là thứ mấy?\"",
+      "explanation": "무슨 요일이에요? hỏi thứ trong tuần. Dùng 몇 với số (몇 시, 몇 월), và 언제 đứng một mình nghĩa là \"khi nào\"."
+    },
+    "t12": {
+      "prompt": "Nghe và chọn ngày bạn nghe được.",
+      "options": { "0": "9 tháng 10", "1": "10 tháng 9", "2": "19 tháng 10" },
+      "explanation": "Bạn đã nghe 시월 구 일 = 9 tháng 10. Tháng Mười là bất quy tắc: 시월, không phải 십월."
+    },
+    "t13": {
+      "prompt": "Điền vào chỗ trống: \"Bây giờ bạn đang làm gì?\"",
+      "explanation": "하다 luôn thành 해요: 지금 뭐 해요?"
+    },
+    "t14": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 지아 씨는 아직 자요 = Jia vẫn đang ngủ."
+    },
+    "t15": {
+      "prompt": "Điền vào chỗ trống: \"Tôi uống nước.\"",
+      "explanation": "물 kết thúc bằng phụ âm (ㄹ), nên tiểu từ tân ngữ là 을: 물을 마셔요."
+    },
+    "t16": {
+      "prompt": "Câu nào đúng? (\"Tôi thích cà phê.\")",
+      "explanation": "좋아하다 đi với 을/를: 커피를 좋아해요. 좋아요 đi với 이/가: 커피가 좋아요. Đừng trộn lẫn hai cách."
+    },
+    "t17": {
+      "prompt": "Điền vào chỗ trống: \"Tôi đi jjimjilbang vào thứ Bảy.\"",
+      "explanation": "에 sau thời điểm nghĩa là \"vào\" hoặc \"lúc\": 토요일에. Cũng chữ 에 đó sau địa điểm nghĩa là \"đến\": 찜질방에."
+    },
+    "t18": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 화장실이 어디예요? = Nhà vệ sinh ở đâu?"
+    },
+    "t19": {
+      "prompt": "Điền vào chỗ trống: \"Tiết học kết thúc lúc mấy giờ?\"",
+      "explanation": "끝나다 = kết thúc → 끝나요. 일어나요 = tôi thức dậy, 마셔요 = tôi uống."
+    },
+    "t20": {
+      "prompt": "Minsu hỏi 오늘 뭐 해요? (Hôm nay bạn làm gì?) Câu trả lời nào phù hợp?",
+      "explanation": "Câu hỏi hỏi bạn đang làm gì: 아홉 시에 학교에 가요 = Tôi đi học lúc chín giờ. 아홉 시예요 là câu trả lời cho 몇 시예요?."
+    }
+  }
+}

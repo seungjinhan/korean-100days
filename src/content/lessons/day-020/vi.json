@@ -1,0 +1,123 @@
+{
+  "title": "Tổng kết: Một ngày của tôi",
+  "dialogue": {
+    "d1": "(Một buổi sáng ngày thường. Minsu tình cờ gặp Linh trên đường đến trường đại học.) Linh, hôm nay bạn làm gì?",
+    "d2": "Chín giờ mình đến trường. Hôm nay mình có nhiều tiết học lắm.",
+    "d3": "Vậy buổi tối bạn có rảnh không?",
+    "d4": "Có, mình rảnh. Sao vậy?",
+    "d5": "Hôm nay là sinh nhật mình. Mình cùng ăn tối nhé!",
+    "d6": "Thật hả? Chúc mừng sinh nhật! Mình gặp nhau lúc mấy giờ?",
+    "d7": "Mình gặp nhau lúc 7 giờ 30 nhé. Jia cũng đến. Ba người mình.",
+    "d8": "Tuyệt. Vậy mình sẽ mua bánh kem!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Ôn tập Chương 2: bốn tiểu từ",
+      "explanation": "Trong Chương 2, bạn đã học bốn tiểu từ làm phần lớn công việc trong một câu tiếng Hàn. 은/는 đánh dấu chủ đề, điều bạn đang nói tới, và thể hiện sự đối lập (Ngày 11): 저는, 오늘은. 이/가 đánh dấu chủ ngữ và thông tin mới, và đứng trước 있어요/없어요 (Ngày 11–12): 수업이 많아요, 오늘이 제 생일이에요. 을/를 đánh dấu tân ngữ của động từ (Ngày 18): 케이크를 사요. 에 đánh dấu nơi bạn đến và thời gian (Ngày 19): 학교에 가요, 아홉 시에. Ba tiểu từ đầu có hai dạng: sau phụ âm là 은, 이, 을; sau nguyên âm là 는, 가, 를. 에 không bao giờ thay đổi.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Minsu nói 오늘이 제 생일이에요 với 이, vì đây là thông tin mới với Linh. Linh nói 오늘은 수업이 많아요 với 은: còn hôm nay (so với những ngày khác) thì mình có nhiều tiết."
+        },
+        {
+          "kind": "note",
+          "text": "Một tiểu từ có thể đứng sau 에: 저녁에는 = vào buổi tối (còn buổi tối thì). Bạn sẽ gặp những cặp như vậy ngày càng nhiều."
+        },
+        {
+          "kind": "caution",
+          "text": "Một vài dạng rút gọn cần nhớ: 누구 + 가 → 누가, 이것 + 은 → 이건, 이것 + 이 → 이게 (Ngày 11). Và 오늘, 내일, 지금 không bao giờ đi với 에 (Ngày 19)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Hôm nay tôi không có tiết học.",
+        "g1e2": "Jia thích trà xanh.",
+        "g1e3": "Sujin đến văn phòng lúc tám giờ.",
+        "g1e4": "Đây là cái ô của tôi."
+      }
+    },
+    "g2": {
+      "meaning": "Ôn tập Chương 2: động từ -아요/어요, và hai bộ số",
+      "explanation": "Ở Ngày 17, bạn đã học cách tạo thì hiện tại lịch sự. Bỏ 다, rồi thêm 아요 sau ㅏ hoặc ㅗ (가요, 봐요) và 어요 sau các nguyên âm khác (먹어요, 마셔요). 하다 thành 해요. Cùng một dạng này có thể là câu khẳng định, câu hỏi hoặc \"mình cùng… nhé\". Bạn cũng đã học hai bộ số của tiếng Hàn. Số thuần Hàn (하나, 둘, 셋) đếm đồ vật và người với loại từ (세 개 và 세 명 ở Ngày 14, 세 잔 ở Ngày 18) và nói giờ (세 시; Ngày 15). Số Hán-Hàn (일, 이, 삼) dùng cho số điện thoại (Ngày 13), phút (삼십 분; Ngày 15) và ngày tháng (유월 십육 일; Ngày 16).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Một mốc giờ dùng cả hai bộ số: 세 (thuần Hàn) 시 삼십 (Hán-Hàn) 분 = 3:30. Hoặc nói 세 시 반."
+        },
+        {
+          "kind": "note",
+          "text": "Hãy nhớ các biến đổi âm thanh: 십육 [심뉵], 세 명 nhưng 몇 명 [면명], 일요일 [이료일]. Và các tháng bất quy tắc 유월 và 시월."
+        },
+        {
+          "kind": "note",
+          "text": "Bài kiểm tra Chương 2 sẽ đến tiếp theo. Bài có 20 câu hỏi từ Ngày 11–20. Nếu bạn làm sai một câu, bài kiểm tra sẽ chỉ cho bạn Ngày cần ôn lại."
+        }
+      ],
+      "examples": {
+        "g2e1": "Sáng nào tôi cũng uống cà phê.",
+        "g2e2": "Hôm nay là thứ Bảy, ngày 16 tháng 6.",
+        "g2e3": "Mình gặp nhau lúc 7 giờ 30 tối nhé.",
+        "g2e4": "Cho hai ly cà phê."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "một ngày (오늘 하루 = cả ngày hôm nay)",
+    "v2": "mỗi ngày",
+    "v3": "thức dậy, dậy (일어나요 = tôi thức dậy)",
+    "v4": "tiết học, buổi học",
+    "v5": "kết thúc, xong (끝나요 = nó kết thúc; nghe như [끈나요])",
+    "v6": "trường học (Ngày 19)",
+    "v7": "buổi tối; bữa tối (Ngày 15)",
+    "v8": "Chúc mừng sinh nhật! (Ngày 16)",
+    "v9": "ăn (먹어요; Ngày 17)",
+    "v10": "uống (마셔요; Ngày 18)",
+    "v11": "gặp (만나요; Ngày 5)",
+    "v12": "mấy giờ (몇 시에 = lúc mấy giờ; Ngày 15 và 19)"
+  },
+  "culture": {
+    "title": "Một ngày của sinh viên đại học Hàn Quốc",
+    "body": "Vào được một trường đại học tốt là mục tiêu rất lớn của học sinh cấp ba Hàn Quốc, nên cuộc sống đại học có thể giống như một kỳ nghỉ xứng đáng. Nhưng nó cũng bận rộn.\n\nMột ngày điển hình có thể bắt đầu bằng tiết học lúc 9 giờ sáng. Giữa các tiết, sinh viên ăn ở căng-tin trường (학식), nơi một bữa đầy đủ rất rẻ, hoặc mua một cái kimbap tam giác ở cửa hàng tiện lợi. Nhiều người học ở thư viện vào buổi chiều, và trước kỳ thi, thư viện có thể đông kín đến khuya. Các quán cà phê gần trường cũng đầy sinh viên với laptop.\n\nVào buổi tối có các hoạt động câu lạc bộ (동아리): âm nhạc, thể thao, khiêu vũ, tình nguyện và nhiều hơn nữa. Nhiều sinh viên cũng làm thêm (아르바이트, gọi tắt là 알바) ở quán cà phê, nhà hàng hoặc cửa hàng tiện lợi, hoặc dạy kèm học sinh cấp ba.\n\nVà còn khía cạnh giao lưu. Sinh viên thường ăn tối cùng nhau sau giờ học, và năm học bắt đầu vào tháng 3 với các buổi tiệc chào đón tân sinh viên. Người học trên được gọi là 선배 và người học dưới là 후배, và 선배 thường trả tiền ăn cho 후배.\n\nNhiều nam sinh viên cũng tạm nghỉ học khoảng một năm rưỡi để đi nghĩa vụ quân sự, rồi quay lại hoàn thành chương trình học."
+  },
+  "extra": {
+    "x1": "Hôm nay của bạn thế nào? Tạm thời hãy học như một cụm nguyên khối. Một câu hỏi ấm áp vào cuối ngày, giữa bạn bè, các cặp đôi và gia đình.",
+    "x2": "Ngày nào mình cũng dậy lúc bảy giờ. 일어나다 → 일어나요: nguyên âm là ㅏ, nên 나 + 아요 gộp thành 나요 (Ngày 17).",
+    "x3": "Tiết học của bạn kết thúc lúc mấy giờ? 끝나다 → 끝나요. Một câu hỏi hữu ích khi bạn hẹn với một sinh viên.",
+    "x4": "Hôm nay vất vả rồi. Tạm thời hãy học như một cụm nguyên khối. Nói vào cuối ngày làm việc hoặc học tập với những người đã cùng làm với bạn. Với người lớn tuổi hơn hoặc cấp trên, nói 수고하셨어요."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 아홉 시에 학교에 가요 = Tôi đi học lúc chín giờ."
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Hôm nay là sinh nhật tôi.\" (thông tin mới với người nghe)",
+      "explanation": "Thông tin mới đi với 이/가: 오늘이 제 생일이에요. 오늘 không bao giờ đi với 에 (Ngày 19)."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Tôi sẽ mua bánh kem.\"",
+      "explanation": "Bánh kem là thứ bạn mua, nên nó là tân ngữ: 케이크를 사요. 케이크 kết thúc bằng nguyên âm, nên thêm 를."
+    },
+    "r4": {
+      "prompt": "Nói 7:30 như thế nào?",
+      "explanation": "Giờ dùng số thuần Hàn (일곱 시), và 반 = rưỡi. 일곱 시 삼십 분 cũng đúng, nhưng không bao giờ là 칠 시."
+    },
+    "r5": {
+      "prompt": "Nghe và chọn thời điểm hai người gặp nhau.",
+      "options": { "0": "7 giờ tối", "1": "7 giờ 30 tối", "2": "7 giờ 30 sáng" },
+      "explanation": "Bạn đã nghe 저녁 일곱 시 반에 만나요 = Mình gặp nhau lúc 7 giờ 30 tối nhé."
+    },
+    "r6": {
+      "prompt": "Một người bạn nói 오늘이 제 생일이에요! Bạn nói gì?",
+      "explanation": "생일 축하해요! = Chúc mừng sinh nhật! (Ngày 16)"
+    },
+    "r7": {
+      "prompt": "Điền vào chỗ trống: \"Sáng nào tôi cũng uống cà phê.\"",
+      "explanation": "마시다 = uống → 마셔요. 먹어요 = tôi ăn, 읽어요 = tôi đọc."
+    },
+    "r8": {
+      "prompt": "우리 세 명이에요 nghĩa là gì?",
+      "options": { "0": "Chúng ta gặp nhau lúc ba giờ.", "1": "Chúng tôi có ba người.", "2": "Chúng tôi có ba cái bánh kem." },
+      "explanation": "세 명 = ba người (명 là loại từ cho người). Ba giờ sẽ là 세 시."
+    }
+  }
+}

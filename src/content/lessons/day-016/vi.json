@@ -1,0 +1,130 @@
+{
+  "title": "Ngày tháng và sinh nhật",
+  "dialogue": {
+    "d1": "(Linh và Jia trò chuyện sau giờ học.) Jia, sinh nhật bạn là khi nào?",
+    "d2": "Là ngày 16 tháng 6. Còn bạn thì sao, Linh?",
+    "d3": "Của mình là ngày 9 tháng 10. Ồ, hôm nay là ngày mấy?",
+    "d4": "Hôm nay hả? Là ngày 15 tháng 6.",
+    "d5": "Vậy mai là sinh nhật bạn rồi, Jia! Ngày mai là thứ mấy?",
+    "d6": "Là thứ Bảy.",
+    "d7": "Tuyệt. Vậy mai mình cùng đi mua bánh kem nhé!",
+    "d8": "Thật hả? Cảm ơn bạn!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Ngày tháng: số Hán-Hàn + 월 (tháng) + số Hán-Hàn + 일 (ngày)",
+      "explanation": "Ngày tháng dùng số Hán-Hàn (Ngày 13). Tháng là số + 월: 삼월 = tháng Ba (tháng thứ 3). Ngày là số + 일: 구 일 = ngày 9. Nói tháng trước, rồi đến ngày: 시월 구 일 = ngày 9 tháng 10. Để hỏi ngày, nói 오늘 며칠이에요? (Hôm nay là ngày mấy?) hoặc, nếu muốn hỏi cả tháng, 몇 월 며칠이에요? Để hỏi khi nào một việc diễn ra, dùng 언제 (khi nào): 생일이 언제예요? = Sinh nhật bạn là khi nào?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Có hai tháng bất quy tắc. Tháng Sáu là 유월, không phải 육월, và tháng Mười là 시월, không phải 십월: âm cuối bị bỏ để dễ nói hơn. Các tháng khác đều theo quy tắc: 십일월 (tháng Mười Một), 십이월 (tháng Mười Hai)."
+        },
+        {
+          "kind": "caution",
+          "text": "\"Ngày mấy trong tháng\" được viết là 며칠, không bao giờ là 몇 일, dù nó đến từ 몇 + 일."
+        },
+        {
+          "kind": "note",
+          "text": "Ngày tháng tiếng Hàn đi từ lớn đến nhỏ: năm, tháng, ngày, rồi đến thứ. 유월 십육 일 토요일 = thứ Bảy, ngày 16 tháng 6."
+        },
+        {
+          "kind": "note",
+          "text": "Chú ý cách nối âm: 일월 nghe như [이뤌], 삼월 như [사뭘], 칠월 như [치뤌], 일이에요 như [이리에요]. 몇 월 nghe như [며둴]. Còn 십육 일 bắt đầu bằng [심뉵] (Ngày 13)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Sinh nhật bạn là khi nào?",
+        "g1e2": "Sinh nhật tôi là ngày 9 tháng 10.",
+        "g1e3": "Hôm nay là ngày 15 tháng 6.",
+        "g1e4": "Hôm nay là ngày mấy? (nghĩa đen: \"Hôm nay là tháng mấy, ngày mấy?\")"
+      }
+    },
+    "g2": {
+      "meaning": "Các thứ trong tuần: 월요일 … 일요일",
+      "explanation": "Mỗi thứ trong tuần đều kết thúc bằng 요일 (thứ trong tuần). Âm tiết đầu là một từ gốc Hán cổ, như trong bảng: 월요일 (thứ Hai, mặt trăng), 화요일 (thứ Ba, lửa), 수요일 (thứ Tư, nước), 목요일 (thứ Năm, cây), 금요일 (thứ Sáu, vàng), 토요일 (thứ Bảy, đất), 일요일 (Chủ nhật, mặt trời). Để hỏi thứ, nói 무슨 요일이에요? (Hôm nay là thứ mấy?). Câu trả lời kết thúc bằng 이에요, vì 요일 kết thúc bằng phụ âm: 금요일이에요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Một mẹo để nhớ thứ tự: 월화수목금토일. Nhiều người Hàn đọc cả tuần theo cách này, như một từ dài."
+        },
+        {
+          "kind": "note",
+          "text": "Chữ 월 (mặt trăng) cũng là 월 (tháng), và chữ 일 (mặt trời) cũng là 일 (ngày). Vì vậy 일요일 = Chủ nhật, và 일 일 = ngày mùng 1."
+        },
+        {
+          "kind": "note",
+          "text": "Âm 받침 được nối sang 요일: 목요일 nghe như [모교일], 금요일 như [그묘일], 일요일 như [이료일]. 무슨 요일 nghe như [무슨뇨일]: có thêm một âm ㄴ."
+        }
+      ],
+      "examples": {
+        "g2e1": "Hôm nay là thứ mấy?",
+        "g2e2": "Là thứ Sáu.",
+        "g2e3": "Ngày mai là thứ Bảy.",
+        "g2e4": "Sinh nhật tôi vào Chủ nhật."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "sinh nhật",
+    "v2": "khi nào",
+    "v3": "tháng (삼월 = tháng Ba)",
+    "v4": "ngày trong tháng (구 일 = ngày 9); cũng là \"một\" (Ngày 13) và \"công việc\" (Ngày 8)",
+    "v5": "ngày mấy trong tháng (오늘 며칠이에요? = Hôm nay là ngày mấy?)",
+    "v6": "thứ trong tuần (무슨 요일 = thứ mấy)",
+    "v7": "thứ Hai",
+    "v8": "thứ Ba",
+    "v9": "thứ Tư",
+    "v10": "thứ Năm",
+    "v11": "thứ Sáu",
+    "v12": "thứ Bảy",
+    "v13": "Chủ nhật",
+    "v14": "bánh kem",
+    "v15": "Chúc mừng sinh nhật! (nghĩa đen: \"Tôi chúc mừng sinh nhật bạn.\") Tạm thời hãy học như một cụm nguyên khối."
+  },
+  "culture": {
+    "title": "Sinh nhật và canh rong biển",
+    "body": "Trong ngày sinh nhật ở Hàn Quốc, thứ đầu tiên trên bàn ăn thường là một bát canh rong biển, 미역국. Vì sao lại là rong biển? Theo truyền thống, sau khi sinh con, các bà mẹ Hàn Quốc ăn 미역국 suốt nhiều tuần, vì món này nhẹ và giàu khoáng chất. Vì vậy vào ngày sinh nhật, bát canh là cách để nhớ ngày mình chào đời, và người mẹ đã sinh ra mình. Một câu hỏi thường gặp vào sinh nhật ai đó là 미역국 먹었어요? (Bạn ăn canh rong biển chưa?)\n\nNhưng học sinh tránh ăn 미역국 trước kỳ thi lớn. Rong biển trơn trượt, và \"trượt\" cũng là tiếng lóng chỉ việc thi rớt.\n\nPhần còn lại thì quen thuộc: bánh kem cắm nến và bài hát chúc mừng sinh nhật. Tiếng Hàn là 생일 축하합니다, theo cùng giai điệu với \"Happy Birthday to You\". Bạn bè gửi phiếu quà cà phê hoặc bánh qua KakaoTalk, và người có sinh nhật thường mời bạn thân một bữa ăn.\n\nMột số người Hàn lớn tuổi vẫn tổ chức sinh nhật theo âm lịch, nên ngày này thay đổi mỗi năm. Người Việt cũng có thói quen tương tự.\n\nNgày tháng được viết từ lớn đến nhỏ: năm, tháng, ngày. Bạn sẽ thấy 6월 16일 trên biểu mẫu và màn hình, nhưng người ta đọc là 유월 십육 일."
+  },
+  "extra": {
+    "x1": "Chúc mừng sinh nhật! Tạm thời hãy học như một cụm nguyên khối. 축하해요 = chúc mừng. Bạn có thể nói riêng câu này cho bất kỳ tin vui nào: 축하해요!",
+    "x2": "Hôm nay là ngày mấy? (nghĩa đen: \"Tháng mấy, ngày mấy?\") Hỏi ngày tháng đầy đủ.",
+    "x3": "Đã thứ Sáu rồi! Nói một cách vui vẻ vào cuối một tuần bận rộn. 벌써 = đã... rồi (Ngày 15).",
+    "x4": "Lại thứ Hai rồi… Nỗi buồn ngày thứ Hai, chỉ trong hai từ. 또 = lại (Ngày 7)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 생일이 언제예요? = Sinh nhật bạn là khi nào?"
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Sinh nhật tôi là ngày 16 tháng 6.\"",
+      "explanation": "Tháng Sáu là bất quy tắc: 유월, không bao giờ là 육월."
+    },
+    "r3": {
+      "prompt": "Nói tháng Mười như thế nào?",
+      "explanation": "Tháng Mười là bất quy tắc: 시월, không bao giờ là 십월. Tháng dùng số Hán-Hàn, nên 열월 cũng sai."
+    },
+    "r4": {
+      "prompt": "Nghe và chọn ngày bạn nghe được.",
+      "options": { "0": "15 tháng 7", "1": "5 tháng 6", "2": "15 tháng 6" },
+      "explanation": "Bạn đã nghe 유월 십오 일 = 15 tháng 6. Tháng Bảy là 칠월."
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống: \"Hôm nay là ngày mấy?\" (ngày mấy trong tháng)",
+      "explanation": "며칠 hỏi ngày mấy trong tháng. Luôn viết là 며칠, không bao giờ là 몇 일. 몇 월 hỏi tháng mấy."
+    },
+    "r6": {
+      "prompt": "Ngày nào đứng sau 수요일 (thứ Tư)?",
+      "explanation": "월화수목금토일: sau 수요일 (thứ Tư) là 목요일 (thứ Năm)."
+    },
+    "r7": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 토요일이에요 = Là thứ Bảy."
+    },
+    "r8": {
+      "prompt": "생일 축하해요! nghĩa là gì?",
+      "options": { "0": "Sinh nhật bạn là khi nào?", "1": "Chúc mừng sinh nhật!", "2": "Mình đi mua bánh kem nhé!" },
+      "explanation": "생일 = sinh nhật, 축하해요 = chúc mừng. 생일 축하해요! = Chúc mừng sinh nhật!"
+    }
+  }
+}

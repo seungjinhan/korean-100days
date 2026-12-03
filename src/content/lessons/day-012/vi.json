@@ -1,0 +1,118 @@
+{
+  "title": "Hỏi xem ai đó có rảnh không",
+  "dialogue": {
+    "d1": "Linh, hôm nay bạn có rảnh không? (nghĩa đen: \"Hôm nay bạn có thời gian không?\")",
+    "d2": "Xin lỗi nhé. Hôm nay mình không có thời gian. Mình có nhiều bài tập lắm.",
+    "d3": "Ồ, vậy à? Thế ngày mai thì sao?",
+    "d4": "Ngày mai mình rảnh. Sao vậy?",
+    "d5": "(Minsu cho xem một tấm áp phích trên điện thoại.) Mình cùng xem phim nhé. Phim này vui lắm!",
+    "d6": "Nghe hay đó! Vậy mai gặp nhé."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "N이/가 있어요 / 없어요: Tôi có N / Tôi không có N; có N / không có N",
+      "explanation": "Ở Ngày 3, bạn đã học 질문 있어요 và 숙제 없어요. Giờ thêm tiểu từ chủ ngữ từ Ngày 11: N이/가 있어요 = tôi có N, hoặc có N. N이/가 없어요 = tôi không có N, hoặc không có N. Dùng 이 sau phụ âm (시간이) và 가 sau nguyên âm (숙제가). Dạng gốc (dạng từ điển) là 있다 và 없다. Bạn sẽ gặp chúng trong từ điển và danh sách từ vựng. 많아요 (có nhiều) dùng giống vậy: 숙제가 많아요 = Tôi có nhiều bài tập.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "시간 있어요? (Bạn có thời gian không?) là cách thường dùng để hỏi ai đó có rảnh không. Để nói bạn bận, hãy nói 시간이 없어요 hoặc 바빠요."
+        },
+        {
+          "kind": "note",
+          "text": "Linh nói 오늘은 시간이 없어요 và 내일은 시간 있어요. Chữ 은 thể hiện sự đối lập (Ngày 11): hôm nay thì không, nhưng ngày mai thì có."
+        },
+        {
+          "kind": "note",
+          "text": "Trong câu hỏi và câu trả lời nhanh, người ta thường bỏ 이/가: 시간 있어요? 네, 있어요. Cả 시간이 있어요 và 시간 있어요 đều đúng."
+        }
+      ],
+      "examples": {
+        "g1e1": "Bạn có rảnh không? Có, tôi rảnh.",
+        "g1e2": "Tôi không có ô.",
+        "g1e3": "Ngày mai tôi không có bài tập.",
+        "g1e4": "Linh có nhiều bạn người Hàn."
+      }
+    },
+    "g2": {
+      "meaning": "Những từ tạo bằng 있다 và 없다",
+      "explanation": "Tiếng Hàn tạo nhiều từ miêu tả từ danh từ + 있다 hoặc 없다. 맛 nghĩa là vị, nên 맛있어요 = có vị: nó ngon, và 맛없어요 = nó không ngon (Ngày 9). 재미 nghĩa là sự thú vị, nên 재미있어요 = nó vui hoặc thú vị, và 재미없어요 = nó chán. 멋 nghĩa là phong cách, nên 멋있어요 = nó đẹp, ngầu, hoặc anh ấy/cô ấy trông thật tuyệt. Những từ này được viết liền thành một từ, không có khoảng cách.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Hãy nghe âm thanh. 맛있어요 nghe như [마시써요] và 멋있어요 như [머시써요]. Trong 맛없어요 [마덥써요], âm ㅅ trước tiên đổi thành âm ㄷ rồi mới được nối sang (Ngày 9)."
+        },
+        {
+          "kind": "note",
+          "text": "멋있어요 cũng dùng cho người: 민수 씨, 정말 멋있어요! = Minsu, bạn trông thật ngầu!"
+        }
+      ],
+      "examples": {
+        "g2e1": "Bài tập tiếng Hàn của bạn có vui không?",
+        "g2e2": "Món kimbap này ngon thật.",
+        "g2e3": "Bộ phim đó chán.",
+        "g2e4": "Cái túi của bạn ngầu quá, Minsu!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "thời gian (시간 있어요? = Bạn có rảnh không?)",
+    "v2": "có; ở đó (dạng gốc của 있어요)",
+    "v3": "không có; không ở đó (dạng gốc của 없어요)",
+    "v4": "có nhiều; (tôi) có nhiều (nghe như [마나요]: âm ㅎ câm)",
+    "v5": "Tại sao?",
+    "v6": "cùng nhau (nghe như [가치])",
+    "v7": "phim, bộ phim",
+    "v8": "xem (봐요 = tôi xem; mình cùng xem nhé)",
+    "v9": "vui; thú vị",
+    "v10": "chán; không vui",
+    "v11": "ngầu; (anh ấy/cô ấy) trông thật tuyệt",
+    "v12": "(tôi) bận",
+    "v13": "một lát; trong chốc lát",
+    "v14": "nhanh, mau"
+  },
+  "culture": {
+    "title": "빨리빨리: văn hóa \"nhanh lên, nhanh lên\"",
+    "body": "Một trong những từ tiếng Hàn đầu tiên mà nhiều du khách học được là 빨리빨리, \"nhanh nhanh\". Người Hàn cũng hay tự đùa về nó. Từ này mô tả một xã hội thích mọi thứ phải nhanh.\n\nBạn có thể thấy điều đó ở khắp nơi. Đồ ăn giao tận nhà thường đến trong khoảng 30 phút, kể cả đêm khuya. Nhiều cửa hàng trực tuyến giao thực phẩm trước bình minh nếu bạn đặt từ tối hôm trước. Internet và dữ liệu di động rất nhanh, và nhiều dịch vụ hành chính có thể làm trực tuyến trong vài phút. Trong thang máy, mọi người thường bấm nút \"đóng cửa\" ngay lập tức, và ở nhà hàng, món ăn có thể ra rất nhanh sau khi bạn gọi.\n\nĐiều này bắt nguồn từ đâu? Nhiều người liên hệ nó với giai đoạn 1960–1980, khi Hàn Quốc phát triển rất nhanh từ một nước nghèo thành một nước giàu. Khi đó cần làm việc chăm chỉ và nhanh chóng, và thói quen ấy ở lại.\n\n빨리빨리 có hai mặt. Nó làm cuộc sống hằng ngày rất tiện lợi, nhưng cũng có thể gây căng thẳng, và nhiều người Hàn nói rằng họ lúc nào cũng 바빠요.\n\nĐây cũng là lý do 시간 있어요? là một câu hỏi rất phổ biến. Trước khi mời ai đó, bạn hỏi họ có thời gian không. Và 시간이 없어요 là một cách từ chối nhẹ nhàng: không phải lúc nào cũng có nghĩa là người đó thật sự không có thời gian."
+  },
+  "extra": {
+    "x1": "Bạn có rảnh một lát không? Thường là mở đầu cho điều gì đó quan trọng. Trong phim, câu này đến trước một lời tỏ tình hoặc tin xấu. 잠깐 = một lát.",
+    "x2": "Nhanh lên, nhanh lên! Mau mau! Nói với người quá chậm. Bạn có thể nghe câu này ở chợ, nhà bếp và văn phòng.",
+    "x3": "Không còn thời gian. Đi nhanh nào! 가요 = mình đi nhé (từ 가다, Ngày 7).",
+    "x4": "Bạn bận lắm hả? Một cách hỏi tế nhị trước khi nhờ giúp đỡ. 많이 = nhiều (như trong 말씀 많이 들었어요, Ngày 5)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 시간 있어요? = Bạn có rảnh không? (Bạn có thời gian không?)"
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Hôm nay tôi không có thời gian.\"",
+      "explanation": "시간 kết thúc bằng phụ âm (ㄴ), nên thêm 이: 시간이 없어요."
+    },
+    "r3": {
+      "prompt": "Một người bạn hỏi 오늘 시간 있어요? Hôm nay bạn bận. Bạn nói gì?",
+      "explanation": "미안해요. 시간이 없어요 = Xin lỗi, mình không có thời gian."
+    },
+    "r4": {
+      "prompt": "Điền vào chỗ trống: \"Tôi có nhiều bài tập.\"",
+      "explanation": "숙제 kết thúc bằng nguyên âm, nên thêm 가: 숙제가 많아요."
+    },
+    "r5": {
+      "prompt": "Từ nào có nghĩa là \"nó vui\"?",
+      "explanation": "재미 = sự thú vị, nên 재미있어요 = nó vui. 맛있어요 = nó ngon, 멋있어요 = nó ngầu."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 같이 영화 봐요 = Mình cùng xem phim nhé."
+    },
+    "r7": {
+      "prompt": "Từ trái nghĩa của 맛있어요 là gì?",
+      "explanation": "맛있어요 (nó ngon) ↔ 맛없어요 (nó không ngon)."
+    },
+    "r8": {
+      "prompt": "내일은 시간 있어요 nghĩa là gì?",
+      "options": { "0": "Ngày mai tôi rảnh.", "1": "Ngày mai tôi bận.", "2": "Ngày mai bạn có rảnh không?" },
+      "explanation": "내일은 = còn ngày mai thì, 시간 있어요 = tôi có thời gian."
+    }
+  }
+}

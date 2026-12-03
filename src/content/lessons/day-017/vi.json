@@ -1,0 +1,123 @@
+{
+  "title": "Bạn đang làm gì",
+  "dialogue": {
+    "d1": "(Sáng thứ Bảy. Minsu gọi cho Linh, người ở chung nhà với Jia.) Alô? Linh, bây giờ bạn đang làm gì vậy?",
+    "d2": "Mình đang ở nhà. Mình đang làm bài tập tiếng Hàn.",
+    "d3": "Jia cũng đang làm bài tập à?",
+    "d4": "Không, Jia vẫn đang ngủ.",
+    "d5": "Ồ, vậy à? Mình đang ăn cơm đây. Linh, ngày mai bạn làm gì?",
+    "d6": "Ngày mai mình nghỉ ngơi. Mình xem phim truyền hình.",
+    "d7": "Vậy mình cùng tập thể dục nhé!",
+    "d8": "Tập thể dục hả? Nghe hay đó!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Thì hiện tại lịch sự: V-아요/어요",
+      "explanation": "Trong từ điển, mọi động từ đều kết thúc bằng 다: 가다 (đi), 먹다 (ăn). Bỏ 다 đi là bạn có thân từ: 가, 먹. Rồi nhìn nguyên âm cuối của thân từ. Nếu là ㅏ hoặc ㅗ, thêm 아요: 가 + 아요. Nếu không, thêm 어요: 먹 + 어요 → 먹어요, 쉬 + 어요 → 쉬어요. Khi thân từ kết thúc bằng nguyên âm, các nguyên âm thường gộp lại (가 + 아요 → 가요, 보 + 아요 → 봐요), nhưng một số vẫn đứng riêng (쉬 + 어요 → 쉬어요). Một dạng này làm được rất nhiều việc: 자요 có thể nghĩa là \"tôi ngủ\", \"tôi đang ngủ\", \"bạn ngủ không?\" (với giọng lên cao) hoặc, với 같이, \"mình cùng… nhé\": 같이 영화 봐요! = Mình cùng xem phim nhé!",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Bạn đã biết nhiều dạng này: 좋아요, 사요, 가요, 봐요, 만나요. Cho đến giờ bạn học chúng như những cụm nguyên khối. Bây giờ bạn có thể thấy quy luật bên trong chúng."
+        },
+        {
+          "kind": "note",
+          "text": "Dạng này cũng dùng cho kế hoạch: 내일은 쉬어요 = Ngày mai tôi nghỉ ngơi. Những từ như 내일 (ngày mai) cho biết thời gian."
+        },
+        {
+          "kind": "note",
+          "text": "Khi nói, người Hàn thường nói tân ngữ mà không có tiểu từ: 밥 먹어요, 책 읽어요, 드라마 봐요. Ở Ngày 18, bạn sẽ học tiểu từ 을/를."
+        },
+        {
+          "kind": "note",
+          "text": "Lại nối âm: 먹어요 nghe như [머거요]. Trong 읽어요 [일거요], âm ㄱ của ㄺ được nối sang và ㄹ ở lại. Qua một khoảng cách, 밥 먹어요 nghe như [밤머거요]: trước ㅁ, âm ㅂ trở thành ㅁ."
+        }
+      ],
+      "examples": {
+        "g1e1": "Jia vẫn đang ngủ.",
+        "g1e2": "Minsu đang ăn cơm.",
+        "g1e3": "Bây giờ bạn đang đọc gì?",
+        "g1e4": "Mai mình cùng xem phim nhé!"
+      }
+    },
+    "g2": {
+      "meaning": "하다 (làm) → 해요",
+      "explanation": "하다 (làm) là một trường hợp đặc biệt: 하다 thành 해요. Nhiều động từ là danh từ + 하다: 공부 (việc học) + 하다 = 공부하다 (học), và 숙제 (bài tập), 일 (công việc) và 운동 (thể dục) cũng vậy. Tất cả đều kết thúc bằng 해요: 공부해요, 숙제해요, 일해요, 운동해요. Câu hỏi hằng ngày 뭐 해요? (Bạn đang làm gì?) cũng dùng nó.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Thêm những từ với 하다 bạn đã biết: 미안해요 (Ngày 2), 잘해요 (Ngày 6), 연락해요 (Ngày 13). Và 생일 축하해요 (Ngày 16)."
+        },
+        {
+          "kind": "note",
+          "text": "뭐 해요? có thể hỏi về hiện tại (Bạn đang làm gì?) hoặc về kế hoạch (내일은 뭐 해요? = Ngày mai bạn làm gì?)."
+        }
+      ],
+      "examples": {
+        "g2e1": "Bạn đang làm gì? Mình đang học.",
+        "g2e2": "Hôm nay Sujin cũng làm việc.",
+        "g2e3": "Mai mình cùng học nhé!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "Bạn đang làm gì? Bạn làm nghề gì?",
+    "v2": "làm (해요 = tôi làm)",
+    "v3": "học (공부 = việc học)",
+    "v4": "làm bài tập",
+    "v5": "làm việc",
+    "v6": "tập thể dục (운동 = thể dục)",
+    "v7": "ngủ",
+    "v8": "nghỉ ngơi, nghỉ giải lao",
+    "v9": "ăn (nghe như [먹따])",
+    "v10": "đọc (nghe như [익따]; 읽어요 nghe như [일거요])",
+    "v11": "cơm; bữa ăn (밥 먹어요 = tôi đang ăn cơm)",
+    "v12": "nhà",
+    "v13": "phim truyền hình",
+    "v14": "cuối tuần"
+  },
+  "culture": {
+    "title": "Cuối tuần ở Hàn Quốc",
+    "body": "Trong một thời gian dài, nhiều người Hàn vẫn đi làm hoặc đi học vào sáng thứ Bảy. Tuần làm việc năm ngày đến dần dần trong những năm 2000, và ngày nay 주말 nghĩa là nghỉ thứ Bảy và Chủ nhật đối với hầu hết nhân viên văn phòng và học sinh.\n\nVậy mọi người làm gì? Nhiều người chỉ 쉬어요: ngủ nướng, đặt đồ ăn giao tận nhà và xem phim truyền hình cả ngày. Những người khác thì đi chơi. Leo núi cực kỳ phổ biến, nhất là với những người ngoài 40 tuổi. Vào sáng thứ Bảy, tàu điện ngầm đi về các ngọn núi quanh Seoul chật kín người leo núi trong những chiếc áo khoác ngoài trời sặc sỡ. Người trẻ thường gặp bạn bè ở quán cà phê, đi xem phim hoặc đi mua sắm ở trung tâm thương mại lớn.\n\nCuối tuần cũng là thời gian cho gia đình. Nhiều người về thăm bố mẹ, hoặc đưa con đến công viên hay bảo tàng.\n\nTuy vậy, không phải ai cũng nghỉ. Nhiều học sinh cuối tuần vẫn đến học viện tư (학원), và nhân viên cửa hàng, nhà hàng làm những ca bận rộn nhất vào thứ Bảy và Chủ nhật.\n\nVào thứ Sáu, đồng nghiệp nói 주말 잘 보내세요 (Chúc cuối tuần vui vẻ). Sáng thứ Hai, câu chuyện xã giao thường bắt đầu bằng 주말에 뭐 했어요? (Cuối tuần bạn đã làm gì?)"
+  },
+  "extra": {
+    "x1": "Bạn đang làm gì đó? Lối nói thân mật (반말), dùng với bạn bè cùng tuổi. Với động từ -아요/어요, bạn chỉ cần bỏ 요: 해요 → 해, 자요 → 자. (Danh từ thì khác: 예요 thành 야, như trong 몇 시야?, Ngày 15.)",
+    "x2": "Bạn ngủ rồi à? Một tin nhắn đêm khuya trong phim, thường trước khi có chuyện quan trọng.",
+    "x3": "Hôm nay bạn cũng làm việc à? Nói vào cuối tuần hoặc ngày lễ, với sự thông cảm. 도 = cũng.",
+    "x4": "Chúc cuối tuần vui vẻ! Tạm thời hãy học như một cụm nguyên khối. Mọi người nói câu này vào thứ Sáu khi tan làm hoặc tan học."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 지금 뭐 해요? = Bây giờ bạn đang làm gì?"
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Tôi đang ăn cơm.\"",
+      "explanation": "Nguyên âm cuối của 먹 là ㅓ, không phải ㅏ hay ㅗ, nên thêm 어요: 먹어요."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Linh đang làm bài tập tiếng Hàn.\"",
+      "explanation": "하다 luôn thành 해요: 숙제하다 → 숙제해요."
+    },
+    "r4": {
+      "prompt": "내일은 쉬어요 nghĩa là gì?",
+      "options": { "0": "Bây giờ mình nghỉ ngơi nhé.", "1": "Ngày mai tôi làm việc.", "2": "Ngày mai tôi nghỉ ngơi." },
+      "explanation": "쉬다 = nghỉ ngơi. 쉬 + 어요 = 쉬어요. 내일은 = còn ngày mai thì."
+    },
+    "r5": {
+      "prompt": "Đâu là dạng -아요/어요 của 보다 (nhìn, xem)?",
+      "explanation": "Nguyên âm của 보 là ㅗ, nên thêm 아요, và 보 + 아요 gộp thành 봐요."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 내일은 쉬어요. 드라마 봐요. = Ngày mai tôi nghỉ ngơi. Tôi xem phim truyền hình."
+    },
+    "r7": {
+      "prompt": "Một người bạn hỏi 지금 뭐 해요? Câu trả lời nào phù hợp?",
+      "explanation": "뭐 해요? hỏi bạn đang làm gì: 공부해요 = Tôi đang học. 세 시예요 là câu trả lời cho 몇 시예요?."
+    },
+    "r8": {
+      "prompt": "Câu nào là lối nói thân mật, dùng với bạn bè cùng tuổi?",
+      "explanation": "뭐 해? là 뭐 해요? bỏ 요. Với bạn bè cùng tuổi, bạn có thể bỏ 요 của động từ -아요/어요."
+    }
+  }
+}

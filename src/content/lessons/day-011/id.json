@@ -1,0 +1,120 @@
+{
+  "title": "Barang-barangku",
+  "dialogue": {
+    "d1": "(Sepulang kelas, Jia menemukan sebuah tas di kursi.) Linh, ini tasmu?",
+    "d2": "Bukan, bukan punyaku. Tasku yang ini.",
+    "d3": "Kalau begitu punya siapa? Tidak ada namanya.",
+    "d4": "(Minsu kembali dan mengambil tas itu.) Oh, ini tasku!",
+    "d5": "Punyamu, Minsu? Kalau begitu, payung ini juga punyamu?",
+    "d6": "Bukan, payungnya bukan punyaku.",
+    "d7": "Oh, payung itu punyaku!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Penanda topik 은/는: \"kalau soal N\", dan kontras",
+      "explanation": "Kamu sudah memakai 저는 sejak Hari 4. Sekarang kita lihat 은/는 lebih dekat. Partikel ini menandai topik: hal yang sedang dibicarakan kalimat. 제 가방은 이거예요 = Kalau soal tasku, ya yang ini. Setelah konsonan, pakai 은 (가방은). Setelah vokal, pakai 는 (저는). 은/는 juga menunjukkan kontras. Dalam percakapan, Minsu bilang tas itu miliknya, tetapi 우산은 제 거 아니에요: sedangkan payungnya, bukan punyaku. Linh lalu menjawab dengan 은 yang sama: 그 우산은 제 거예요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "이것 + 은 menyusut menjadi 이건 dalam percakapan (Hari 9). 이건 제 가방이에요 = Yang ini tasku. Begitu juga 그건 dan 저건."
+        },
+        {
+          "kind": "note",
+          "text": "N 거 berarti \"milik N\", jadi 제 거 = punyaku, 민수 씨 거 = punya Minsu, dan 누구 거 = punya siapa. 거 adalah singkatan dari 것 (benda, Hari 9)."
+        },
+        {
+          "kind": "note",
+          "text": "이 dan 그 juga bisa diletakkan di depan kata benda: 이 가방 = tas ini, 그 우산 = payung itu (dekat lawan bicara). Cara kerjanya sama dengan 이거 dan 그거 (Hari 9)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Ini bukuku.",
+        "g1e2": "Sujin karyawan kantoran. Saya pelajar.",
+        "g1e3": "Tasnya punyaku. Payungnya bukan punyaku."
+      }
+    },
+    "g2": {
+      "meaning": "Penanda subjek 이/가: informasi baru, dan bersama 있어요/없어요",
+      "explanation": "이/가 menandai subjek. Setelah konsonan, pakai 이 (이름이). Setelah vokal, pakai 가 (친구가). Pakai 이/가 saat informasinya baru, atau saat kamu memilih satu hal di antara beberapa. Partikel ini juga yang biasa dipakai sebelum 있어요 dan 없어요: 이름이 없어요 = Tidak ada namanya. Kata tanya pun memakai 이/가. 누구 + 가 menjadi 누가: 누가 수진 씨예요? = Yang mana Sujin? Kamu sudah bertemu 이/가 di Hari 4 dan 8 (이름이 뭐예요?, 학생이 아니에요).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Aturan sederhana untuk memulai: 은/는 = \"kalau soal..., (dan inilah yang saya katakan tentangnya)\". 이/가 = \"YANG INI, (bukan yang lain)\". 이건 제 핸드폰이에요 berarti \"Ini ponselku.\" 이게 제 핸드폰이에요 berarti \"YANG INI ponselku\", misalnya saat kamu memilihnya dari beberapa ponsel."
+        },
+        {
+          "kind": "caution",
+          "text": "Ucapkan 누가, jangan pernah 누구가. Begitu juga 이것이 menyusut menjadi 이게 dalam percakapan."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam percakapan sehari-hari, orang Korea sering menghilangkan 이/가 dan 은/는, seperti Linh dalam 제 거 아니에요 (= 제 거가 아니에요). Kamu akan mendengar keduanya."
+        }
+      ],
+      "examples": {
+        "g2e1": "Dompetku tidak ada. (harfiah \"Dompet tidak ada.\")",
+        "g2e2": "Kamu punya buku?",
+        "g2e3": "YANG INI ponselku. (yang ini, bukan yang lain)",
+        "g2e4": "Yang mana Sujin? (harfiah \"Siapa Sujin?\")"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "tas",
+    "v2": "payung",
+    "v3": "ponsel (juga 휴대폰)",
+    "v4": "dompet",
+    "v5": "buku",
+    "v6": "benda; N 거 = milik N (제 거 = punyaku, 누구 거 = punya siapa); singkatan dari 것",
+    "v7": "ini (sebelum kata benda: 이 가방 = tas ini)",
+    "v8": "itu (sebelum kata benda, dekat lawan bicara atau sesuatu yang sudah disebut: 그 우산 = payung itu)",
+    "v9": "ini (sebagai topik); singkatan dari 이것은",
+    "v10": "ini (sebagai subjek); singkatan dari 이것이",
+    "v11": "siapa (sebagai subjek); 누구 + 가",
+    "v12": "-ku (santai: dengan teman seusia); 제 adalah bentuk sopannya"
+  },
+  "culture": {
+    "title": "Nama di semua barang",
+    "body": "Di Korea, anak-anak belajar sejak dini untuk menulis nama mereka di barang-barang mereka. Taman kanak-kanak dan sekolah dasar meminta orang tua memberi label pada semuanya: tas, botol minum, pensil, krayon, bahkan setiap potong pakaian. Banyak orang tua membeli lembaran stiker nama kecil (네임 스티커) untuk ini. Pulpen, payung, dan kotak makan siang sering terlihat sama, jadi sebuah nama menghemat banyak pertanyaan 누구 거예요?\n\nKebiasaan ini berlanjut hingga dewasa. Di kantor, orang menulis nama mereka di gelas, pengisi daya, dan makanan di kulkas bersama.\n\nKorea juga dikenal karena hal yang mengejutkan banyak pengunjung. Di kafe, orang sering meninggalkan laptop atau ponsel di meja untuk menandai tempat duduk, lalu pergi memesan atau ke toilet. Biasanya tidak terjadi apa-apa.\n\nJika kamu benar-benar kehilangan sesuatu, jangan menyerah. Stasiun kereta bawah tanah dan perusahaan bus menyimpan barang hilang, dan polisi mengelola situs web LOST112 tempat kamu bisa mencari barang hilang. Nama atau nomor telepon di tasmu sangat membantu.\n\nDan jika kamu menemukan dompet atau ponsel, orang Korea biasanya membawanya ke polisi atau meminta staf toko menyimpannya. Jika seseorang di kafe bertanya 이거 누구 거예요?, mereka mungkin sedang mencari pemiliknya."
+  },
+  "extra": {
+    "x1": "Punya siapa ini? Pertanyaan pendek sehari-hari saat kamu menemukan sesuatu.",
+    "x2": "Itu punyaku! Di drama, kamu mendengarnya saat seseorang menyambar tas yang salah, atau potongan makanan terakhir.",
+    "x3": "Ini punyaku. Bahasa santai (반말), untuk teman seusia: 내 = -ku (santai). 야 adalah bentuk santai dari 예요 (이야 setelah konsonan): 거예요 → 거야, 몇 시예요 → 몇 시야. Kakak-adik di drama sering mengucapkannya.",
+    "x4": "Ponselku hilang! (harfiah \"Ponselku tidak ada!\") Diucapkan dengan panik sambil memeriksa semua saku."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Isi bagian kosong: \"Tasku yang ini.\"",
+      "explanation": "가방 berakhir dengan konsonan (ㅇ), jadi memakai 은: 제 가방은 이거예요."
+    },
+    "r2": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 이건 제 가방이에요 = Ini tasku."
+    },
+    "r3": {
+      "prompt": "Kamu menemukan sesuatu di meja. Bagaimana cara bertanya \"Ini punya siapa?\"",
+      "explanation": "누구 거 = punya siapa. 이거 누구 거예요? = Ini punya siapa?"
+    },
+    "r4": {
+      "prompt": "Isi bagian kosong: \"Dompetku tidak ada.\"",
+      "explanation": "지갑 berakhir dengan konsonan (ㅂ), jadi memakai 이: 지갑이 없어요."
+    },
+    "r5": {
+      "prompt": "Isi bagian kosong: \"Yang mana Sujin?\"",
+      "explanation": "누구 + 가 menjadi 누가. Jangan pernah mengucapkan 누구가."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 우산은 제 거 아니에요 = Payungnya bukan punyaku."
+    },
+    "r7": {
+      "prompt": "Apa arti 그 우산은 제 거예요?",
+      "options": { "0": "Payung itu punyaku.", "1": "Payung itu punyamu?", "2": "Saya tidak punya payung." },
+      "explanation": "그 우산 = payung itu, 제 거 = punyaku. 예요 = adalah."
+    },
+    "r8": {
+      "prompt": "Kata mana yang merupakan bentuk singkat dari 이것은?",
+      "explanation": "이것은 → 이건. 이게 adalah bentuk singkat dari 이것이."
+    }
+  }
+}

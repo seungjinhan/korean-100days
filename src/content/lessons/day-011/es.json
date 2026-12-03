@@ -1,0 +1,120 @@
+{
+  "title": "Mis cosas",
+  "dialogue": {
+    "d1": "(Después de clase, Jia encuentra una bolsa en una silla.) Linh, ¿esta bolsa es tuya?",
+    "d2": "No, no es mía. Mi bolsa es esta.",
+    "d3": "¿Entonces de quién es? No tiene nombre.",
+    "d4": "(Minsu vuelve y toma la bolsa.) ¡Ah, esta es mi bolsa!",
+    "d5": "¿Es tuya, Minsu? Entonces, ¿este paraguas también es tuyo?",
+    "d6": "No, el paraguas no es mío.",
+    "d7": "¡Ah, ese paraguas es mío!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Partícula de tema 은/는: \"en cuanto a N\", y contraste",
+      "explanation": "Usas 저는 desde el Día 4. Ahora veamos 은/는 de cerca. Marca el tema: de qué trata la oración. 제 가방은 이거예요 = En cuanto a mi bolsa, es esta. Después de consonante, usa 은 (가방은). Después de vocal, usa 는 (저는). 은/는 también muestra contraste. En el diálogo, Minsu dice que la bolsa es suya, pero 우산은 제 거 아니에요: el paraguas, en cambio, no es mío. Luego Linh responde con la misma 은: 그 우산은 제 거예요.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "이것 + 은 se acorta a 이건 al hablar (Día 9). 이건 제 가방이에요 = Esta (cosa) es mi bolsa. Lo mismo pasa con 그건 y 저건."
+        },
+        {
+          "kind": "note",
+          "text": "N 거 significa \"la cosa de N\": 제 거 = mío, 민수 씨 거 = de Minsu, 누구 거 = de quién. 거 es la forma corta de 것 (cosa, Día 9)."
+        },
+        {
+          "kind": "note",
+          "text": "이 y 그 también van delante de un sustantivo: 이 가방 = esta bolsa, 그 우산 = ese paraguas (cerca de ti). Funciona como 이거 y 그거 (Día 9)."
+        }
+      ],
+      "examples": {
+        "g1e1": "Este es mi libro.",
+        "g1e2": "Sujin es oficinista. Yo soy estudiante.",
+        "g1e3": "La bolsa es mía. El paraguas no es mío."
+      }
+    },
+    "g2": {
+      "meaning": "Partícula de sujeto 이/가: información nueva, y con 있어요/없어요",
+      "explanation": "이/가 marca el sujeto. Después de consonante, usa 이 (이름이). Después de vocal, usa 가 (친구가). Usa 이/가 cuando la información es nueva, o cuando eliges una cosa entre varias. También es la partícula habitual antes de 있어요 y 없어요: 이름이 없어요 = No tiene nombre. Las palabras interrogativas también llevan 이/가. 누구 + 가 se vuelve 누가: 누가 수진 씨예요? = ¿Cuál es Sujin? Ya viste 이/가 en los Días 4 y 8 (이름이 뭐예요?, 학생이 아니에요).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Una regla simple para empezar: 은/는 = \"en cuanto a…, (y esto es lo que digo de ello)\". 이/가 = \"ESTE, (no otro)\". 이건 제 핸드폰이에요 significa \"Este es mi teléfono\". 이게 제 핸드폰이에요 significa \"ESTE es mi teléfono\", por ejemplo cuando lo eliges entre varios teléfonos."
+        },
+        {
+          "kind": "caution",
+          "text": "Di 누가, nunca 누구가. Del mismo modo, 이것이 se acorta a 이게 al hablar."
+        },
+        {
+          "kind": "note",
+          "text": "En el habla diaria, los coreanos a menudo omiten 이/가 y 은/는, como hace Linh en 제 거 아니에요 (= 제 거가 아니에요). Oirás las dos formas."
+        }
+      ],
+      "examples": {
+        "g2e1": "No tengo mi billetera. (lit. \"No hay una billetera.\")",
+        "g2e2": "¿Tienes un libro?",
+        "g2e3": "ESTE es mi teléfono. (este, no otro)",
+        "g2e4": "¿Cuál es Sujin? (lit. \"¿Quién es Sujin?\")"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "bolsa, bolso",
+    "v2": "paraguas",
+    "v3": "teléfono móvil (también 휴대폰)",
+    "v4": "billetera",
+    "v5": "libro",
+    "v6": "cosa; N 거 = lo de N (제 거 = mío, 누구 거 = de quién); forma corta de 것",
+    "v7": "este/esta (antes de un sustantivo: 이 가방 = esta bolsa)",
+    "v8": "ese/esa (antes de un sustantivo, cerca de ti o ya mencionado: 그 우산 = ese paraguas)",
+    "v9": "esto (como tema); forma corta de 이것은",
+    "v10": "esto (como sujeto); forma corta de 이것이",
+    "v11": "quién (como sujeto); 누구 + 가",
+    "v12": "mi (informal: con amigos de tu edad); 제 es la forma cortés"
+  },
+  "culture": {
+    "title": "Nombres en todo",
+    "body": "En Corea, los niños aprenden pronto a escribir su nombre en sus cosas. Los jardines de infancia y las escuelas primarias piden a los padres que etiqueten todo: mochilas, botellas de agua, lápices, crayones, incluso cada prenda de ropa. Muchos padres compran hojas de pegatinas con nombres (네임 스티커) para esto. Los bolígrafos, los paraguas y las fiambreras suelen parecerse, así que un nombre evita muchos 누구 거예요?\n\nEl hábito continúa después. En las oficinas, la gente pone su nombre en tazas, cargadores y comida del refrigerador compartido.\n\nCorea también es conocida por algo que sorprende a muchos visitantes. En una cafetería, la gente suele dejar una laptop o un teléfono en la mesa para guardar su sitio, y se va a pedir o al baño. Casi siempre, no pasa nada.\n\nSi pierdes algo, no te rindas. Las estaciones de metro y las empresas de autobuses guardan los objetos perdidos, y la policía tiene un sitio web, LOST112, donde puedes buscar cosas perdidas. Un nombre o un número de teléfono en tu bolsa ayuda mucho.\n\nY si encuentras una billetera o un teléfono, los coreanos suelen llevarlo a la policía o pedir al personal de la tienda que lo guarde. Si alguien pregunta 이거 누구 거예요? en una cafetería, probablemente busca al dueño."
+  },
+  "extra": {
+    "x1": "¿De quién es? Una pregunta corta y diaria cuando encuentras algo.",
+    "x2": "¡Eso es mío! En los dramas se oye cuando alguien agarra la bolsa equivocada, o el último trozo de comida.",
+    "x3": "Esto es mío. Habla informal (반말), para amigos de tu edad: 내 = mi (informal). 야 es la forma informal de 예요 (이야 después de consonante): 거예요 → 거야, 몇 시예요 → 몇 시야. Los hermanos en los dramas lo dicen mucho.",
+    "x4": "¡Mi teléfono no está! (lit. \"¡No hay mi teléfono!\") Se dice con pánico, mientras revisas todos los bolsillos."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Completa el espacio: \"Mi bolsa es esta.\"",
+      "explanation": "가방 termina en consonante (ㅇ), así que lleva 은: 제 가방은 이거예요."
+    },
+    "r2": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 이건 제 가방이에요 = Esta es mi bolsa."
+    },
+    "r3": {
+      "prompt": "Encuentras algo en una mesa. ¿Cómo preguntas \"¿De quién es esto?\"",
+      "explanation": "누구 거 = de quién (la cosa). 이거 누구 거예요? = ¿De quién es esto?"
+    },
+    "r4": {
+      "prompt": "Completa el espacio: \"No tengo mi billetera.\"",
+      "explanation": "지갑 termina en consonante (ㅂ), así que lleva 이: 지갑이 없어요."
+    },
+    "r5": {
+      "prompt": "Completa el espacio: \"¿Cuál es Sujin?\"",
+      "explanation": "누구 + 가 se vuelve 누가. Nunca digas 누구가."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 우산은 제 거 아니에요 = El paraguas no es mío."
+    },
+    "r7": {
+      "prompt": "¿Qué significa 그 우산은 제 거예요?",
+      "options": { "0": "Ese paraguas es mío.", "1": "¿Ese paraguas es tuyo?", "2": "No tengo paraguas." },
+      "explanation": "그 우산 = ese paraguas, 제 거 = mío. 예요 = es."
+    },
+    "r8": {
+      "prompt": "¿Qué palabra es la forma corta de 이것은?",
+      "explanation": "이것은 → 이건. 이게 es la forma corta de 이것이."
+    }
+  }
+}

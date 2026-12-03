@@ -1,0 +1,119 @@
+{
+  "title": "Makan dan minum",
+  "dialogue": {
+    "d1": "(Minsu dan Jia di konter kafe pada malam hari.) Jia, kamu minum apa? (harfiah \"Kamu minum apa?\")",
+    "d2": "Aku minum teh hijau. Kalau kamu, Minsu?",
+    "d3": "Aku minum kopi. Americano dingin.",
+    "d4": "Kopi lagi? Itu sudah cangkir ketigamu hari ini!",
+    "d5": "Tidak apa-apa. Aku suka sekali kopi.",
+    "d6": "Kalau begitu aku pesan kue. Ayo makan berdua!",
+    "d7": "Oke. (Kepada staf.) Satu teh hijau, satu americano dingin, dan satu kue, ya."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Penanda objek 을/를",
+      "explanation": "을/를 menandai objek: benda yang kamu minum, makan, lihat, atau beli. Setelah konsonan, pakai 을 (빵을). Setelah vokal, pakai 를 (커피를). Kata kerja berada di akhir, jadi kalimat bahasa Korea berurutan subjek, objek, kata kerja: 저는 커피를 마셔요 = Saya minum kopi (harfiah \"Saya kopi minum\"). Sekarang kamu punya tiga partikel utama: 은/는 (topik), 이/가 (subjek), dan 을/를 (objek).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "마시다 (minum) mengikuti aturan Hari 17: vokalnya ㅣ, jadi tambahkan 어요. 시 + 어요 menyatu menjadi 셔요: 마셔요."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam percakapan sehari-hari, orang sering menghilangkan 을/를, seperti di Hari 17: 밥 먹어요, 드라마 봐요. Keduanya benar. Dengan partikel, kalimat terdengar sedikit lebih jelas atau lebih hati-hati."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam 뭐 마셔요? (Kamu minum apa?), 뭐 adalah objek. Kamu juga akan mendengar 뭘 마셔요?, dengan 뭘 sebagai singkatan dari 뭐를."
+        }
+      ],
+      "examples": {
+        "g1e1": "Saya minum kopi.",
+        "g1e2": "Jia minum teh hijau.",
+        "g1e3": "Saya makan roti.",
+        "g1e4": "Linh menonton drama Korea."
+      }
+    },
+    "g2": {
+      "meaning": "Dua cara mengatakan \"saya suka N\": N을/를 좋아해요 dan N이/가 좋아요",
+      "explanation": "좋아하다 berarti \"menyukai\". Ini kata kerja, jadi hal yang kamu sukai memakai 을/를: 커피를 좋아해요 = Saya suka kopi. Kamu sudah mengenal 좋아요 (Hari 3). Artinya \"(itu) bagus\", jadi bendanya memakai 이/가: 커피가 좋아요 = Kopi itu enak bagi saya, saya suka kopi. Kedua kalimat adalah bahasa Korea sehari-hari dan artinya hampir sama. 좋아하다 termasuk jenis -하다 dari Hari 17: 좋아하다 → 좋아해요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Jaga agar setiap pasangan tetap bersama. 커피를 좋아해요 dan 커피가 좋아요 benar. 커피를 좋아요 dan 커피가 좋아해요 salah."
+        },
+        {
+          "kind": "note",
+          "text": "Untuk membicarakan orang lain, pakai 좋아해요: 민수 씨는 커피를 좋아해요 = Minsu suka kopi."
+        }
+      ],
+      "examples": {
+        "g2e1": "Minsu suka kopi.",
+        "g2e2": "Saya suka teh hijau. (harfiah \"Teh hijau itu bagus bagi saya.\")",
+        "g2e3": "Kamu suka apa?",
+        "g2e4": "Saya suka ramyeon."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "penanda objek (setelah konsonan): 빵을",
+    "v2": "penanda objek (setelah vokal): 커피를",
+    "v3": "minum (마셔요 = saya minum)",
+    "v4": "menyukai (좋아해요 = saya suka)",
+    "v5": "teh hijau",
+    "v6": "americano dingin",
+    "v7": "penggolong untuk cangkir dan gelas (커피 한 잔 = secangkir kopi)",
+    "v8": "air",
+    "v9": "teh (juga berarti \"mobil\")",
+    "v10": "jus",
+    "v11": "roti",
+    "v12": "ramyeon, mi instan",
+    "v13": "kafe"
+  },
+  "culture": {
+    "title": "Budaya kafe",
+    "body": "Korea suka kafe. Di kota besar, kamu sering melihat tiga atau empat kafe dalam satu jalan, dari jaringan besar hingga toko kecil yang dikelola satu barista. Korea memiliki salah satu jumlah kafe per kepala tertinggi di dunia.\n\nMinuman favoritnya adalah americano dingin, sepanjang tahun. Orang meminumnya bahkan di tengah musim dingin, dan ada kata lelucon untuk mereka: 얼죽아, singkatan dari \"americano dingin, biar mati kedinginan sekalipun\". Untuk memesan, cukup ucapkan 아이스 아메리카노 한 잔 주세요. Staf mungkin lalu bertanya 드시고 가세요? (Minum di sini?), jadi hafalkan sebagai satu kesatuan.\n\nKafe bukan hanya untuk kopi. Pelajar belajar di sana berjam-jam, dan ada kata khusus untuk mereka: 카공족, \"suku belajar di kafe\". Teman-teman bertemu di sana, bukan di rumah, dan pasangan berkencan. Banyak kafe buka sampai larut, dan sebagian tidak pernah tutup.\n\nSaat memesan, kamu sering mendapat alat penanda yang bergetar saat minumanmu siap. Lalu kamu mengambilnya sendiri di konter.\n\nKafe bertema juga populer: kafe permainan papan, kafe dengan kucing atau anjing, dan kafe dengan pemandangan indah atau interior yang dibuat untuk berfoto."
+  },
+  "extra": {
+    "x1": "Satu americano dingin, ya. Pesanan paling umum di kafe Korea.",
+    "x2": "Segelas air, ya. Di banyak restoran, air gratis, dan kadang kamu mengambilnya sendiri.",
+    "x3": "Ayo ngopi! 한잔하다 = minum bersama, dan di sini ditulis sebagai satu kata. Tanpa 커피, 한잔해요 biasanya berarti alkohol.",
+    "x4": "Terima kasih atas makanannya. (harfiah \"Saya akan makan dengan baik.\") Hafalkan sebagai satu kesatuan untuk saat ini. Orang Korea mengucapkannya tepat sebelum mulai makan, terutama jika orang lain yang memasak atau membayar.",
+    "x5": "Terima kasih, enak sekali. (harfiah \"Saya sudah makan dengan baik.\") Hafalkan sebagai satu kesatuan untuk saat ini. Diucapkan setelah makan, kepada yang memasak atau yang membayar."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 커피를 마셔요 = Saya minum kopi."
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Saya minum teh hijau.\"",
+      "explanation": "녹차 berakhir dengan vokal, jadi memakai 를: 녹차를 마셔요."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Saya makan roti.\"",
+      "explanation": "빵 berakhir dengan konsonan (ㅇ), jadi memakai 을: 빵을 먹어요."
+    },
+    "r4": {
+      "prompt": "Mana bentuk -아요/어요 dari 마시다 (minum)?",
+      "explanation": "Vokal 시 adalah ㅣ, jadi tambahkan 어요. 시 + 어요 menyatu menjadi 셔요: 마셔요."
+    },
+    "r5": {
+      "prompt": "Isi bagian kosong: \"Saya suka kopi.\"",
+      "explanation": "좋아요 (itu bagus) memakai 이/가: 커피가 좋아요. Dengan 을/를, pakai 좋아해요: 커피를 좋아해요."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 또 커피요? 오늘 벌써 세 잔이에요! = Kopi lagi? Itu sudah cangkir ketigamu hari ini!"
+    },
+    "r7": {
+      "prompt": "Temanmu memasakkan makan malam untukmu. Apa yang kamu ucapkan sebelum mulai makan?",
+      "explanation": "잘 먹겠습니다 diucapkan sebelum makan. 잘 먹었습니다 diucapkan setelahnya."
+    },
+    "r8": {
+      "prompt": "Apa arti 녹차 한 잔 주세요?",
+      "options": { "0": "Saya suka teh hijau.", "1": "Tambah satu teh hijau lagi, ya.", "2": "Satu teh hijau, ya." },
+      "explanation": "녹차 = teh hijau, 한 잔 = satu cangkir (잔 adalah penggolong untuk cangkir), 주세요 = tolong beri saya."
+    }
+  }
+}

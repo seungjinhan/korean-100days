@@ -1,0 +1,120 @@
+{
+  "title": "Números de teléfono",
+  "dialogue": {
+    "d1": "Linh, ¿cuál es tu número de teléfono?",
+    "d2": "Es 010-1234-5678.",
+    "d3": "(Minsu lo escribe.) ¿010-1234-5678?",
+    "d4": "Sí, así es. ¿Y tu número, Minsu?",
+    "d5": "Mi número es 010-3759-2468.",
+    "d6": "Gracias. ¡Entonces te escribo mañana!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Números sino-coreanos 0–10 (일, 이, 삼…)",
+      "explanation": "El coreano tiene dos series de números. Hoy aprendes la primera, los números sino-coreanos, que vienen del chino. Se usan para números de teléfono, dinero, fechas, minutos y pisos. Aprende las diez palabras en orden: 일 (1), 이 (2), 삼 (3), 사 (4), 오 (5), 육 (6), 칠 (7), 팔 (8), 구 (9), 십 (10). Para el 0, los coreanos dicen 공 en los números de teléfono y 영 en matemáticas y puntajes. Mañana (Día 14) aprenderás la otra serie, los números coreanos nativos.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Lee un número de teléfono dígito por dígito, en sus tres grupos: 010-1234-5678 = 공일공 일이삼사 오육칠팔. Algunas personas agregan 에 entre los grupos: 공일공에 일이삼사에 오육칠팔."
+        },
+        {
+          "kind": "note",
+          "text": "Las reglas de sonido siguen valiendo entre dígitos. En 일이 la ㄹ se enlaza, así que 일이삼사 suena [이리삼사]. 칠오 suena [치로]."
+        },
+        {
+          "kind": "caution",
+          "text": "Varios números suenan como otras palabras que ya conoces: 이 (2) e 이 (este), 일 (1) y 일 (trabajo), 사 (4) y 사다 (comprar). La situación te dice cuál es."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "Mi número de teléfono es 010-2345-6789."
+      }
+    },
+    "g2": {
+      "meaning": "Números sino-coreanos 11–100: se arman como una suma",
+      "explanation": "Los números más grandes son fáciles: solo juntas las palabras. 11 es 십일 (10 + 1), 12 es 십이 (10 + 2). Para las decenas, pon el número antes de 십: 20 es 이십 (2 × 10), 30 es 삼십. Luego suma las unidades: 25 es 이십오, 99 es 구십구. 100 es 백. No digas 일십 ni 일백: 10 es solo 십, y 100 es solo 백.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Atención a los sonidos. 십일 suena [시빌] y 십오 suena [시보], porque la ㅂ se enlaza. 십육 es especial: suena [심뉵] (sim-nyuk)."
+        },
+        {
+          "kind": "note",
+          "text": "Después del 받침 ㅂ de 십, el siguiente sonido es tenso: 십삼 [십쌈], 십구 [십꾸]. La romanización no lo muestra, así que escucha el audio."
+        }
+      ],
+      "examples": {
+        "g2e1": "11, 12, 13, 14, 15",
+        "g2e2": "16, 17, 18, 19, 20",
+        "g2e3": "30, 40, 50, 60, 70",
+        "g2e4": "Después de 99 viene 100. (lit. \"El siguiente después de 99 es 100.\")"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "número de teléfono (전화 = llamada, 번호 = número)",
+    "v2": "cero (en números de teléfono)",
+    "v3": "uno (también significa \"trabajo\", Día 8)",
+    "v4": "dos",
+    "v5": "tres",
+    "v6": "cuatro",
+    "v7": "cinco",
+    "v8": "seis",
+    "v9": "siete",
+    "v10": "ocho",
+    "v11": "nueve",
+    "v12": "diez",
+    "v13": "cien",
+    "v14": "¿Aló? (solo por teléfono)",
+    "v15": "contacto (연락해요 = te escribo; mantengámonos en contacto). Suena [열락]."
+  },
+  "culture": {
+    "title": "Números 010 y apps de mensajería",
+    "body": "Casi todos los números móviles de Corea empiezan con 010. Tienen 11 dígitos en tres grupos, como 010-1234-5678. Por eso, cuando los coreanos intercambian números, a menudo se saltan el 010 y dicen solo los últimos ocho dígitos.\n\nUn número de teléfono coreano sirve para más que llamar. Muchos sitios web y apps verifican tu identidad con un mensaje de texto a tu teléfono, a menudo a un número a tu nombre. Sin un número coreano, registrarte en cosas como apps de reparto o compras en línea puede ser difícil. Muchos extranjeros consiguen una tarjeta SIM coreana poco después de llegar.\n\nPero la mayoría de los coreanos no llama mucho. Manda mensajes. KakaoTalk (카카오톡, o 카톡 para abreviar) lo usa casi todo el mundo en Corea, desde estudiantes hasta abuelos. La gente dice 카톡 주세요! para \"¡Mándame un mensaje!\". Las clases, las oficinas, las familias y los amigos tienen chats de grupo, llamados 단톡방.\n\nCuando haces un amigo coreano nuevo, puede pedirte tu número y luego buscarte en KakaoTalk. Muchas personas ponen un emoji o una frase corta en su perfil. No te sorprendas si un profesor o un casero también te escribe allí.\n\nY cuando sí llames, recuerda: la primera palabra es 여보세요?"
+  },
+  "extra": {
+    "x1": "¿Aló? Solo por teléfono, cuando contestas o cuando no oyes a la otra persona. Nunca lo digas cara a cara.",
+    "x2": "¿Tienes mi número? 번호 = número, aquí forma corta de 전화번호.",
+    "x3": "Escríbeme, por favor. (lit. \"Dame contacto, por favor.\") Una despedida amistosa. En los dramas, suele decirse con una mirada esperanzada.",
+    "x4": "Se equivocó de número. Una frase hecha cortés; apréndela como un bloque completo."
+  },
+  "review": {
+    "r1": {
+      "prompt": "¿Qué número sino-coreano es el 3?",
+      "explanation": "삼 = 3. 사 = 4, 십 = 10."
+    },
+    "r2": {
+      "prompt": "Escucha y elige el número que oyes.",
+      "options": { "0": "010-1234-5678", "1": "010-1234-5687", "2": "010-2134-5678" },
+      "explanation": "Oíste 공일공 일이삼사 오육칠팔 = 010-1234-5678."
+    },
+    "r3": {
+      "prompt": "Completa el espacio: \"Mi número de teléfono es 010-3759-2468.\"",
+      "explanation": "전화번호 termina en vocal, así que lleva 는: 제 전화번호는…"
+    },
+    "r4": {
+      "prompt": "Suena tu teléfono. ¿Qué dices primero?",
+      "explanation": "여보세요? = ¿Aló? (por teléfono)"
+    },
+    "r5": {
+      "prompt": "Escucha y elige el número que oyes.",
+      "options": { "0": "16", "1": "60", "2": "6" },
+      "explanation": "Oíste 십육 = 16 (10 + 6). Suena [심뉵]. 60 es 육십."
+    },
+    "r6": {
+      "prompt": "¿Cómo se dice 20?",
+      "explanation": "20 = 2 × 10 = 이십. 십이 es 12, y 이백 es 200."
+    },
+    "r7": {
+      "prompt": "Completa el espacio: cuenta del 1 al 5.",
+      "explanation": "일, 이, 삼, 사, 오 = 1, 2, 3, 4, 5. 하나 también es 1, pero de la otra serie (Día 14)."
+    },
+    "r8": {
+      "prompt": "¿Qué significa 내일 연락해요?",
+      "options": { "0": "Te escribo mañana.", "1": "Nos vemos mañana.", "2": "Llámame hoy." },
+      "explanation": "내일 = mañana, 연락해요 = te escribo."
+    }
+  }
+}

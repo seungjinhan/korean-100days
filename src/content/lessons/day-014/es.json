@@ -1,0 +1,118 @@
+{
+  "title": "Contar cosas",
+  "dialogue": {
+    "d1": "(Linh y Jia se preparan para un picnic.) Linh, ¿cuántas manzanas tenemos?",
+    "d2": "Una, dos, tres… Tenemos tres.",
+    "d3": "¿Tres? Somos cinco.",
+    "d4": "Ah, entonces compremos dos más.",
+    "d5": "Vale. ¿Cuántos triángulos de kimbap tenemos?",
+    "d6": "Tenemos seis.",
+    "d7": "Bien. ¡Entonces vamos!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Números coreanos nativos 1–10 (하나, 둘, 셋…)",
+      "explanation": "Ayer aprendiste los números sino-coreanos (일, 이, 삼). El coreano tiene una segunda serie: los números coreanos nativos. Ya conoces uno: 하나 (Día 9). Usa esta serie para contar cosas y personas, y (en el Día 15) para las horas. Aprende en orden: 하나 (1), 둘 (2), 셋 (3), 넷 (4), 다섯 (5), 여섯 (6), 일곱 (7), 여덟 (8), 아홉 (9), 열 (10). El número puede ir justo después de la cosa: 사과가 하나 있어요 = Hay una manzana.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Del 11 en adelante es fácil: 열 + las unidades. 열하나 (11), 열둘 (12), 열셋 (13). El 20 es una palabra nueva, 스물."
+        },
+        {
+          "kind": "note",
+          "text": "여덟 se escribe con ㄼ pero suena [여덜] (yeo-deol). La ㅂ es muda aquí."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "Hay una manzana."
+      }
+    },
+    "g2": {
+      "meaning": "Contar con 개 (cosas) y 명 (personas)",
+      "explanation": "Para contar algo, el coreano usa un contador después del número: cosa + número + contador. 개 es el contador de cosas y 명 es el de personas. Así, 사과 세 개 = tres manzanas, y 다섯 명 = cinco personas. Antes de un contador, los primeros cuatro números se acortan: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네. Los demás no cambian: 다섯 개, 여섯 개. Para preguntar \"¿cuántos?\", usa 몇 + el contador: 몇 개 있어요? = ¿Cuántos hay? 몇 명이에요? = ¿Cuántas personas?",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Antes de un contador, usa la forma corta: 한 개, nunca 하나 개. 두 명, nunca 둘 명. El 20 también cambia: 스물 → 스무 개."
+        },
+        {
+          "kind": "note",
+          "text": "Escucha los sonidos antes de 명. Los sonidos ㅅ y ㅊ se vuelven ㄴ: 다섯 명 suena [다선명], y 몇 명 suena [면명]."
+        },
+        {
+          "kind": "note",
+          "text": "El coreano tiene muchos contadores, como 잔 (tazas) y 권 (libros). Si no sabes el correcto, 개 suele entenderse."
+        }
+      ],
+      "examples": {
+        "g2e1": "Una manzana, por favor.",
+        "g2e2": "Hay dos (cartones de) leche.",
+        "g2e3": "¿Cuántas personas? Cuatro.",
+        "g2e4": "Tres triángulos de kimbap y cuatro leches de banana, por favor."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "uno (también se usa para contar: 하나 더 = uno más)",
+    "v2": "dos (두 antes de un contador)",
+    "v3": "tres (세 antes de un contador)",
+    "v4": "cuatro (네 antes de un contador)",
+    "v5": "cinco",
+    "v6": "seis",
+    "v7": "siete",
+    "v8": "ocho (suena [여덜])",
+    "v9": "nueve",
+    "v10": "diez",
+    "v11": "cuántos (몇 개 = cuántas cosas, 몇 명 = cuántas personas)",
+    "v12": "contador de cosas (también significa \"perro\", Día 5)",
+    "v13": "contador de personas",
+    "v14": "más"
+  },
+  "culture": {
+    "title": "Por qué el coreano tiene dos series de números",
+    "body": "¿Por qué necesita el coreano dos series de números? Los números nativos (하나, 둘, 셋) son las palabras coreanas antiguas. Los números sino-coreanos (일, 이, 삼) llegaron con los caracteres chinos, que los coreanos usaron para escribir durante muchos siglos. Las dos series se quedaron, y cada una encontró sus propios usos.\n\nLos números nativos sirven para contar cosas y personas con un contador (사과 세 개, 다섯 명), para las horas (세 시, Día 15) y para la edad (스무 살 = 20 años). Los números sino-coreanos sirven para números de teléfono, dinero, fechas, minutos, pisos y todo lo grande.\n\nLos números nativos solo llegan hasta el 99 (아흔아홉). Existían palabras antiguas para 100 y 1000, pero hoy nadie las usa. Por eso, para cantidades grandes, el coreano cambia al sino-coreano: 백 (100), 천 (1.000), 만 (10.000). Incluso al contar, mucha gente usa números sino-coreanos cuando la cantidad es grande.\n\nEsto es difícil para quien aprende, y los coreanos lo saben. Confundirlos (삼 개 en vez de 세 개) es uno de los errores más comunes, pero igual te van a entender.\n\nUn buen consejo: cuando cuentes cosas con los dedos, usa los nativos. Cuando leas números en papel, como un teléfono o un precio, usa los sino-coreanos. Verás ambos juntos en el Día 15: 세 시 삼십 분 (3:30) usa uno de cada serie."
+  },
+  "extra": {
+    "x1": "¡Uno, dos, tres, kimchi! Lo que se dice antes de una foto, como \"¡Diga whisky!\". También puedes oír solo 하나, 둘, 셋!",
+    "x2": "¿Cuántas personas son? (cortés) Lo que pregunta el personal del restaurante al entrar. Aquí 분 es un contador cortés de personas, que se usa en lugar de 명.",
+    "x3": "Dos personas. La respuesta a 몇 분이세요? Muestra también dos dedos.",
+    "x4": "Uno más, por favor. En un restaurante o una tienda. 더 = más."
+  },
+  "review": {
+    "r1": {
+      "prompt": "¿Cuál es el número coreano nativo 3?",
+      "explanation": "셋 = 3 (nativo). 삼 es el 3 sino-coreano, y 사 es el 4 sino-coreano."
+    },
+    "r2": {
+      "prompt": "Completa el espacio: \"Tenemos dos manzanas.\"",
+      "explanation": "Antes de un contador, 둘 se vuelve 두: 두 개."
+    },
+    "r3": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 몇 개 있어요? = ¿Cuántos hay?"
+    },
+    "r4": {
+      "prompt": "¿Qué significa 우리는 다섯 명이에요?",
+      "options": { "0": "Somos cinco.", "1": "Tenemos cinco manzanas.", "2": "Somos quince." },
+      "explanation": "다섯 = cinco, 명 = contador de personas. 우리는 = en cuanto a nosotros."
+    },
+    "r5": {
+      "prompt": "Completa el espacio: \"¿Cuántas manzanas tenemos?\"",
+      "explanation": "Las manzanas son cosas, así que el contador es 개: 사과 몇 개 있어요? 명 es el contador de personas."
+    },
+    "r6": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 여섯 개 있어요 = Hay seis."
+    },
+    "r7": {
+      "prompt": "¿Qué número viene después de 일곱?",
+      "explanation": "일곱 (7) → 여덟 (8) → 아홉 (9)."
+    },
+    "r8": {
+      "prompt": "Quieres uno más. ¿Qué dices?",
+      "explanation": "하나 더 주세요 = Uno más, por favor."
+    }
+  }
+}

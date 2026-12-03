@@ -1,0 +1,123 @@
+{
+  "title": "Yang sedang kamu lakukan sekarang",
+  "dialogue": {
+    "d1": "(Sabtu pagi. Minsu menelepon Linh, yang tinggal serumah dengan Jia.) Halo? Linh, kamu sedang apa sekarang?",
+    "d2": "Aku di rumah. Aku mengerjakan PR bahasa Korea.",
+    "d3": "Jia juga mengerjakan PR?",
+    "d4": "Tidak, Jia masih tidur.",
+    "d5": "Oh, begitu? Aku sedang makan sekarang. Linh, besok kamu mau apa?",
+    "d6": "Besok aku istirahat. Aku nonton drama.",
+    "d7": "Kalau begitu, ayo olahraga bareng!",
+    "d8": "Olahraga? Boleh!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Bentuk sopan masa kini: V-아요/어요",
+      "explanation": "Dalam kamus, setiap kata kerja berakhir dengan 다: 가다 (pergi), 먹다 (makan). Hilangkan 다, dan kamu mendapat batang kata: 가, 먹. Lalu lihat vokal terakhir batang kata. Jika ㅏ atau ㅗ, tambahkan 아요: 가 + 아요. Jika bukan, tambahkan 어요: 먹 + 어요 → 먹어요, 쉬 + 어요 → 쉬어요. Saat batang kata berakhir dengan vokal, vokalnya sering menyatu (가 + 아요 → 가요, 보 + 아요 → 봐요), tetapi ada yang tetap terpisah (쉬 + 어요 → 쉬어요). Satu bentuk ini punya banyak fungsi: 자요 bisa berarti \"saya tidur\", \"saya sedang tidur\", \"Kamu tidur?\" (dengan nada naik) atau, dengan 같이, \"Ayo...\": 같이 영화 봐요! = Ayo nonton film bareng!",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Kamu sudah mengenal banyak bentuk ini: 좋아요, 사요, 가요, 봐요, 만나요. Sampai sekarang kamu mempelajarinya sebagai satu kesatuan. Sekarang kamu bisa melihat pola di dalamnya."
+        },
+        {
+          "kind": "note",
+          "text": "Bentuk yang sama dipakai untuk rencana: 내일은 쉬어요 = Besok saya istirahat. Kata seperti 내일 (besok) menunjukkan waktunya."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam percakapan, orang Korea sering mengucapkan objek tanpa partikel: 밥 먹어요, 책 읽어요, 드라마 봐요. Di Hari 18 kamu akan belajar partikel 을/를."
+        },
+        {
+          "kind": "note",
+          "text": "Penyambungan lagi: 먹어요 terdengar seperti [머거요]. Pada 읽어요 [일거요], ㄱ dari ㄺ berpindah dan ㄹ tetap. Di antara dua kata, 밥 먹어요 terdengar seperti [밤머거요]: sebelum ㅁ, ㅂ berubah menjadi ㅁ."
+        }
+      ],
+      "examples": {
+        "g1e1": "Jia masih tidur.",
+        "g1e2": "Minsu sedang makan sekarang.",
+        "g1e3": "Kamu sedang membaca apa sekarang?",
+        "g1e4": "Besok ayo nonton film bareng!"
+      }
+    },
+    "g2": {
+      "meaning": "하다 (melakukan) → 해요",
+      "explanation": "하다 (melakukan) istimewa: 하다 menjadi 해요. Banyak kata kerja adalah kata benda + 하다: 공부 (belajar) + 하다 = 공부하다 (belajar), dan 숙제 (PR), 일 (pekerjaan), dan 운동 (olahraga) bekerja dengan cara yang sama. Semuanya berakhir dengan 해요: 공부해요, 숙제해요, 일해요, 운동해요. Pertanyaan sehari-hari 뭐 해요? (Sedang apa?) juga memakainya.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Lebih banyak kata 하다 yang sudah kamu kenal: 미안해요 (Hari 2), 잘해요 (Hari 6), 연락해요 (Hari 13). Dan 생일 축하해요 (Hari 16)."
+        },
+        {
+          "kind": "note",
+          "text": "뭐 해요? bisa menanyakan saat ini (Sedang apa?) atau rencana (내일은 뭐 해요? = Besok mau apa?)."
+        }
+      ],
+      "examples": {
+        "g2e1": "Sedang apa? Aku sedang belajar.",
+        "g2e2": "Sujin hari ini juga bekerja.",
+        "g2e3": "Besok ayo belajar bareng!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "Sedang apa? Kamu melakukan apa?",
+    "v2": "melakukan (해요 = saya melakukan)",
+    "v3": "belajar (공부 = belajar)",
+    "v4": "mengerjakan PR",
+    "v5": "bekerja",
+    "v6": "berolahraga (운동 = olahraga)",
+    "v7": "tidur",
+    "v8": "istirahat, beristirahat",
+    "v9": "makan (terdengar [먹따])",
+    "v10": "membaca (terdengar [익따]; 읽어요 terdengar [일거요])",
+    "v11": "nasi; makanan, santapan (밥 먹어요 = saya sedang makan)",
+    "v12": "rumah",
+    "v13": "drama TV, serial",
+    "v14": "akhir pekan"
+  },
+  "culture": {
+    "title": "Akhir pekan di Korea",
+    "body": "Untuk waktu yang lama, banyak orang Korea bekerja atau bersekolah pada Sabtu pagi. Pekan lima hari datang bertahap pada tahun 2000-an, dan kini 주말 berarti Sabtu dan Minggu libur bagi sebagian besar pekerja kantoran dan pelajar.\n\nLalu apa yang orang lakukan? Banyak yang sekadar 쉬어요: bangun siang, memesan makanan antar, dan menonton drama seharian. Yang lain pergi keluar. Mendaki gunung sangat populer, terutama bagi orang berusia 40-an ke atas. Pada Sabtu pagi, kereta bawah tanah menuju gunung-gunung di sekitar Seoul penuh dengan pendaki berjaket outdoor warna cerah. Anak muda sering bertemu teman di kafe, menonton film, atau berbelanja di mal besar.\n\nAkhir pekan juga waktu untuk keluarga. Banyak orang mengunjungi orang tua, atau mengajak anak ke taman atau museum.\n\nTidak semua orang beristirahat, tentu saja. Banyak pelajar juga pergi ke bimbingan belajar swasta (학원) pada akhir pekan, dan orang-orang di toko dan restoran bekerja pada jam tersibuk di hari Sabtu dan Minggu.\n\nPada hari Jumat, rekan kerja berkata 주말 잘 보내세요 (Selamat berakhir pekan). Pada Senin pagi, obrolan ringan sering dimulai dengan 주말에 뭐 했어요? (Kemarin akhir pekan ngapain?)"
+  },
+  "extra": {
+    "x1": "Lagi ngapain? Bahasa santai (반말), untuk teman seusia. Dengan kata kerja -아요/어요, kamu cukup menghilangkan 요: 해요 → 해, 자요 → 자. (Kata benda berbeda: 예요 menjadi 야, seperti pada 몇 시야?, Hari 15.)",
+    "x2": "Kamu sudah tidur? Pesan larut malam di drama, sering sebelum sesuatu yang penting.",
+    "x3": "Hari ini kamu juga kerja? Diucapkan pada akhir pekan atau hari libur, dengan rasa simpati. 도 = juga.",
+    "x4": "Selamat berakhir pekan! Hafalkan sebagai satu kesatuan untuk saat ini. Diucapkan pada hari Jumat saat meninggalkan kantor atau sekolah."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 지금 뭐 해요? = Sekarang sedang apa?"
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Sekarang saya sedang makan.\"",
+      "explanation": "Vokal terakhir 먹 adalah ㅓ, bukan ㅏ atau ㅗ, jadi tambahkan 어요: 먹어요."
+    },
+    "r3": {
+      "prompt": "Isi bagian kosong: \"Linh sedang mengerjakan PR bahasa Korea.\"",
+      "explanation": "하다 selalu menjadi 해요: 숙제하다 → 숙제해요."
+    },
+    "r4": {
+      "prompt": "Apa arti 내일은 쉬어요?",
+      "options": { "0": "Ayo istirahat sekarang.", "1": "Besok saya bekerja.", "2": "Besok saya istirahat." },
+      "explanation": "쉬다 = istirahat. 쉬 + 어요 = 쉬어요. 내일은 = (kalau soal) besok."
+    },
+    "r5": {
+      "prompt": "Mana bentuk -아요/어요 dari 보다 (melihat)?",
+      "explanation": "Vokal 보 adalah ㅗ, jadi tambahkan 아요, dan 보 + 아요 menyatu menjadi 봐요."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 내일은 쉬어요. 드라마 봐요. = Besok saya istirahat. Saya nonton drama."
+    },
+    "r7": {
+      "prompt": "Seorang teman bertanya 지금 뭐 해요? Jawaban mana yang cocok?",
+      "explanation": "뭐 해요? menanyakan apa yang sedang kamu lakukan: 공부해요 = Saya sedang belajar. 세 시예요 menjawab 몇 시예요?."
+    },
+    "r8": {
+      "prompt": "Mana yang merupakan bahasa santai, untuk teman seusia?",
+      "explanation": "뭐 해? adalah 뭐 해요? tanpa 요. Dengan teman seusia, kamu bisa menghilangkan 요 pada kata kerja -아요/어요."
+    }
+  }
+}

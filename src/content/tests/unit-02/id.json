@@ -1,0 +1,88 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Isi bagian kosong: \"Ini tas siapa?\" (harfiah \"Kalau soal tas ini, punya siapa?\")",
+      "explanation": "가방 berakhir dengan konsonan (ㅇ), jadi memakai 은: 이 가방은 누구 거예요?"
+    },
+    "t2": {
+      "prompt": "Kata mana yang merupakan bentuk singkat dari 이것이?",
+      "explanation": "이것이 → 이게. 이건 adalah bentuk singkat dari 이것은, dan 이거 dari 이것."
+    },
+    "t3": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 오늘은 시간이 없어요 = Hari ini saya tidak punya waktu."
+    },
+    "t4": {
+      "prompt": "Apa arti 이 영화 정말 재미있어요?",
+      "options": { "0": "Film ini seru sekali.", "1": "Film ini membosankan sekali.", "2": "Film ini berdurasi dua jam." },
+      "explanation": "재미있어요 = seru. Lawan katanya 재미없어요 (membosankan)."
+    },
+    "t5": {
+      "prompt": "Dengarkan dan pilih nomor telepon yang kamu dengar.",
+      "options": { "0": "010-2345-6798", "1": "010-3245-6789", "2": "010-2345-6789" },
+      "explanation": "Kamu mendengar 공일공 이삼사오 육칠팔구 = 010-2345-6789. Nomor telepon dibaca satu angka demi satu angka dengan angka Sino-Korea."
+    },
+    "t6": {
+      "prompt": "Isi bagian kosong: 20, 30, ___, 50",
+      "explanation": "40 = 4 × 10 = 사십. 십사 adalah 14, dan 사백 adalah 400."
+    },
+    "t7": {
+      "prompt": "Isi bagian kosong: \"Tiga apel, ya.\"",
+      "explanation": "Benda dihitung dengan angka asli, dan 셋 menjadi 세 sebelum penggolong: 세 개."
+    },
+    "t8": {
+      "prompt": "Bagaimana cara menanyakan jumlah orang?",
+      "explanation": "명 adalah penggolong untuk orang: 몇 명이에요? 몇 개 menanyakan benda, dan 몇 시 menanyakan jam."
+    },
+    "t9": {
+      "prompt": "Dengarkan dan pilih waktu yang kamu dengar.",
+      "options": { "0": "4.15 sore", "1": "4.45 sore", "2": "5.45 sore" },
+      "explanation": "Kamu mendengar 오후 네 시 사십오 분 = 4.45 sore. 네 시 (asli) = pukul 4, 사십오 분 (Sino-Korea) = 45 menit."
+    },
+    "t10": {
+      "prompt": "Bagaimana cara mengucapkan 3.30?",
+      "explanation": "Jam memakai angka asli: 세 시. 반 = setengah, jadi 세 시 반 = 3.30. 세 시 삼 분 berarti 3.03."
+    },
+    "t11": {
+      "prompt": "Isi bagian kosong: \"Hari ini hari apa?\"",
+      "explanation": "무슨 요일이에요? menanyakan hari. Pakai 몇 dengan angka (몇 시, 몇 월), dan 언제 sendiri berarti \"kapan\"."
+    },
+    "t12": {
+      "prompt": "Dengarkan dan pilih tanggal yang kamu dengar.",
+      "options": { "0": "9 Oktober", "1": "10 September", "2": "19 Oktober" },
+      "explanation": "Kamu mendengar 시월 구 일 = 9 Oktober. Oktober tidak beraturan: 시월, bukan 십월."
+    },
+    "t13": {
+      "prompt": "Isi bagian kosong: \"Sekarang sedang apa?\"",
+      "explanation": "하다 selalu menjadi 해요: 지금 뭐 해요?"
+    },
+    "t14": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 지아 씨는 아직 자요 = Jia masih tidur."
+    },
+    "t15": {
+      "prompt": "Isi bagian kosong: \"Saya minum air.\"",
+      "explanation": "물 berakhir dengan konsonan (ㄹ), jadi penanda objeknya 을: 물을 마셔요."
+    },
+    "t16": {
+      "prompt": "Kalimat mana yang benar? (\"Saya suka kopi.\")",
+      "explanation": "좋아하다 memakai 을/를: 커피를 좋아해요. 좋아요 memakai 이/가: 커피가 좋아요. Jangan dicampur."
+    },
+    "t17": {
+      "prompt": "Isi bagian kosong: \"Saya pergi ke jjimjilbang pada hari Sabtu.\"",
+      "explanation": "에 setelah waktu berarti \"pada\" atau \"pukul\": 토요일에. 에 yang sama setelah tempat berarti \"ke\": 찜질방에."
+    },
+    "t18": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 화장실이 어디예요? = Toilet di mana?"
+    },
+    "t19": {
+      "prompt": "Isi bagian kosong: \"Kelasnya selesai jam berapa?\"",
+      "explanation": "끝나다 = berakhir → 끝나요. 일어나요 = saya bangun, 마셔요 = saya minum."
+    },
+    "t20": {
+      "prompt": "Minsu bertanya 오늘 뭐 해요? (Hari ini kamu ngapain?) Jawaban mana yang cocok?",
+      "explanation": "Pertanyaannya menanyakan apa yang kamu lakukan: 아홉 시에 학교에 가요 = Saya pergi ke sekolah pukul sembilan. 아홉 시예요 menjawab 몇 시예요?."
+    }
+  }
+}

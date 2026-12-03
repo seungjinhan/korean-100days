@@ -1,0 +1,120 @@
+{
+  "title": "Số điện thoại",
+  "dialogue": {
+    "d1": "Linh, số điện thoại của bạn là gì?",
+    "d2": "Là 010-1234-5678.",
+    "d3": "(Minsu nhập số vào.) 010-1234-5678?",
+    "d4": "Ừ, đúng rồi. Số của bạn là gì, Minsu?",
+    "d5": "Số của mình là 010-3759-2468.",
+    "d6": "Cảm ơn nhé. Vậy mai mình sẽ liên lạc!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Số Hán-Hàn 0–10 (일, 이, 삼…)",
+      "explanation": "Tiếng Hàn có hai bộ số. Hôm nay bạn học bộ đầu tiên, số Hán-Hàn, vốn có nguồn gốc từ tiếng Hán. Bộ số này dùng cho số điện thoại, tiền, ngày tháng, phút và tầng lầu. Người Việt có lợi thế ở đây, vì nhiều số nghe giống âm Hán-Việt (일 ~ nhất, 이 ~ nhị, 삼 ~ tam, 사 ~ tứ, 오 ~ ngũ, 칠 ~ thất, 팔 ~ bát, 구 ~ cửu, 십 ~ thập). Hãy học mười từ theo thứ tự: 일 (1), 이 (2), 삼 (3), 사 (4), 오 (5), 육 (6), 칠 (7), 팔 (8), 구 (9), 십 (10). Với số 0, người Hàn nói 공 trong số điện thoại, và 영 trong toán học và điểm số. Ngày mai (Ngày 14) bạn sẽ học bộ số còn lại, số thuần Hàn.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Hãy đọc số điện thoại từng chữ số một, theo ba nhóm: 010-1234-5678 = 공일공 일이삼사 오육칠팔. Có người thêm 에 giữa các nhóm: 공일공에 일이삼사에 오육칠팔."
+        },
+        {
+          "kind": "note",
+          "text": "Các quy tắc âm thanh vẫn đúng khi đọc liền các chữ số. Trong 일이, âm ㄹ được nối sang, nên 일이삼사 nghe như [이리삼사]. 칠오 nghe như [치로]."
+        },
+        {
+          "kind": "caution",
+          "text": "Một số con số nghe giống những từ khác mà bạn đã biết: 이 (2) và 이 (này), 일 (1) và 일 (công việc), 사 (4) và 사다 (mua). Tình huống sẽ cho bạn biết đó là từ nào."
+        }
+      ],
+      "examples": {
+        "g1e1": "1, 2, 3, 4, 5",
+        "g1e2": "6, 7, 8, 9, 10",
+        "g1e3": "Số điện thoại của tôi là 010-2345-6789."
+      }
+    },
+    "g2": {
+      "meaning": "Số Hán-Hàn 11–100: ghép lại như một phép cộng",
+      "explanation": "Các số lớn hơn rất dễ: bạn chỉ cần ghép các từ lại. 11 là 십일 (10 + 1), 12 là 십이 (10 + 2). Với hàng chục, đặt số trước 십: 20 là 이십 (2 × 10), 30 là 삼십. Rồi thêm hàng đơn vị: 25 là 이십오, 99 là 구십구. 100 là 백. Đừng nói 일십 hay 일백: 10 chỉ là 십, và 100 chỉ là 백.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Chú ý âm thanh. 십일 nghe như [시빌] và 십오 như [시보], vì âm ㅂ được nối sang. 십육 thì đặc biệt: nó nghe như [심뉵] (sim-nyuk)."
+        },
+        {
+          "kind": "note",
+          "text": "Sau 받침 ㅂ trong 십, âm tiếp theo là âm căng: 십삼 [십쌈], 십구 [십꾸]. Phiên âm La-tinh không thể hiện điều này, nên hãy nghe âm thanh."
+        }
+      ],
+      "examples": {
+        "g2e1": "11, 12, 13, 14, 15",
+        "g2e2": "16, 17, 18, 19, 20",
+        "g2e3": "30, 40, 50, 60, 70",
+        "g2e4": "Sau 99 là 100. (nghĩa đen: \"Số tiếp theo sau 99 là 100.\")"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "số điện thoại (전화 = cuộc gọi, 번호 = số)",
+    "v2": "không (trong số điện thoại)",
+    "v3": "một (cũng có nghĩa là \"công việc\", Ngày 8)",
+    "v4": "hai",
+    "v5": "ba",
+    "v6": "bốn",
+    "v7": "năm",
+    "v8": "sáu",
+    "v9": "bảy",
+    "v10": "tám",
+    "v11": "chín",
+    "v12": "mười",
+    "v13": "một trăm",
+    "v14": "Alô? (chỉ dùng khi nghe điện thoại)",
+    "v15": "liên lạc (연락해요 = tôi sẽ liên lạc; mình giữ liên lạc nhé). Nghe như [열락]."
+  },
+  "culture": {
+    "title": "Số 010 và các ứng dụng nhắn tin",
+    "body": "Hầu như mọi số di động ở Hàn Quốc đều bắt đầu bằng 010. Số có 11 chữ số chia thành ba nhóm, như 010-1234-5678. Vì vậy khi trao đổi số, người Hàn thường bỏ 010 và chỉ đọc tám số cuối.\n\nSố điện thoại Hàn Quốc không chỉ để gọi. Nhiều trang web và ứng dụng xác minh danh tính bằng tin nhắn gửi đến điện thoại của bạn, thường là số đứng tên chính bạn. Không có số Hàn, việc đăng ký các thứ như ứng dụng giao đồ ăn hay mua sắm trực tuyến có thể rất khó. Nhiều người nước ngoài mua SIM Hàn ngay sau khi đến.\n\nTuy nhiên, hầu hết người Hàn ít gọi điện. Họ nhắn tin. KakaoTalk (카카오톡, gọi tắt là 카톡) được hầu như mọi người ở Hàn Quốc sử dụng, từ học sinh đến ông bà. Người ta nói 카톡 주세요! để có nghĩa \"Nhắn tin cho mình nhé!\" Lớp học, văn phòng, gia đình và bạn bè đều có nhóm chat, gọi là 단톡방.\n\nKhi bạn có một người bạn Hàn mới, họ có thể hỏi số của bạn rồi tìm bạn trên KakaoTalk. Nhiều người thêm biểu tượng cảm xúc hoặc một dòng ngắn vào hồ sơ. Đừng ngạc nhiên nếu giáo viên hay chủ nhà cũng nhắn tin cho bạn ở đó.\n\nVà khi bạn gọi điện, hãy nhớ: từ đầu tiên là 여보세요?"
+  },
+  "extra": {
+    "x1": "Alô? Chỉ dùng trên điện thoại, khi bạn nghe máy hoặc khi không nghe rõ người kia. Đừng bao giờ nói câu này khi gặp trực tiếp.",
+    "x2": "Bạn có số của mình chưa? 번호 = số, ở đây là dạng rút gọn của 전화번호.",
+    "x3": "Nhớ liên lạc nhé. (nghĩa đen: \"Hãy cho mình liên lạc.\") Một lời tạm biệt thân thiện. Trong phim, câu này thường được nói với ánh mắt đầy hy vọng.",
+    "x4": "Bạn nhầm số rồi. Một câu cố định lịch sự; hãy học như một cụm nguyên khối."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Số Hán-Hàn nào là 3?",
+      "explanation": "삼 = 3. 사 = 4, 십 = 10."
+    },
+    "r2": {
+      "prompt": "Nghe và chọn số bạn nghe được.",
+      "options": { "0": "010-1234-5678", "1": "010-1234-5687", "2": "010-2134-5678" },
+      "explanation": "Bạn đã nghe 공일공 일이삼사 오육칠팔 = 010-1234-5678."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Số điện thoại của tôi là 010-3759-2468.\"",
+      "explanation": "전화번호 kết thúc bằng nguyên âm, nên thêm 는: 제 전화번호는…"
+    },
+    "r4": {
+      "prompt": "Điện thoại của bạn reo. Bạn nói gì đầu tiên?",
+      "explanation": "여보세요? = Alô? (trên điện thoại)"
+    },
+    "r5": {
+      "prompt": "Nghe và chọn số bạn nghe được.",
+      "options": { "0": "16", "1": "60", "2": "6" },
+      "explanation": "Bạn đã nghe 십육 = 16 (10 + 6). Nó nghe như [심뉵]. 60 là 육십."
+    },
+    "r6": {
+      "prompt": "Nói số 20 như thế nào?",
+      "explanation": "20 = 2 × 10 = 이십. 십이 là 12, và 이백 là 200."
+    },
+    "r7": {
+      "prompt": "Điền vào chỗ trống: đếm từ 1 đến 5.",
+      "explanation": "일, 이, 삼, 사, 오 = 1, 2, 3, 4, 5. 하나 cũng là 1, nhưng thuộc bộ số còn lại (Ngày 14)."
+    },
+    "r8": {
+      "prompt": "내일 연락해요 nghĩa là gì?",
+      "options": { "0": "Ngày mai tôi sẽ liên lạc.", "1": "Mai gặp nhé.", "2": "Hôm nay hãy gọi cho tôi." },
+      "explanation": "내일 = ngày mai, 연락해요 = tôi sẽ liên lạc."
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Completa el espacio: \"¿De quién es esta bolsa?\" (lit. \"En cuanto a esta bolsa, ¿de quién es?\")",
+      "explanation": "가방 termina en consonante (ㅇ), así que lleva 은: 이 가방은 누구 거예요?"
+    },
+    "t2": {
+      "prompt": "¿Qué palabra es la forma corta de 이것이?",
+      "explanation": "이것이 → 이게. 이건 es la forma corta de 이것은, y 이거 de 이것."
+    },
+    "t3": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 오늘은 시간이 없어요 = Hoy no tengo tiempo."
+    },
+    "t4": {
+      "prompt": "¿Qué significa 이 영화 정말 재미있어요?",
+      "options": { "0": "Esta película es muy divertida.", "1": "Esta película es muy aburrida.", "2": "Esta película dura dos horas." },
+      "explanation": "재미있어요 = es divertido. Su opuesto es 재미없어요 (es aburrido)."
+    },
+    "t5": {
+      "prompt": "Escucha y elige el número de teléfono que oyes.",
+      "options": { "0": "010-2345-6798", "1": "010-3245-6789", "2": "010-2345-6789" },
+      "explanation": "Oíste 공일공 이삼사오 육칠팔구 = 010-2345-6789. Los números de teléfono se leen dígito por dígito con números sino-coreanos."
+    },
+    "t6": {
+      "prompt": "Completa el espacio: 20, 30, ___, 50",
+      "explanation": "40 = 4 × 10 = 사십. 십사 es 14, y 사백 es 400."
+    },
+    "t7": {
+      "prompt": "Completa el espacio: \"Tres manzanas, por favor.\"",
+      "explanation": "Las cosas se cuentan con números nativos, y 셋 se vuelve 세 antes de un contador: 세 개."
+    },
+    "t8": {
+      "prompt": "¿Cómo preguntas cuántas personas hay?",
+      "explanation": "명 es el contador de personas: 몇 명이에요? 몇 개 pregunta por cosas, y 몇 시 pregunta la hora."
+    },
+    "t9": {
+      "prompt": "Escucha y elige la hora que oyes.",
+      "options": { "0": "4:15 p. m.", "1": "4:45 p. m.", "2": "5:45 p. m." },
+      "explanation": "Oíste 오후 네 시 사십오 분 = 4:45 p. m. 네 시 (nativo) = las 4, 사십오 분 (sino-coreano) = 45 minutos."
+    },
+    "t10": {
+      "prompt": "¿Cómo se dice 3:30?",
+      "explanation": "Las horas usan números nativos: 세 시. 반 = y media, así que 세 시 반 = 3:30. 세 시 삼 분 sería 3:03."
+    },
+    "t11": {
+      "prompt": "Completa el espacio: \"¿Qué día de la semana es hoy?\"",
+      "explanation": "무슨 요일이에요? pregunta el día de la semana. Usa 몇 con números (몇 시, 몇 월), y 언제 solo significa \"cuándo\"."
+    },
+    "t12": {
+      "prompt": "Escucha y elige la fecha que oyes.",
+      "options": { "0": "9 de octubre", "1": "10 de septiembre", "2": "19 de octubre" },
+      "explanation": "Oíste 시월 구 일 = 9 de octubre. Octubre es irregular: 시월, no 십월."
+    },
+    "t13": {
+      "prompt": "Completa el espacio: \"¿Qué haces ahora?\"",
+      "explanation": "하다 siempre se vuelve 해요: 지금 뭐 해요?"
+    },
+    "t14": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 지아 씨는 아직 자요 = Jia todavía está dormida."
+    },
+    "t15": {
+      "prompt": "Completa el espacio: \"Bebo agua.\"",
+      "explanation": "물 termina en consonante (ㄹ), así que la partícula de objeto es 을: 물을 마셔요."
+    },
+    "t16": {
+      "prompt": "¿Qué oración es correcta? (\"Me gusta el café.\")",
+      "explanation": "좋아하다 lleva 을/를: 커피를 좋아해요. 좋아요 lleva 이/가: 커피가 좋아요. No mezcles las dos."
+    },
+    "t17": {
+      "prompt": "Completa el espacio: \"El sábado voy al jjimjilbang.\"",
+      "explanation": "에 después de un tiempo significa \"el\" o \"a las\": 토요일에. El mismo 에 después de un lugar significa \"a\": 찜질방에."
+    },
+    "t18": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "Oíste 화장실이 어디예요? = ¿Dónde está el baño?"
+    },
+    "t19": {
+      "prompt": "Completa el espacio: \"¿A qué hora termina la clase?\"",
+      "explanation": "끝나다 = terminar → 끝나요. 일어나요 = me levanto, 마셔요 = bebo."
+    },
+    "t20": {
+      "prompt": "Minsu pregunta 오늘 뭐 해요? (¿Qué haces hoy?) ¿Qué respuesta encaja?",
+      "explanation": "La pregunta es qué haces: 아홉 시에 학교에 가요 = Voy a la escuela a las nueve. 아홉 시예요 responde a 몇 시예요?."
+    }
+  }
+}

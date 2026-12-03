@@ -1,0 +1,118 @@
+{
+  "title": "Menanyakan apakah seseorang punya waktu",
+  "dialogue": {
+    "d1": "Linh, kamu punya waktu hari ini? (harfiah \"Ada waktu hari ini?\")",
+    "d2": "Maaf. Hari ini aku tidak punya waktu. PR-ku banyak sekali.",
+    "d3": "Oh, begitu? Kalau besok bagaimana?",
+    "d4": "Besok aku punya waktu. Kenapa?",
+    "d5": "(Minsu menunjukkan poster di ponselnya.) Ayo nonton film bareng. Film ini seru sekali!",
+    "d6": "Boleh! Kalau begitu, sampai besok."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "N이/가 있어요 / 없어요: saya punya N / saya tidak punya N; ada N / tidak ada N",
+      "explanation": "Di Hari 3 kamu belajar 질문 있어요 dan 숙제 없어요. Sekarang tambahkan penanda subjek dari Hari 11: N이/가 있어요 = saya punya N, atau ada N. N이/가 없어요 = saya tidak punya N, atau tidak ada N. Pakai 이 setelah konsonan (시간이) dan 가 setelah vokal (숙제가). Bentuk dasarnya (bentuk kamus) adalah 있다 dan 없다. Kamu akan melihatnya di kamus dan di daftar kata. 많아요 (banyak) bekerja dengan cara yang sama: 숙제가 많아요 = PR saya banyak.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "시간 있어요? (Punya waktu?) adalah cara biasa untuk menanyakan apakah seseorang senggang. Untuk mengatakan kamu sibuk, ucapkan 시간이 없어요 atau 바빠요."
+        },
+        {
+          "kind": "note",
+          "text": "Linh mengatakan 오늘은 시간이 없어요 dan 내일은 시간 있어요. 은 menunjukkan kontras (Hari 11): hari ini tidak, tetapi besok ya."
+        },
+        {
+          "kind": "note",
+          "text": "Dalam pertanyaan dan jawaban singkat, orang sering menghilangkan 이/가: 시간 있어요? 네, 있어요. 시간이 있어요 dan 시간 있어요 sama-sama benar."
+        }
+      ],
+      "examples": {
+        "g1e1": "Kamu punya waktu? Ya, punya.",
+        "g1e2": "Saya tidak punya payung.",
+        "g1e3": "Besok saya tidak ada PR.",
+        "g1e4": "Linh punya banyak teman Korea."
+      }
+    },
+    "g2": {
+      "meaning": "Kata-kata yang dibentuk dengan 있다 dan 없다",
+      "explanation": "Bahasa Korea membentuk banyak kata sifat dari kata benda + 있다 atau 없다. 맛 berarti rasa, jadi 맛있어요 = ada rasanya: enak, dan 맛없어요 = tidak enak (Hari 9). 재미 berarti keseruan, jadi 재미있어요 = seru atau menarik, dan 재미없어요 = membosankan. 멋 berarti gaya, jadi 멋있어요 = keren, atau dia terlihat hebat. Semuanya ditulis sebagai satu kata, tanpa spasi.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "Dengarkan bunyinya. 맛있어요 terdengar seperti [마시써요] dan 멋있어요 seperti [머시써요]. Pada 맛없어요 [마덥써요], ㅅ lebih dulu berubah menjadi bunyi ㄷ, lalu berpindah ke suku kata berikutnya (Hari 9)."
+        },
+        {
+          "kind": "note",
+          "text": "멋있어요 juga dipakai untuk orang: 민수 씨, 정말 멋있어요! = Minsu, kamu keren sekali!"
+        }
+      ],
+      "examples": {
+        "g2e1": "PR bahasa Korea-mu seru?",
+        "g2e2": "Kimbap ini enak sekali.",
+        "g2e3": "Film itu membosankan.",
+        "g2e4": "Tasmu keren, Minsu!"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "waktu (시간 있어요? = Kamu punya waktu?)",
+    "v2": "ada; punya (bentuk dasar dari 있어요)",
+    "v3": "tidak ada; tidak punya (bentuk dasar dari 없어요)",
+    "v4": "banyak; (saya) punya banyak (terdengar [마나요]: ㅎ tidak berbunyi)",
+    "v5": "Kenapa?",
+    "v6": "bersama, bareng (terdengar [가치])",
+    "v7": "film",
+    "v8": "melihat, menonton (봐요 = saya lihat; ayo kita tonton)",
+    "v9": "seru; menarik",
+    "v10": "membosankan; tidak seru",
+    "v11": "keren; (dia) terlihat hebat",
+    "v12": "(saya) sibuk",
+    "v13": "sebentar; sejenak",
+    "v14": "cepat"
+  },
+  "culture": {
+    "title": "빨리빨리: budaya \"cepat, cepat\"",
+    "body": "Salah satu kata Korea pertama yang dipelajari banyak pengunjung adalah 빨리빨리, \"cepat, cepat\". Orang Korea sendiri sering bercanda tentangnya. Kata ini menggambarkan masyarakat yang suka serba cepat.\n\nKamu bisa melihatnya di mana-mana. Pesan antar makanan sering tiba sekitar 30 menit, bahkan larut malam. Banyak toko daring mengantar bahan makanan sebelum subuh jika kamu memesan pada sore sebelumnya. Internet dan data seluler sangat cepat, dan banyak layanan pemerintah bisa diurus secara daring dalam hitungan menit. Di lift, orang sering langsung menekan tombol \"tutup pintu\", dan di restoran, makanan bisa datang sangat cepat setelah kamu memesan.\n\nDari mana asalnya? Banyak orang mengaitkannya dengan tahun 1960-an hingga 1980-an, ketika Korea berkembang sangat pesat dari negara miskin menjadi negara kaya. Kerja keras dan kecepatan dibutuhkan, dan kebiasaan itu bertahan.\n\n빨리빨리 punya dua sisi. Ia membuat kehidupan sehari-hari sangat praktis, tetapi juga bisa terasa melelahkan, dan banyak orang Korea mengatakan mereka selalu 바빠요.\n\nInilah juga sebabnya 시간 있어요? menjadi pertanyaan yang sangat umum. Sebelum mengajak seseorang, kamu bertanya apakah mereka punya waktu. Dan 시간이 없어요 adalah cara halus untuk menolak: tidak selalu berarti orang itu benar-benar tidak punya waktu."
+  },
+  "extra": {
+    "x1": "Punya waktu sebentar? Sering menjadi awal dari sesuatu yang penting. Di drama, ini muncul sebelum pengakuan cinta atau kabar buruk. 잠깐 = sebentar.",
+    "x2": "Cepat, cepat! Ayo, ayo! Diucapkan kepada orang yang terlalu lambat. Kamu mungkin mendengarnya di pasar, dapur, dan kantor.",
+    "x3": "Tidak ada waktu. Ayo pergi, cepat! 가요 = ayo pergi (dari 가다, Hari 7).",
+    "x4": "Kamu sangat sibuk? Cara yang ramah untuk bertanya sebelum meminta bantuan. 많이 = banyak (seperti dalam 말씀 많이 들었어요, Hari 5)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 시간 있어요? = Kamu punya waktu? (Ada waktu?)"
+    },
+    "r2": {
+      "prompt": "Isi bagian kosong: \"Hari ini saya tidak punya waktu.\"",
+      "explanation": "시간 berakhir dengan konsonan (ㄴ), jadi memakai 이: 시간이 없어요."
+    },
+    "r3": {
+      "prompt": "Seorang teman bertanya 오늘 시간 있어요? Hari ini kamu sibuk. Apa yang kamu katakan?",
+      "explanation": "미안해요. 시간이 없어요 = Maaf, saya tidak punya waktu."
+    },
+    "r4": {
+      "prompt": "Isi bagian kosong: \"PR saya banyak.\"",
+      "explanation": "숙제 berakhir dengan vokal, jadi memakai 가: 숙제가 많아요."
+    },
+    "r5": {
+      "prompt": "Kata mana yang berarti \"seru\"?",
+      "explanation": "재미 = keseruan, jadi 재미있어요 = seru. 맛있어요 = enak, 멋있어요 = keren."
+    },
+    "r6": {
+      "prompt": "Dengarkan dan pilih yang kamu dengar.",
+      "explanation": "Kamu mendengar 같이 영화 봐요 = Ayo nonton film bareng."
+    },
+    "r7": {
+      "prompt": "Apa lawan kata dari 맛있어요?",
+      "explanation": "맛있어요 (enak) ↔ 맛없어요 (tidak enak)."
+    },
+    "r8": {
+      "prompt": "Apa arti 내일은 시간 있어요?",
+      "options": { "0": "Besok saya punya waktu.", "1": "Besok saya sibuk.", "2": "Besok kamu punya waktu?" },
+      "explanation": "내일은 = besok (kalau soal besok), 시간 있어요 = saya punya waktu."
+    }
+  }
+}

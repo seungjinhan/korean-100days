@@ -1,0 +1,119 @@
+{
+  "title": "Ăn và uống",
+  "dialogue": {
+    "d1": "(Minsu và Jia ở quầy quán cà phê vào buổi tối.) Jia, bạn uống gì? (nghĩa đen: \"Bạn uống cái gì?\")",
+    "d2": "Mình uống trà xanh. Còn bạn thì sao, Minsu?",
+    "d3": "Mình uống cà phê. Một ly americano đá.",
+    "d4": "Lại cà phê nữa hả? Hôm nay đã là ly thứ ba rồi đó!",
+    "d5": "Không sao đâu. Mình thích cà phê lắm.",
+    "d6": "Vậy mình ăn bánh kem. Mình ăn chung nhé!",
+    "d7": "Được. (Nói với nhân viên.) Cho một trà xanh, một americano đá và một bánh kem."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tiểu từ tân ngữ 을/를",
+      "explanation": "을/를 đánh dấu tân ngữ: thứ mà bạn uống, ăn, xem hay mua. Sau phụ âm, dùng 을 (빵을). Sau nguyên âm, dùng 를 (커피를). Động từ đứng cuối, nên câu tiếng Hàn theo thứ tự chủ ngữ, tân ngữ, động từ: 저는 커피를 마셔요 = Tôi uống cà phê (nghĩa đen: \"Tôi cà phê uống\"). Bây giờ bạn đã có ba tiểu từ chính: 은/는 (chủ đề), 이/가 (chủ ngữ) và 을/를 (tân ngữ).",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "마시다 (uống) theo quy tắc của Ngày 17: nguyên âm là ㅣ, nên thêm 어요. 시 + 어요 gộp thành 셔요: 마셔요."
+        },
+        {
+          "kind": "note",
+          "text": "Trong lời nói hằng ngày, người ta thường bỏ 을/를, như ở Ngày 17: 밥 먹어요, 드라마 봐요. Cả hai đều đúng. Khi có tiểu từ, câu nghe rõ ràng hoặc cẩn thận hơn một chút."
+        },
+        {
+          "kind": "note",
+          "text": "Trong 뭐 마셔요? (Bạn đang uống gì?), 뭐 là tân ngữ. Bạn cũng sẽ nghe 뭘 마셔요?, trong đó 뭘 là dạng rút gọn của 뭐를."
+        }
+      ],
+      "examples": {
+        "g1e1": "Tôi uống cà phê.",
+        "g1e2": "Jia uống trà xanh.",
+        "g1e3": "Tôi ăn bánh mì.",
+        "g1e4": "Linh xem phim truyền hình Hàn Quốc."
+      }
+    },
+    "g2": {
+      "meaning": "Hai cách nói \"Tôi thích N\": N을/를 좋아해요 và N이/가 좋아요",
+      "explanation": "좋아하다 nghĩa là \"thích\". Đây là một động từ, nên thứ bạn thích đi với 을/를: 커피를 좋아해요 = Tôi thích cà phê. Bạn đã biết 좋아요 (Ngày 3). Nó nghĩa là \"(nó) tốt\", nên thứ đó đi với 이/가: 커피가 좋아요 = Cà phê tốt với tôi, tôi thích cà phê. Cả hai câu đều là tiếng Hàn hằng ngày và có nghĩa gần như nhau. 좋아하다 là loại -하다 từ Ngày 17: 좋아하다 → 좋아해요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Hãy giữ mỗi cặp đi cùng nhau. 커피를 좋아해요 và 커피가 좋아요 là đúng. 커피를 좋아요 và 커피가 좋아해요 là sai."
+        },
+        {
+          "kind": "note",
+          "text": "Để nói về người khác, dùng 좋아해요: 민수 씨는 커피를 좋아해요 = Minsu thích cà phê."
+        }
+      ],
+      "examples": {
+        "g2e1": "Minsu thích cà phê.",
+        "g2e2": "Tôi thích trà xanh. (nghĩa đen: \"Trà xanh tốt với tôi.\")",
+        "g2e3": "Bạn thích gì?",
+        "g2e4": "Tôi thích mì ramyeon."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "tiểu từ tân ngữ (sau phụ âm): 빵을",
+    "v2": "tiểu từ tân ngữ (sau nguyên âm): 커피를",
+    "v3": "uống (마셔요 = tôi uống)",
+    "v4": "thích (좋아해요 = tôi thích)",
+    "v5": "trà xanh",
+    "v6": "americano đá",
+    "v7": "loại từ cho cốc và ly (커피 한 잔 = một ly cà phê)",
+    "v8": "nước",
+    "v9": "trà (cũng có nghĩa là \"xe hơi\")",
+    "v10": "nước ép",
+    "v11": "bánh mì",
+    "v12": "ramyeon, mì ăn liền",
+    "v13": "quán cà phê"
+  },
+  "culture": {
+    "title": "Văn hóa quán cà phê",
+    "body": "Hàn Quốc rất yêu quán cà phê. Ở một thành phố lớn, bạn thường thấy ba bốn quán trên cùng một con phố, từ các chuỗi lớn đến những tiệm nhỏ xíu do một barista điều hành. Hàn Quốc là một trong những nước có số quán cà phê trên đầu người cao nhất thế giới.\n\nThức uống được ưa chuộng nhất là americano đá, quanh năm. Người ta uống nó cả giữa mùa đông, và có hẳn một từ đùa để chỉ họ: 얼죽아, viết tắt của \"americano đá, dù có chết cóng\". Để gọi đồ, chỉ cần nói 아이스 아메리카노 한 잔 주세요. Nhân viên có thể hỏi lại 드시고 가세요? (Dùng tại quán ạ?), vì vậy hãy học câu này như một cụm nguyên khối.\n\nQuán cà phê không chỉ để uống cà phê. Sinh viên học ở đó hàng giờ, và thậm chí có một từ riêng cho họ: 카공족, \"tộc học bài ở quán cà phê\". Bạn bè gặp nhau ở đó thay vì ở nhà, và các cặp đôi đi hẹn hò. Nhiều quán mở đến khuya, và một số không bao giờ đóng cửa.\n\nKhi gọi đồ, bạn thường nhận một chiếc chuông rung khi thức uống đã xong. Rồi bạn tự ra quầy lấy.\n\nCác quán cà phê theo chủ đề cũng phổ biến: quán board game, quán có mèo hoặc chó, và quán có tầm nhìn đẹp hoặc nội thất được thiết kế để chụp ảnh."
+  },
+  "extra": {
+    "x1": "Cho một americano đá. Món được gọi nhiều nhất ở quán cà phê Hàn Quốc.",
+    "x2": "Cho một ly nước. Ở nhiều nhà hàng, nước miễn phí, và đôi khi bạn tự lấy.",
+    "x3": "Mình uống cà phê nhé! 한잔하다 = cùng uống một ly, và ở đây được viết liền thành một từ. Nếu không có 커피, 한잔해요 thường có nghĩa là uống rượu.",
+    "x4": "Cảm ơn vì bữa ăn. (nghĩa đen: \"Tôi sẽ ăn thật ngon.\") Tạm thời hãy học như một cụm nguyên khối. Người Hàn nói câu này ngay trước khi bắt đầu ăn, nhất là khi người khác nấu hoặc trả tiền.",
+    "x5": "Cảm ơn, ngon lắm. (nghĩa đen: \"Tôi đã ăn ngon.\") Tạm thời hãy học như một cụm nguyên khối. Nói sau bữa ăn, với người nấu hoặc người trả tiền."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 커피를 마셔요 = Tôi uống cà phê."
+    },
+    "r2": {
+      "prompt": "Điền vào chỗ trống: \"Tôi uống trà xanh.\"",
+      "explanation": "녹차 kết thúc bằng nguyên âm, nên thêm 를: 녹차를 마셔요."
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống: \"Tôi ăn bánh mì.\"",
+      "explanation": "빵 kết thúc bằng phụ âm (ㅇ), nên thêm 을: 빵을 먹어요."
+    },
+    "r4": {
+      "prompt": "Đâu là dạng -아요/어요 của 마시다 (uống)?",
+      "explanation": "Nguyên âm của 시 là ㅣ, nên thêm 어요. 시 + 어요 gộp thành 셔요: 마셔요."
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống: \"Tôi thích cà phê.\"",
+      "explanation": "좋아요 (nó tốt) đi với 이/가: 커피가 좋아요. Với 을/를, dùng 좋아해요: 커피를 좋아해요."
+    },
+    "r6": {
+      "prompt": "Nghe và chọn câu bạn nghe được.",
+      "explanation": "Bạn đã nghe 또 커피요? 오늘 벌써 세 잔이에요! = Lại cà phê nữa hả? Hôm nay đã là ly thứ ba rồi!"
+    },
+    "r7": {
+      "prompt": "Bạn của bạn đã nấu bữa tối cho bạn. Bạn nói gì trước khi bắt đầu ăn?",
+      "explanation": "잘 먹겠습니다 được nói trước bữa ăn. 잘 먹었습니다 được nói sau bữa ăn."
+    },
+    "r8": {
+      "prompt": "녹차 한 잔 주세요 nghĩa là gì?",
+      "options": { "0": "Tôi thích trà xanh.", "1": "Cho thêm một trà xanh nữa.", "2": "Cho một trà xanh." },
+      "explanation": "녹차 = trà xanh, 한 잔 = một ly (잔 là loại từ cho cốc, ly), 주세요 = xin hãy cho tôi."
+    }
+  }
+}
