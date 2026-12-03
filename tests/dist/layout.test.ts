@@ -40,7 +40,18 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
     });
 
     it("home vi page has the vi 'this lesson' heading", () => {
-      expect(page("vi").querySelector("h2")?.text).toContain("Bài học này");
+      expect(page("vi").querySelector("h2.sections__title")?.text).toContain("Bài học này");
+    });
+
+    it("each section row has number mark, then name, then a hidden resume badge with an aria-hidden icon", () => {
+      for (const li of en().querySelectorAll("#sections li")) {
+        const kids = li.querySelector("a")!.childNodes.filter((n) => n.nodeType === 1).map((n) => (n as HTMLElement).getAttribute("class"));
+        expect(kids).toEqual(["sections__mark", "sections__name", "sections__badge"]);
+        const badge = li.querySelector(".sections__badge")!;
+        expect(badge.hasAttribute("hidden")).toBe(true);
+        expect(badge.querySelector("[aria-hidden=true]")).not.toBeNull();
+        expect(badge.text).toContain("Continue here");
+      }
     });
 
     it("has html[lang=en]", () => {

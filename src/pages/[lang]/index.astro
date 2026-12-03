@@ -29,7 +29,6 @@ const day1 = titles[1];
     data-resume={t(lang, "home.resume")}
     data-progress={t(lang, "home.progress")}
     data-day-label={t(lang, "lesson.day")}
-    data-here={t(lang, "home.resume-here")}
     data-completed={t(lang, "learn.completed")}
     data-titles={JSON.stringify(titles)}
     data-published={JSON.stringify(listLessonDays())}
@@ -63,6 +62,9 @@ const day1 = titles[1];
             <a class="sections__link" href={`${home}learn/day-1/#${id}`} data-section={id}>
               <span class="sections__mark" data-mark="none" aria-hidden="true">{i + 1}</span>
               <span class="sections__name">{t(lang, `section.${id}`)}</span>
+              <span class="sections__badge" hidden>
+                <span aria-hidden="true">▶</span> {t(lang, "home.resume-here")}
+              </span>
             </a>
           </li>
         ))
@@ -92,12 +94,12 @@ const day1 = titles[1];
       a.href = `${d.home}learn/day-${shown}/#${id}`;
       const mark = a.querySelector<HTMLElement>(".sections__mark")!;
       mark.dataset.mark = marks[id];
-      mark.textContent = marks[id] === "done" ? "\u2713" : marks[id] === "here" ? d.here! : String(i + 1);
-      mark.removeAttribute("aria-hidden");
-      if (marks[id] === "none") mark.setAttribute("aria-hidden", "true");
-      if (marks[id] === "here") a.setAttribute("aria-current", "step");
+      mark.textContent = marks[id] === "done" ? "\u2713" : String(i + 1);
+      if (marks[id] === "here") {
+        a.setAttribute("aria-current", "step");
+        a.querySelector<HTMLElement>(".sections__badge")!.hidden = false;
+      }
       if (marks[id] === "done") {
-        mark.setAttribute("aria-hidden", "true");
         const sr = document.createElement("span");
         sr.className = "sr-only";
         sr.textContent = d.completed!;
@@ -160,7 +162,7 @@ const day1 = titles[1];
   }
   .today__ko {
     margin-top: var(--space-2);
-    font-size: var(--step-3, 2rem);
+    font-size: var(--step-3);
     font-weight: 700;
     line-height: 1.2;
   }
@@ -176,7 +178,7 @@ const day1 = titles[1];
   .progress p {
     flex: none;
     color: var(--hero-muted);
-    font-size: var(--step--1, 0.875rem);
+    font-size: var(--step--1);
   }
   .progress__track {
     flex: 1;
@@ -225,7 +227,7 @@ const day1 = titles[1];
     padding: var(--space-2) var(--space-3);
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
-    background: var(--color-card, var(--color-surface));
+    background: var(--color-card);
     color: var(--color-ink);
     text-decoration: none;
   }
@@ -238,22 +240,22 @@ const day1 = titles[1];
     flex: none;
     min-width: 1.75rem;
     text-align: center;
-    color: var(--color-muted, var(--color-ink));
+    color: var(--color-muted);
     font-weight: 700;
   }
   .sections__mark[data-mark="done"] {
     color: var(--color-success);
   }
-  .sections__mark[data-mark="here"] {
-    order: 2;
+  .sections__badge {
     margin-left: auto;
     padding: 0 var(--space-3);
     border-radius: var(--radius-pill);
     background: var(--color-accent);
     color: var(--color-on-accent);
-    font-size: var(--step--1, 0.875rem);
+    font-size: var(--step--1);
+    white-space: nowrap;
   }
-  .sections__link:has([data-mark="here"]) .sections__name {
-    order: 1;
+  .sections__badge[hidden] {
+    display: none;
   }
 </style>
