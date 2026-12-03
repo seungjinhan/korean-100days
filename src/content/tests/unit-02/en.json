@@ -14,7 +14,7 @@
     },
     "t4": {
       "prompt": "What does 이 영화 정말 재미있어요 mean?",
-      "options": { "0": "This movie is really boring.", "1": "This movie is really fun.", "2": "This movie is two hours long." },
+      "options": { "0": "This movie is really fun.", "1": "This movie is really boring.", "2": "This movie is two hours long." },
       "explanation": "재미있어요 = it’s fun. Its opposite is 재미없어요 (it’s boring)."
     },
     "t5": {

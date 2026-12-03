@@ -6,7 +6,7 @@
     { "id": "d2", "speaker": "Linh", "ko": "집이에요. 한국어 숙제해요.", "roma": "ji-bi-e-yo. han-gu-geo suk-je-hae-yo" },
     { "id": "d3", "speaker": "Minsu", "ko": "지아 씨도 숙제해요?", "roma": "ji-a ssi-do suk-je-hae-yo" },
     { "id": "d4", "speaker": "Linh", "ko": "아니요, 지아 씨는 아직 자요.", "roma": "a-ni-yo, ji-a ssi-neun a-jik ja-yo" },
-    { "id": "d5", "speaker": "Minsu", "ko": "아, 그래요? 저는 지금 밥 먹어요. 린 씨, 내일은 뭐 해요?", "roma": "a, geu-rae-yo? jeo-neun ji-geum bap meo-geo-yo. rin ssi, nae-i-reun mwo hae-yo" },
+    { "id": "d5", "speaker": "Minsu", "ko": "아, 그래요? 저는 지금 밥 먹어요. 린 씨, 내일은 뭐 해요?", "roma": "a, geu-rae-yo? jeo-neun ji-geum bam meo-geo-yo. rin ssi, nae-i-reun mwo hae-yo" },
     { "id": "d6", "speaker": "Linh", "ko": "내일은 쉬어요. 드라마 봐요.", "roma": "nae-i-reun swi-eo-yo. deu-ra-ma bwa-yo" },
     { "id": "d7", "speaker": "Minsu", "ko": "그럼 같이 운동해요!", "roma": "geu-reom ga-chi un-dong-hae-yo" },
     { "id": "d8", "speaker": "Linh", "ko": "운동이요? 좋아요!", "roma": "un-dong-i-yo? jo-a-yo" }
@@ -25,7 +25,7 @@
       ],
       "examples": [
         { "id": "g1e1", "ko": "지아 씨는 아직 자요.", "roma": "ji-a ssi-neun a-jik ja-yo" },
-        { "id": "g1e2", "ko": "민수 씨는 지금 밥 먹어요.", "roma": "min-su ssi-neun ji-geum bap meo-geo-yo" },
+        { "id": "g1e2", "ko": "민수 씨는 지금 밥 먹어요.", "roma": "min-su ssi-neun ji-geum bam meo-geo-yo" },
         { "id": "g1e3", "ko": "지금 뭐 읽어요?", "roma": "ji-geum mwo il-geo-yo" },
         { "id": "g1e4", "ko": "내일 같이 영화 봐요!", "roma": "nae-il ga-chi yeong-hwa bwa-yo" }
       ]
@@ -70,13 +70,13 @@
     { "id": "x4", "ko": "주말 잘 보내세요!", "roma": "ju-mal jal bo-nae-se-yo" }
   ],
   "review": [
-    { "id": "r1", "type": "listen", "day": 17, "audio": "지금 뭐 해요?", "options": ["지금 뭐 해요?", "지금 몇 시예요?", "지금 뭐 먹어요?"], "answer": 0 },
+    { "id": "r1", "type": "listen", "day": 17, "audio": "지금 뭐 해요?", "options": ["지금 몇 시예요?", "지금 뭐 해요?", "지금 뭐 먹어요?"], "answer": 1 },
     { "id": "r2", "type": "blank", "day": 17, "stem": "저는 지금 밥 ___.", "options": ["먹아요", "먹어요", "먹요"], "answer": 1 },
     { "id": "r3", "type": "blank", "day": 17, "stem": "린 씨는 한국어 숙제___.", "options": ["하요", "하어요", "해요"], "answer": 2 },
-    { "id": "r4", "type": "choice", "day": 17, "options": [null, null, null], "answer": 0 },
-    { "id": "r5", "type": "choice", "day": 17, "options": ["보어요", "봐요", "보요"], "answer": 1 },
-    { "id": "r6", "type": "listen", "day": 17, "audio": "내일은 쉬어요. 드라마 봐요.", "options": ["내일은 쉬어요. 드라마 봐요.", "내일은 일해요. 드라마 봐요.", "내일은 쉬어요. 영화 봐요."], "answer": 0 },
-    { "id": "r7", "type": "choice", "day": 17, "options": ["공부해요.", "세 시예요.", "네, 있어요."], "answer": 0 },
+    { "id": "r4", "type": "choice", "day": 17, "options": [null, null, null], "answer": 2 },
+    { "id": "r5", "type": "choice", "day": 17, "options": ["봐요", "보어요", "보요"], "answer": 0 },
+    { "id": "r6", "type": "listen", "day": 17, "audio": "내일은 쉬어요. 드라마 봐요.", "options": ["내일은 쉬어요. 영화 봐요.", "내일은 일해요. 드라마 봐요.", "내일은 쉬어요. 드라마 봐요."], "answer": 2 },
+    { "id": "r7", "type": "choice", "day": 17, "options": ["세 시예요.", "공부해요.", "네, 있어요."], "answer": 1 },
     { "id": "r8", "type": "choice", "day": 17, "options": ["뭐 해?", "뭐 해요?", "뭐예요?"], "answer": 0 }
   ]
 }

@@ -68,13 +68,13 @@
     { "id": "x5", "ko": "잘 먹었습니다!", "roma": "jal meo-geot-seum-ni-da" }
   ],
   "review": [
-    { "id": "r1", "type": "listen", "day": 18, "audio": "커피를 마셔요.", "options": ["커피를 마셔요.", "커피를 좋아해요.", "녹차를 마셔요."], "answer": 0 },
+    { "id": "r1", "type": "listen", "day": 18, "audio": "커피를 마셔요.", "options": ["녹차를 마셔요.", "커피를 좋아해요.", "커피를 마셔요."], "answer": 2 },
     { "id": "r2", "type": "blank", "day": 18, "stem": "저는 녹차___ 마셔요.", "options": ["을", "를"], "answer": 1 },
     { "id": "r3", "type": "blank", "day": 18, "stem": "저는 빵___ 먹어요.", "options": ["을", "를"], "answer": 0 },
-    { "id": "r4", "type": "choice", "day": 18, "options": ["마시아요", "마셔요", "마사요"], "answer": 1 },
-    { "id": "r5", "type": "blank", "day": 18, "stem": "저는 커피___ 좋아요.", "options": ["를", "가", "을"], "answer": 1 },
-    { "id": "r6", "type": "listen", "day": 18, "audio": "또 커피요? 오늘 벌써 세 잔이에요!", "options": ["또 커피요? 오늘 벌써 세 잔이에요!", "또 커피요? 오늘 벌써 두 잔이에요!", "또 녹차요? 오늘 벌써 세 잔이에요!"], "answer": 0 },
-    { "id": "r7", "type": "choice", "day": 18, "options": ["잘 먹겠습니다!", "잘 먹었습니다!", "잘 부탁드립니다."], "answer": 0 },
-    { "id": "r8", "type": "choice", "day": 18, "options": [null, null, null], "answer": 0 }
+    { "id": "r4", "type": "choice", "day": 18, "options": ["마셔요", "마시아요", "마사요"], "answer": 0 },
+    { "id": "r5", "type": "blank", "day": 18, "stem": "저는 커피___ 좋아요.", "options": ["를", "에", "가"], "answer": 2 },
+    { "id": "r6", "type": "listen", "day": 18, "audio": "또 커피요? 오늘 벌써 세 잔이에요!", "options": ["또 커피요? 오늘 벌써 두 잔이에요!", "또 커피요? 오늘 벌써 세 잔이에요!", "또 녹차요? 오늘 벌써 세 잔이에요!"], "answer": 1 },
+    { "id": "r7", "type": "choice", "day": 18, "options": ["잘 먹었습니다!", "잘 먹겠습니다!", "잘 부탁드립니다."], "answer": 1 },
+    { "id": "r8", "type": "choice", "day": 18, "options": [null, null, null], "answer": 2 }
   ]
 }

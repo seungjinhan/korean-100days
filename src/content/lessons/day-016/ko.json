@@ -82,13 +82,13 @@
     { "id": "x4", "ko": "또 월요일이에요…", "roma": "tto wo-ryo-i-ri-e-yo…" }
   ],
   "review": [
-    { "id": "r1", "type": "listen", "day": 16, "audio": "생일이 언제예요?", "options": ["생일이 언제예요?", "오늘 며칠이에요?", "이름이 뭐예요?"], "answer": 0 },
+    { "id": "r1", "type": "listen", "day": 16, "audio": "생일이 언제예요?", "options": ["이름이 뭐예요?", "오늘 며칠이에요?", "생일이 언제예요?"], "answer": 2 },
     { "id": "r2", "type": "blank", "day": 16, "stem": "제 생일은 ___ 십육 일이에요.", "options": ["육월", "유월"], "answer": 1 },
     { "id": "r3", "type": "choice", "day": 16, "options": ["십월", "시월", "열월"], "answer": 1 },
-    { "id": "r4", "type": "listen", "day": 16, "audio": "오늘은 유월 십오 일이에요.", "options": [null, null, null], "answer": 0 },
+    { "id": "r4", "type": "listen", "day": 16, "audio": "오늘은 유월 십오 일이에요.", "options": [null, null, null], "answer": 2 },
     { "id": "r5", "type": "blank", "day": 16, "stem": "오늘 ___이에요?", "options": ["며칠", "몇 일", "몇 월"], "answer": 0 },
-    { "id": "r6", "type": "choice", "day": 16, "options": ["화요일", "목요일", "금요일"], "answer": 1 },
+    { "id": "r6", "type": "choice", "day": 16, "options": ["화요일", "금요일", "목요일"], "answer": 2 },
     { "id": "r7", "type": "listen", "day": 16, "audio": "토요일이에요.", "options": ["토요일이에요.", "일요일이에요.", "목요일이에요."], "answer": 0 },
-    { "id": "r8", "type": "choice", "day": 16, "options": [null, null, null], "answer": 0 }
+    { "id": "r8", "type": "choice", "day": 16, "options": [null, null, null], "answer": 1 }
   ]
 }

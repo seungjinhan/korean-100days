@@ -13,7 +13,7 @@
   "grammar": {
     "g1": {
       "meaning": "The polite present: V-아요/어요",
-      "explanation": "In a dictionary, every verb ends in 다: 가다 (to go), 먹다 (to eat). Take off 다 and you have the stem: 가, 먹. Then look at the last vowel of the stem. If it is ㅏ or ㅗ, add 아요: 가 + 아요. Otherwise, add 어요: 먹 + 어요 → 먹어요, 쉬 + 어요 → 쉬어요. When the stem ends in a vowel, the two vowels merge: 가 + 아요 → 가요, 보 + 아요 → 봐요. This one form does a lot: 자요 can mean “I sleep”, “I’m sleeping”, “Do you sleep?” (with a rising voice) or, with 같이, “Let’s…”: 같이 영화 봐요! = Let’s watch a movie together!",
+      "explanation": "In a dictionary, every verb ends in 다: 가다 (to go), 먹다 (to eat). Take off 다 and you have the stem: 가, 먹. Then look at the last vowel of the stem. If it is ㅏ or ㅗ, add 아요: 가 + 아요. Otherwise, add 어요: 먹 + 어요 → 먹어요, 쉬 + 어요 → 쉬어요. When the stem ends in a vowel, the vowels often merge (가 + 아요 → 가요, 보 + 아요 → 봐요), but some stay apart (쉬 + 어요 → 쉬어요). This one form does a lot: 자요 can mean “I sleep”, “I’m sleeping”, “Do you sleep?” (with a rising voice) or, with 같이, “Let’s…”: 같이 영화 봐요! = Let’s watch a movie together!",
       "notes": [
         {
           "kind": "note",
@@ -29,7 +29,7 @@
         },
         {
           "kind": "note",
-          "text": "Linking again: 먹어요 sounds like [머거요]. In 읽어요 [일거요], the ㄱ of ㄺ moves over and the ㄹ stays."
+          "text": "Linking again: 먹어요 sounds like [머거요]. In 읽어요 [일거요], the ㄱ of ㄺ moves over and the ㄹ stays. Across a space, 밥 먹어요 sounds like [밤머거요]: before ㅁ, the ㅂ becomes ㅁ."
         }
       ],
       "examples": {
@@ -100,7 +100,7 @@
     },
     "r4": {
       "prompt": "What does 내일은 쉬어요 mean?",
-      "options": { "0": "I’m resting tomorrow.", "1": "I’m working tomorrow.", "2": "Let’s rest now." },
+      "options": { "0": "Let’s rest now.", "1": "I’m working tomorrow.", "2": "I’m resting tomorrow." },
       "explanation": "쉬다 = to rest. 쉬 + 어요 = 쉬어요. 내일은 = (as for) tomorrow."
     },
     "r5": {

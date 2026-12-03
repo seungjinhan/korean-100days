@@ -1,7 +1,7 @@
 {
   "title": "Where you’re going",
   "dialogue": {
-    "d1": "(Saturday afternoon. Linh meets Sujin in the street, carrying a big bag.) Sujin, where are you going?",
+    "d1": "(Saturday afternoon. In the street, Linh meets Sujin, who is carrying a big bag.) Sujin, where are you going?",
     "d2": "I’m going to a jjimjilbang. Come with me, Linh!",
     "d3": "A jjimjilbang? What’s a jjimjilbang?",
     "d4": "It’s a Korean sauna. It’s really nice!",
@@ -91,7 +91,7 @@
     },
     "r2": {
       "prompt": "Fill in the blank: “I’m going to the library.”",
-      "explanation": "에 after a place means “to”: 도서관에 가요. 도서관도 가요 would mean “I go to the library, too.”"
+      "explanation": "에 after a place means “to”: 도서관에 가요. 도서관이 가요 would mean “The library goes.”"
     },
     "r3": {
       "prompt": "Fill in the blank: “Let’s meet at three.”",
@@ -107,7 +107,7 @@
     },
     "r6": {
       "prompt": "What does 화장실이 어디예요? mean?",
-      "options": { "0": "Where is the toilet?", "1": "Are you going to the toilet?", "2": "Is there a toilet?" },
+      "options": { "0": "Are you going to the toilet?", "1": "Where is the toilet?", "2": "Is there a toilet?" },
       "explanation": "화장실 = toilet, 어디 = where, 예요 = (it) is."
     },
     "r7": {
@@ -116,7 +116,7 @@
     },
     "r8": {
       "prompt": "Listen and choose the time you hear.",
-      "options": { "0": "11:00", "1": "10:00", "2": "12:00" },
+      "options": { "0": "12:00", "1": "10:00", "2": "11:00" },
       "explanation": "You heard 열한 시에 린 씨 집에 가요! = I’ll come to your place at eleven! 열한 시 = 11 o’clock."
     }
   }

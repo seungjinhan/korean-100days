@@ -53,7 +53,7 @@
         },
         {
           "kind": "note",
-          "text": "The 받침 links into 요일: 목요일 sounds like [모교일], 금요일 like [그묘일], 일요일 like [이료일]."
+          "text": "The 받침 links into 요일: 목요일 sounds like [모교일], 금요일 like [그묘일], 일요일 like [이료일]. 무슨 요일 sounds like [무슨뇨일]: an ㄴ sound is added."
         }
       ],
       "examples": {
@@ -106,7 +106,7 @@
     },
     "r4": {
       "prompt": "Listen and choose the date you hear.",
-      "options": { "0": "June 15", "1": "June 5", "2": "July 15" },
+      "options": { "0": "July 15", "1": "June 5", "2": "June 15" },
       "explanation": "You heard 유월 십오 일 = June 15. July is 칠월."
     },
     "r5": {
@@ -123,7 +123,7 @@
     },
     "r8": {
       "prompt": "What does 생일 축하해요! mean?",
-      "options": { "0": "Happy birthday!", "1": "When is your birthday?", "2": "Let’s buy a cake!" },
+      "options": { "0": "When is your birthday?", "1": "Happy birthday!", "2": "Let’s buy a cake!" },
       "explanation": "생일 = birthday, 축하해요 = congratulations. 생일 축하해요! = Happy birthday!"
     }
   }

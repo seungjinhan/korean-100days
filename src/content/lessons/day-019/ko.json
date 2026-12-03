@@ -69,13 +69,13 @@
     { "id": "x4", "ko": "집에 가고 싶어요.", "roma": "ji-be ga-go si-peo-yo" }
   ],
   "review": [
-    { "id": "r1", "type": "listen", "day": 19, "audio": "어디에 가요?", "options": ["어디에 가요?", "어디예요?", "언제 가요?"], "answer": 0 },
-    { "id": "r2", "type": "blank", "day": 19, "stem": "저는 도서관___ 가요.", "options": ["에", "이", "도"], "answer": 0 },
-    { "id": "r3", "type": "blank", "day": 19, "stem": "세 시___ 만나요.", "options": ["에", "가", "를"], "answer": 0 },
-    { "id": "r4", "type": "choice", "day": 19, "options": ["내일에 가요.", "내일 가요.", "내일을 가요."], "answer": 1 },
-    { "id": "r5", "type": "listen", "day": 19, "audio": "토요일에 찜질방에 가요.", "options": ["토요일에 찜질방에 가요.", "토요일에 도서관에 가요.", "일요일에 찜질방에 가요."], "answer": 0 },
-    { "id": "r6", "type": "choice", "day": 19, "options": [null, null, null], "answer": 0 },
-    { "id": "r7", "type": "choice", "day": 19, "options": ["오아요", "와요", "오요"], "answer": 1 },
-    { "id": "r8", "type": "listen", "day": 19, "audio": "열한 시에 린 씨 집에 가요!", "options": [null, null, null], "answer": 0 }
+    { "id": "r1", "type": "listen", "day": 19, "audio": "어디에 가요?", "options": ["어디예요?", "어디에 가요?", "언제 가요?"], "answer": 1 },
+    { "id": "r2", "type": "blank", "day": 19, "stem": "저는 도서관___ 가요.", "options": ["의", "이", "에"], "answer": 2 },
+    { "id": "r3", "type": "blank", "day": 19, "stem": "세 시___ 만나요.", "options": ["가", "에", "를"], "answer": 1 },
+    { "id": "r4", "type": "choice", "day": 19, "options": ["내일 가요.", "내일에 가요.", "내일을 가요."], "answer": 0 },
+    { "id": "r5", "type": "listen", "day": 19, "audio": "토요일에 찜질방에 가요.", "options": ["일요일에 찜질방에 가요.", "토요일에 도서관에 가요.", "토요일에 찜질방에 가요."], "answer": 2 },
+    { "id": "r6", "type": "choice", "day": 19, "options": [null, null, null], "answer": 1 },
+    { "id": "r7", "type": "choice", "day": 19, "options": ["와요", "오아요", "오요"], "answer": 0 },
+    { "id": "r8", "type": "listen", "day": 19, "audio": "열한 시에 린 씨 집에 가요!", "options": [null, null, null], "answer": 2 }
   ]
 }

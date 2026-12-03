@@ -2,7 +2,7 @@
   "title": "Wrap-up: My day",
   "dialogue": {
     "d1": "(A weekday morning. Minsu runs into Linh on the way to campus.) Linh, what are you doing today?",
-    "d2": "I go to school at nine. I have a lot of classes today.",
+    "d2": "I’m going to school at nine. I have a lot of classes today.",
     "d3": "Then are you free in the evening?",
     "d4": "Yes, I am. Why?",
     "d5": "Today is my birthday. Let’s have dinner together!",
@@ -37,7 +37,7 @@
     },
     "g2": {
       "meaning": "Unit 2 review: verbs in -아요/어요, and the two sets of numbers",
-      "explanation": "On Day 17 you learned to make the polite present. Take off 다, then add 아요 after ㅏ or ㅗ (가요, 봐요) and 어요 after other vowels (먹어요, 마셔요). 하다 becomes 해요. The same form is a statement, a question or “let’s”. You also learned Korean’s two sets of numbers. Native numbers (하나, 둘, 셋) count things and people with a counter (세 개, 세 명, 세 잔; Day 14) and tell the hour (세 시; Day 15). Sino-Korean numbers (일, 이, 삼) are for phone numbers (Day 13), minutes (삼십 분; Day 15) and dates (유월 십육 일; Day 16).",
+      "explanation": "On Day 17 you learned to make the polite present. Take off 다, then add 아요 after ㅏ or ㅗ (가요, 봐요) and 어요 after other vowels (먹어요, 마셔요). 하다 becomes 해요. The same form is a statement, a question or “let’s”. You also learned Korean’s two sets of numbers. Native numbers (하나, 둘, 셋) count things and people with a counter (세 개 and 세 명 on Day 14, 세 잔 on Day 18) and tell the hour (세 시; Day 15). Sino-Korean numbers (일, 이, 삼) are for phone numbers (Day 13), minutes (삼십 분; Day 15) and dates (유월 십육 일; Day 16).",
       "notes": [
         {
           "kind": "note",
@@ -103,7 +103,7 @@
     },
     "r5": {
       "prompt": "Listen and choose when you meet.",
-      "options": { "0": "7:30 in the evening", "1": "7:00 in the evening", "2": "7:30 in the morning" },
+      "options": { "0": "7:00 in the evening", "1": "7:30 in the evening", "2": "7:30 in the morning" },
       "explanation": "You heard 저녁 일곱 시 반에 만나요 = Let’s meet at 7:30 in the evening."
     },
     "r6": {
@@ -116,7 +116,7 @@
     },
     "r8": {
       "prompt": "What does 우리 세 명이에요 mean?",
-      "options": { "0": "There are three of us.", "1": "We meet at three.", "2": "We have three cakes." },
+      "options": { "0": "We meet at three.", "1": "There are three of us.", "2": "We have three cakes." },
       "explanation": "세 명 = three people (명 is the counter for people). Three o’clock would be 세 시."
     }
   }

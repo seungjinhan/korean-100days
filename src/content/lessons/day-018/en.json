@@ -112,7 +112,7 @@
     },
     "r8": {
       "prompt": "What does 녹차 한 잔 주세요 mean?",
-      "options": { "0": "One green tea, please.", "1": "One more green tea, please.", "2": "I like green tea." },
+      "options": { "0": "I like green tea.", "1": "One more green tea, please.", "2": "One green tea, please." },
       "explanation": "녹차 = green tea, 한 잔 = one cup (잔 is the counter for cups), 주세요 = please give me."
     }
   }
