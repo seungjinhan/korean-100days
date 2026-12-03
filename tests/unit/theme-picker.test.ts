@@ -85,12 +85,25 @@ describe("theme picker", () => {
     expect(focused).toBe(1);
   });
 
-  it("returns focus when the dialog closes by Esc (native close event)", () => {
+  it("focuses the checked radio when the dialog opens", () => {
+    const { document, btn, store, ev } = setup();
+    store[THEME_KEY] = "sky";
+    // linkedom does not track document.activeElement, so record which radio gets focus() last.
+    let focused: string | undefined;
+    for (const r of document.querySelectorAll<HTMLInputElement>("input[name=theme]")) r.focus = () => void (focused = r.value);
+    btn.dispatchEvent(ev("click"));
+    expect(focused).toBe("sky");
+  });
+
+  it("returns focus on Esc: cancel event, then the native default close", () => {
     const { dlg, btn, ev } = setup();
     let focused = 0;
     btn.focus = () => void focused++;
     btn.dispatchEvent(ev("click"));
-    dlg.close();
+    const cancel = ev("cancel");
+    dlg.dispatchEvent(cancel);
+    if (!cancel.defaultPrevented) dlg.close(); // what the browser does after an unprevented cancel
+    expect(dlg.hasAttribute("open")).toBe(false);
     expect(focused).toBe(1);
   });
 

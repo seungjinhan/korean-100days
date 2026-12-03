@@ -9,8 +9,14 @@ export function initThemePicker(root: Document): void {
 
   btn.addEventListener("click", () => {
     const current = loadTheme();
-    for (const r of dlg.querySelectorAll<HTMLInputElement>('input[name="theme"]')) r.checked = r.value === current;
+    let selected: HTMLInputElement | undefined;
+    for (const r of dlg.querySelectorAll<HTMLInputElement>('input[name="theme"]')) {
+      r.checked = r.value === current;
+      if (r.checked) selected = r;
+    }
     dlg.showModal();
+    // showModal focuses the first radio; start on the checked one so Space/arrows act from the current theme.
+    selected?.focus();
   });
 
   dlg.addEventListener("change", (e) => {
