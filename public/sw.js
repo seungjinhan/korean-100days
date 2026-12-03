@@ -66,6 +66,10 @@ function isImmutable(p, scopePath) {
 function isStatic(p, scopePath) {
   return isImmutable(p, scopePath) || p === `${scopePath}manifest.webmanifest`;
 }
+/** The admin page (Firebase sign-in, live data) is left to the network: never cached, no offline fallback. */
+function isBypassed(p, scopePath) {
+  return p.startsWith(`${scopePath}admin/`);
+}
 /** Same-origin, in-scope URLs that the routing rules would cache (page HTML or a static asset). */
 function isCacheable(href, origin, scopePath) {
   let u;
@@ -74,14 +78,19 @@ function isCacheable(href, origin, scopePath) {
   } catch {
     return false;
   }
-  return u.origin === origin && u.pathname.startsWith(scopePath) && (u.pathname.endsWith("/") || isStatic(u.pathname, scopePath));
+  return (
+    u.origin === origin &&
+    u.pathname.startsWith(scopePath) &&
+    !isBypassed(u.pathname, scopePath) &&
+    (u.pathname.endsWith("/") || isStatic(u.pathname, scopePath))
+  );
 }
 
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin || !url.pathname.startsWith(SCOPE_PATH)) return;
+  if (url.origin !== self.location.origin || !url.pathname.startsWith(SCOPE_PATH) || isBypassed(url.pathname, SCOPE_PATH)) return;
   if (req.mode === "navigate") event.respondWith(networkFirst(event));
   else if (isStatic(url.pathname, SCOPE_PATH)) event.respondWith(cacheFirst(event));
 });

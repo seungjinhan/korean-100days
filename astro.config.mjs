@@ -9,5 +9,5 @@ export default defineConfig({
   base: BASE,
   trailingSlash: "always",
   output: "static",
-  integrations: [sitemap(), pwa()],
+  integrations: [sitemap({ filter: (page) => !page.includes("/admin/") }), pwa()],
 });

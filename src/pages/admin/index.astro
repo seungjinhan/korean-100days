@@ -1,0 +1,338 @@
+---
+// Admin (Korean only, not linked from navigation, noindex). Reached by 5 taps on the footer copyright.
+// Patterns: social-sign-in, permission-denied, tabs, list, textarea, inline-validation, unsaved-changes,
+// toast, confirmation-dialog. The Firebase SDK is loaded only here (src/scripts/admin.ts, dynamic imports).
+// No Base layout: no service worker registration, no offline fallback, no learner navigation.
+import "../../styles/global.css";
+import { LANGS, nativeName } from "../../i18n/langs";
+import { BODY_MAX, TITLE_MAX } from "../../lib/admin-form";
+import { CATEGORIES } from "../../lib/board";
+
+const BASE = import.meta.env.BASE_URL;
+const CAT_KO: Record<(typeof CATEGORIES)[number], string> = {
+  conversation: "회화", grammar: "문법", pronunciation: "발음", culture: "문화", notice: "공지",
+};
+const LANG_KO: Record<string, string> = {
+  en: "영어", vi: "베트남어", ja: "일본어", "zh-hant": "중국어 번체", "zh-hans": "중국어 간체", th: "태국어", es: "스페인어", id: "인도네시아어",
+};
+---
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>관리자 · Korean 100 Days</title>
+    <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <main id="main" class="container admin" data-lang-labels={JSON.stringify(LANG_KO)} data-cat-labels={JSON.stringify(CAT_KO)}>
+      <h1>관리자</h1>
+      <p role="status" data-boot>로그인 상태를 확인하는 중…</p>
+
+      <section data-view="signin" hidden>
+        <p>영상·정보 게시판을 관리하려면 관리자 Google 계정으로 로그인하세요.</p>
+        <button type="button" class="btn" data-signin>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle><path d="M12 12h8"></path>
+          </svg>
+          Google로 로그인
+        </button>
+        <p class="admin-msg" role="status" data-signin-msg></p>
+      </section>
+
+      <section data-view="denied" hidden>
+        <h2>권한이 없어요</h2>
+        <p>이 계정은 관리자 계정이 아니어서 로그아웃했어요. 다른 계정으로 로그인하려면 아래 버튼을 누르세요.</p>
+        <dl class="account">
+          <dt>이메일</dt>
+          <dd data-denied-email></dd>
+          <dt>UID</dt>
+          <dd><code class="uid" data-denied-uid></code></dd>
+        </dl>
+        <button type="button" class="btn" data-signin>다른 계정으로 로그인</button>
+      </section>
+
+      <section data-view="admin" hidden>
+        <div class="admin-bar">
+          <span class="muted" data-admin-email></span>
+          <button type="button" class="btn btn--quiet" data-signout>로그아웃</button>
+        </div>
+
+        <div data-lists>
+          <div class="tabs" role="tablist" aria-label="게시판">
+            <button type="button" role="tab" id="tab-videos" aria-controls="board-panel" aria-selected="true" data-kind="videos">영상</button>
+            <button type="button" role="tab" id="tab-posts" aria-controls="board-panel" aria-selected="false" tabindex="-1" data-kind="posts">정보</button>
+          </div>
+          <div class="panel" role="tabpanel" id="board-panel" aria-labelledby="tab-videos" tabindex="0">
+            <button type="button" class="btn" data-new>새 글 쓰기</button>
+            <p class="admin-msg" role="status" data-list-msg></p>
+            <button type="button" class="btn btn--quiet" data-list-retry hidden>다시 시도</button>
+            <ul class="admin-list" data-admin-list></ul>
+          </div>
+        </div>
+
+        <form class="editor" data-editor novalidate hidden>
+          <h2 data-editor-title tabindex="-1"></h2>
+
+          <div class="field">
+            <label for="f-title">제목 (필수)</label>
+            <input id="f-title" name="title" type="text" maxlength={TITLE_MAX} required aria-describedby="f-title-hint f-title-err" />
+            <p class="hint" id="f-title-hint">{TITLE_MAX}자 이내</p>
+            <p class="err" id="f-title-err" aria-live="polite"></p>
+          </div>
+
+          <div class="field" data-video-only>
+            <label for="f-youtubeUrl">유튜브 링크 (필수)</label>
+            <input id="f-youtubeUrl" name="youtubeUrl" type="url" inputmode="url" autocomplete="off" aria-describedby="f-youtubeUrl-hint f-youtubeUrl-err" />
+            <p class="hint" id="f-youtubeUrl-hint">예: https://youtu.be/dQw4w9WgXcQ 또는 https://www.youtube.com/watch?v=dQw4w9WgXcQ</p>
+            <p class="err" id="f-youtubeUrl-err" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-body" data-body-label>내용</label>
+            <textarea id="f-body" name="body" rows="8" maxlength={BODY_MAX} aria-describedby="f-body-count f-body-err"></textarea>
+            <p class="hint counter" id="f-body-count" data-max={BODY_MAX}></p>
+            <p class="err" id="f-body-err" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-category">분류 (필수)</label>
+            <select id="f-category" name="category" required aria-describedby="f-category-hint f-category-err">
+              <option value="">분류를 고르세요</option>
+              {CATEGORIES.map((c) => <option value={c}>{CAT_KO[c]}</option>)}
+            </select>
+            <p class="hint" id="f-category-hint">영상·정보 게시판이 같은 분류를 써요. 학습자는 이 분류로 글을 걸러 봐요.</p>
+            <p class="err" id="f-category-err" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-lang">보여 줄 언어</label>
+            <select id="f-lang" name="lang" aria-describedby="f-lang-hint f-lang-err">
+              <option value="all">전체 (모든 언어)</option>
+              {LANGS.map((l) => <option value={l}>{`${LANG_KO[l]} (${nativeName(l)})`}</option>)}
+            </select>
+            <p class="hint" id="f-lang-hint">선택한 언어 사용자에게만 보여요. 전체는 모두에게 보여요.</p>
+            <p class="err" id="f-lang-err" aria-live="polite"></p>
+          </div>
+
+          <p class="admin-msg err" role="alert" data-form-msg></p>
+          <div class="editor__actions">
+            <button type="submit" class="btn" data-save>저장</button>
+            <button type="button" class="btn btn--quiet" data-cancel>목록으로</button>
+          </div>
+        </form>
+      </section>
+
+      <dialog class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dlg-title" aria-describedby="dlg-body" data-dialog>
+        <h2 id="dlg-title"></h2>
+        <p id="dlg-body"></p>
+        <div class="dialog__actions">
+          <button type="button" class="btn btn--quiet" data-dlg-cancel></button>
+          <button type="button" class="btn btn--danger" data-dlg-ok></button>
+        </div>
+      </dialog>
+
+      <div class="toasts" aria-live="polite" data-toasts></div>
+    </main>
+
+    <script>
+      import "../../scripts/admin";
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  .admin {
+    padding-block: var(--space-6);
+  }
+  .admin [hidden] {
+    display: none !important;
+  }
+  .admin-msg:empty {
+    display: none;
+  }
+  .admin-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-5);
+  }
+  .account {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-2) var(--space-4);
+    margin: 0 0 var(--space-5);
+  }
+  .account dt {
+    font-weight: 700;
+  }
+  .account dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  .uid {
+    user-select: all;
+    font-size: var(--step-0);
+  }
+  .tabs {
+    display: flex;
+    gap: var(--space-2);
+    border-bottom: 1px solid var(--color-line);
+    margin-bottom: var(--space-4);
+  }
+  [role="tab"] {
+    min-height: var(--tap);
+    min-width: 5rem;
+    padding: var(--space-2) var(--space-4);
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: var(--color-muted);
+    font: inherit;
+    cursor: pointer;
+  }
+  [role="tab"][aria-selected="true"] {
+    border-bottom-color: var(--color-accent);
+    color: var(--color-ink);
+    font-weight: 700;
+  }
+  .admin-list {
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .admin-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .admin-row__main {
+    flex: 1 1 14rem;
+    display: grid;
+    gap: var(--space-1);
+  }
+  .admin-row__title {
+    font-weight: 700;
+  }
+  .admin-row__meta {
+    color: var(--color-muted);
+    font-size: var(--step--1);
+  }
+  .admin-row__actions {
+    display: flex;
+    gap: var(--space-2);
+  }
+  .field {
+    display: grid;
+    gap: var(--space-1);
+    margin-bottom: var(--space-5);
+  }
+  .field label {
+    font-weight: 700;
+  }
+  .field input,
+  .field textarea,
+  .field select {
+    width: 100%;
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-3);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font: inherit;
+  }
+  .field textarea {
+    resize: none;
+    field-sizing: content;
+    min-height: 10rem;
+    max-height: 60vh;
+  }
+  .field [aria-invalid="true"] {
+    border-color: #c62828;
+  }
+  .hint {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: var(--step--1);
+  }
+  .counter--warn {
+    color: var(--color-ink);
+    font-weight: 700;
+  }
+  .err {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-1);
+    margin: 0;
+    color: #b71c1c;
+    font-weight: 700;
+  }
+  .err:empty {
+    display: none;
+  }
+  .err svg {
+    flex: none;
+    margin-top: 0.2em;
+  }
+  @media (prefers-color-scheme: dark) {
+    .err {
+      color: #ff8a80;
+    }
+    .field [aria-invalid="true"] {
+      border-color: #ff8a80;
+    }
+  }
+  .editor__actions,
+  .dialog__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+  .btn--danger {
+    border-color: #b71c1c;
+    background: #b71c1c;
+    color: #fff;
+  }
+  .btn[aria-busy="true"],
+  .btn[aria-disabled="true"] {
+    opacity: 0.6;
+    cursor: progress;
+  }
+  .dialog {
+    max-width: min(28rem, calc(100vw - 2rem));
+    padding: var(--space-5);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+  .dialog::backdrop {
+    background: rgb(0 0 0 / 0.5);
+  }
+  .toasts {
+    position: fixed;
+    inset: auto 0 calc(var(--space-4) + env(safe-area-inset-bottom)) 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    pointer-events: none;
+  }
+  .toast {
+    pointer-events: auto;
+    margin: 0;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius);
+    background: var(--color-ink);
+    color: var(--color-bg);
+    font-weight: 700;
+  }
+</style>

@@ -44,3 +44,15 @@ describe("sw isCacheable (CACHE_URLS filter)", () => {
     expect(ctx.isCacheable("not a url", O, S)).toBe(false);
   });
 });
+
+describe("sw isBypassed (admin is never served or cached by the worker)", () => {
+  it("bypasses /admin/ only", () => {
+    expect(ctx.isBypassed(`${S}admin/`, S)).toBe(true);
+    expect(ctx.isBypassed(`${S}admin/index.html`, S)).toBe(true);
+    expect(ctx.isBypassed(`${S}en/info/`, S)).toBe(false);
+    expect(ctx.isBypassed(`${S}administrator/`, S)).toBe(false);
+  });
+  it("CACHE_URLS never caches the admin page", () => {
+    expect(ctx.isCacheable(`${O}${S}admin/`, O, S)).toBe(false);
+  });
+});
