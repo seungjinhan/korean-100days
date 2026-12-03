@@ -140,26 +140,43 @@ describe("play", () => {
     expect(Date.now() - start).toBeLessThan(200);
   });
 
-  it("settles tts by a length-based watchdog when onend never fires", async () => {
-    vi.useFakeTimers();
-    const { synth, spoken } = fakeSynth([KO], undefined, true);
-    const { Audio, urls } = fakeAudio("ok");
-    let result: string | undefined;
-    void play("네네", URL, { speechSynthesis: synth, Utterance: FakeUtterance, Audio }).then((r) => (result = r));
-    await vi.advanceTimersByTimeAsync(1500 + 250 * 2 - 10);
-    expect(spoken).toHaveLength(1);
-    expect(result).toBeUndefined();
-    await vi.advanceTimersByTimeAsync(20);
-    expect(result).toBe("tts");
-    expect(urls).toHaveLength(0);
-  });
+  it.each([["slow", 0.6], ["normal", 0.8], ["fast", 1.0]] as const)(
+    "settles tts by a length- and rate-based watchdog when onend never fires (%s)",
+    async (speed, rate) => {
+      vi.useFakeTimers();
+      const { synth, spoken } = fakeSynth([KO], undefined, true);
+      const { Audio, urls } = fakeAudio("ok");
+      let result: string | undefined;
+      void play("네네", URL, { speechSynthesis: synth, Utterance: FakeUtterance, Audio, speed }).then((r) => (result = r));
+      // Tuned at rate 0.9; a slower rate gets proportionally longer.
+      const ms = (1500 + 250 * 2) * (0.9 / rate);
+      await vi.advanceTimersByTimeAsync(ms - 10);
+      expect(spoken).toHaveLength(1);
+      expect(result).toBeUndefined();
+      await vi.advanceTimersByTimeAsync(20);
+      expect(result).toBe("tts");
+      expect(urls).toHaveLength(0);
+    },
+  );
 
-  it("caps the watchdog at 15 s", async () => {
+  it("does not cut off a long line at the slow rate before the old 15 s cap", async () => {
     vi.useFakeTimers();
     const { synth } = fakeSynth([KO], undefined, true);
     let result: string | undefined;
-    void play("가".repeat(200), URL, { speechSynthesis: synth, Utterance: FakeUtterance }).then((r) => (result = r));
-    await vi.advanceTimersByTimeAsync(14_990);
+    // 40 chars: 11.5 s at the 0.9 baseline, 17.25 s at slow (0.6).
+    void play("가".repeat(40), URL, { speechSynthesis: synth, Utterance: FakeUtterance, speed: "slow" }).then((r) => (result = r));
+    await vi.advanceTimersByTimeAsync(17_240);
+    expect(result).toBeUndefined();
+    await vi.advanceTimersByTimeAsync(20);
+    expect(result).toBe("tts");
+  });
+
+  it("caps the watchdog at 25 s", async () => {
+    vi.useFakeTimers();
+    const { synth } = fakeSynth([KO], undefined, true);
+    let result: string | undefined;
+    void play("가".repeat(200), URL, { speechSynthesis: synth, Utterance: FakeUtterance, speed: "slow" }).then((r) => (result = r));
+    await vi.advanceTimersByTimeAsync(24_990);
     expect(result).toBeUndefined();
     await vi.advanceTimersByTimeAsync(20);
     expect(result).toBe("tts");

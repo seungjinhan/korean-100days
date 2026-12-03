@@ -100,7 +100,8 @@ function playFile(url: string, Audio: SpeechEnv["Audio"], speed: Speed): Promise
 
 // Strong reference to the utterance being spoken: Chrome can garbage-collect it and never fire onend.
 let speaking: UtteranceLike | null = null;
-const watchdogMs = (text: string) => Math.min(1500 + 250 * text.length, 15000);
+// Tuned at rate 0.9; slower rates take proportionally longer, so scale by 0.9 / rate.
+const watchdogMs = (text: string, rate: number) => Math.min((1500 + 250 * text.length) * (0.9 / rate), 25000);
 
 function speak(synth: SynthLike, Utterance: NonNullable<SpeechEnv["Utterance"]>, voice: VoiceLike, text: string, rate: number) {
   return new Promise<boolean>((resolve) => {
@@ -117,7 +118,7 @@ function speak(synth: SynthLike, Utterance: NonNullable<SpeechEnv["Utterance"]>,
     // Being cut off by the next line is not a failure; anything else falls back to the file.
     u.onerror = (e) => settle(e?.error === "interrupted" || e?.error === "canceled");
     // If neither event ever fires (a known Chrome quirk), settle anyway so callers never hang.
-    const watchdog = setTimeout(() => settle(true), watchdogMs(text));
+    const watchdog = setTimeout(() => settle(true), watchdogMs(text, rate));
     synth.cancel();
     speaking = u;
     synth.speak(u);
