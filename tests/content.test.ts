@@ -4,7 +4,7 @@ import { isAbsolute, join, resolve } from "node:path";
 import { LANGS, type Lang } from "../src/i18n/langs";
 import { LessonKo, LessonT, UnitTestKo, UnitTestT, type QuizItemKo } from "../src/content/schema";
 import { audioFileName, koreanTexts } from "../src/lib/audio-name";
-import { listLessonDays, listTestUnits } from "../src/lib/content";
+import { listLessonDays, listTestUnits, loadCurriculum } from "../src/lib/content";
 
 const cwd = process.cwd();
 const env = process.env.CONTENT_ROOT;
@@ -84,4 +84,24 @@ describe("unit tests", () => {
       }
     });
   }
+});
+
+// curriculum.json always lives in src/content (loadCurriculum ignores CONTENT_ROOT).
+describe("curriculum", () => {
+  const c = loadCurriculum();
+  const allLangs = (title: Record<string, string>, where: string) => {
+    for (const lang of LANGS) expect(title[lang]?.trim(), `${where} ${lang}`).toBeTruthy();
+  };
+  it("has units 1..10 with titles in all languages", () => {
+    expect(c.units.map((u) => u.unit)).toEqual(Array.from({ length: 10 }, (_, i) => i + 1));
+    for (const u of c.units) allLangs(u.title, `unit ${u.unit}`);
+  });
+  it("has days 1..100 in the right unit with titles in all languages", () => {
+    expect(c.days.map((d) => d.day)).toEqual(Array.from({ length: 100 }, (_, i) => i + 1));
+    for (const d of c.days) {
+      expect(d.unit, `day ${d.day} unit`).toBe(Math.ceil(d.day / 10));
+      expect(d.ko.trim(), `day ${d.day} ko`).toBeTruthy();
+      allLangs(d.title, `day ${d.day}`);
+    }
+  });
 });

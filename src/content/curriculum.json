@@ -1,0 +1,1636 @@
+{
+  "units": [
+    {
+      "unit": 1,
+      "title": {
+        "en": "Hangul and First Greetings",
+        "vi": "Hangul và lời chào đầu tiên",
+        "ja": "ハングルと初めてのあいさつ",
+        "zh-hant": "韓文字母與初次問候",
+        "zh-hans": "韩文字母与初次问候",
+        "th": "อักษรฮันกึลและการทักทายครั้งแรก",
+        "es": "El hangul y los primeros saludos",
+        "id": "Hangul dan salam pertama"
+      }
+    },
+    {
+      "unit": 2,
+      "title": {
+        "en": "My Day",
+        "vi": "Một ngày của tôi",
+        "ja": "わたしの一日",
+        "zh-hant": "我的一天",
+        "zh-hans": "我的一天",
+        "th": "หนึ่งวันของฉัน",
+        "es": "Mi día",
+        "id": "Hari-hariku"
+      }
+    },
+    {
+      "unit": 3,
+      "title": {
+        "en": "Restaurants and Shopping",
+        "vi": "Nhà hàng và mua sắm",
+        "ja": "レストランと買い物",
+        "zh-hant": "餐廳與購物",
+        "zh-hans": "餐厅与购物",
+        "th": "ร้านอาหารและการช้อปปิ้ง",
+        "es": "Restaurantes y compras",
+        "id": "Restoran dan belanja"
+      }
+    },
+    {
+      "unit": 4,
+      "title": {
+        "en": "Directions and Transportation",
+        "vi": "Đường đi và giao thông",
+        "ja": "道と交通",
+        "zh-hant": "問路與交通",
+        "zh-hans": "问路与交通",
+        "th": "เส้นทางและการเดินทาง",
+        "es": "Direcciones y transporte",
+        "id": "Arah jalan dan transportasi"
+      }
+    },
+    {
+      "unit": 5,
+      "title": {
+        "en": "Plans and Appointments",
+        "vi": "Hẹn gặp và kế hoạch",
+        "ja": "約束と計画",
+        "zh-hant": "約定與計畫",
+        "zh-hans": "约定与计划",
+        "th": "นัดหมายและแผนการ",
+        "es": "Citas y planes",
+        "id": "Janji dan rencana"
+      }
+    },
+    {
+      "unit": 6,
+      "title": {
+        "en": "Honorifics and Relationships",
+        "vi": "Kính ngữ và các mối quan hệ",
+        "ja": "敬語と人間関係",
+        "zh-hant": "敬語與人際關係",
+        "zh-hans": "敬语与人际关系",
+        "th": "ภาษาสุภาพและความสัมพันธ์",
+        "es": "Lenguaje honorífico y relaciones",
+        "id": "Bahasa hormat dan hubungan"
+      }
+    },
+    {
+      "unit": 7,
+      "title": {
+        "en": "Feelings and Thoughts",
+        "vi": "Cảm xúc và suy nghĩ",
+        "ja": "気持ちと考え",
+        "zh-hant": "情感與想法",
+        "zh-hans": "情感与想法",
+        "th": "ความรู้สึกและความคิด",
+        "es": "Emociones y pensamientos",
+        "id": "Perasaan dan pikiran"
+      }
+    },
+    {
+      "unit": 8,
+      "title": {
+        "en": "Korean for Daily Life",
+        "vi": "Tiếng Hàn trong đời sống",
+        "ja": "暮らしの韓国語",
+        "zh-hant": "生活韓語",
+        "zh-hans": "生活韩语",
+        "th": "ภาษาเกาหลีในชีวิตประจำวัน",
+        "es": "Coreano para la vida diaria",
+        "id": "Bahasa Korea sehari-hari"
+      }
+    },
+    {
+      "unit": 9,
+      "title": {
+        "en": "Korean in Dramas and K-Culture",
+        "vi": "Tiếng Hàn qua phim và văn hóa Hàn",
+        "ja": "ドラマとKカルチャーの韓国語",
+        "zh-hant": "韓劇與韓流文化中的韓語",
+        "zh-hans": "韩剧与韩流文化中的韩语",
+        "th": "ภาษาเกาหลีในซีรีส์และวัฒนธรรมเกาหลี",
+        "es": "El coreano en los dramas y la cultura K",
+        "id": "Bahasa Korea dalam drama dan budaya K"
+      }
+    },
+    {
+      "unit": 10,
+      "title": {
+        "en": "Real-World Conversation",
+        "vi": "Hội thoại thực tế",
+        "ja": "実践会話",
+        "zh-hant": "實用會話",
+        "zh-hans": "实用会话",
+        "th": "บทสนทนาใช้จริง",
+        "es": "Conversación práctica",
+        "id": "Percakapan praktis"
+      }
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "unit": 1,
+      "ko": "안녕하세요?",
+      "title": {
+        "en": "Greeting someone for the first time",
+        "vi": "Chào hỏi khi mới gặp",
+        "ja": "初対面のあいさつ",
+        "zh-hant": "初次見面打招呼",
+        "zh-hans": "初次见面打招呼",
+        "th": "ทักทายเมื่อพบกันครั้งแรก",
+        "es": "Saludar al conocer a alguien",
+        "id": "Menyapa saat pertama bertemu"
+      }
+    },
+    {
+      "day": 2,
+      "unit": 1,
+      "ko": "감사합니다. / 죄송합니다.",
+      "title": {
+        "en": "Saying thank you and sorry",
+        "vi": "Cảm ơn và xin lỗi",
+        "ja": "お礼とおわび",
+        "zh-hant": "表達感謝與道歉",
+        "zh-hans": "表达感谢与道歉",
+        "th": "การขอบคุณและขอโทษ",
+        "es": "Dar las gracias y pedir perdón",
+        "id": "Berterima kasih dan meminta maaf"
+      }
+    },
+    {
+      "day": 3,
+      "unit": 1,
+      "ko": "네. / 아니요.",
+      "title": {
+        "en": "Answering yes or no",
+        "vi": "Trả lời có hoặc không",
+        "ja": "「はい」「いいえ」で答える",
+        "zh-hant": "回答「是」或「不是」",
+        "zh-hans": "回答“是”或“不是”",
+        "th": "ตอบว่าใช่หรือไม่ใช่",
+        "es": "Responder sí o no",
+        "id": "Menjawab ya atau tidak"
+      }
+    },
+    {
+      "day": 4,
+      "unit": 1,
+      "ko": "이름이 뭐예요?",
+      "title": {
+        "en": "Asking someone's name",
+        "vi": "Hỏi tên",
+        "ja": "名前を聞く",
+        "zh-hant": "詢問名字",
+        "zh-hans": "询问名字",
+        "th": "ถามชื่อ",
+        "es": "Preguntar el nombre",
+        "id": "Menanyakan nama"
+      }
+    },
+    {
+      "day": 5,
+      "unit": 1,
+      "ko": "만나서 반갑습니다.",
+      "title": {
+        "en": "Nice to meet you",
+        "vi": "Rất vui được gặp bạn",
+        "ja": "会えてうれしいです",
+        "zh-hant": "很高興認識你",
+        "zh-hans": "很高兴认识你",
+        "th": "ยินดีที่ได้รู้จัก",
+        "es": "Mucho gusto",
+        "id": "Senang bertemu denganmu"
+      }
+    },
+    {
+      "day": 6,
+      "unit": 1,
+      "ko": "저는 베트남 사람이에요.",
+      "title": {
+        "en": "Saying where you're from",
+        "vi": "Nói về quốc tịch",
+        "ja": "国籍を言う",
+        "zh-hant": "說出自己的國籍",
+        "zh-hans": "说出自己的国籍",
+        "th": "บอกสัญชาติ",
+        "es": "Decir tu nacionalidad",
+        "id": "Menyebutkan asal negara"
+      }
+    },
+    {
+      "day": 7,
+      "unit": 1,
+      "ko": "안녕히 가세요. / 안녕히 계세요.",
+      "title": {
+        "en": "Saying goodbye",
+        "vi": "Chào tạm biệt",
+        "ja": "別れのあいさつ",
+        "zh-hant": "道別",
+        "zh-hans": "道别",
+        "th": "การบอกลา",
+        "es": "Despedirse",
+        "id": "Berpamitan"
+      }
+    },
+    {
+      "day": 8,
+      "unit": 1,
+      "ko": "저는 학생이에요.",
+      "title": {
+        "en": "Introducing yourself",
+        "vi": "Giới thiệu bản thân",
+        "ja": "自己紹介",
+        "zh-hant": "自我介紹",
+        "zh-hans": "自我介绍",
+        "th": "แนะนำตัว",
+        "es": "Presentarse",
+        "id": "Memperkenalkan diri"
+      }
+    },
+    {
+      "day": 9,
+      "unit": 1,
+      "ko": "이거 뭐예요?",
+      "title": {
+        "en": "Asking what something is",
+        "vi": "Hỏi đây là cái gì",
+        "ja": "「これは何？」と聞く",
+        "zh-hant": "詢問這是什麼",
+        "zh-hans": "询问这是什么",
+        "th": "ถามว่าสิ่งนี้คืออะไร",
+        "es": "Preguntar qué es algo",
+        "id": "Menanyakan nama benda"
+      }
+    },
+    {
+      "day": 10,
+      "unit": 1,
+      "ko": "첫 만남",
+      "title": {
+        "en": "Wrap-up: Meeting someone new",
+        "vi": "Tổng hợp: Lần đầu gặp mặt",
+        "ja": "まとめ：初めての出会い",
+        "zh-hant": "綜合：初次見面",
+        "zh-hans": "综合：初次见面",
+        "th": "สรุป: การพบกันครั้งแรก",
+        "es": "Repaso: Un primer encuentro",
+        "id": "Rangkuman: Pertemuan pertama"
+      }
+    },
+    {
+      "day": 11,
+      "unit": 2,
+      "ko": "이건 제 가방이에요.",
+      "title": {
+        "en": "My things",
+        "vi": "Đồ của tôi",
+        "ja": "自分の持ち物",
+        "zh-hant": "我的東西",
+        "zh-hans": "我的东西",
+        "th": "ของของฉัน",
+        "es": "Mis cosas",
+        "id": "Barang milikku"
+      }
+    },
+    {
+      "day": 12,
+      "unit": 2,
+      "ko": "시간 있어요?",
+      "title": {
+        "en": "Asking if someone is free",
+        "vi": "Hỏi có rảnh không",
+        "ja": "時間があるか聞く",
+        "zh-hant": "問對方有沒有空",
+        "zh-hans": "问对方有没有空",
+        "th": "ถามว่าว่างไหม",
+        "es": "Preguntar si alguien tiene tiempo",
+        "id": "Menanyakan apakah ada waktu"
+      }
+    },
+    {
+      "day": 13,
+      "unit": 2,
+      "ko": "전화번호가 뭐예요?",
+      "title": {
+        "en": "Phone numbers",
+        "vi": "Số điện thoại",
+        "ja": "電話番号",
+        "zh-hant": "電話號碼",
+        "zh-hans": "电话号码",
+        "th": "เบอร์โทรศัพท์",
+        "es": "Números de teléfono",
+        "id": "Nomor telepon"
+      }
+    },
+    {
+      "day": 14,
+      "unit": 2,
+      "ko": "몇 개 있어요?",
+      "title": {
+        "en": "Counting things",
+        "vi": "Đếm số lượng",
+        "ja": "数を数える",
+        "zh-hant": "數東西",
+        "zh-hans": "数东西",
+        "th": "การนับจำนวน",
+        "es": "Contar cosas",
+        "id": "Menghitung barang"
+      }
+    },
+    {
+      "day": 15,
+      "unit": 2,
+      "ko": "지금 몇 시예요?",
+      "title": {
+        "en": "Telling the time",
+        "vi": "Hỏi giờ",
+        "ja": "時刻を言う",
+        "zh-hant": "說時間",
+        "zh-hans": "说时间",
+        "th": "บอกเวลา",
+        "es": "Decir la hora",
+        "id": "Menyebutkan jam"
+      }
+    },
+    {
+      "day": 16,
+      "unit": 2,
+      "ko": "생일이 언제예요?",
+      "title": {
+        "en": "Dates and birthdays",
+        "vi": "Ngày tháng và sinh nhật",
+        "ja": "日付と誕生日",
+        "zh-hant": "日期與生日",
+        "zh-hans": "日期与生日",
+        "th": "วันที่และวันเกิด",
+        "es": "Fechas y cumpleaños",
+        "id": "Tanggal dan ulang tahun"
+      }
+    },
+    {
+      "day": 17,
+      "unit": 2,
+      "ko": "뭐 해요?",
+      "title": {
+        "en": "What you're doing now",
+        "vi": "Việc đang làm",
+        "ja": "今していること",
+        "zh-hant": "現在在做什麼",
+        "zh-hans": "现在在做什么",
+        "th": "สิ่งที่ทำอยู่ตอนนี้",
+        "es": "Lo que haces ahora",
+        "id": "Kegiatan saat ini"
+      }
+    },
+    {
+      "day": 18,
+      "unit": 2,
+      "ko": "커피를 마셔요.",
+      "title": {
+        "en": "Eating and drinking",
+        "vi": "Ăn và uống",
+        "ja": "食べる・飲む",
+        "zh-hant": "吃與喝",
+        "zh-hans": "吃与喝",
+        "th": "การกินและการดื่ม",
+        "es": "Comer y beber",
+        "id": "Makan dan minum"
+      }
+    },
+    {
+      "day": 19,
+      "unit": 2,
+      "ko": "어디에 가요?",
+      "title": {
+        "en": "Where you're going",
+        "vi": "Đi đâu",
+        "ja": "行き先",
+        "zh-hant": "要去的地方",
+        "zh-hans": "要去的地方",
+        "th": "สถานที่ที่จะไป",
+        "es": "Adónde vas",
+        "id": "Tempat tujuan"
+      }
+    },
+    {
+      "day": 20,
+      "unit": 2,
+      "ko": "나의 하루",
+      "title": {
+        "en": "Wrap-up: My day",
+        "vi": "Tổng hợp: Một ngày của tôi",
+        "ja": "まとめ：わたしの一日",
+        "zh-hant": "綜合：我的一天",
+        "zh-hans": "综合：我的一天",
+        "th": "สรุป: หนึ่งวันของฉัน",
+        "es": "Repaso: Mi día",
+        "id": "Rangkuman: Hari-hariku"
+      }
+    },
+    {
+      "day": 21,
+      "unit": 3,
+      "ko": "물 좀 주세요.",
+      "title": {
+        "en": "Asking for things at a restaurant",
+        "vi": "Yêu cầu ở nhà hàng",
+        "ja": "レストランで頼む",
+        "zh-hant": "在餐廳請店員幫忙",
+        "zh-hans": "在餐厅请店员帮忙",
+        "th": "ขอสิ่งต่าง ๆ ในร้านอาหาร",
+        "es": "Pedir cosas en un restaurante",
+        "id": "Meminta sesuatu di restoran"
+      }
+    },
+    {
+      "day": 22,
+      "unit": 3,
+      "ko": "비빔밥 먹고 싶어요.",
+      "title": {
+        "en": "Choosing from the menu",
+        "vi": "Chọn món",
+        "ja": "メニューを選ぶ",
+        "zh-hant": "點菜",
+        "zh-hans": "点菜",
+        "th": "เลือกเมนู",
+        "es": "Elegir del menú",
+        "id": "Memilih menu"
+      }
+    },
+    {
+      "day": 23,
+      "unit": 3,
+      "ko": "이거 얼마예요?",
+      "title": {
+        "en": "Asking the price",
+        "vi": "Hỏi giá",
+        "ja": "値段を聞く",
+        "zh-hant": "詢問價格",
+        "zh-hans": "询问价格",
+        "th": "ถามราคา",
+        "es": "Preguntar el precio",
+        "id": "Menanyakan harga"
+      }
+    },
+    {
+      "day": 24,
+      "unit": 3,
+      "ko": "매운 거 못 먹어요.",
+      "title": {
+        "en": "Foods you can't eat",
+        "vi": "Món không ăn được",
+        "ja": "食べられないもの",
+        "zh-hant": "不能吃的食物",
+        "zh-hans": "不能吃的食物",
+        "th": "อาหารที่กินไม่ได้",
+        "es": "Comidas que no puedes comer",
+        "id": "Makanan yang tidak bisa dimakan"
+      }
+    },
+    {
+      "day": 25,
+      "unit": 3,
+      "ko": "여기 앉으세요.",
+      "title": {
+        "en": "Being shown to a seat",
+        "vi": "Được dẫn tới chỗ ngồi",
+        "ja": "席に案内される",
+        "zh-hant": "帶位",
+        "zh-hans": "带位",
+        "th": "การพาไปที่นั่ง",
+        "es": "Indicar dónde sentarse",
+        "id": "Diantar ke tempat duduk"
+      }
+    },
+    {
+      "day": 26,
+      "unit": 3,
+      "ko": "두 명이에요.",
+      "title": {
+        "en": "Number of people and items",
+        "vi": "Số người và số lượng",
+        "ja": "人数と数量",
+        "zh-hant": "人數與數量",
+        "zh-hans": "人数与数量",
+        "th": "จำนวนคนและจำนวนสิ่งของ",
+        "es": "Número de personas y cantidades",
+        "id": "Jumlah orang dan barang"
+      }
+    },
+    {
+      "day": 27,
+      "unit": 3,
+      "ko": "시장에서 사요.",
+      "title": {
+        "en": "At the market",
+        "vi": "Ở chợ",
+        "ja": "市場で",
+        "zh-hant": "在市場",
+        "zh-hans": "在市场",
+        "th": "ที่ตลาด",
+        "es": "En el mercado",
+        "id": "Di pasar"
+      }
+    },
+    {
+      "day": 28,
+      "unit": 3,
+      "ko": "예쁘지만 비싸요.",
+      "title": {
+        "en": "Comparing items",
+        "vi": "So sánh đồ",
+        "ja": "品物を比べる",
+        "zh-hant": "比較商品",
+        "zh-hans": "比较商品",
+        "th": "เปรียบเทียบสินค้า",
+        "es": "Comparar productos",
+        "id": "Membandingkan barang"
+      }
+    },
+    {
+      "day": 29,
+      "unit": 3,
+      "ko": "정말 맛있어요!",
+      "title": {
+        "en": "Describing taste",
+        "vi": "Diễn tả hương vị",
+        "ja": "味の表現",
+        "zh-hant": "形容味道",
+        "zh-hans": "形容味道",
+        "th": "บอกรสชาติ",
+        "es": "Describir sabores",
+        "id": "Mengungkapkan rasa"
+      }
+    },
+    {
+      "day": 30,
+      "unit": 3,
+      "ko": "식당에서 주문하기",
+      "title": {
+        "en": "Wrap-up: Ordering at a restaurant",
+        "vi": "Tổng hợp: Gọi món ở nhà hàng",
+        "ja": "まとめ：レストランで注文する",
+        "zh-hant": "綜合：在餐廳點餐",
+        "zh-hans": "综合：在餐厅点餐",
+        "th": "สรุป: สั่งอาหารในร้าน",
+        "es": "Repaso: Pedir en un restaurante",
+        "id": "Rangkuman: Memesan di restoran"
+      }
+    },
+    {
+      "day": 31,
+      "unit": 4,
+      "ko": "화장실이 어디예요?",
+      "title": {
+        "en": "Asking where something is",
+        "vi": "Hỏi vị trí",
+        "ja": "場所を聞く",
+        "zh-hant": "詢問位置",
+        "zh-hans": "询问位置",
+        "th": "ถามว่าอยู่ที่ไหน",
+        "es": "Preguntar dónde está algo",
+        "id": "Menanyakan lokasi"
+      }
+    },
+    {
+      "day": 32,
+      "unit": 4,
+      "ko": "지하철로 가요.",
+      "title": {
+        "en": "Ways to get around",
+        "vi": "Phương tiện giao thông",
+        "ja": "交通手段",
+        "zh-hant": "交通工具",
+        "zh-hans": "交通工具",
+        "th": "ยานพาหนะ",
+        "es": "Medios de transporte",
+        "id": "Alat transportasi"
+      }
+    },
+    {
+      "day": 33,
+      "unit": 4,
+      "ko": "여기서 얼마나 걸려요?",
+      "title": {
+        "en": "How long it takes",
+        "vi": "Mất bao lâu",
+        "ja": "かかる時間",
+        "zh-hant": "需要多久",
+        "zh-hans": "需要多久",
+        "th": "ใช้เวลานานเท่าไร",
+        "es": "Cuánto se tarda",
+        "id": "Berapa lama waktunya"
+      }
+    },
+    {
+      "day": 34,
+      "unit": 4,
+      "ko": "내려서 갈아타세요.",
+      "title": {
+        "en": "Transferring",
+        "vi": "Chuyển tuyến",
+        "ja": "乗り換え",
+        "zh-hant": "轉乘",
+        "zh-hans": "换乘",
+        "th": "การต่อรถ",
+        "es": "Hacer transbordo",
+        "id": "Berganti kendaraan"
+      }
+    },
+    {
+      "day": 35,
+      "unit": 4,
+      "ko": "오른쪽으로 가면 있어요.",
+      "title": {
+        "en": "Giving directions",
+        "vi": "Chỉ đường",
+        "ja": "道案内",
+        "zh-hant": "指路",
+        "zh-hans": "指路",
+        "th": "บอกทาง",
+        "es": "Dar indicaciones",
+        "id": "Memberi petunjuk arah"
+      }
+    },
+    {
+      "day": 36,
+      "unit": 4,
+      "ko": "어제 명동에 갔어요.",
+      "title": {
+        "en": "Places you've been",
+        "vi": "Nơi đã đến",
+        "ja": "行ってきた場所",
+        "zh-hant": "去過的地方",
+        "zh-hans": "去过的地方",
+        "th": "สถานที่ที่ไปมา",
+        "es": "Lugares que visitaste",
+        "id": "Tempat yang sudah dikunjungi"
+      }
+    },
+    {
+      "day": 37,
+      "unit": 4,
+      "ko": "사진 좀 찍어 주세요.",
+      "title": {
+        "en": "Asking a favor",
+        "vi": "Nhờ giúp đỡ",
+        "ja": "お願いする",
+        "zh-hant": "請人幫忙",
+        "zh-hans": "请人帮忙",
+        "th": "ขอความช่วยเหลือ",
+        "es": "Pedir un favor",
+        "id": "Meminta tolong"
+      }
+    },
+    {
+      "day": 38,
+      "unit": 4,
+      "ko": "여기서 사진 찍지 마세요.",
+      "title": {
+        "en": "Prohibition signs",
+        "vi": "Biển cấm",
+        "ja": "禁止の表示",
+        "zh-hant": "禁止標示",
+        "zh-hans": "禁止标志",
+        "th": "ป้ายห้าม",
+        "es": "Señales de prohibición",
+        "id": "Tanda larangan"
+      }
+    },
+    {
+      "day": 39,
+      "unit": 4,
+      "ko": "다음 역에서 내려야 돼요.",
+      "title": {
+        "en": "Where to get off",
+        "vi": "Nơi xuống xe",
+        "ja": "降りる場所",
+        "zh-hant": "在哪裡下車",
+        "zh-hans": "在哪里下车",
+        "th": "ป้ายที่ต้องลง",
+        "es": "Dónde bajarse",
+        "id": "Tempat turun"
+      }
+    },
+    {
+      "day": 40,
+      "unit": 4,
+      "ko": "서울 여행하기",
+      "title": {
+        "en": "Wrap-up: Traveling around Seoul",
+        "vi": "Tổng hợp: Du lịch Seoul",
+        "ja": "まとめ：ソウルを旅する",
+        "zh-hant": "綜合：遊覽首爾",
+        "zh-hans": "综合：游览首尔",
+        "th": "สรุป: เที่ยวโซล",
+        "es": "Repaso: Viajar por Seúl",
+        "id": "Rangkuman: Jalan-jalan di Seoul"
+      }
+    },
+    {
+      "day": 41,
+      "unit": 5,
+      "ko": "주말에 뭐 할 거예요?",
+      "title": {
+        "en": "Weekend plans",
+        "vi": "Kế hoạch cuối tuần",
+        "ja": "週末の予定",
+        "zh-hant": "週末計畫",
+        "zh-hans": "周末计划",
+        "th": "แผนวันหยุดสุดสัปดาห์",
+        "es": "Planes para el fin de semana",
+        "id": "Rencana akhir pekan"
+      }
+    },
+    {
+      "day": 42,
+      "unit": 5,
+      "ko": "같이 영화 볼까요?",
+      "title": {
+        "en": "Making suggestions",
+        "vi": "Rủ rê, đề nghị",
+        "ja": "誘う",
+        "zh-hant": "提出邀約",
+        "zh-hans": "提出邀约",
+        "th": "การชักชวน",
+        "es": "Hacer propuestas",
+        "id": "Mengajak"
+      }
+    },
+    {
+      "day": 43,
+      "unit": 5,
+      "ko": "7시에 만나요.",
+      "title": {
+        "en": "Setting a time to meet",
+        "vi": "Hẹn giờ gặp",
+        "ja": "会う時間を決める",
+        "zh-hant": "約見面時間",
+        "zh-hans": "约见面时间",
+        "th": "นัดเวลาเจอกัน",
+        "es": "Fijar la hora de encuentro",
+        "id": "Menentukan waktu bertemu"
+      }
+    },
+    {
+      "day": 44,
+      "unit": 5,
+      "ko": "내일 올 수 있어요?",
+      "title": {
+        "en": "Saying what you can and can't do",
+        "vi": "Có thể hay không thể",
+        "ja": "できる・できない",
+        "zh-hant": "能不能",
+        "zh-hans": "能不能",
+        "th": "ทำได้หรือไม่ได้",
+        "es": "Poder o no poder",
+        "id": "Bisa atau tidak bisa"
+      }
+    },
+    {
+      "day": 45,
+      "unit": 5,
+      "ko": "바빠서 못 가요.",
+      "title": {
+        "en": "Giving reasons",
+        "vi": "Nói lý do",
+        "ja": "理由を言う",
+        "zh-hant": "說明理由",
+        "zh-hans": "说明理由",
+        "th": "บอกเหตุผล",
+        "es": "Dar razones",
+        "id": "Memberi alasan"
+      }
+    },
+    {
+      "day": 46,
+      "unit": 5,
+      "ko": "제가 연락할게요.",
+      "title": {
+        "en": "Making promises",
+        "vi": "Hứa hẹn",
+        "ja": "約束する",
+        "zh-hant": "答應別人",
+        "zh-hans": "答应别人",
+        "th": "การให้สัญญา",
+        "es": "Comprometerse a algo",
+        "id": "Berjanji"
+      }
+    },
+    {
+      "day": 47,
+      "unit": 5,
+      "ko": "여보세요? 저 민수예요.",
+      "title": {
+        "en": "Making a phone call",
+        "vi": "Gọi điện thoại",
+        "ja": "電話をかける",
+        "zh-hant": "打電話",
+        "zh-hans": "打电话",
+        "th": "การโทรศัพท์",
+        "es": "Hablar por teléfono",
+        "id": "Menelepon"
+      }
+    },
+    {
+      "day": 48,
+      "unit": 5,
+      "ko": "밥 먹고 영화 봐요.",
+      "title": {
+        "en": "Your plans for the day",
+        "vi": "Lịch trình trong ngày",
+        "ja": "一日の予定",
+        "zh-hant": "一天的行程",
+        "zh-hans": "一天的行程",
+        "th": "ตารางในหนึ่งวัน",
+        "es": "Planes del día",
+        "id": "Jadwal sehari"
+      }
+    },
+    {
+      "day": 49,
+      "unit": 5,
+      "ko": "비가 오는데 우산 있어요?",
+      "title": {
+        "en": "Explaining the situation",
+        "vi": "Giải thích tình huống",
+        "ja": "状況を説明する",
+        "zh-hant": "說明情況",
+        "zh-hans": "说明情况",
+        "th": "อธิบายสถานการณ์",
+        "es": "Explicar la situación",
+        "id": "Menjelaskan situasi"
+      }
+    },
+    {
+      "day": 50,
+      "unit": 5,
+      "ko": "친구와 약속 잡기",
+      "title": {
+        "en": "Wrap-up: Making plans with a friend",
+        "vi": "Tổng hợp: Hẹn gặp bạn bè",
+        "ja": "まとめ：友達と約束する",
+        "zh-hant": "綜合：和朋友約時間",
+        "zh-hans": "综合：和朋友约时间",
+        "th": "สรุป: นัดเจอเพื่อน",
+        "es": "Repaso: Hacer planes con un amigo",
+        "id": "Rangkuman: Membuat janji dengan teman"
+      }
+    },
+    {
+      "day": 51,
+      "unit": 6,
+      "ko": "처음 뵙겠습니다.",
+      "title": {
+        "en": "Formal occasions",
+        "vi": "Dịp trang trọng",
+        "ja": "改まった場",
+        "zh-hant": "正式場合",
+        "zh-hans": "正式场合",
+        "th": "โอกาสที่เป็นทางการ",
+        "es": "Situaciones formales",
+        "id": "Situasi resmi"
+      }
+    },
+    {
+      "day": 52,
+      "unit": 6,
+      "ko": "할머니께서 주무세요.",
+      "title": {
+        "en": "Talking about elders",
+        "vi": "Nói về người lớn tuổi",
+        "ja": "目上の人の話",
+        "zh-hant": "談論長輩",
+        "zh-hans": "谈论长辈",
+        "th": "พูดถึงผู้ใหญ่",
+        "es": "Hablar de personas mayores",
+        "id": "Membicarakan orang yang lebih tua"
+      }
+    },
+    {
+      "day": 53,
+      "unit": 6,
+      "ko": "성함이 어떻게 되세요?",
+      "title": {
+        "en": "Asking elders politely",
+        "vi": "Hỏi người lớn tuổi",
+        "ja": "目上の人に尋ねる",
+        "zh-hant": "向長輩提問",
+        "zh-hans": "向长辈提问",
+        "th": "ถามผู้ใหญ่อย่างสุภาพ",
+        "es": "Preguntar con respeto",
+        "id": "Bertanya kepada orang yang lebih tua"
+      }
+    },
+    {
+      "day": 54,
+      "unit": 6,
+      "ko": "언니, 같이 가요!",
+      "title": {
+        "en": "Forms of address",
+        "vi": "Cách xưng hô",
+        "ja": "呼び方",
+        "zh-hant": "稱呼",
+        "zh-hans": "称呼",
+        "th": "คำเรียกขาน",
+        "es": "Formas de tratamiento",
+        "id": "Kata sapaan"
+      }
+    },
+    {
+      "day": 55,
+      "unit": 6,
+      "ko": "뭐 해? 밥 먹었어?",
+      "title": {
+        "en": "Talking with friends",
+        "vi": "Nói chuyện với bạn bè",
+        "ja": "友達と話す",
+        "zh-hant": "和朋友聊天",
+        "zh-hans": "和朋友聊天",
+        "th": "คุยกับเพื่อน",
+        "es": "Hablar con amigos",
+        "id": "Berbicara dengan teman"
+      }
+    },
+    {
+      "day": 56,
+      "unit": 6,
+      "ko": "같이 가자!",
+      "title": {
+        "en": "Suggesting things to friends",
+        "vi": "Rủ bạn bè",
+        "ja": "友達を誘う",
+        "zh-hant": "邀朋友一起",
+        "zh-hans": "邀朋友一起",
+        "th": "ชวนเพื่อน",
+        "es": "Proponer planes a amigos",
+        "id": "Mengajak teman"
+      }
+    },
+    {
+      "day": 57,
+      "unit": 6,
+      "ko": "몇 살이에요? / 연세가 어떻게 되세요?",
+      "title": {
+        "en": "Asking someone's age",
+        "vi": "Hỏi tuổi",
+        "ja": "年齢を聞く",
+        "zh-hant": "詢問年齡",
+        "zh-hans": "询问年龄",
+        "th": "ถามอายุ",
+        "es": "Preguntar la edad",
+        "id": "Menanyakan umur"
+      }
+    },
+    {
+      "day": 58,
+      "unit": 6,
+      "ko": "가족이 몇 명이에요?",
+      "title": {
+        "en": "Introducing your family",
+        "vi": "Giới thiệu gia đình",
+        "ja": "家族の紹介",
+        "zh-hant": "介紹家人",
+        "zh-hans": "介绍家人",
+        "th": "แนะนำครอบครัว",
+        "es": "Presentar a tu familia",
+        "id": "Memperkenalkan keluarga"
+      }
+    },
+    {
+      "day": 59,
+      "unit": 6,
+      "ko": "김치 먹어 봤어요?",
+      "title": {
+        "en": "Asking about experiences",
+        "vi": "Hỏi về trải nghiệm",
+        "ja": "経験を聞く",
+        "zh-hant": "詢問經驗",
+        "zh-hans": "询问经验",
+        "th": "ถามถึงประสบการณ์",
+        "es": "Preguntar por experiencias",
+        "id": "Menanyakan pengalaman"
+      }
+    },
+    {
+      "day": 60,
+      "unit": 6,
+      "ko": "처음 만난 선배와 대화",
+      "title": {
+        "en": "Wrap-up: Talking with a senior you've just met",
+        "vi": "Tổng hợp: Nói chuyện với tiền bối mới gặp",
+        "ja": "まとめ：初対面の先輩と話す",
+        "zh-hant": "綜合：和初次見面的前輩聊天",
+        "zh-hans": "综合：和初次见面的前辈聊天",
+        "th": "สรุป: คุยกับรุ่นพี่ที่เพิ่งรู้จัก",
+        "es": "Repaso: Hablar con un compañero veterano",
+        "id": "Rangkuman: Mengobrol dengan senior yang baru dikenal"
+      }
+    },
+    {
+      "day": 61,
+      "unit": 7,
+      "ko": "오늘 기분이 좋아요.",
+      "title": {
+        "en": "Saying how you feel",
+        "vi": "Nói về tâm trạng",
+        "ja": "気分を言う",
+        "zh-hant": "說出心情",
+        "zh-hans": "说出心情",
+        "th": "บอกความรู้สึก",
+        "es": "Decir cómo te sientes",
+        "id": "Mengungkapkan suasana hati"
+      }
+    },
+    {
+      "day": 62,
+      "unit": 7,
+      "ko": "피곤한 것 같아요.",
+      "title": {
+        "en": "Making guesses",
+        "vi": "Phỏng đoán",
+        "ja": "推測する",
+        "zh-hant": "推測",
+        "zh-hans": "推测",
+        "th": "การคาดเดา",
+        "es": "Hacer suposiciones",
+        "id": "Menebak"
+      }
+    },
+    {
+      "day": 63,
+      "unit": 7,
+      "ko": "한국어 잘하네요!",
+      "title": {
+        "en": "Expressing admiration",
+        "vi": "Bày tỏ sự thán phục",
+        "ja": "感心する",
+        "zh-hant": "表達讚嘆",
+        "zh-hans": "表达赞叹",
+        "th": "แสดงความชื่นชม",
+        "es": "Expresar admiración",
+        "id": "Mengungkapkan kekaguman"
+      }
+    },
+    {
+      "day": 64,
+      "unit": 7,
+      "ko": "이거 맛있죠?",
+      "title": {
+        "en": "Asking for agreement",
+        "vi": "Tìm sự đồng tình",
+        "ja": "同意を求める",
+        "zh-hant": "尋求認同",
+        "zh-hans": "寻求认同",
+        "th": "ขอความเห็นด้วย",
+        "es": "Pedir confirmación",
+        "id": "Meminta persetujuan"
+      }
+    },
+    {
+      "day": 65,
+      "unit": 7,
+      "ko": "좀 어려운데요.",
+      "title": {
+        "en": "Softening what you say",
+        "vi": "Nói nhẹ nhàng, khéo léo",
+        "ja": "やわらかく言う",
+        "zh-hant": "委婉地說",
+        "zh-hans": "委婉地说",
+        "th": "พูดอย่างนุ่มนวล",
+        "es": "Suavizar lo que dices",
+        "id": "Berbicara dengan halus"
+      }
+    },
+    {
+      "day": 66,
+      "unit": 7,
+      "ko": "힘들 때 뭐 해요?",
+      "title": {
+        "en": "Stress",
+        "vi": "Căng thẳng",
+        "ja": "ストレス",
+        "zh-hant": "壓力",
+        "zh-hans": "压力",
+        "th": "ความเครียด",
+        "es": "El estrés",
+        "id": "Stres"
+      }
+    },
+    {
+      "day": 67,
+      "unit": 7,
+      "ko": "운동하는 걸 좋아해요.",
+      "title": {
+        "en": "Likes and dislikes",
+        "vi": "Thích và không thích",
+        "ja": "好きなこと・嫌いなこと",
+        "zh-hant": "喜歡和討厭的事",
+        "zh-hans": "喜欢和讨厌的事",
+        "th": "สิ่งที่ชอบและไม่ชอบ",
+        "es": "Lo que te gusta y lo que no",
+        "id": "Suka dan tidak suka"
+      }
+    },
+    {
+      "day": 68,
+      "unit": 7,
+      "ko": "시험에 합격했으면 좋겠어요.",
+      "title": {
+        "en": "Expressing hopes",
+        "vi": "Nói về mong ước",
+        "ja": "願いを言う",
+        "zh-hant": "說出心願",
+        "zh-hans": "说出心愿",
+        "th": "บอกความหวัง",
+        "es": "Expresar deseos",
+        "id": "Mengungkapkan harapan"
+      }
+    },
+    {
+      "day": 69,
+      "unit": 7,
+      "ko": "괜찮아요. 힘내세요!",
+      "title": {
+        "en": "Comforting and cheering on",
+        "vi": "An ủi và động viên",
+        "ja": "なぐさめと応援",
+        "zh-hant": "安慰與鼓勵",
+        "zh-hans": "安慰与鼓励",
+        "th": "การปลอบใจและให้กำลังใจ",
+        "es": "Consolar y animar",
+        "id": "Menghibur dan menyemangati"
+      }
+    },
+    {
+      "day": 70,
+      "unit": 7,
+      "ko": "고민 상담",
+      "title": {
+        "en": "Wrap-up: Talking through a worry",
+        "vi": "Tổng hợp: Chia sẻ nỗi lo",
+        "ja": "まとめ：悩み相談",
+        "zh-hant": "綜合：聊聊煩惱",
+        "zh-hans": "综合：聊聊烦恼",
+        "th": "สรุป: ปรึกษาปัญหา",
+        "es": "Repaso: Hablar de preocupaciones",
+        "id": "Rangkuman: Curhat"
+      }
+    },
+    {
+      "day": 71,
+      "unit": 8,
+      "ko": "머리가 아파요.",
+      "title": {
+        "en": "At the doctor's",
+        "vi": "Ở bệnh viện",
+        "ja": "病院で",
+        "zh-hant": "在醫院",
+        "zh-hans": "在医院",
+        "th": "ที่โรงพยาบาล",
+        "es": "En el hospital",
+        "id": "Di rumah sakit"
+      }
+    },
+    {
+      "day": 72,
+      "unit": 8,
+      "ko": "한국에 온 지 1년 됐어요.",
+      "title": {
+        "en": "How long you've lived in Korea",
+        "vi": "Thời gian sống ở Hàn Quốc",
+        "ja": "韓国に住んでいる期間",
+        "zh-hant": "在韓國生活多久",
+        "zh-hans": "在韩国生活多久",
+        "th": "อยู่เกาหลีมานานเท่าไร",
+        "es": "Cuánto tiempo llevas en Corea",
+        "id": "Lama tinggal di Korea"
+      }
+    },
+    {
+      "day": 73,
+      "unit": 8,
+      "ko": "들어가도 돼요?",
+      "title": {
+        "en": "Asking for permission",
+        "vi": "Xin phép",
+        "ja": "許可を求める",
+        "zh-hant": "徵求許可",
+        "zh-hans": "征求许可",
+        "th": "ขออนุญาต",
+        "es": "Pedir permiso",
+        "id": "Meminta izin"
+      }
+    },
+    {
+      "day": 74,
+      "unit": 8,
+      "ko": "여기서 담배를 피우면 안 돼요.",
+      "title": {
+        "en": "Rules",
+        "vi": "Quy định",
+        "ja": "ルール",
+        "zh-hant": "規定",
+        "zh-hans": "规定",
+        "th": "กฎระเบียบ",
+        "es": "Normas",
+        "id": "Aturan"
+      }
+    },
+    {
+      "day": 75,
+      "unit": 8,
+      "ko": "어제 본 영화가 재미있었어요.",
+      "title": {
+        "en": "Describing what you saw",
+        "vi": "Kể về điều đã xem",
+        "ja": "見たものを説明する",
+        "zh-hant": "描述看過的東西",
+        "zh-hans": "描述看过的东西",
+        "th": "อธิบายสิ่งที่ได้ดู",
+        "es": "Describir lo que viste",
+        "id": "Menceritakan yang sudah dilihat"
+      }
+    },
+    {
+      "day": 76,
+      "unit": 8,
+      "ko": "통장을 만들고 싶어요.",
+      "title": {
+        "en": "At the bank and post office",
+        "vi": "Ở ngân hàng và bưu điện",
+        "ja": "銀行と郵便局",
+        "zh-hant": "銀行與郵局",
+        "zh-hans": "银行与邮局",
+        "th": "ที่ธนาคารและไปรษณีย์",
+        "es": "En el banco y la oficina de correos",
+        "id": "Di bank dan kantor pos"
+      }
+    },
+    {
+      "day": 77,
+      "unit": 8,
+      "ko": "방이 넓고 깨끗해요.",
+      "title": {
+        "en": "Finding a place to live",
+        "vi": "Tìm nhà",
+        "ja": "部屋探し",
+        "zh-hant": "找房子",
+        "zh-hans": "找房子",
+        "th": "หาที่พัก",
+        "es": "Buscar vivienda",
+        "id": "Mencari tempat tinggal"
+      }
+    },
+    {
+      "day": 78,
+      "unit": 8,
+      "ko": "자기 전에 샤워해요.",
+      "title": {
+        "en": "Your daily routine",
+        "vi": "Trình tự trong ngày",
+        "ja": "一日の流れ",
+        "zh-hant": "一天的順序",
+        "zh-hans": "一天的顺序",
+        "th": "กิจวัตรประจำวัน",
+        "es": "Tu rutina diaria",
+        "id": "Urutan kegiatan sehari"
+      }
+    },
+    {
+      "day": 79,
+      "unit": 8,
+      "ko": "주말에 쉬거나 친구를 만나요.",
+      "title": {
+        "en": "Making choices",
+        "vi": "Lựa chọn",
+        "ja": "選ぶ",
+        "zh-hant": "做選擇",
+        "zh-hans": "做选择",
+        "th": "การเลือก",
+        "es": "Elegir",
+        "id": "Memilih"
+      }
+    },
+    {
+      "day": 80,
+      "unit": 8,
+      "ko": "생활 문제 해결",
+      "title": {
+        "en": "Wrap-up: Solving everyday problems",
+        "vi": "Tổng hợp: Giải quyết vấn đề trong cuộc sống",
+        "ja": "まとめ：生活のトラブル解決",
+        "zh-hant": "綜合：解決生活問題",
+        "zh-hans": "综合：解决生活问题",
+        "th": "สรุป: แก้ปัญหาในชีวิตประจำวัน",
+        "es": "Repaso: Resolver problemas cotidianos",
+        "id": "Rangkuman: Menyelesaikan masalah sehari-hari"
+      }
+    },
+    {
+      "day": 81,
+      "unit": 9,
+      "ko": "진짜? 대박!",
+      "title": {
+        "en": "When you're surprised",
+        "vi": "Khi ngạc nhiên",
+        "ja": "驚いたとき",
+        "zh-hant": "驚訝的時候",
+        "zh-hans": "惊讶的时候",
+        "th": "เมื่อรู้สึกตกใจ",
+        "es": "Cuando te sorprendes",
+        "id": "Saat terkejut"
+      }
+    },
+    {
+      "day": 82,
+      "unit": 9,
+      "ko": "내가 말했잖아.",
+      "title": {
+        "en": "Things you both already know",
+        "vi": "Điều đã biết rồi",
+        "ja": "すでに知っていること",
+        "zh-hant": "早就知道的事",
+        "zh-hans": "早就知道的事",
+        "th": "เรื่องที่รู้กันอยู่แล้ว",
+        "es": "Lo que ya se sabe",
+        "id": "Hal yang sudah diketahui"
+      }
+    },
+    {
+      "day": 83,
+      "unit": 9,
+      "ko": "뭐 먹을래?",
+      "title": {
+        "en": "Asking what someone wants",
+        "vi": "Hỏi ý muốn",
+        "ja": "したいことを聞く",
+        "zh-hant": "詢問對方的意願",
+        "zh-hans": "询问对方的意愿",
+        "th": "ถามความต้องการ",
+        "es": "Preguntar qué quiere alguien",
+        "id": "Menanyakan keinginan"
+      }
+    },
+    {
+      "day": 84,
+      "unit": 9,
+      "ko": "민수가 바쁘다고 했어요.",
+      "title": {
+        "en": "Passing on what someone said",
+        "vi": "Truyền đạt lời người khác",
+        "ja": "人の話を伝える",
+        "zh-hant": "轉述別人的話",
+        "zh-hans": "转述别人的话",
+        "th": "เล่าต่อสิ่งที่คนอื่นพูด",
+        "es": "Contar lo que dijo otra persona",
+        "id": "Menyampaikan perkataan orang lain"
+      }
+    },
+    {
+      "day": 85,
+      "unit": 9,
+      "ko": "내일 비 온대요.",
+      "title": {
+        "en": "Sharing what you heard",
+        "vi": "Kể lại điều đã nghe",
+        "ja": "聞いた話を伝える",
+        "zh-hant": "轉述聽到的消息",
+        "zh-hans": "转述听到的消息",
+        "th": "เล่าสิ่งที่ได้ยินมา",
+        "es": "Contar lo que has oído",
+        "id": "Menyampaikan kabar yang didengar"
+      }
+    },
+    {
+      "day": 86,
+      "unit": 9,
+      "ko": "남친이랑 영화 봤어.",
+      "title": {
+        "en": "Shortened words",
+        "vi": "Từ viết tắt",
+        "ja": "略語",
+        "zh-hant": "縮略語",
+        "zh-hans": "缩略语",
+        "th": "คำย่อ",
+        "es": "Palabras abreviadas",
+        "id": "Singkatan"
+      }
+    },
+    {
+      "day": 87,
+      "unit": 9,
+      "ko": "ㅋㅋ 알겠어~",
+      "title": {
+        "en": "Chatting in messaging apps",
+        "vi": "Nhắn tin",
+        "ja": "メッセンジャーでの会話",
+        "zh-hant": "傳訊息聊天",
+        "zh-hans": "发消息聊天",
+        "th": "แชตผ่านแอปส่งข้อความ",
+        "es": "Chatear por mensajería",
+        "id": "Mengobrol lewat aplikasi pesan"
+      }
+    },
+    {
+      "day": 88,
+      "unit": 9,
+      "ko": "보고 싶어요.",
+      "title": {
+        "en": "Expressions in songs",
+        "vi": "Cách nói trong bài hát",
+        "ja": "歌の中の表現",
+        "zh-hant": "歌曲裡的表達",
+        "zh-hans": "歌曲里的表达",
+        "th": "สำนวนในเพลง",
+        "es": "Expresiones en canciones",
+        "id": "Ungkapan dalam lagu"
+      }
+    },
+    {
+      "day": 89,
+      "unit": 9,
+      "ko": "한국어를 좋아하게 됐어요.",
+      "title": {
+        "en": "Talking about change",
+        "vi": "Nói về sự thay đổi",
+        "ja": "変化を言う",
+        "zh-hant": "說出變化",
+        "zh-hans": "说出变化",
+        "th": "พูดถึงการเปลี่ยนแปลง",
+        "es": "Hablar de cambios",
+        "id": "Membicarakan perubahan"
+      }
+    },
+    {
+      "day": 90,
+      "unit": 9,
+      "ko": "드라마 한 장면 따라 하기",
+      "title": {
+        "en": "Wrap-up: Acting out a drama scene",
+        "vi": "Tổng hợp: Diễn lại một cảnh phim",
+        "ja": "まとめ：ドラマのワンシーンをまねる",
+        "zh-hant": "綜合：模仿韓劇的一幕",
+        "zh-hans": "综合：模仿韩剧的一幕",
+        "th": "สรุป: แสดงตามฉากในซีรีส์",
+        "es": "Repaso: Recrear una escena de drama",
+        "id": "Rangkuman: Menirukan adegan drama"
+      }
+    },
+    {
+      "day": 91,
+      "unit": 10,
+      "ko": "아르바이트를 하고 싶습니다.",
+      "title": {
+        "en": "Applying for a part-time job",
+        "vi": "Xin việc làm thêm",
+        "ja": "アルバイトに応募する",
+        "zh-hant": "應徵打工",
+        "zh-hans": "应聘兼职",
+        "th": "สมัครงานพาร์ตไทม์",
+        "es": "Solicitar un trabajo de medio tiempo",
+        "id": "Melamar kerja paruh waktu"
+      }
+    },
+    {
+      "day": 92,
+      "unit": 10,
+      "ko": "일찍 자는 게 어때요?",
+      "title": {
+        "en": "Giving advice",
+        "vi": "Đưa ra lời khuyên",
+        "ja": "アドバイスする",
+        "zh-hant": "給建議",
+        "zh-hans": "给建议",
+        "th": "ให้คำแนะนำ",
+        "es": "Dar consejos",
+        "id": "Memberi saran"
+      }
+    },
+    {
+      "day": 93,
+      "unit": 10,
+      "ko": "저는 조용한 편이에요.",
+      "title": {
+        "en": "Personality and habits",
+        "vi": "Tính cách và thói quen",
+        "ja": "性格と習慣",
+        "zh-hant": "個性與習慣",
+        "zh-hans": "性格与习惯",
+        "th": "บุคลิกและนิสัย",
+        "es": "Personalidad y hábitos",
+        "id": "Kepribadian dan kebiasaan"
+      }
+    },
+    {
+      "day": 94,
+      "unit": 10,
+      "ko": "서울이 부산보다 더 추워요.",
+      "title": {
+        "en": "Making comparisons",
+        "vi": "So sánh",
+        "ja": "比べる",
+        "zh-hant": "比較",
+        "zh-hans": "比较",
+        "th": "การเปรียบเทียบ",
+        "es": "Hacer comparaciones",
+        "id": "Membandingkan"
+      }
+    },
+    {
+      "day": 95,
+      "unit": 10,
+      "ko": "회의가 내일로 바뀌었어요.",
+      "title": {
+        "en": "Changing plans",
+        "vi": "Thay đổi kế hoạch",
+        "ja": "予定の変更",
+        "zh-hant": "計畫變更",
+        "zh-hans": "计划变更",
+        "th": "การเปลี่ยนแผน",
+        "es": "Cambios de planes",
+        "id": "Perubahan rencana"
+      }
+    },
+    {
+      "day": 96,
+      "unit": 10,
+      "ko": "확인해 주시겠어요?",
+      "title": {
+        "en": "Making polite requests",
+        "vi": "Nhờ vả lịch sự",
+        "ja": "丁寧なお願い",
+        "zh-hant": "禮貌地請求",
+        "zh-hans": "礼貌地请求",
+        "th": "ขอร้องอย่างสุภาพ",
+        "es": "Pedir algo con cortesía",
+        "id": "Meminta dengan sopan"
+      }
+    },
+    {
+      "day": 97,
+      "unit": 10,
+      "ko": "늦어서 죄송합니다.",
+      "title": {
+        "en": "Texts and emails",
+        "vi": "Tin nhắn và email",
+        "ja": "メッセージとメール",
+        "zh-hant": "簡訊與電子郵件",
+        "zh-hans": "短信与电子邮件",
+        "th": "ข้อความและอีเมล",
+        "es": "Mensajes y correos",
+        "id": "Pesan dan email"
+      }
+    },
+    {
+      "day": 98,
+      "unit": 10,
+      "ko": "제 꿈에 대해 말씀드리겠습니다.",
+      "title": {
+        "en": "Giving a presentation",
+        "vi": "Thuyết trình",
+        "ja": "発表する",
+        "zh-hant": "上台報告",
+        "zh-hans": "做报告",
+        "th": "การนำเสนอ",
+        "es": "Hacer una presentación",
+        "id": "Melakukan presentasi"
+      }
+    },
+    {
+      "day": 99,
+      "unit": 10,
+      "ko": "한국어 공부가 재미있었어요.",
+      "title": {
+        "en": "Looking back on 100 days",
+        "vi": "Nhìn lại 100 ngày",
+        "ja": "100日を振り返る",
+        "zh-hant": "回顧這 100 天",
+        "zh-hans": "回顾这 100 天",
+        "th": "ทบทวน 100 วันที่ผ่านมา",
+        "es": "Repasar los 100 días",
+        "id": "Menengok kembali 100 hari"
+      }
+    },
+    {
+      "day": 100,
+      "unit": 10,
+      "ko": "감사합니다. 또 만나요!",
+      "title": {
+        "en": "Graduation: Putting it all together",
+        "vi": "Tốt nghiệp: Hội thoại tổng hợp",
+        "ja": "卒業：総まとめの会話",
+        "zh-hant": "畢業：綜合會話",
+        "zh-hans": "毕业：综合会话",
+        "th": "จบหลักสูตร: บทสนทนารวม",
+        "es": "Graduación: Conversación final",
+        "id": "Kelulusan: Percakapan penutup"
+      }
+    }
+  ]
+}
