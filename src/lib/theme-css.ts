@@ -15,11 +15,11 @@ const SHADOW: Record<Theme, Record<Mode, string>> = {
 const grain = (freq: string, alpha: number, light: boolean) =>
   `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='${freq}' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 ${light ? 0 : 1} 0 0 0 0 ${light ? 0 : 1} 0 0 0 0 ${light ? 0 : 1} 0 0 0 ${alpha} 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`;
 const wash = (pct: number) =>
-  `radial-gradient(ellipse 120% 60% at 50% 0%,color-mix(in srgb,var(--color-accent) ${pct}%,transparent),transparent)`;
+  `radial-gradient(ellipse 100% 24rem at 50% 0%,color-mix(in srgb,var(--color-accent) ${pct}%,transparent),transparent)`;
 const TEXTURE: Record<Theme, Record<Mode, string>> = {
   hanji: { light: grain(".02 .9", 0.06, true), dark: grain(".02 .9", 0.04, false) },
   paper: { light: grain(".8", 0.06, true), dark: grain(".8", 0.035, false) },
-  sky: { light: wash(6), dark: wash(8) },
+  sky: { light: wash(6), dark: wash(5) },
 };
 
 /** `heroBtnInk` -> `--hero-btn-ink`, `onAccent` -> `--color-on-accent`. */

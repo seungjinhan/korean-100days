@@ -80,7 +80,7 @@ const day1 = titles[1];
 
   const section = document.querySelector<HTMLElement>(".resume");
   if (section) {
-    enter([section.querySelector<HTMLElement>(".today")!, document.getElementById("sections")!]);
+    enter([section.querySelector<HTMLElement>(".today"), document.getElementById("sections")].filter((e): e is HTMLElement => !!e));
     const d = section.dataset;
     const fill = (tpl: string, vars: Record<string, number>) =>
       tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));

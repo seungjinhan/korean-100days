@@ -32,4 +32,13 @@ describe("theme atmosphere", () => {
     expect(css).toMatch(/body\s*\{[^}]*background-image:\s*var\(--bg-texture\)/);
     expect(css).not.toMatch(/background-attachment:\s*fixed/);
   });
+  it("keeps every texture alpha and wash percentage at 6% or less, with no permanent fill", () => {
+    const out = themeCss();
+    const noise = [...out.matchAll(/0 0 0 ([\d.]+) 0'/g)].map((m) => Number(m[1]) * 100);
+    const wash = [...out.matchAll(/--color-accent\) ([\d.]+)%,transparent\)/g)].map((m) => Number(m[1]));
+    expect(noise.length).toBe(4);
+    expect(wash.length).toBe(2);
+    for (const v of [...noise, ...wash]) expect(v).toBeLessThanOrEqual(6);
+    expect(css).toMatch(/\.enter-item\s*\{[^}]*ease-out backwards/);
+  });
 });

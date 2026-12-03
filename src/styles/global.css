@@ -203,7 +203,7 @@ main:focus {
   }
 }
 .enter-item {
-  animation: enter 220ms ease-out both;
+  animation: enter 220ms ease-out backwards;
   animation-delay: calc(var(--i, 0) * 40ms);
 }
 
