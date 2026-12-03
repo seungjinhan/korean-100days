@@ -11,11 +11,11 @@
   "grammar": {
     "g1": {
       "meaning": "Basic consonants",
-      "explanation": "Korean has 14 basic consonants. Five key shapes copy the mouth when you make the sound. ㄱ shows the back of the tongue rising to touch the top of the mouth. ㄴ shows the tip of the tongue touching the gums behind the upper teeth. ㅁ is the shape of the mouth. ㅅ is the shape of a tooth. ㅇ is the round throat. Other letters add a stroke to these shapes for a stronger sound: ㄴ becomes ㄷ, ㅁ becomes ㅂ, ㅅ becomes ㅈ, and ㅇ gets strokes on top to become ㅎ. ㄹ has its own shape. Today you learn the 10 plain consonants in the table. The other four, ㅋ ㅌ ㅍ ㅊ, come on Day 4. To read a consonant, put a vowel with it: ㄱ + ㅏ = 가 (ga).",
+      "explanation": "Korean has 14 basic consonants. Five key shapes copy the mouth when you make the sound. ㄱ shows the back of the tongue rising to touch the top of the mouth. ㄴ shows the tip of the tongue touching the gums behind the upper teeth. ㅁ is the shape of the mouth. ㅅ is the shape of a tooth. ㅇ is the round throat. Other letters add a stroke to these shapes for a stronger sound: ㄴ becomes ㄷ, ㅁ becomes ㅂ, ㅅ becomes ㅈ, and ㅇ gets strokes on top to become ㅎ. ㄹ has its own shape. Today you learn the 10 consonants in the table. The other four, ㅋ ㅌ ㅍ ㅊ, come on Day 4. To read a consonant, put a vowel with it: ㄱ + ㅏ = 가 (ga).",
       "notes": [
         {
           "kind": "note",
-          "text": "ㄱ, ㄷ, ㅂ and ㅈ are soft sounds. At the start of a word they are close to k, t, p and ch, with only a little air. Between vowels they sound like g, d, b and j. Listen to 고기 (meat): the first ㄱ is lighter than the second. The romanization writes g, d, b, j in both places."
+          "text": "ㄱ, ㄷ, ㅂ and ㅈ are soft sounds. At the start of a word they are close to k, t, p and ch, with only a little air. Between vowels they sound like g, d, b and j. Listen to 고기 (meat): the first ㄱ is close to k, and the second, between vowels, is close to g. The romanization writes g, d, b, j in both places."
         },
         {
           "kind": "note",
@@ -75,7 +75,7 @@
     "x1": "Are you okay? Say it with a rising voice. In dramas, you hear it when someone falls down or looks sad.",
     "x2": "Thank you so much. Warm and friendly. 고마워요 is softer than 고맙습니다.",
     "x3": "I'm sorry. Softer than 죄송합니다. For small mistakes, with people you know.",
-    "x4": "No, no, it's fine. A kind reply when someone thanks you or says sorry."
+    "x4": "No, it's fine. A kind reply when someone thanks you or says sorry."
   },
   "review": {
     "r1": {

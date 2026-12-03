@@ -6,7 +6,7 @@
     { "id": "d2", "speaker": "Linh", "ko": "네, 알겠어요.", "roma": "ne, al-ge-sseo-yo" },
     { "id": "d3", "speaker": "Jia", "ko": "질문 있어요?", "roma": "jil-mun i-sseo-yo" },
     { "id": "d4", "speaker": "Linh", "ko": "아니요, 없어요.", "roma": "a-ni-yo, eop-seo-yo" },
-    { "id": "d5", "speaker": "Jia", "ko": "좋아요. 숙제 있어요.", "roma": "jo-a-yo. suk-je i-sseo-yo" },
+    { "id": "d5", "speaker": "Jia", "ko": "좋아요. 오늘 숙제 있어요.", "roma": "jo-a-yo. o-neul suk-je i-sseo-yo" },
     { "id": "d6", "speaker": "Linh", "ko": "네? 숙제요?", "roma": "ne? suk-je-yo" },
     { "id": "d7", "speaker": "Jia", "ko": "네, 숙제요.", "roma": "ne, suk-je-yo" }
   ],
@@ -55,11 +55,12 @@
     { "id": "v4", "ko": "모르겠어요", "roma": "mo-reu-ge-sseo-yo", "pos": "expr" },
     { "id": "v5", "ko": "질문", "roma": "jil-mun", "pos": "noun" },
     { "id": "v6", "ko": "숙제", "roma": "suk-je", "pos": "noun" },
-    { "id": "v7", "ko": "있어요", "roma": "i-sseo-yo", "pos": "adj" },
-    { "id": "v8", "ko": "없어요", "roma": "eop-seo-yo", "pos": "adj" },
+    { "id": "v7", "ko": "있어요", "roma": "i-sseo-yo", "pos": "verb" },
+    { "id": "v8", "ko": "없어요", "roma": "eop-seo-yo", "pos": "verb" },
     { "id": "v9", "ko": "좋아요", "roma": "jo-a-yo", "pos": "adj" },
     { "id": "v10", "ko": "맞아요", "roma": "ma-ja-yo", "pos": "verb" },
-    { "id": "v11", "ko": "요", "roma": "yo", "pos": "particle" }
+    { "id": "v11", "ko": "요", "roma": "yo", "pos": "particle" },
+    { "id": "v12", "ko": "오늘", "roma": "o-neul", "pos": "noun" }
   ],
   "extra": [
     { "id": "x1", "ko": "아니요, 괜찮아요.", "roma": "a-ni-yo, gwaen-cha-na-yo" },

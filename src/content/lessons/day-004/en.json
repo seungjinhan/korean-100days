@@ -11,7 +11,7 @@
   "grammar": {
     "g1": {
       "meaning": "Aspirated and tense consonants",
-      "explanation": "Korean has three kinds of k, t, p and ch sounds. Plain: ㄱ ㄷ ㅂ ㅈ, which you learned on Day 2. They are soft, with a little air. Aspirated (거센소리): ㅋ ㅌ ㅍ ㅊ. Each one adds a stroke to the plain letter, and you say it with a strong puff of air. Tense (된소리): ㄲ ㄸ ㅃ ㅉ ㅆ. Each one doubles the plain letter. Make your throat tight and let out almost no air. ㅅ has only two kinds: ㅅ and ㅆ. Try this: hold a piece of paper in front of your mouth. With ㅋ it moves a lot, with ㄱ a little, and with ㄲ almost not at all.",
+      "explanation": "Korean has three kinds of k, t, p and ch sounds. Plain: ㄱ ㄷ ㅂ ㅈ, which you learned on Day 2. They are soft, with a little air. Aspirated (거센소리): ㅋ ㅌ ㅍ ㅊ. You say them with a strong puff of air. ㅋ, ㅌ and ㅊ add a stroke to ㄱ, ㄷ and ㅈ. ㅍ is a new shape made from ㅂ. Tense (된소리): ㄲ ㄸ ㅃ ㅉ ㅆ. Each one doubles the plain letter. Make your throat tight and let out almost no air. ㅅ has only two kinds: ㅅ and ㅆ. Try this: hold a piece of paper in front of your mouth. With ㅋ it moves a lot, with ㄱ a little, and with ㄲ almost not at all.",
       "notes": [
         {
           "kind": "caution",
@@ -59,20 +59,21 @@
     "v3": "am, is, are (after a consonant)",
     "v4": "am, is, are (after a vowel)",
     "v5": "topic marker (after a vowel): 저는 = as for me, I",
-    "v6": "Mr., Ms. (after a name: 민수 씨)",
+    "v6": "Mr., Ms. (after someone else's name: 민수 씨; never after your own)",
     "v7": "family name",
-    "v8": "name (very polite)",
-    "v9": "who"
+    "v8": "name (honorific: only for someone else's name, never your own)",
+    "v9": "who",
+    "v10": "subject marker (after a consonant): 이름이"
   },
   "culture": {
     "title": "How Korean names work",
     "body": "Most Korean names have three syllables, like 김민수. The family name (성) comes first: 김. The given name comes after it: 민수. Most family names have one syllable, and most given names have two.\n\nA few family names are very common. About one in five Koreans is a 김 (Kim). 이 (Lee) and 박 (Park) come next. Together, these three cover almost half of the country. That is one reason Koreans rarely call people by their family name alone.\n\nSo how should you call someone? With people your age or younger, use the full name or the given name, plus 씨: 김민수 씨 or 민수 씨. Don't call someone you respect 김 씨. It can sound rude. For older people, a teacher or a boss, Koreans use a title instead, like 선생님 (teacher), often with the family name: 김 선생님.\n\nIn Korea, women usually keep their own family name after they marry. Children usually take their father's family name.\n\nWhen you tell a Korean your name, say it slowly. Foreign names are written in Hangul by their sound, so Linh becomes 린 and Tom becomes 톰."
   },
   "extra": {
-    "x1": "May I ask your name? Very polite. Use it with older people and customers. 성함 = name (polite).",
+    "x1": "May I ask your name? Very polite. Use it with older people and customers. 성함 = name (honorific). Never use it for your own name.",
     "x2": "What's your name? Casual: for children, or between young friends. Don't use it with adults you don't know.",
     "x3": "Who is it? / Who are you? Said at the door, or when a stranger appears. You hear it in dramas all the time.",
-    "x4": "Are you Linh? (lit. \"Linh, right?\") Use it to check someone's name when you meet, for example at a meeting place."
+    "x4": "Are you Linh? (lit. \"Linh, right?\") Use it to check a name with someone your age."
   },
   "review": {
     "r1": {

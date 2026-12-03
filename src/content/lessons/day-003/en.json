@@ -5,7 +5,7 @@
     "d2": "Yes, I understand.",
     "d3": "Do you have any questions?",
     "d4": "No, I don't.",
-    "d5": "Good. There is homework.",
+    "d5": "Good. You have homework today.",
     "d6": "What? Homework?",
     "d7": "Yes, homework."
   },
@@ -16,7 +16,7 @@
       "notes": [
         {
           "kind": "note",
-          "text": "Final ㄱ, ㄷ and ㅂ are not released. Close your throat, tongue or lips and stop, with no puff of air. 집 (house) ends with your lips closed."
+          "text": "Final ㄱ, ㄷ and ㅂ are not released. Block the air with the back of your tongue (ㄱ), the tip of your tongue (ㄷ) or your lips (ㅂ), and stop. 집 (house) ends with your lips closed."
         },
         {
           "kind": "note",
@@ -25,6 +25,10 @@
         {
           "kind": "note",
           "text": "ㅎ at the bottom is usually silent before a vowel: 좋아요 sounds like 조아요 (jo-a-yo)."
+        },
+        {
+          "kind": "note",
+          "text": "Some blocks have two different consonants at the bottom, like ㅄ in 없어요. Before a vowel, the first one stays and the second moves over: 없어요 sounds like 업써요. After a final ㄱ, ㄷ or ㅂ sound, the next plain consonant often sounds tense (ㅅ→ㅆ, ㄱ→ㄲ, ㅈ→ㅉ). The romanization does not show this, so trust the audio. You will learn more on Day 7."
         }
       ],
       "examples": {
@@ -69,7 +73,8 @@
     "v8": "there isn't; (I) don't have",
     "v9": "good; okay",
     "v10": "that's right",
-    "v11": "a polite ending you can add to a word: 숙제요? = Homework?"
+    "v11": "a polite ending you can add to a word: 숙제요? = Homework?",
+    "v12": "today"
   },
   "culture": {
     "title": "네 means more than \"yes\"",

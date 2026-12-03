@@ -53,7 +53,8 @@
     { "id": "v6", "ko": "씨", "roma": "ssi", "pos": "noun" },
     { "id": "v7", "ko": "성", "roma": "seong", "pos": "noun" },
     { "id": "v8", "ko": "성함", "roma": "seong-ham", "pos": "noun" },
-    { "id": "v9", "ko": "누구", "roma": "nu-gu", "pos": "noun" }
+    { "id": "v9", "ko": "누구", "roma": "nu-gu", "pos": "noun" },
+    { "id": "v10", "ko": "이", "roma": "i", "pos": "particle" }
   ],
   "extra": [
     { "id": "x1", "ko": "성함이 어떻게 되세요?", "roma": "seong-ha-mi eo-tteo-ke doe-se-yo" },
