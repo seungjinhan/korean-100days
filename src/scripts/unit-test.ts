@@ -59,8 +59,11 @@ function init(root: HTMLElement): void {
     for (const w of g.wrong) {
       const item = items.find((it) => it.dataset.id === w.id)!;
       const li = document.createElement("li");
-      const label = document.createElement("span");
-      label.textContent = item.querySelector(".quiz-item__prompt")!.textContent;
+      const label = document.createElement("a");
+      label.href = `#${item.id}`;
+      const prompt = item.querySelector(".quiz-item__prompt")!.textContent;
+      const stem = item.querySelector(".quiz-item__stem")?.textContent?.replace(/\s+/g, " ").trim();
+      label.textContent = `${items.indexOf(item) + 1}. ${prompt}${stem ? ` ${stem}` : ""}`;
       li.appendChild(label);
       if (lessonDays.has(w.day)) {
         const a = document.createElement("a");

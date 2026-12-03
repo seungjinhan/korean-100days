@@ -60,6 +60,13 @@ describe.skipIf(missing)("unit test pages (needs `npm run build`)", () => {
       expect(form.querySelectorAll("button.quiz-item__check").length).toBe(0);
     });
 
+    it("gives every item a unique id, so wrong-list rows can link to it", () => {
+      const ids = doc().querySelectorAll("li.quiz-item").map((li) => li.id);
+      expect(ids.length).toBe(test.items.length);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(ids.every((id) => id.startsWith(`u${unit}-`))).toBe(true);
+    });
+
     it("renders the result view hidden, with a heading and a retake button", () => {
       const result = doc().querySelector("#test-result")!;
       expect(result.hasAttribute("hidden")).toBe(true);
