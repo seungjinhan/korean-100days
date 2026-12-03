@@ -246,9 +246,9 @@ UI/UX는 [UI Pattern Atlas](https://ui-pattern-atlas.pages.dev/) ([저장소](ht
 | 강의 완료 | `success-screen`, `peak-end-rule` | 완료 제목, 오늘 배운 요약, 다음 행동("Day 13 시작하기"). 광고나 추천으로 덮지 않음 |
 | 단원 완료·100일 졸업 | `confetti` | 10일에 한 번, 100일에 한 번만. 1.2초 안에 끝남. 동작 줄이기 설정에서는 생략 |
 | 시험 결과 | `success-screen`, `list` | 점수, 틀린 문제 목록, 각 문제에서 해당 Day로 가는 링크 |
-| 영상 게시판 | `card`, `load-more`, `skeleton` | 썸네일 카드, 카드 어디를 눌러도 열림. "더 보기" 버튼, 다 보이면 버튼 숨김. 불러오는 동안 스켈레톤 |
-| 정보 게시판 | `list`, `back-navigation` | 목록 → 글. "목록으로" 버튼, 돌아오면 스크롤 위치 복원 |
-| 게시판이 비었을 때·오류·오프라인 | `empty-state`, `error-state`, `offline-state` | 이유를 글로 알림. 오류는 "다시 시도" 버튼. 오프라인이면 "저장된 강의는 계속 볼 수 있어요" 안내 |
+| 영상 게시판 | `card`, `search-field`, `segmented-control`, `pagination`, `skeleton` | 썸네일 카드, 카드 어디를 눌러도 열림. 검색 칸(라벨·지우기 버튼), 분류·언어 범위는 칩 모양 라디오(선택은 체크 표시로도 알림), 번호 페이지(현재 쪽 `aria-current="page"`). 불러오는 동안 스켈레톤 |
+| 정보 게시판 | `list`, `back-navigation`, `search-field`, `segmented-control`, `pagination` | 목록 → 글. 검색·분류·언어 범위·번호 페이지는 영상 게시판과 같음. "목록으로" 버튼, 돌아오면 필터·쪽·스크롤 위치 복원 |
+| 게시판이 비었을 때·결과 없음·오류·오프라인 | `empty-state`, `no-results`, `error-state`, `offline-state` | 이유를 글로 알림. 글이 아직 없을 때와 거른 결과가 없을 때를 다르게 알리고, 결과 없음에는 "필터 지우기" 버튼. 오류는 "다시 시도" 버튼. 오프라인이면 "저장된 강의는 계속 볼 수 있어요" 안내 |
 | 새 강의 추가 알림 | `snackbar` (`update-prompt` 원칙) | 서비스 워커가 새 버전을 받으면 "새 강의가 추가됐어요 · 새로고침" 한 번. 사소한 수정에는 띄우지 않음 |
 | 관리자 로그인 | `social-sign-in`, `permission-denied` | "Google로 로그인" 글자가 있는 버튼 하나. 권한이 없으면 로그인한 계정을 보여 주고 로그아웃 |
 | 관리자 글쓰기 | `textarea`, `inline-validation`, `unsaved-changes`, `toast` | 유튜브 링크는 입력을 마친 뒤 형식 검사, 고치는 방법까지 안내. 저장하지 않고 나갈 때 확인. 저장 결과는 토스트 |

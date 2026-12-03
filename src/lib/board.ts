@@ -135,9 +135,10 @@ export function paginate<T>(items: readonly T[], page: number, size = PAGE_SIZE)
   return { pageItems: items.slice((p - 1) * size, p * size), page: p, totalPages };
 }
 
-/** Page buttons to show: first, last, current ±1; "…" stands for two or more hidden pages. */
-export function pageWindow(page: number, totalPages: number): (number | "…")[] {
-  const keep = [...new Set([1, page - 1, page, page + 1, totalPages])].filter((n) => n >= 1 && n <= totalPages).sort((a, b) => a - b);
+/** Page buttons to show: first, last, current ±1 (`compact`: current only); "…" stands for two or more hidden pages. */
+export function pageWindow(page: number, totalPages: number, compact = false): (number | "…")[] {
+  const around = compact ? [page] : [page - 1, page, page + 1];
+  const keep = [...new Set([1, ...around, totalPages])].filter((n) => n >= 1 && n <= totalPages).sort((a, b) => a - b);
   const out: (number | "…")[] = [];
   for (const n of keep) {
     const prev = out[out.length - 1];
@@ -178,4 +179,47 @@ export function boardParamsToSearch(p: BoardParams): string {
   if (p.page > 1) sp.set("page", String(p.page));
   const s = sp.toString();
   return s ? `?${s}` : "";
+}
+
+// ---------- sessionStorage copy (saves Firestore reads: the Spark plan allows 50k a day) ----------
+
+export const CACHE_MAX_AGE_MS = 10 * 60 * 1000;
+const cacheKey = (kind: BoardKind) => `k100.board.v2.${kind}`;
+
+const isItem = (x: unknown): x is BoardItem => {
+  if (!x || typeof x !== "object") return false;
+  const o = x as Record<string, unknown>;
+  return (
+    ["id", "title", "body", "lang", "createdAt"].every((k) => typeof o[k] === "string") &&
+    (o.youtubeId === undefined || (typeof o.youtubeId === "string" && isYouTubeId(o.youtubeId))) &&
+    (o.category === undefined || isCategory(o.category))
+  );
+};
+
+/** The cached items when the copy is well-formed and younger than CACHE_MAX_AGE_MS; otherwise null. */
+export function parseBoardCache(raw: string | null, now: number): BoardItem[] | null {
+  if (!raw) return null;
+  try {
+    const v = JSON.parse(raw) as { at?: unknown; items?: unknown };
+    if (typeof v?.at !== "number" || v.at > now || now - v.at > CACHE_MAX_AGE_MS) return null;
+    return Array.isArray(v.items) && v.items.every(isItem) ? v.items : null;
+  } catch {
+    return null;
+  }
+}
+
+export function readBoardCache(kind: BoardKind): BoardItem[] | null {
+  try {
+    return parseBoardCache(sessionStorage.getItem(cacheKey(kind)), Date.now());
+  } catch {
+    return null;
+  }
+}
+
+export function writeBoardCache(kind: BoardKind, items: BoardItem[]): void {
+  try {
+    sessionStorage.setItem(cacheKey(kind), JSON.stringify({ at: Date.now(), items }));
+  } catch {
+    /* storage full or unavailable: the next visit refetches */
+  }
 }

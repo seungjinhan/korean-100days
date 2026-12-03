@@ -1,5 +1,5 @@
 // One info post (/<lang>/info/post/?id=…). States: skeleton, not found, error with retry, offline.
-import { fetchPost } from "../lib/board";
+import { fetchPost, readBoardCache } from "../lib/board";
 import { renderPost } from "../lib/board-dom";
 
 const root = document.querySelector<HTMLElement>("[data-post]");
@@ -16,7 +16,8 @@ if (root) {
     msg.classList.toggle("sr-only", !visible);
   };
 
-  async function load(): Promise<void> {
+  /** `fresh`: Retry skips the list copy and asks Firestore. */
+  async function load(fresh = false): Promise<void> {
     if (busy) return;
     busy = true;
     retry.setAttribute("aria-disabled", "true");
@@ -25,8 +26,10 @@ if (root) {
     say(d.loading ?? "", false);
     let state: "ok" | "missing" | "error" | "offline" = "error";
     try {
-      if (!navigator.onLine) throw new Error("offline");
-      const item = await fetchPost(id);
+      // The board list kept in sessionStorage (under 10 minutes old) already has the post: no extra read.
+      const cachedItem = fresh ? undefined : readBoardCache("posts")?.find((it) => it.id === id);
+      if (!cachedItem && !navigator.onLine) throw new Error("offline");
+      const item = cachedItem ?? (await fetchPost(id));
       if (item) {
         document.querySelector("[data-placeholder-title]")?.remove();
         const cats = JSON.parse(d.cats ?? "{}") as Record<string, string>;
@@ -50,8 +53,8 @@ if (root) {
     retry.hidden = state === "missing";
   }
 
-  retry.addEventListener("click", () => void load());
-  window.addEventListener("online", () => !retry.hidden && void load());
+  retry.addEventListener("click", () => void load(true));
+  window.addEventListener("online", () => !retry.hidden && void load(true));
 
   // "Back to list": when we came from the list, go back in history so the browser restores it as it was.
   document.querySelector<HTMLAnchorElement>("[data-back]")?.addEventListener("click", (e) => {

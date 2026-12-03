@@ -27,7 +27,8 @@ const LANG_KO: Record<string, string> = {
     <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml" />
   </head>
   <body>
-    <main id="main" class="container admin" data-lang-labels={JSON.stringify(LANG_KO)} data-cat-labels={JSON.stringify(CAT_KO)}>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <main id="main" tabindex="-1" class="container admin" data-lang-labels={JSON.stringify(LANG_KO)} data-cat-labels={JSON.stringify(CAT_KO)}>
       <h1>관리자</h1>
       <p role="status" data-boot>로그인 상태를 확인하는 중…</p>
 

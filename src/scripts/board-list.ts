@@ -12,35 +12,20 @@ import {
   type BoardItem,
   type BoardKind,
   type BoardParams,
+  readBoardCache,
+  writeBoardCache,
 } from "../lib/board";
 import type { Lang } from "../i18n/langs";
 
 export interface BoardOptions {
   kind: BoardKind;
-  /** Build one row; return null to skip an item (e.g. a video without a valid id). */
+  /** Keep only items this board can show (videos: a valid id), before counting and paging. */
+  accept?(item: BoardItem): boolean;
+  /** Build one row. */
   render(item: BoardItem, categoryLabel: string): HTMLLIElement | null;
-  /** Use the copy kept in sessionStorage instead of refetching (Back to this list). Reloads always refetch. */
-  useCache: boolean;
 }
 
 const DEBOUNCE_MS = 250;
-const cacheKey = (kind: BoardKind) => `k100.board.v1.${kind}`;
-
-function readCache(kind: BoardKind): BoardItem[] | null {
-  try {
-    const v = JSON.parse(sessionStorage.getItem(cacheKey(kind)) ?? "null") as unknown;
-    return Array.isArray(v) ? (v as BoardItem[]) : null;
-  } catch {
-    return null;
-  }
-}
-function writeCache(kind: BoardKind, items: BoardItem[]): void {
-  try {
-    sessionStorage.setItem(cacheKey(kind), JSON.stringify(items));
-  } catch {
-    /* storage full or unavailable: Back will refetch */
-  }
-}
 
 /** Wire up a `[data-board]` root; resolves once the first render (or an error/offline state) is shown. */
 export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<void> {
@@ -65,6 +50,10 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
   let params: BoardParams = parseBoardParams(location.search);
   let busy = false;
   let timer = 0;
+  /** The radio group changed last: further changes there replace the history entry (arrow keys). */
+  let lastGroup: "cat" | "scope" | null = null;
+  const keep = (xs: BoardItem[]) => (opts.accept ? xs.filter(opts.accept) : xs);
+  msg.tabIndex = -1;
 
   const say = (text: string, visible: boolean) => {
     msg.textContent = text;
@@ -94,7 +83,7 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
       return b;
     };
     pager.append(btn("‹", page - 1, { aria: d.prev, disabled: page === 1 }));
-    for (const n of pageWindow(page, totalPages)) {
+    for (const n of pageWindow(page, totalPages, matchMedia("(max-width: 400px)").matches)) {
       if (n === "…") {
         const gap = document.createElement("span");
         gap.className = "pg pg--gap";
@@ -133,12 +122,15 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
     } else say(count, false); // announce the new count without showing it twice
     renderPager(page, totalPages);
     if (focusList) {
-      heading.focus({ preventScroll: true });
-      heading.scrollIntoView({ block: "start" });
+      const target = heading.hidden ? msg : heading; // an empty board has no list heading
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: "start" });
     }
   }
 
-  function update(patch: Partial<BoardParams>, how: { push: boolean; focusList?: boolean }): void {
+  function update(patch: Partial<BoardParams>, how: { push: boolean; focusList?: boolean; group?: "cat" | "scope" }): void {
+    if (how.group && how.group === lastGroup) how = { ...how, push: false };
+    lastGroup = how.group ?? null;
     params = { ...params, ...patch };
     const url = location.pathname + boardParamsToSearch(params);
     if (how.push) history.pushState(null, "", url);
@@ -156,8 +148,9 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
     let failed = false;
     try {
       if (!navigator.onLine) throw new Error("offline");
-      items = await fetchBoard(opts.kind);
-      writeCache(opts.kind, items);
+      const fetched = await fetchBoard(opts.kind);
+      writeBoardCache(opts.kind, fetched);
+      items = keep(fetched);
     } catch {
       failed = true;
     }
@@ -178,10 +171,10 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
   // ---------- events ----------
   root.querySelector("[data-cat]")!.addEventListener("change", (e) => {
     const v = (e.target as HTMLInputElement).value;
-    if (v === "all" || isCategory(v)) update({ cat: v, page: 1 }, { push: true });
+    if (v === "all" || isCategory(v)) update({ cat: v, page: 1 }, { push: true, group: "cat" });
   });
   root.querySelector("[data-scope]")!.addEventListener("change", (e) => {
-    update({ scope: (e.target as HTMLInputElement).value === "all" ? "all" : "mine", page: 1 }, { push: true });
+    update({ scope: (e.target as HTMLInputElement).value === "all" ? "all" : "mine", page: 1 }, { push: true, group: "scope" });
   });
   const applySearch = () => {
     clearTimeout(timer);
@@ -219,6 +212,7 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
   });
   retry.addEventListener("click", () => void load());
   window.addEventListener("popstate", () => {
+    lastGroup = null;
     params = parseBoardParams(location.search);
     render();
   });
@@ -226,9 +220,10 @@ export async function initBoard(root: HTMLElement, opts: BoardOptions): Promise<
   window.addEventListener("online", () => !items && void load());
 
   syncControls();
-  const cached = opts.useCache ? readCache(opts.kind) : null;
+  // A copy younger than 10 minutes is reused on any visit; Retry and reloads after an error always fetch.
+  const cached = readBoardCache(opts.kind);
   if (cached) {
-    items = cached;
+    items = keep(cached);
     skeleton.hidden = true;
     render();
   } else await load();

@@ -150,8 +150,12 @@
   opacity: 0.4;
   cursor: default;
 }
+/* Not a target, so it does not need 44px: keeps ‹ 1 … 10 … 20 › on one row at 360px. */
 .pg--gap {
-  border-color: transparent;
+  min-width: 0;
+  padding: 0 var(--space-1);
+  border: 0;
+  background: none;
   cursor: default;
 }
 

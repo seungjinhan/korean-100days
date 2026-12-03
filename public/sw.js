@@ -68,7 +68,7 @@ function isStatic(p, scopePath) {
 }
 /** The admin page (Firebase sign-in, live data) is left to the network: never cached, no offline fallback. */
 function isBypassed(p, scopePath) {
-  return p.startsWith(`${scopePath}admin/`);
+  return p === `${scopePath}admin` || p.startsWith(`${scopePath}admin/`);
 }
 /** Same-origin, in-scope URLs that the routing rules would cache (page HTML or a static asset). */
 function isCacheable(href, origin, scopePath) {

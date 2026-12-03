@@ -5,11 +5,10 @@ import { initBoard } from "./board-list";
 const root = document.querySelector<HTMLElement>("[data-board]");
 if (root) {
   const label = root.dataset.play ?? "";
-  const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
   void initBoard(root, {
     kind: "videos",
-    useCache: nav?.type === "back_forward",
-    render: (item, cat) => (item.youtubeId ? renderVideoCard(document, item, label, cat) : null),
+    accept: (item) => item.youtubeId !== undefined,
+    render: (item, cat) => renderVideoCard(document, item, label, cat),
   });
   root.querySelector("[data-list]")!.addEventListener("click", (e) => {
     const btn = (e.target as Element).closest(".vcard__btn");

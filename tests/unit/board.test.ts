@@ -7,8 +7,10 @@ import {
   fetchBoard,
   fetchPost,
   filterItems,
+  CACHE_MAX_AGE_MS,
   MAX_ITEMS,
   pageWindow,
+  parseBoardCache,
   paginate,
   parseBoardParams,
   parseRunQuery,
@@ -227,6 +229,7 @@ describe("filterItems", () => {
   });
   it("search is trimmed and case-insensitive over title and body", () => {
     expect(f({ q: "  polite endings " })).toEqual(["c"]);
+    expect(f({ q: "endings polite" })).toEqual(["c"]); // every word, in any order
     expect(f({ q: "PARTICLES" })).toEqual(["a"]);
     expect(f({ q: "   " })).toEqual(["a", "b", "c", "d"]);
     expect(f({ q: "zzz" })).toEqual([]);
@@ -272,6 +275,38 @@ describe("pageWindow", () => {
     expect(pageWindow(20, 20)).toEqual([1, "…", 19, 20]);
     expect(pageWindow(3, 20)).toEqual([1, 2, 3, 4, "…", 20]); // a one-page gap shows the page, not "…"
   });
+  it("compact (narrow screens) keeps only first, current and last", () => {
+    expect(pageWindow(10, 20, true)).toEqual([1, "…", 10, "…", 20]);
+    expect(pageWindow(1, 20, true)).toEqual([1, "…", 20]);
+    expect(pageWindow(3, 20, true)).toEqual([1, 2, 3, "…", 20]);
+    expect(pageWindow(2, 4, true)).toEqual([1, 2, 3, 4]);
+  });
+});
+
+describe("parseBoardCache", () => {
+  const now = 1_800_000_000_000;
+  const items: BoardItem[] = [
+    { id: "a", title: "T", body: "B", lang: "all", category: "grammar", youtubeId: "dQw4w9WgXcQ", createdAt: "2026-12-03T00:00:00Z" },
+    { id: "b", title: "T2", body: "", lang: "vi", createdAt: "2026-12-02T00:00:00Z" },
+  ];
+  const raw = (o: unknown) => JSON.stringify(o);
+
+  it("returns the items while younger than 10 minutes", () => {
+    expect(CACHE_MAX_AGE_MS).toBe(10 * 60 * 1000);
+    expect(parseBoardCache(raw({ at: now - 60_000, items }), now)).toEqual(items);
+  });
+  it("ignores a stale or future-dated copy", () => {
+    expect(parseBoardCache(raw({ at: now - CACHE_MAX_AGE_MS - 1, items }), now)).toBeNull();
+    expect(parseBoardCache(raw({ at: now + 60_000, items }), now)).toBeNull();
+  });
+  it("rejects missing or corrupt copies", () => {
+    expect(parseBoardCache(null, now)).toBeNull();
+    expect(parseBoardCache("{not json", now)).toBeNull();
+    expect(parseBoardCache(raw(items), now)).toBeNull(); // old v1 shape: a bare array
+    expect(parseBoardCache(raw({ at: now, items: [{ id: 1 }] }), now)).toBeNull();
+    expect(parseBoardCache(raw({ at: now, items: [{ ...items[0], youtubeId: '"><x' }] }), now)).toBeNull();
+    expect(parseBoardCache(raw({ at: now, items: [{ ...items[0], category: "spam" }] }), now)).toBeNull();
+  });
 });
 
 describe("board URL params", () => {
@@ -316,16 +351,21 @@ describe("initBoard (client)", () => {
     }));
   const json = (body: unknown, status = 200) => async () => new Response(JSON.stringify(body), { status });
 
-  async function setup(responses: (() => Promise<Response>)[], { onLine = true, search = "" } = {}) {
+  async function setup(
+    responses: (() => Promise<Response>)[],
+    { onLine = true, search = "", stored = {} as Record<string, string>, kind = "posts" as "posts" | "videos" } = {},
+  ) {
     const { window, document } = parseHTML(MARKUP);
     const loc = { pathname: "/korean-100days/en/info/", search };
     const go = (_s: unknown, _t: string, url: string) => (loc.search = url.slice(loc.pathname.length));
     vi.stubGlobal("window", window);
     vi.stubGlobal("document", document);
     vi.stubGlobal("navigator", { onLine });
+    vi.stubGlobal("matchMedia", () => ({ matches: false }));
     vi.stubGlobal("location", loc);
     vi.stubGlobal("history", { state: null, pushState: vi.fn(go), replaceState: vi.fn(go) });
-    vi.stubGlobal("sessionStorage", { getItem: () => null, setItem: () => {} });
+    const store = new Map(Object.entries(stored));
+    vi.stubGlobal("sessionStorage", { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => store.set(k, v) });
     (window as any).HTMLElement.prototype.scrollIntoView = () => {};
     const f = vi.fn<() => Promise<Response>>();
     for (const r of responses) f.mockImplementationOnce(r);
@@ -334,11 +374,11 @@ describe("initBoard (client)", () => {
     const root = document.querySelector<HTMLElement>("[data-board]")!;
     const q = (s: string) => root.querySelector<HTMLElement>(s)!;
     const ready = initBoard(root, {
-      kind: "posts",
-      useCache: false,
+      kind,
+      accept: kind === "videos" ? (item) => !!item.youtubeId : undefined,
       render: (item, cat) => renderInfoRow(document, item, `/p/?id=${item.id}`, "en", cat),
     });
-    return { f, q, root, ready, loc, list: q("[data-list]"), document };
+    return { f, q, root, ready, loc, list: q("[data-list]"), document, store };
   }
 
   afterEach(() => vi.unstubAllGlobals());
@@ -407,6 +447,65 @@ describe("initBoard (client)", () => {
     q("[data-retry]").click();
     await vi.waitFor(() => expect(list.children).toHaveLength(2));
     expect(q("[data-retry]").hidden).toBe(true);
+  });
+
+  it("uses a fresh sessionStorage copy without fetching; refetches when stale or corrupt", async () => {
+    const items = parseRunQuery(docs(3));
+    const fresh = await setup([json(docs(5))], { stored: { "k100.board.v2.posts": JSON.stringify({ at: Date.now() - 60_000, items }) } });
+    await fresh.ready;
+    expect(fresh.f).not.toHaveBeenCalled();
+    expect(fresh.list.children).toHaveLength(3);
+    vi.unstubAllGlobals();
+
+    const stale = await setup([json(docs(5))], { stored: { "k100.board.v2.posts": JSON.stringify({ at: Date.now() - 11 * 60_000, items }) } });
+    await stale.ready;
+    expect(stale.f).toHaveBeenCalledTimes(1);
+    expect(stale.list.children).toHaveLength(5);
+    expect(JSON.parse(stale.store.get("k100.board.v2.posts")!).items).toHaveLength(5);
+    vi.unstubAllGlobals();
+
+    const corrupt = await setup([json(docs(4))], { stored: { "k100.board.v2.posts": '{"at":1,"items":[{"id":3}' } });
+    await corrupt.ready;
+    expect(corrupt.f).toHaveBeenCalledTimes(1);
+    expect(corrupt.list.children).toHaveLength(4);
+  });
+
+  it("videos: items without a valid id are dropped before counting and paging", async () => {
+    const withId = docs(12).map((d, i) =>
+      i < 9 ? { document: { ...d.document, fields: { ...d.document.fields, youtubeId: { stringValue: "dQw4w9WgXcQ" } } } } : d,
+    );
+    const { q, ready, list } = await setup([json(withId)], { kind: "videos" });
+    await ready;
+    expect(list.children).toHaveLength(9);
+    expect(q("[data-heading]").textContent).toBe("9 items");
+    expect(q("[data-pager]").hidden).toBe(true);
+  });
+
+  it("arrow keys through the chips replace history instead of piling it up", async () => {
+    const { ready, root } = await setup([json(docs(3))]);
+    await ready;
+    const Ev = (root.ownerDocument.defaultView as any).Event;
+    const pick = (sel: string) => {
+      const r = root.querySelector<HTMLInputElement>(sel)!;
+      r.checked = true;
+      r.dispatchEvent(new Ev("change", { bubbles: true }));
+    };
+    pick('[data-cat] input[value="grammar"]');
+    pick('[data-cat] input[value="all"]');
+    pick('[data-cat] input[value="grammar"]');
+    expect(history.pushState).toHaveBeenCalledTimes(1);
+    pick('[data-scope] input[value="all"]'); // another group: a new entry
+    expect(history.pushState).toHaveBeenCalledTimes(2);
+  });
+
+  it("Retry into an empty board moves focus to the status message", async () => {
+    const { q, ready } = await setup([json([], 500), json([])]);
+    await ready;
+    const focus = vi.spyOn(q("[data-msg]"), "focus");
+    Object.defineProperty(q("[data-msg]").ownerDocument, "activeElement", { get: () => q("[data-retry]"), configurable: true });
+    q("[data-retry]").click();
+    await vi.waitFor(() => expect(q("[data-msg]").textContent).toBe("Empty"));
+    expect(focus).toHaveBeenCalled();
   });
 
   it("offline state without fetching", async () => {

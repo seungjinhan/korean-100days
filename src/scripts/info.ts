@@ -1,5 +1,5 @@
 // Info board list. Remembers scroll position and the opened post so "Back to list" restores them (back-navigation);
-// the filters and page come back from the URL, the items from sessionStorage.
+// the filters and page come back from the URL, the items from the sessionStorage copy (board-list.ts).
 import { renderInfoRow } from "../lib/board-dom";
 import { initBoard } from "./board-list";
 
@@ -31,8 +31,9 @@ if (root) {
   } catch {
     /* no referrer */
   }
-  const returning = nav?.type === "back_forward" || fromPost;
-  const saved = returning ? takeReturnState() : null;
+  // Always consume the saved position, so it can never be restored later on an unrelated visit.
+  const taken = takeReturnState();
+  const saved = nav?.type === "back_forward" || fromPost ? taken : null;
   if (saved) history.scrollRestoration = "manual";
 
   list.addEventListener("click", (e) => {
@@ -45,9 +46,18 @@ if (root) {
     }
   });
 
+  // Restored from the back/forward cache: the page is already as it was; drop the position saved on the way out.
+  window.addEventListener("pageshow", (e) => {
+    if (!e.persisted) return;
+    try {
+      sessionStorage.removeItem(RETURN_KEY);
+    } catch {
+      /* storage unavailable */
+    }
+  });
+
   void initBoard(root, {
     kind: "posts",
-    useCache: returning,
     render: (item, cat) => renderInfoRow(document, item, `${postBase}?id=${encodeURIComponent(item.id)}`, locale, cat),
   }).then(() => {
     if (!saved) return;

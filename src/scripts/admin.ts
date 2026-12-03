@@ -1,4 +1,4 @@
-// Admin client. Loads the Firebase SDK (dynamic imports, admin page only), signs in with Google,
+// Admin client. Loads the Firebase SDK (dynamic imports, admin page only; Firestore Lite), signs in with Google,
 // and lists / creates / edits / deletes videos and posts. All stored text goes into the DOM via textContent.
 import { ADMIN_UID, firebaseConfig } from "../config/firebase";
 import { BODY_MAX, toDoc, validate, type FieldErrors, type FormValues } from "../lib/admin-form";
@@ -54,7 +54,12 @@ function confirmDialog(o: { title: string; body: string; cancel: string; ok: str
       resolve(v);
     };
     const onClose = () => done(false); // Esc
-    const onBackdrop = (e: MouseEvent) => e.target === dlg && done(false);
+    // Only a click outside the dialog box (on the backdrop) cancels; clicks on its padding also target <dialog>.
+    const onBackdrop = (e: MouseEvent) => {
+      if (e.target !== dlg) return;
+      const r = dlg.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) done(false);
+    };
     dlg.addEventListener("close", onClose);
     dlg.addEventListener("click", onBackdrop);
     cancel.onclick = () => done(false);
@@ -68,7 +73,7 @@ async function main(): Promise<void> {
   const [{ initializeApp }, auth, fs] = await Promise.all([
     import("firebase/app"),
     import("firebase/auth"),
-    import("firebase/firestore"),
+    import("firebase/firestore/lite"), // REST-based: far smaller, and calls reject when offline instead of waiting
   ]);
   const app = initializeApp(firebaseConfig);
   const a = auth.getAuth(app);
@@ -351,7 +356,9 @@ async function main(): Promise<void> {
     if (await leaveEditor()) closeEditor();
   });
   window.addEventListener("beforeunload", (e) => {
-    if (dirty()) e.preventDefault();
+    if (!dirty()) return;
+    e.preventDefault();
+    e.returnValue = ""; // older browsers need this to show the prompt
   });
 
   form.addEventListener("submit", async (e) => {

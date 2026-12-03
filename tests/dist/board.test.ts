@@ -103,6 +103,10 @@ describe.skipIf(missing)("boards (needs `npm run build`)", () => {
       expect(admin().querySelector("html")?.getAttribute("lang")).toBe("ko");
       expect(admin().querySelector('meta[name="robots"]')?.getAttribute("content")).toContain("noindex");
       expect(admin().querySelector("nav")).toBeNull();
+      const skip = admin().querySelector("body a")!;
+      expect(skip.getAttribute("class")).toBe("skip-link");
+      expect(skip.getAttribute("href")).toBe("#main");
+      expect(admin().querySelector("main#main")?.getAttribute("tabindex")).toBe("-1");
       expect(admin().querySelector('link[rel="manifest"]')).toBeNull();
       expect(admin().querySelector("[data-signin]")?.text).toContain("Google로 로그인");
       const cat = admin().querySelector("select#f-category")!;
