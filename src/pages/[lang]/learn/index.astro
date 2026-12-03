@@ -1,0 +1,69 @@
+---
+// Learn TOC. Patterns: accordion, list.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import UnitAccordion from "../../../components/UnitAccordion.astro";
+import { LANGS, type Lang } from "../../../i18n/langs";
+import { t } from "../../../i18n/t";
+import { loadCurriculum, listLessonDays } from "../../../lib/content";
+
+export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const cur = loadCurriculum();
+const available = new Set(listLessonDays());
+const units = cur.units.map((u) => ({
+  unit: u.unit,
+  title: u.title[lang],
+  days: cur.days
+    .filter((d) => d.unit === u.unit)
+    .map((d) => ({ day: d.day, ko: d.ko, title: d.title[lang], hasContent: available.has(d.day) })),
+}));
+const unitOf = Object.fromEntries(cur.days.map((d) => [d.day, d.unit]));
+---
+
+<Base lang={lang} title={t(lang, "nav.learn")} description={t(lang, "nav.learn")} active="learn">
+  <h1>{t(lang, "nav.learn")}</h1>
+  <div class="toc" data-unit-of={JSON.stringify(unitOf)}>
+    {units.map((u) => <UnitAccordion lang={lang} unit={u.unit} title={u.title} days={u.days} expanded={u.unit === 1} />)}
+  </div>
+</Base>
+
+<script>
+  import { loadProgress } from "../../../lib/progress";
+
+  const toc = document.querySelector<HTMLElement>(".toc");
+  if (toc) {
+    const unitOf = JSON.parse(toc.dataset.unitOf!) as Record<string, number>;
+    const p = loadProgress();
+    const set = (unit: number, open: boolean) => {
+      const btn = document.getElementById(`unit-${unit}-btn`);
+      const panel = document.getElementById(`unit-${unit}-panel`);
+      if (!btn || !panel) return;
+      btn.setAttribute("aria-expanded", String(open));
+      panel.hidden = !open;
+    };
+
+    for (const day of p.completed) {
+      const li = toc.querySelector(`li[data-day="${day}"]`);
+      if (!li) continue;
+      li.querySelectorAll<HTMLElement>(".day__check, .day__done").forEach((el) => (el.hidden = false));
+    }
+    toc.querySelectorAll<HTMLElement>(".unit").forEach((section) => {
+      section.querySelector(".unit__done")!.textContent = String(section.querySelectorAll(".day__check:not([hidden])").length);
+    });
+
+    const cur = p.last ? unitOf[p.last.day] : undefined;
+    if (cur && cur !== 1) {
+      set(1, false);
+      set(cur, true);
+    }
+
+    toc.querySelectorAll<HTMLButtonElement>(".unit__button").forEach((btn) => {
+      btn.addEventListener("click", () => set(Number(btn.closest<HTMLElement>(".unit")!.dataset.unit), btn.getAttribute("aria-expanded") !== "true"));
+    });
+  }
+</script>

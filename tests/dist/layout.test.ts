@@ -77,18 +77,14 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
     });
   });
 
-  // The learn page arrives in Task 6; until then this check is skipped.
-  it.skipIf(!existsSync(resolve(DIST, "en/learn/index.html")))(
-    "/en/learn/ marks only the learn tab aria-current=page",
-    () => {
-      for (const nav of page("en/learn").querySelectorAll("nav[aria-label]")) {
-        const current = nav.querySelectorAll("[aria-current]");
-        expect(current).toHaveLength(1);
-        expect(current[0].getAttribute("aria-current")).toBe("page");
-        expect(current[0].getAttribute("href")).toBe(`${BASE}en/learn/`);
-      }
-    },
-  );
+  it("/en/learn/ marks only the learn tab aria-current=page", () => {
+    for (const nav of page("en/learn").querySelectorAll("nav[aria-label]")) {
+      const current = nav.querySelectorAll("[aria-current]");
+      expect(current).toHaveLength(1);
+      expect(current[0].getAttribute("aria-current")).toBe("page");
+      expect(current[0].getAttribute("href")).toBe(`${BASE}en/learn/`);
+    }
+  });
 
   it("/zh-hant/ has html[lang=zh-Hant]", () => {
     expect(page("zh-hant").querySelector("html")?.getAttribute("lang")).toBe("zh-Hant");

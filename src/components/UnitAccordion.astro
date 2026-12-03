@@ -1,0 +1,154 @@
+---
+// Patterns: accordion (heading > button, aria-expanded/aria-controls, region) and list.
+import { t } from "../i18n/t";
+import type { Lang } from "../i18n/langs";
+
+export interface DayRow {
+  day: number;
+  ko: string;
+  title: string;
+  hasContent: boolean;
+}
+interface Props {
+  lang: Lang;
+  unit: number;
+  title: string;
+  days: DayRow[];
+  expanded: boolean;
+}
+const { lang, unit, title, days, expanded } = Astro.props;
+const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
+---
+
+<section class="unit" data-unit={unit}>
+  <h2 class="unit__heading">
+    <button
+      type="button"
+      class="unit__button"
+      id={`unit-${unit}-btn`}
+      aria-expanded={expanded ? "true" : "false"}
+      aria-controls={`unit-${unit}-panel`}
+    >
+      <span class="unit__name">{t(lang, "unit.label", { unit })} · {title}</span>
+      <span class="unit__count"><span class="unit__done">0</span> / {days.length}</span>
+      <svg class="unit__chevron" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+        <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </button>
+  </h2>
+  <div role="region" id={`unit-${unit}-panel`} aria-labelledby={`unit-${unit}-btn`} hidden={!expanded}>
+    <ul class="days">
+      {
+        days.map((d) => {
+          const body = (
+            <>
+              <span class="day__label muted">{t(lang, "lesson.day", { day: d.day })}</span>
+              <span class="day__ko ko" lang="ko">{d.ko}</span>
+              <span class="day__title">{d.hasContent ? d.title : `${d.title} · ${t(lang, "common.coming-soon")}`}</span>
+              <span class="day__check" aria-hidden="true" hidden>✓</span>
+              <span class="day__done sr-only" hidden>{t(lang, "learn.completed")}</span>
+            </>
+          );
+          return (
+            <li data-day={d.day}>
+              {d.hasContent ? (
+                <a class="day" href={`${learn}day-${d.day}/`}>{body}</a>
+              ) : (
+                <div class="day day--soon">{body}</div>
+              )}
+            </li>
+          );
+        })
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .unit {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .unit__heading {
+    margin: 0;
+    font-size: var(--step-0);
+  }
+  .unit__button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    min-height: var(--tap);
+    padding: var(--space-3) 0;
+    border: 0;
+    background: none;
+    color: var(--color-ink);
+    font: inherit;
+    font-weight: 700;
+    text-align: start;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .unit__name {
+    flex: 1;
+  }
+  .unit__count {
+    color: var(--color-muted);
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  .unit__chevron {
+    flex: none;
+    transition: transform 0.15s;
+  }
+  .unit__button[aria-expanded="true"] .unit__chevron {
+    transform: rotate(180deg);
+  }
+  .days {
+    margin: 0 0 var(--space-3);
+    padding: 0;
+    list-style: none;
+  }
+  .day {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "label ko check" "title title title";
+    align-items: baseline;
+    column-gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-2);
+    border-radius: var(--radius);
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  a.day:hover {
+    background: var(--color-surface);
+  }
+  .day__label {
+    grid-area: label;
+    font-size: var(--step--1);
+  }
+  .day__ko {
+    grid-area: ko;
+    font-weight: 700;
+  }
+  .day__title {
+    grid-area: title;
+  }
+  .day__check {
+    grid-area: check;
+    color: var(--color-accent);
+    font-weight: 700;
+  }
+  .day--soon,
+  .day--soon .day__ko {
+    color: var(--color-muted);
+  }
+  .day--soon .day__ko {
+    font-weight: 400;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .unit__chevron {
+      transition: none;
+    }
+  }
+</style>
