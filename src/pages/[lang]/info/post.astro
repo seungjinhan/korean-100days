@@ -1,0 +1,48 @@
+---
+// One info post, /<lang>/info/post/?id=<docId>. Pattern: back-navigation. Content is fetched in the browser.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import { LANGS, htmlLang, type Lang } from "../../../i18n/langs";
+import { t, type UiKey } from "../../../i18n/t";
+import { CATEGORIES } from "../../../lib/board";
+import "../../../styles/board.css";
+
+export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const catLabels = Object.fromEntries(CATEGORIES.map((c) => [c, t(lang, `cat.${c}` as UiKey)]));
+---
+
+<Base lang={lang} title={t(lang, "nav.info")} description={t(lang, "info.description")} active="info">
+  <a class="back" href={`${import.meta.env.BASE_URL}${lang}/info/`} data-back>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M15 18l-6-6 6-6"></path>
+    </svg>
+    {t(lang, "board.back")}
+  </a>
+  <h1 class="sr-only" data-placeholder-title>{t(lang, "nav.info")}</h1>
+  <div
+    data-post
+    data-locale={htmlLang(lang)}
+    data-cats={JSON.stringify(catLabels)}
+    data-loading={t(lang, "board.loading")}
+    data-missing={t(lang, "info.not-found")}
+    data-error={t(lang, "board.error")}
+    data-offline={t(lang, "board.offline")}
+  >
+    <div data-skeleton aria-hidden="true">
+      <div class="skel skel-row"></div>
+      <div class="skel skel-row"></div>
+      <div class="skel skel-row"></div>
+    </div>
+    <p class="board__msg sr-only" role="status" data-msg></p>
+    <button type="button" class="btn board__retry" data-retry hidden>{t(lang, "board.retry")}</button>
+  </div>
+</Base>
+
+<script>
+  import "../../../scripts/post";
+</script>

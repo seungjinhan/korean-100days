@@ -1,0 +1,110 @@
+---
+// Shared board shell for the video and info lists, filled in the browser by src/scripts/board-list.ts.
+// Patterns: search-field, segmented-control (category, language scope), pagination, skeleton,
+// empty-state, no-results / no-filter-results, error-state, offline-state.
+import type { Lang } from "../i18n/langs";
+import { htmlLang } from "../i18n/langs";
+import { t, type UiKey } from "../i18n/t";
+import { CATEGORIES, type BoardKind } from "../lib/board";
+
+interface Props {
+  lang: Lang;
+  kind: BoardKind;
+  listClass: string;
+  /** Extra data-* attributes for the page script. */
+  data?: Record<string, string>;
+}
+const { lang, kind, listClass, data = {} } = Astro.props;
+const catLabels = Object.fromEntries(CATEGORIES.map((c) => [c, t(lang, `cat.${c}` as UiKey)]));
+const cats: [string, string][] = [["all", t(lang, "board.all")], ...Object.entries(catLabels)];
+const scopes: [string, string][] = [
+  ["mine", t(lang, "board.scope-mine")],
+  ["all", t(lang, "board.scope-all")],
+];
+const extra = Object.fromEntries(Object.entries(data).map(([k, v]) => [`data-${k}`, v]));
+const check = '<svg class="seg__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+---
+
+<section
+  class="board"
+  data-board={kind}
+  data-lang={lang}
+  data-locale={htmlLang(lang)}
+  data-cats={JSON.stringify(catLabels)}
+  data-loading={t(lang, "board.loading")}
+  data-empty={t(lang, "board.empty")}
+  data-no-results={t(lang, "board.no-results")}
+  data-error={t(lang, "board.error")}
+  data-offline={t(lang, "board.offline")}
+  data-count={t(lang, "board.count")}
+  data-page-label={t(lang, "board.page")}
+  data-prev={t(lang, "board.prev")}
+  data-next={t(lang, "board.next")}
+  {...extra}
+>
+  <div class="board__controls">
+    <form class="search" role="search" data-search>
+      <label class="search__label" for={`q-${kind}`}>{t(lang, "board.search-label")}</label>
+      <div class="search__row">
+        <svg class="search__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path>
+        </svg>
+        <input
+          id={`q-${kind}`}
+          name="q"
+          type="search"
+          placeholder={t(lang, "board.search-placeholder")}
+          enterkeyhint="search"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="button" class="search__clear" data-clear hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+          <span class="sr-only">{t(lang, "board.search-clear")}</span>
+        </button>
+      </div>
+    </form>
+    <fieldset class="seg" data-cat>
+      <legend>{t(lang, "board.category")}</legend>
+      <div class="seg__opts">
+        {
+          cats.map(([value, label]) => (
+            <label class="seg__opt">
+              <input type="radio" name={`cat-${kind}`} value={value} checked={value === "all"} />
+              <span>
+                <Fragment set:html={check} />
+                {label}
+              </span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+    <fieldset class="seg" data-scope>
+      <legend>{t(lang, "board.language")}</legend>
+      <div class="seg__opts">
+        {
+          scopes.map(([value, label]) => (
+            <label class="seg__opt">
+              <input type="radio" name={`scope-${kind}`} value={value} checked={value === "mine"} />
+              <span>
+                <Fragment set:html={check} />
+                {label}
+              </span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+  </div>
+
+  <h2 class="board__count" tabindex="-1" data-heading hidden></h2>
+  <ul class={listClass} data-list></ul>
+  <slot name="skeleton" />
+  <p class="board__msg sr-only" role="status" data-msg></p>
+  <button type="button" class="btn board__retry" data-retry hidden>{t(lang, "board.retry")}</button>
+  <button type="button" class="btn btn--quiet board__retry" data-clear-filters hidden>{t(lang, "board.clear-filters")}</button>
+  <nav class="pager" aria-label={t(lang, "board.pagination")} data-pager hidden></nav>
+</section>

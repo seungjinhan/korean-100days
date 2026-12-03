@@ -1,0 +1,37 @@
+---
+// Video board. Patterns: card + the shared board shell (search, category / language filters, pagination, states).
+// Items are read in the browser from the Firestore REST API (src/lib/board.ts); no Firebase SDK here.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Board from "../../../components/Board.astro";
+import { LANGS, type Lang } from "../../../i18n/langs";
+import { t } from "../../../i18n/t";
+import "../../../styles/board.css";
+
+export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+---
+
+<Base lang={lang} title={t(lang, "nav.video")} description={t(lang, "video.description")} active="video">
+  <h1>{t(lang, "nav.video")}</h1>
+  <Board lang={lang} kind="videos" listClass="vgrid" data={{ play: t(lang, "video.play") }}>
+    <ul slot="skeleton" class="vgrid" data-skeleton aria-hidden="true">
+      {
+        [1, 2, 3, 4].map(() => (
+          <li class="vcard">
+            <div class="vcard__media skel" />
+            <div class="skel skel-line" />
+          </li>
+        ))
+      }
+    </ul>
+  </Board>
+</Base>
+
+<script>
+  import "../../../scripts/video";
+</script>

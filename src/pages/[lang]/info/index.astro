@@ -1,0 +1,30 @@
+---
+// Info board list. Patterns: list, back-navigation + the shared board shell (search, filters, pagination, states).
+// Items are read in the browser from the Firestore REST API (src/lib/board.ts); no Firebase SDK here.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Board from "../../../components/Board.astro";
+import { LANGS, type Lang } from "../../../i18n/langs";
+import { t } from "../../../i18n/t";
+import "../../../styles/board.css";
+
+export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+---
+
+<Base lang={lang} title={t(lang, "nav.info")} description={t(lang, "info.description")} active="info">
+  <h1>{t(lang, "nav.info")}</h1>
+  <Board lang={lang} kind="posts" listClass="ilist" data={{ "post-base": `${import.meta.env.BASE_URL}${lang}/info/post/` }}>
+    <div slot="skeleton" data-skeleton aria-hidden="true">
+      {[1, 2, 3, 4, 5].map(() => <div class="skel skel-row" />)}
+    </div>
+  </Board>
+</Base>
+
+<script>
+  import "../../../scripts/info";
+</script>
