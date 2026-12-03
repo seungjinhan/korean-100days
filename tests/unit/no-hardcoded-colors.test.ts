@@ -3,7 +3,7 @@ import { join, relative } from "node:path";
 import { describe, expect, it } from "vitest";
 
 const ROOT = join(__dirname, "../..");
-const SKIP = ["src/config/themes.ts", "src/lib/theme-css.ts", "src/pages/offline.astro", "src/content/"];
+const SKIP = ["src/config/themes.ts", "src/lib/theme-css.ts", "src/content/"];
 // file: trimmed line. Each is marked with an inline comment in the source.
 const ALLOWED = [
   "src/styles/board.css: fill: rgb(0 0 0 / 0.65); /* scrim behind the play badge: not themed */",
@@ -26,7 +26,7 @@ describe("no hard-coded colours outside the theme source", () => {
       const rel = relative(ROOT, f);
       if (SKIP.some((s) => rel.startsWith(s))) continue;
       for (const [i, line] of readFileSync(f, "utf8").split("\n").entries()) {
-        if (!/#[0-9a-fA-F]{3,8}\b|\brgba?\(/.test(line)) continue;
+        if (!/#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?|oklch)\(/.test(line)) continue;
         if (!ALLOWED.includes(`${rel}: ${line.trim()}`)) bad.push(`${rel}:${i + 1}: ${line.trim()}`);
       }
     }

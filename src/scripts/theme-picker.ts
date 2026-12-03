@@ -8,7 +8,9 @@ export function initThemePicker(root: Document): void {
   if (!btn || !dlg) return;
 
   btn.addEventListener("click", () => {
-    const current = loadTheme();
+    // The applied theme is the truth: storage may be blocked or changed by another tab.
+    const applied = root.documentElement.dataset.theme;
+    const current = isTheme(applied) ? applied : loadTheme();
     let selected: HTMLInputElement | undefined;
     for (const r of dlg.querySelectorAll<HTMLInputElement>('input[name="theme"]')) {
       r.checked = r.value === current;

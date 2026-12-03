@@ -52,6 +52,7 @@ describe("theme picker", () => {
   it("opens the dialog from the trigger and checks the saved theme", () => {
     const { document, dlg, btn, store, ev } = setup();
     store[THEME_KEY] = "sky";
+    document.documentElement.dataset.theme = "sky"; // the head script applies the saved theme
     btn.dispatchEvent(ev("click"));
     expect(dlg.hasAttribute("open")).toBe(true);
     expect(radio(document as any, "sky").checked).toBe(true);
@@ -88,6 +89,7 @@ describe("theme picker", () => {
   it("focuses the checked radio when the dialog opens", () => {
     const { document, btn, store, ev } = setup();
     store[THEME_KEY] = "sky";
+    document.documentElement.dataset.theme = "sky"; // the head script applies the saved theme
     // linkedom does not track document.activeElement, so record which radio gets focus() last.
     let focused: string | undefined;
     for (const r of document.querySelectorAll<HTMLInputElement>("input[name=theme]")) r.focus = () => void (focused = r.value);
@@ -128,5 +130,21 @@ describe("theme picker", () => {
     paper.checked = true;
     expect(() => paper.dispatchEvent(ev("change"))).not.toThrow();
     expect(document.documentElement.dataset.theme).toBe("paper");
+  });
+
+  it("reopens on the applied theme when storage throws", () => {
+    const { document, dlg, btn, ev } = setup("throwing");
+    let focused: string | undefined;
+    for (const r of document.querySelectorAll<HTMLInputElement>("input[name=theme]")) r.focus = () => void (focused = r.value);
+    btn.dispatchEvent(ev("click"));
+    const sky = radio(document as any, "sky");
+    sky.checked = true;
+    sky.dispatchEvent(ev("change"));
+    dlg.close();
+    focused = undefined;
+    btn.dispatchEvent(ev("click"));
+    expect(radio(document as any, "sky").checked).toBe(true);
+    expect(radio(document as any, "hanji").checked).toBe(false);
+    expect(focused).toBe("sky");
   });
 });

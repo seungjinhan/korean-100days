@@ -147,8 +147,11 @@ const day1 = titles[1];
     width: 7rem;
     height: 7rem;
     border-radius: 50%;
-    background: color-mix(in srgb, var(--color-danger) 20%, transparent);
+    background: color-mix(in srgb, var(--color-accent) 20%, transparent);
     pointer-events: none;
+  }
+  .today :focus-visible {
+    outline-color: var(--hero-ink);
   }
   .today > * {
     position: relative;
@@ -234,6 +237,7 @@ const day1 = titles[1];
   .sections__link[aria-current="step"] {
     border-color: var(--color-accent);
     border-width: 2px;
+    padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px); /* the 2px border keeps the row size */
     font-weight: 700;
   }
   .sections__mark {

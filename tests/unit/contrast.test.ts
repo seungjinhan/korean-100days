@@ -23,9 +23,12 @@ const AA: [Key, Key][] = [
   ["onAccent", "accent"], ["onAccent", "danger"], ["success", "card"], ["danger", "card"],
   ["heroInk", "heroBg"], ["heroInk", "heroBgEnd"], ["heroMuted", "heroBg"], ["heroMuted", "heroBgEnd"],
   ["heroBtnInk", "heroBtnBg"],
+  ["danger", "bg"],
 ];
 const NON_TEXT: [Key, Key][] = [
   ["border", "bg"], ["border", "card"], ["heroAccent", "heroTrack"], ["heroBtnBg", "heroBg"], ["heroBtnBg", "heroBgEnd"],
+  // hero focus ring (.today :focus-visible), icon/border uses of success and accent on cards
+  ["heroInk", "heroBg"], ["heroInk", "heroBgEnd"], ["success", "card"], ["accent", "card"],
 ];
 
 describe("palette contrast", () => {
