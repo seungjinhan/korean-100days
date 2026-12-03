@@ -1,0 +1,14 @@
+---
+// First thing in every <head> after charset/viewport (spec 2026-12-03-visual-themes §4.1, §5a.1).
+// The metas come first so the script can retarget them; the script runs before any stylesheet, so the saved
+// theme applies with no flash. Without JS the page shows the default theme from <html data-theme>.
+import { DEFAULT_THEME, PALETTES } from "../config/themes";
+import { themeCss, themeHeadScript } from "../lib/theme-css";
+
+const fallback = PALETTES[DEFAULT_THEME];
+---
+
+<meta name="theme-color" content={fallback.light.bg} media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content={fallback.dark.bg} media="(prefers-color-scheme: dark)" />
+<script is:inline set:html={themeHeadScript()} />
+<style is:inline set:html={themeCss()} />

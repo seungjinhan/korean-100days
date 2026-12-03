@@ -1,0 +1,39 @@
+// Build-time helpers for src/components/ThemeHead.astro: the theme tokens as CSS custom properties keyed by
+// html[data-theme], and the tiny inline script that applies the saved theme before any stylesheet loads.
+
+import { DEFAULT_THEME, PALETTES, THEME_KEY, THEMES, type Palette, type Theme } from "../config/themes";
+
+type Mode = "light" | "dark";
+
+const SHADOW: Record<Theme, Record<Mode, string>> = {
+  paper: { light: "0 1px 2px rgb(30 36 51/.06),0 4px 14px rgb(30 36 51/.08)", dark: "0 1px 3px rgb(0 0 0/.5)" },
+  sky: { light: "0 2px 10px rgb(29 78 216/.12)", dark: "0 2px 10px rgb(0 0 0/.5)" },
+  hanji: { light: "0 1px 0 rgb(28 37 65/.12)", dark: "0 1px 0 rgb(0 0 0/.5)" },
+};
+
+/** `heroBtnInk` -> `--hero-btn-ink`, `onAccent` -> `--color-on-accent`. */
+const varName = (key: string) =>
+  `--${key.startsWith("hero") ? "" : "color-"}${key.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}`;
+
+function rule(theme: Theme, mode: Mode): string {
+  const p: Palette = PALETTES[theme][mode];
+  const vars = Object.entries(p).map(([k, v]) => `${varName(k)}:${v};`).join("");
+  return `html[data-theme="${theme}"]{color-scheme:${mode};${vars}--shadow-card:${SHADOW[theme][mode]};}`;
+}
+
+export function themeCss(): string {
+  const light = THEMES.map((t) => rule(t, "light").replace(/}$/, `--radius:${PALETTES[t].radius};--radius-pill:999px;}`));
+  return `${light.join("")}@media (prefers-color-scheme: dark){${THEMES.map((t) => rule(t, "dark")).join("")}}`;
+}
+
+/** Self-contained IIFE: saved theme (or the default) onto <html data-theme>, matching theme-color metas. */
+export function themeHeadScript(): string {
+  const colors = Object.fromEntries(THEMES.map((t) => [t, [PALETTES[t].light.bg, PALETTES[t].dark.bg]]));
+  return (
+    `(function(){var c=${JSON.stringify(colors)},t=${JSON.stringify(DEFAULT_THEME)},s;` +
+    `try{s=localStorage.getItem(${JSON.stringify(THEME_KEY)})}catch(e){}` +
+    `if(c.hasOwnProperty(s))t=s;document.documentElement.setAttribute("data-theme",t);` +
+    `var m=document.querySelectorAll('meta[name="theme-color"]');` +
+    `for(var i=0;i<m.length;i++)m[i].setAttribute("content",c[t][/dark/.test(m[i].getAttribute("media"))?1:0])})()`
+  );
+}

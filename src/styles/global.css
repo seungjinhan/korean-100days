@@ -1,20 +1,9 @@
 /* Korean 100 Days — design tokens and base styles.
-   Minimal / flat: paper + ink, one accent. Components use only these tokens.
+   Colour, --radius, --radius-pill and --shadow-card come per theme from src/components/ThemeHead.astro
+   (values in src/config/themes.ts). Components use only these tokens.
    Breakpoint (media queries can't read custom properties): 768px = navbar, below = bottom tab bar. */
 
 :root {
-  color-scheme: light dark;
-
-  /* Colour — light. Contrast on --color-bg: ink 18.9:1, muted 7.0:1, accent 6.2:1, border 4.5:1. */
-  --color-bg: #ffffff;
-  --color-surface: #f5f5f5;
-  --color-ink: #111111;
-  --color-muted: #595959;
-  --color-line: #d6d6d6; /* decorative dividers only */
-  --color-border: #767676; /* control borders, >= 3:1 */
-  --color-accent: #1558d6;
-  --color-on-accent: #ffffff;
-
   /* Type scale (6 steps). */
   --step--1: 0.875rem;
   --step-0: 1rem;
@@ -39,24 +28,9 @@
   --space-6: 2rem;
   --space-7: 3rem;
 
-  --radius: 0.5rem;
   --tap: 2.75rem; /* 44px minimum touch target */
   --measure: 40rem; /* content column width */
   --tabbar-h: 3.5rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* Contrast on --color-bg: ink 15.9:1, muted 7.9:1, accent 8.5:1, border 5.4:1. */
-    --color-bg: #121212;
-    --color-surface: #1e1e1e;
-    --color-ink: #ececec;
-    --color-muted: #a8a8a8;
-    --color-line: #333333;
-    --color-border: #8a8a8a;
-    --color-accent: #7fb0ff;
-    --color-on-accent: #121212;
-  }
 }
 
 *,

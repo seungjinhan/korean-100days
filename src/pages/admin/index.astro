@@ -7,6 +7,7 @@ import "../../styles/global.css";
 import { LANGS, nativeName } from "../../i18n/langs";
 import { BODY_MAX, TITLE_MAX } from "../../lib/admin-form";
 import { CATEGORIES } from "../../lib/board";
+import ThemeHead from "../../components/ThemeHead.astro";
 
 const BASE = import.meta.env.BASE_URL;
 const CAT_KO: Record<(typeof CATEGORIES)[number], string> = {
@@ -18,10 +19,11 @@ const LANG_KO: Record<string, string> = {
 ---
 
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-theme="hanji">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <ThemeHead />
     <meta name="robots" content="noindex, nofollow" />
     <title>관리자 · Korean 100 Days</title>
     <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml" />

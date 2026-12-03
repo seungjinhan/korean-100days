@@ -4,19 +4,19 @@
 import "../styles/global.css";
 import { LANGS, altLangPath, htmlLang, nativeName } from "../i18n/langs";
 import { t } from "../i18n/t";
+import ThemeHead from "../components/ThemeHead.astro";
 
 const BASE = import.meta.env.BASE_URL;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="hanji">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <ThemeHead />
     <title>Korean 100 Days</title>
     <meta name="description" content={t("en", "welcome.body")} />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml" />
     <link rel="manifest" href={`${BASE}manifest.webmanifest`} />
   </head>

@@ -5,6 +5,7 @@ import { t } from "../i18n/t";
 import NavBar from "../components/NavBar.astro";
 import LanguagePicker from "../components/LanguagePicker.astro";
 import Footer from "../components/Footer.astro";
+import ThemeHead from "../components/ThemeHead.astro";
 import BottomTabBar from "../components/BottomTabBar.astro";
 import OfflineBanner from "../components/OfflineBanner.astro";
 import Snackbar from "../components/Snackbar.astro";
@@ -24,14 +25,13 @@ const path = Astro.url.pathname;
 ---
 
 <!doctype html>
-<html lang={htmlLang(lang)}>
+<html lang={htmlLang(lang)} data-theme="hanji">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <ThemeHead />
     <title>{`${title} · ${SITE_NAME}`}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml" />
     <link rel="manifest" href={`${BASE}manifest.webmanifest`} />
     {LANGS.map((l) => <link rel="alternate" hreflang={htmlLang(l)} href={new URL(altLangPath(path, l), Astro.site).href} />)}

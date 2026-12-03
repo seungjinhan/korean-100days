@@ -32,9 +32,11 @@ describe.skipIf(missing)("pwa (needs `npm run build`)", () => {
     const root = parse(html);
     for (const l of LANGS) expect(root.querySelector(`p[lang="${htmlLang(l)}"]`)).not.toBeNull();
     expect(root.querySelector(`a[href='${BASE}/']`)).not.toBeNull();
+    // The theme script in <head> (tests/dist/theme.test.ts) and the saved-links script in <body>.
     const scripts = root.querySelectorAll("script");
-    expect(scripts).toHaveLength(1);
-    expect(scripts[0].text).not.toMatch(/location\.(replace|assign|href\s*=)/);
+    expect(scripts).toHaveLength(2);
+    expect(root.querySelectorAll("head script")).toHaveLength(1);
+    for (const s of scripts) expect(s.text).not.toMatch(/location\.(replace|assign|href\s*=)/);
   });
 
   // Runs the offline page's inline script in linkedom with a given localStorage.
@@ -45,7 +47,7 @@ describe.skipIf(missing)("pwa (needs `npm run build`)", () => {
       storage === "blocked"
         ? new Proxy({}, { get: () => { throw new Error("SecurityError"); } })
         : storage;
-    const code = parse(html).querySelector("script")!.text;
+    const code = parse(html).querySelector("body script")!.text;
     new Function("document", "window", "localStorage", code)(document, window, localStorage);
     return document;
   }
