@@ -1,0 +1,90 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "哪一個是「你好」的意思？",
+      "explanation": "안녕하세요 = 你好"
+    },
+    "t2": {
+      "prompt": "哪一個是「名字」的意思？",
+      "options": {
+        "2": "你好"
+      },
+      "explanation": "이름 = 名字"
+    },
+    "t3": {
+      "prompt": "哪一個是「學生」的意思？",
+      "explanation": "학생 = 學生"
+    },
+    "t4": {
+      "prompt": "哪一個是「老師」的意思？",
+      "explanation": "선생님 = 老師"
+    },
+    "t5": {
+      "prompt": "哪一個是「是」的意思？",
+      "explanation": "네 = 是"
+    },
+    "t6": {
+      "prompt": "哪一個是「不是」的意思？",
+      "options": {
+        "2": "你好"
+      },
+      "explanation": "아니요 = 不是"
+    },
+    "t7": {
+      "prompt": "哪一個是「謝謝」的意思？",
+      "explanation": "감사합니다 = 謝謝"
+    },
+    "t8": {
+      "prompt": "哪一個是「我（敬語）」的意思？",
+      "explanation": "저 = 我（敬語）"
+    },
+    "t9": {
+      "prompt": "請聽音檔並選出你聽到的詞。",
+      "explanation": "안녕하세요 = 你好"
+    },
+    "t10": {
+      "prompt": "請聽音檔並選出你聽到的詞。",
+      "explanation": "감사합니다 = 謝謝"
+    },
+    "t11": {
+      "prompt": "請聽音檔並選出你聽到的詞。",
+      "explanation": "학생 = 學生"
+    },
+    "t12": {
+      "prompt": "請聽音檔並選出你聽到的詞。",
+      "explanation": "선생님 = 老師"
+    },
+    "t13": {
+      "prompt": "請聽音檔並選出你聽到的詞。",
+      "explanation": "이름 = 名字"
+    },
+    "t14": {
+      "prompt": "請聽音檔並選出你聽到的詞。",
+      "explanation": "아니요 = 不是"
+    },
+    "t15": {
+      "prompt": "請填入空格。",
+      "explanation": "학생 + 이에요"
+    },
+    "t16": {
+      "prompt": "請填入空格。",
+      "explanation": "민수 + 예요"
+    },
+    "t17": {
+      "prompt": "請填入空格。",
+      "explanation": "의사 + 예요"
+    },
+    "t18": {
+      "prompt": "請填入空格。",
+      "explanation": "선생님 + 이에요"
+    },
+    "t19": {
+      "prompt": "請填入空格。",
+      "explanation": "친구 + 예요"
+    },
+    "t20": {
+      "prompt": "請填入空格。",
+      "explanation": "수진 + 이에요"
+    }
+  }
+}

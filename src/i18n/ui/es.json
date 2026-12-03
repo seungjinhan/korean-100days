@@ -61,6 +61,8 @@
   "test.retake": "Repetir examen",
   "test.to-review": "Preguntas para repasar",
   "test.review-day": "Repasar Día {day}",
+  "test.unanswered": "Quedan {n} preguntas sin responder. ¿Enviar de todos modos?",
+  "test.submit-anyway": "Enviar de todos modos",
   "board.loading": "Cargando…",
   "board.empty": "Aún no hay nada. Vuelve pronto.",
   "board.error": "No se pudo cargar esta página.",

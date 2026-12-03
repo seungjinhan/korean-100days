@@ -1,0 +1,231 @@
+{
+  "unit": 1,
+  "items": [
+    {
+      "id": "t1",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "감사합니다",
+        "안녕하세요",
+        "네"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t2",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "학생",
+        "이름",
+        null
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t3",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "네",
+        "학생",
+        "저"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t4",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "이름",
+        "선생님",
+        "네"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t5",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "아니요",
+        "네",
+        "저"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t6",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "선생님",
+        "아니요",
+        null
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t7",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "저",
+        "감사합니다",
+        "네"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t8",
+      "type": "choice",
+      "day": 1,
+      "options": [
+        "안녕하세요",
+        "저",
+        "네"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t9",
+      "type": "listen",
+      "day": 1,
+      "audio": "안녕하세요",
+      "options": [
+        "감사합니다",
+        "안녕하세요",
+        "아니요"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t10",
+      "type": "listen",
+      "day": 1,
+      "audio": "감사합니다",
+      "options": [
+        "안녕하세요",
+        "감사합니다",
+        "네"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t11",
+      "type": "listen",
+      "day": 1,
+      "audio": "학생",
+      "options": [
+        "선생님",
+        "학생",
+        "이름"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t12",
+      "type": "listen",
+      "day": 1,
+      "audio": "선생님",
+      "options": [
+        "학생",
+        "선생님",
+        "저"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t13",
+      "type": "listen",
+      "day": 1,
+      "audio": "이름",
+      "options": [
+        "저",
+        "이름",
+        "네"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t14",
+      "type": "listen",
+      "day": 1,
+      "audio": "아니요",
+      "options": [
+        "네",
+        "아니요",
+        "이름"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t15",
+      "type": "blank",
+      "day": 1,
+      "stem": "저는 학생___.",
+      "options": [
+        "이에요",
+        "예요"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t16",
+      "type": "blank",
+      "day": 1,
+      "stem": "저는 민수___.",
+      "options": [
+        "이에요",
+        "예요"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t17",
+      "type": "blank",
+      "day": 1,
+      "stem": "저는 의사___.",
+      "options": [
+        "이에요",
+        "예요"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t18",
+      "type": "blank",
+      "day": 1,
+      "stem": "저는 선생님___.",
+      "options": [
+        "이에요",
+        "예요"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "t19",
+      "type": "blank",
+      "day": 1,
+      "stem": "저는 친구___.",
+      "options": [
+        "이에요",
+        "예요"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "t20",
+      "type": "blank",
+      "day": 1,
+      "stem": "저는 수진___.",
+      "options": [
+        "이에요",
+        "예요"
+      ],
+      "answer": 0
+    }
+  ]
+}

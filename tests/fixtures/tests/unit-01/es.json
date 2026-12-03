@@ -1,0 +1,90 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "¿Cuál significa \"hola\"?",
+      "explanation": "안녕하세요 = hola"
+    },
+    "t2": {
+      "prompt": "¿Cuál significa \"nombre\"?",
+      "options": {
+        "2": "hola"
+      },
+      "explanation": "이름 = nombre"
+    },
+    "t3": {
+      "prompt": "¿Cuál significa \"estudiante\"?",
+      "explanation": "학생 = estudiante"
+    },
+    "t4": {
+      "prompt": "¿Cuál significa \"profesor\"?",
+      "explanation": "선생님 = profesor"
+    },
+    "t5": {
+      "prompt": "¿Cuál significa \"sí\"?",
+      "explanation": "네 = sí"
+    },
+    "t6": {
+      "prompt": "¿Cuál significa \"no\"?",
+      "options": {
+        "2": "hola"
+      },
+      "explanation": "아니요 = no"
+    },
+    "t7": {
+      "prompt": "¿Cuál significa \"gracias\"?",
+      "explanation": "감사합니다 = gracias"
+    },
+    "t8": {
+      "prompt": "¿Cuál significa \"yo (formal)\"?",
+      "explanation": "저 = yo (formal)"
+    },
+    "t9": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "안녕하세요 = hola"
+    },
+    "t10": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "감사합니다 = gracias"
+    },
+    "t11": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "학생 = estudiante"
+    },
+    "t12": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "선생님 = profesor"
+    },
+    "t13": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "이름 = nombre"
+    },
+    "t14": {
+      "prompt": "Escucha y elige lo que oyes.",
+      "explanation": "아니요 = no"
+    },
+    "t15": {
+      "prompt": "Completa el espacio en blanco.",
+      "explanation": "학생 + 이에요"
+    },
+    "t16": {
+      "prompt": "Completa el espacio en blanco.",
+      "explanation": "민수 + 예요"
+    },
+    "t17": {
+      "prompt": "Completa el espacio en blanco.",
+      "explanation": "의사 + 예요"
+    },
+    "t18": {
+      "prompt": "Completa el espacio en blanco.",
+      "explanation": "선생님 + 이에요"
+    },
+    "t19": {
+      "prompt": "Completa el espacio en blanco.",
+      "explanation": "친구 + 예요"
+    },
+    "t20": {
+      "prompt": "Completa el espacio en blanco.",
+      "explanation": "수진 + 이에요"
+    }
+  }
+}

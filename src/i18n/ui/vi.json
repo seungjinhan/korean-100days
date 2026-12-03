@@ -61,6 +61,8 @@
   "test.retake": "Làm lại",
   "test.to-review": "Câu cần ôn lại",
   "test.review-day": "Ôn lại Ngày {day}",
+  "test.unanswered": "Còn {n} câu chưa trả lời. Vẫn nộp bài?",
+  "test.submit-anyway": "Vẫn nộp bài",
   "board.loading": "Đang tải…",
   "board.empty": "Chưa có nội dung. Hãy quay lại sau nhé.",
   "board.error": "Không tải được trang này.",

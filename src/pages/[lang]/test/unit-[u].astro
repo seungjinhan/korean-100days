@@ -1,0 +1,104 @@
+---
+// Unit test page. Patterns: radio-group (via Quiz, exam mode), success-screen (result), response-feedback.
+// Client logic: src/scripts/unit-test.ts.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import Quiz from "../../../components/Quiz.astro";
+import { LANGS, type Lang } from "../../../i18n/langs";
+import { t } from "../../../i18n/t";
+import { listLessonDays, listTestUnits, loadTest, type UnitTest } from "../../../lib/content";
+
+export const getStaticPaths = (() =>
+  LANGS.flatMap((lang) =>
+    listTestUnits().map((unit) => ({
+      params: { lang, u: String(unit) },
+      props: { lang, test: loadTest(unit, lang) },
+    })),
+  )) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+  test: UnitTest;
+}
+const { lang, test } = Astro.props;
+const title = t(lang, "unit.label", { unit: test.unit });
+const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
+---
+
+<Base lang={lang} title={`${t(lang, "test.list")} · ${title}`} description={title} active="test">
+  <div
+    class="unit-test"
+    data-unit={test.unit}
+    data-lesson-days={JSON.stringify(listLessonDays())}
+    data-learn={learn}
+    data-score={t(lang, "test.score", { score: "{score}", total: "{total}" })}
+    data-review-day={t(lang, "test.review-day")}
+    data-day-label={t(lang, "lesson.day")}
+    data-unanswered={t(lang, "test.unanswered")}
+    data-submit={t(lang, "test.submit")}
+    data-submit-anyway={t(lang, "test.submit-anyway")}
+  >
+    <h1 id="test-title" tabindex="-1">{title}</h1>
+
+    <div class="result" id="test-result" hidden>
+      <h2 id="test-score" tabindex="-1"></h2>
+      <div id="test-wrong" hidden>
+        <h3>{t(lang, "test.to-review")}</h3>
+        <ul class="wrong"></ul>
+      </div>
+      <button type="button" class="btn" id="test-retake">{t(lang, "test.retake")}</button>
+    </div>
+
+    <form id="test-form" novalidate>
+      <Quiz lang={lang} items={test.items} idPrefix={`u${test.unit}`} mode="exam" />
+      <p class="note" id="test-note" role="status"></p>
+      <button type="submit" class="btn" id="test-submit">{t(lang, "test.submit")}</button>
+    </form>
+  </div>
+</Base>
+
+<script>
+  import "../../../scripts/unit-test";
+</script>
+
+<style>
+  form > .btn {
+    margin-top: var(--space-6);
+  }
+  .note {
+    margin: var(--space-4) 0 0;
+    font-weight: 700;
+  }
+  .note:empty {
+    display: none;
+  }
+  .result {
+    margin-bottom: var(--space-6);
+    padding: var(--space-4);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius);
+  }
+  .result h2 {
+    margin-top: 0;
+  }
+  .wrong {
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    list-style: none;
+  }
+  .wrong :global(li) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .wrong :global(a) {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap);
+  }
+</style>

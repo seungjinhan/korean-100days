@@ -1,0 +1,90 @@
+---
+// Unit test list. Pattern: list. Units without content are plain text with "coming soon", never links.
+// The best score is filled in the browser from saved progress; the server renders without it.
+import type { GetStaticPaths } from "astro";
+import Base from "../../../layouts/Base.astro";
+import { LANGS, type Lang } from "../../../i18n/langs";
+import { t } from "../../../i18n/t";
+import { loadCurriculum, listTestUnits } from "../../../lib/content";
+
+export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const available = new Set(listTestUnits());
+const base = `${import.meta.env.BASE_URL}${lang}/test/`;
+const units = loadCurriculum().units.map((u) => ({ unit: u.unit, title: u.title[lang], ready: available.has(u.unit) }));
+---
+
+<Base lang={lang} title={t(lang, "test.list")} description={t(lang, "test.list")} active="test">
+  <h1>{t(lang, "test.list")}</h1>
+  <ul class="tests" data-best={t(lang, "test.best")}>
+    {
+      units.map((u) => (
+        <li class:list={["test-row", !u.ready && "test-row--soon"]} data-unit={u.unit}>
+          <div class="test-row__main">
+            <span class="test-row__name">{t(lang, "unit.label", { unit: u.unit })} · {u.title}</span>
+            {u.ready ? (
+              <span class="test-row__best muted" hidden />
+            ) : (
+              <span class="muted">{t(lang, "common.coming-soon")}</span>
+            )}
+          </div>
+          {u.ready && (
+            <a class="btn" href={`${base}unit-${u.unit}/`}>
+              {t(lang, "test.start")}
+              <span class="sr-only"> · {t(lang, "unit.label", { unit: u.unit })}</span>
+            </a>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</Base>
+
+<script>
+  import { loadProgress } from "../../../lib/progress";
+
+  const list = document.querySelector<HTMLElement>(".tests");
+  if (list) {
+    const tests = loadProgress().tests;
+    list.querySelectorAll<HTMLElement>(".test-row").forEach((row) => {
+      const rec = tests[row.dataset.unit!];
+      const out = row.querySelector<HTMLElement>(".test-row__best");
+      if (rec && out) {
+        out.textContent = list.dataset.best!.replace("{score}", String(rec.best));
+        out.hidden = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .tests {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .test-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .test-row__main {
+    display: grid;
+    gap: var(--space-1);
+  }
+  .test-row__name {
+    font-weight: 700;
+  }
+  .test-row--soon .test-row__name {
+    color: var(--color-muted);
+    font-weight: 400;
+  }
+</style>

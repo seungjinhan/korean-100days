@@ -61,6 +61,8 @@
   "test.retake": "Ulangi tes",
   "test.to-review": "Soal untuk diulas",
   "test.review-day": "Ulas Hari {day}",
+  "test.unanswered": "{n} soal belum dijawab. Tetap kirim?",
+  "test.submit-anyway": "Tetap kirim",
   "board.loading": "Memuat…",
   "board.empty": "Belum ada konten. Kembali lagi nanti, ya.",
   "board.error": "Halaman ini gagal dimuat.",

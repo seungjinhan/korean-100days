@@ -61,6 +61,8 @@
   "test.retake": "もう一度受ける",
   "test.to-review": "復習したい問題",
   "test.review-day": "{day}日目を復習",
+  "test.unanswered": "未回答が{n}問あります。このまま提出しますか？",
+  "test.submit-anyway": "このまま提出",
   "board.loading": "読み込み中…",
   "board.empty": "まだ投稿はありません。また見に来てください。",
   "board.error": "このページを読み込めませんでした。",

@@ -61,6 +61,8 @@
   "test.retake": "ทำอีกครั้ง",
   "test.to-review": "ข้อที่ควรทบทวน",
   "test.review-day": "ทบทวนวันที่ {day}",
+  "test.unanswered": "ยังไม่ได้ตอบ {n} ข้อ ส่งเลยหรือไม่?",
+  "test.submit-anyway": "ส่งเลย",
   "board.loading": "กำลังโหลด…",
   "board.empty": "ยังไม่มีเนื้อหา แวะกลับมาดูใหม่นะ",
   "board.error": "โหลดหน้านี้ไม่ได้",

@@ -1,0 +1,90 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Từ nào có nghĩa là \"xin chào\"?",
+      "explanation": "안녕하세요 = xin chào"
+    },
+    "t2": {
+      "prompt": "Từ nào có nghĩa là \"tên\"?",
+      "options": {
+        "2": "xin chào"
+      },
+      "explanation": "이름 = tên"
+    },
+    "t3": {
+      "prompt": "Từ nào có nghĩa là \"học sinh\"?",
+      "explanation": "학생 = học sinh"
+    },
+    "t4": {
+      "prompt": "Từ nào có nghĩa là \"giáo viên\"?",
+      "explanation": "선생님 = giáo viên"
+    },
+    "t5": {
+      "prompt": "Từ nào có nghĩa là \"vâng\"?",
+      "explanation": "네 = vâng"
+    },
+    "t6": {
+      "prompt": "Từ nào có nghĩa là \"không\"?",
+      "options": {
+        "2": "xin chào"
+      },
+      "explanation": "아니요 = không"
+    },
+    "t7": {
+      "prompt": "Từ nào có nghĩa là \"cảm ơn\"?",
+      "explanation": "감사합니다 = cảm ơn"
+    },
+    "t8": {
+      "prompt": "Từ nào có nghĩa là \"tôi (lịch sự)\"?",
+      "explanation": "저 = tôi (lịch sự)"
+    },
+    "t9": {
+      "prompt": "Nghe và chọn từ bạn nghe được.",
+      "explanation": "안녕하세요 = xin chào"
+    },
+    "t10": {
+      "prompt": "Nghe và chọn từ bạn nghe được.",
+      "explanation": "감사합니다 = cảm ơn"
+    },
+    "t11": {
+      "prompt": "Nghe và chọn từ bạn nghe được.",
+      "explanation": "학생 = học sinh"
+    },
+    "t12": {
+      "prompt": "Nghe và chọn từ bạn nghe được.",
+      "explanation": "선생님 = giáo viên"
+    },
+    "t13": {
+      "prompt": "Nghe và chọn từ bạn nghe được.",
+      "explanation": "이름 = tên"
+    },
+    "t14": {
+      "prompt": "Nghe và chọn từ bạn nghe được.",
+      "explanation": "아니요 = không"
+    },
+    "t15": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "학생 + 이에요"
+    },
+    "t16": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "민수 + 예요"
+    },
+    "t17": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "의사 + 예요"
+    },
+    "t18": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "선생님 + 이에요"
+    },
+    "t19": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "친구 + 예요"
+    },
+    "t20": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "수진 + 이에요"
+    }
+  }
+}

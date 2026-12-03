@@ -61,6 +61,8 @@
   "test.retake": "Retake test",
   "test.to-review": "Questions to review",
   "test.review-day": "Review Day {day}",
+  "test.unanswered": "{n} unanswered. Submit anyway?",
+  "test.submit-anyway": "Submit anyway",
   "board.loading": "Loading…",
   "board.empty": "Nothing here yet. Check back soon.",
   "board.error": "Couldn't load this page.",

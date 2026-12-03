@@ -61,6 +61,8 @@
   "test.retake": "重新測驗",
   "test.to-review": "需要複習的題目",
   "test.review-day": "複習第 {day} 天",
+  "test.unanswered": "還有 {n} 題未作答。仍要提交嗎？",
+  "test.submit-anyway": "仍要提交",
   "board.loading": "載入中…",
   "board.empty": "目前還沒有內容，請稍後再來看看。",
   "board.error": "無法載入此頁面。",

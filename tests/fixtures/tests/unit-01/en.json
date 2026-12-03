@@ -1,0 +1,90 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Which means \"hello\"?",
+      "explanation": "안녕하세요 = hello"
+    },
+    "t2": {
+      "prompt": "Which means \"name\"?",
+      "options": {
+        "2": "hello"
+      },
+      "explanation": "이름 = name"
+    },
+    "t3": {
+      "prompt": "Which means \"student\"?",
+      "explanation": "학생 = student"
+    },
+    "t4": {
+      "prompt": "Which means \"teacher\"?",
+      "explanation": "선생님 = teacher"
+    },
+    "t5": {
+      "prompt": "Which means \"yes\"?",
+      "explanation": "네 = yes"
+    },
+    "t6": {
+      "prompt": "Which means \"no\"?",
+      "options": {
+        "2": "hello"
+      },
+      "explanation": "아니요 = no"
+    },
+    "t7": {
+      "prompt": "Which means \"thank you\"?",
+      "explanation": "감사합니다 = thank you"
+    },
+    "t8": {
+      "prompt": "Which means \"I (polite)\"?",
+      "explanation": "저 = I (polite)"
+    },
+    "t9": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "안녕하세요 = hello"
+    },
+    "t10": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "감사합니다 = thank you"
+    },
+    "t11": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "학생 = student"
+    },
+    "t12": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "선생님 = teacher"
+    },
+    "t13": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "이름 = name"
+    },
+    "t14": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "아니요 = no"
+    },
+    "t15": {
+      "prompt": "Fill in the blank.",
+      "explanation": "학생 + 이에요"
+    },
+    "t16": {
+      "prompt": "Fill in the blank.",
+      "explanation": "민수 + 예요"
+    },
+    "t17": {
+      "prompt": "Fill in the blank.",
+      "explanation": "의사 + 예요"
+    },
+    "t18": {
+      "prompt": "Fill in the blank.",
+      "explanation": "선생님 + 이에요"
+    },
+    "t19": {
+      "prompt": "Fill in the blank.",
+      "explanation": "친구 + 예요"
+    },
+    "t20": {
+      "prompt": "Fill in the blank.",
+      "explanation": "수진 + 이에요"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "Mana yang berarti \"halo\"?",
+      "explanation": "안녕하세요 = halo"
+    },
+    "t2": {
+      "prompt": "Mana yang berarti \"nama\"?",
+      "options": {
+        "2": "halo"
+      },
+      "explanation": "이름 = nama"
+    },
+    "t3": {
+      "prompt": "Mana yang berarti \"siswa\"?",
+      "explanation": "학생 = siswa"
+    },
+    "t4": {
+      "prompt": "Mana yang berarti \"guru\"?",
+      "explanation": "선생님 = guru"
+    },
+    "t5": {
+      "prompt": "Mana yang berarti \"ya\"?",
+      "explanation": "네 = ya"
+    },
+    "t6": {
+      "prompt": "Mana yang berarti \"tidak\"?",
+      "options": {
+        "2": "halo"
+      },
+      "explanation": "아니요 = tidak"
+    },
+    "t7": {
+      "prompt": "Mana yang berarti \"terima kasih\"?",
+      "explanation": "감사합니다 = terima kasih"
+    },
+    "t8": {
+      "prompt": "Mana yang berarti \"saya (sopan)\"?",
+      "explanation": "저 = saya (sopan)"
+    },
+    "t9": {
+      "prompt": "Dengarkan dan pilih yang Anda dengar.",
+      "explanation": "안녕하세요 = halo"
+    },
+    "t10": {
+      "prompt": "Dengarkan dan pilih yang Anda dengar.",
+      "explanation": "감사합니다 = terima kasih"
+    },
+    "t11": {
+      "prompt": "Dengarkan dan pilih yang Anda dengar.",
+      "explanation": "학생 = siswa"
+    },
+    "t12": {
+      "prompt": "Dengarkan dan pilih yang Anda dengar.",
+      "explanation": "선생님 = guru"
+    },
+    "t13": {
+      "prompt": "Dengarkan dan pilih yang Anda dengar.",
+      "explanation": "이름 = nama"
+    },
+    "t14": {
+      "prompt": "Dengarkan dan pilih yang Anda dengar.",
+      "explanation": "아니요 = tidak"
+    },
+    "t15": {
+      "prompt": "Isi bagian yang kosong.",
+      "explanation": "학생 + 이에요"
+    },
+    "t16": {
+      "prompt": "Isi bagian yang kosong.",
+      "explanation": "민수 + 예요"
+    },
+    "t17": {
+      "prompt": "Isi bagian yang kosong.",
+      "explanation": "의사 + 예요"
+    },
+    "t18": {
+      "prompt": "Isi bagian yang kosong.",
+      "explanation": "선생님 + 이에요"
+    },
+    "t19": {
+      "prompt": "Isi bagian yang kosong.",
+      "explanation": "친구 + 예요"
+    },
+    "t20": {
+      "prompt": "Isi bagian yang kosong.",
+      "explanation": "수진 + 이에요"
+    }
+  }
+}
