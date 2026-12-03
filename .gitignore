@@ -6,3 +6,6 @@ node_modules/
 .env
 __pycache__/
 .venv/
+
+# firebase emulator logs
+*-debug.log

@@ -15,7 +15,8 @@
     "test": "vitest run tests/unit tests/content.test.ts --passWithNoTests",
     "test:dist": "vitest run tests/dist",
     "audio": "uv run --python 3.11 --with-requirements scripts/requirements-audio.txt scripts/gen_audio.py",
-    "check:weight": "node scripts/check-weight.mjs"
+    "check:weight": "node scripts/check-weight.mjs",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-korean-100days \"vitest run tests/rules\""
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
@@ -23,6 +24,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "firebase": "^12.19.0",
     "node-html-parser": "^9.0.10",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
