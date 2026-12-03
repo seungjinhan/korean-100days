@@ -7,17 +7,29 @@ const SCOPE = self.registration.scope; // always ends with "/"
 const SCOPE_PATH = new URL(SCOPE).pathname;
 const OFFLINE = `${SCOPE}offline/`;
 
+// The offline page, and the root so its link works offline.
+const precache = async () =>
+  (await caches.open(CACHE)).addAll([OFFLINE, SCOPE].map((u) => new Request(u, { cache: "reload" })));
+
 self.addEventListener("install", (event) => {
   event.waitUntil(
     (async () => {
-      const cache = await caches.open(CACHE);
-      await cache.add(new Request(OFFLINE, { cache: "reload" }));
+      await precache();
       const old = (await caches.keys()).filter((k) => k !== CACHE && k.startsWith(`${PREFIX}${CONTENT}-`));
       if (old.length) {
-        // Same lessons as before: carry over what the learner has opened, then update silently.
-        const prev = await caches.open(old[old.length - 1]);
-        for (const req of await prev.keys()) {
-          if (!(await cache.match(req))) await cache.put(req, await prev.match(req));
+        // Same lessons as before: carry over the pages the learner has opened (activate carries audio and
+        // assets), then update silently.
+        try {
+          const cache = await caches.open(CACHE);
+          const prev = await caches.open(old[old.length - 1]);
+          for (const req of await prev.keys()) {
+            if (!new URL(req.url).pathname.endsWith("/") || (await cache.match(req))) continue;
+            await cache.put(req, await prev.match(req));
+          }
+        } catch {
+          // Quota: drop the half-filled copy and start clean; pages are cached again as they are visited.
+          await caches.delete(CACHE);
+          await precache();
         }
         await self.skipWaiting();
       }

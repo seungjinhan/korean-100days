@@ -1,10 +1,15 @@
 ---
 // Precached by the service worker; shown when a page is not cached and the network is down.
-// No redirect script: the root page's remembered-language redirect would loop while offline.
+// No redirect: the root page's remembered-language redirect would loop while offline. Instead a tiny inline
+// script offers links to the saved language home and last lesson (those are usually cached).
 import { LANGS, htmlLang } from "../i18n/langs";
 import { t } from "../i18n/t";
+import { STORAGE_KEY } from "../lib/progress";
 
 const BASE = import.meta.env.BASE_URL;
+const copy = Object.fromEntries(
+  LANGS.map((l) => [l, { hl: htmlLang(l), home: t(l, "welcome.title"), lesson: t(l, "home.resume") }]),
+);
 ---
 
 <!doctype html>
@@ -22,8 +27,32 @@ const BASE = import.meta.env.BASE_URL;
     <main id="main">
       <h1>Korean 100 Days</h1>
       {LANGS.map((l) => <p lang={htmlLang(l)}>{t(l, "offline.banner")}</p>)}
+      <ul id="saved" hidden></ul>
       <p><a href={BASE}>Korean 100 Days</a></p>
     </main>
+    <script is:inline define:vars={{ BASE, KEY: STORAGE_KEY, copy }}>
+      try {
+        const p = JSON.parse(localStorage.getItem(KEY) || "null");
+        const c = p && Object.hasOwn(copy, p.lang) ? copy[p.lang] : null;
+        if (c) {
+          const list = document.getElementById("saved");
+          const add = (href, text) => {
+            const a = document.createElement("a");
+            a.href = href;
+            a.lang = c.hl;
+            a.textContent = text;
+            list.appendChild(document.createElement("li")).appendChild(a);
+          };
+          const home = `${BASE}${p.lang}/`;
+          const day = p.last && p.last.day;
+          if (Number.isInteger(day) && day >= 1 && day <= 100) add(`${home}learn/day-${day}/`, c.lesson.replace("{day}", day));
+          add(home, c.home);
+          list.hidden = false;
+        }
+      } catch {
+        /* storage blocked or unreadable: the root link above still works */
+      }
+    </script>
   </body>
 </html>
 
@@ -32,5 +61,6 @@ const BASE = import.meta.env.BASE_URL;
   @media (prefers-color-scheme: dark) { :root { --bg: #121212; --ink: #ececec; --accent: #7fb0ff; } }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
   main { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; }
+  ul { padding-left: 1.25rem; }
   a { color: var(--accent); display: inline-flex; align-items: center; min-height: 2.75rem; }
 </style>

@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { runInNewContext } from "node:vm";
@@ -55,5 +55,77 @@ describe("sw isBypassed (admin is never served or cached by the worker)", () => 
   });
   it("CACHE_URLS never caches the admin page", () => {
     expect(ctx.isCacheable(`${O}${S}admin/`, O, S)).toBe(false);
+  });
+});
+
+// The install handler, run against a fake Cache Storage. Requests are keyed by URL.
+function installHarness(opts: { prev?: string[]; quotaAfter?: number }) {
+  const store = new Map<string, Map<string, string>>();
+  let puts = 0;
+  const open = (name: string) => {
+    if (!store.has(name)) store.set(name, new Map());
+    const m = store.get(name)!;
+    return {
+      keys: async () => [...m.keys()].map((url) => ({ url })),
+      match: async (r: { url: string }) => m.get(r.url),
+      put: async (r: { url: string }, v: string) => {
+        if (opts.quotaAfter !== undefined && ++puts > opts.quotaAfter) throw new Error("QuotaExceededError");
+        m.set(r.url, v);
+      },
+      addAll: async (rs: { url: string }[]) => rs.forEach((r) => m.set(r.url, "fresh")),
+    };
+  };
+  const listeners: Record<string, (e: any) => void> = {};
+  const self = {
+    registration: { scope: `${O}${S}` },
+    location: { origin: O },
+    addEventListener: (type: string, fn: (e: any) => void) => (listeners[type] = fn),
+    skipWaiting: vi.fn(async () => {}),
+  };
+  const caches = {
+    open: async (n: string) => open(n),
+    keys: async () => [...store.keys()],
+    delete: async (n: string) => store.delete(n),
+  };
+  class Request {
+    constructor(public url: string) {}
+  }
+  if (opts.prev) {
+    const m = new Map(opts.prev.map((u) => [u, "old"]));
+    store.set("k100-__CONTENT_HASH__-oldbuild", m);
+  }
+  runInNewContext(readFileSync(resolve(__dirname, "../../public/sw.js"), "utf8"), { URL, self, caches, Request });
+  const run = async () => {
+    let done: Promise<unknown> = Promise.resolve();
+    listeners.install({ waitUntil: (p: Promise<unknown>) => (done = p) });
+    await done;
+  };
+  const cache = () => store.get("k100-__CONTENT_HASH__-__BUILD_HASH__");
+  return { run, cache, store, self };
+}
+
+describe("sw install", () => {
+  it("precaches the offline page and the scope root", async () => {
+    const h = installHarness({});
+    await h.run();
+    expect([...h.cache()!.keys()].sort()).toEqual([`${O}${S}`, `${O}${S}offline/`].sort());
+    expect(h.self.skipWaiting).not.toHaveBeenCalled(); // no same-content cache: new lessons, wait
+  });
+
+  it("same lessons: carries over only HTML pages, then skips waiting", async () => {
+    const h = installHarness({ prev: [`${O}${S}en/learn/day-1/`, `${O}${S}audio/ab12.mp3`, `${O}${S}_astro/x.js`] });
+    await h.run();
+    const keys = [...h.cache()!.keys()];
+    expect(keys).toContain(`${O}${S}en/learn/day-1/`);
+    expect(keys).not.toContain(`${O}${S}audio/ab12.mp3`); // activate carries immutable files
+    expect(keys).not.toContain(`${O}${S}_astro/x.js`);
+    expect(h.self.skipWaiting).toHaveBeenCalled();
+  });
+
+  it("same lessons, quota exceeded while copying: drops the half-filled cache, re-precaches, still installs", async () => {
+    const h = installHarness({ prev: [`${O}${S}en/`, `${O}${S}en/learn/day-1/`, `${O}${S}en/learn/day-2/`], quotaAfter: 1 });
+    await expect(h.run()).resolves.toBeUndefined();
+    expect([...h.cache()!.keys()].sort()).toEqual([`${O}${S}`, `${O}${S}offline/`].sort());
+    expect(h.self.skipWaiting).toHaveBeenCalled();
   });
 });
