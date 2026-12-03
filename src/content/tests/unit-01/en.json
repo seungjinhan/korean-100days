@@ -1,0 +1,89 @@
+{
+  "items": {
+    "t1": {
+      "prompt": "You meet your friend's grandmother for the first time. What do you say first?",
+      "explanation": "안녕하세요? is the polite hello. 안녕! and 반가워! are casual, only for friends and children."
+    },
+    "t2": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 처음 뵙겠습니다 = Nice to meet you (formal; only at a first meeting)."
+    },
+    "t3": {
+      "prompt": "You step on someone's foot by accident. What do you say?",
+      "explanation": "죄송합니다 = I'm sorry (formal). 감사합니다 means \"thank you\", and 괜찮아요 means \"it's okay\"."
+    },
+    "t4": {
+      "prompt": "Fill in the blank: \"Thank you so much.\"",
+      "explanation": "감사하다 ends in a vowel, so it takes -ㅂ니다: 감사합니다."
+    },
+    "t5": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 질문 있어요? = Do you have any questions? Your voice goes up for a question."
+    },
+    "t6": {
+      "prompt": "Fill in the blank: \"No, there's no homework.\"",
+      "explanation": "없어요 = there isn't. 숙제 없어요 = There's no homework."
+    },
+    "t7": {
+      "prompt": "How do you ask a new classmate's name?",
+      "explanation": "이름이 뭐예요? = What's your name? 누구세요? means \"Who is it?\", and 이거 뭐예요? means \"What is this?\"."
+    },
+    "t8": {
+      "prompt": "Which word is honorific? Use it only for someone else's name, never your own.",
+      "explanation": "성함 is the honorific word for \"name\". 이름 is the everyday word, and 성 means \"family name\"."
+    },
+    "t9": {
+      "prompt": "Fill in the blank: \"This is my friend Jia.\"",
+      "explanation": "제 = my (polite). 이쪽은 제 친구 지아예요."
+    },
+    "t10": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 말씀 많이 들었어요 = I've heard a lot about you."
+    },
+    "t11": {
+      "prompt": "Fill in the blank: \"Linh is Vietnamese.\"",
+      "explanation": "Country + 사람 = a person from that country: 베트남 사람이에요."
+    },
+    "t12": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 어느 나라 사람이에요? = Which country are you from?"
+    },
+    "t13": {
+      "prompt": "You visited a friend's home. Now you are leaving, and your friend stays. What do you say?",
+      "explanation": "You leave and your friend stays, so you say 안녕히 계세요 (stay well)."
+    },
+    "t14": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 조심히 들어가세요 = Get home safely."
+    },
+    "t15": {
+      "prompt": "Fill in the blank: \"I'm a doctor.\"",
+      "explanation": "의사 ends in a vowel, so add 예요: 의사예요."
+    },
+    "t16": {
+      "prompt": "Fill in the blank: \"I'm not a student.\"",
+      "explanation": "N이 아니에요 = is not N: 학생이 아니에요. 학생이 없어요 would mean \"there are no students\"."
+    },
+    "t17": {
+      "prompt": "The thing is far from you and from the person you're talking to. Which word do you use?",
+      "explanation": "저거 = that (over there). 이거 is near you, and 그거 is near the listener."
+    },
+    "t18": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 이거 하나 주세요 = One of these, please."
+    },
+    "t19": {
+      "prompt": "Who usually says 말 편하게 하세요 (please speak casually to me)?",
+      "options": {
+        "0": "The older person, to a younger one",
+        "1": "The younger person, to an older one",
+        "2": "A shop worker, to a customer"
+      },
+      "explanation": "The older person offers casual speech. If you are younger, wait for them to say it."
+    },
+    "t20": {
+      "prompt": "Fill in the blank: \"Linh is a student. I'm a student, too.\"",
+      "explanation": "도 = too, also: 저도 학생이에요."
+    }
+  }
+}

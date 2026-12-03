@@ -1,0 +1,71 @@
+{
+  "day": 9,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Linh", "ko": "민수 씨, 이거 뭐예요?", "roma": "min-su ssi, i-geo mwo-ye-yo" },
+    { "id": "d2", "speaker": "Minsu", "ko": "그거요? 삼각김밥이에요.", "roma": "geu-geo-yo? sam-gak-gim-ba-bi-e-yo" },
+    { "id": "d3", "speaker": "Linh", "ko": "삼각김밥이요? 맛있어요?", "roma": "sam-gak-gim-ba-bi-yo? ma-si-sseo-yo" },
+    { "id": "d4", "speaker": "Minsu", "ko": "네, 정말 맛있어요.", "roma": "ne, jeong-mal ma-si-sseo-yo" },
+    { "id": "d5", "speaker": "Linh", "ko": "저거는 뭐예요?", "roma": "jeo-geo-neun mwo-ye-yo" },
+    { "id": "d6", "speaker": "Minsu", "ko": "저거요? 바나나 우유예요.", "roma": "jeo-geo-yo? ba-na-na u-yu-ye-yo" },
+    { "id": "d7", "speaker": "Linh", "ko": "그럼 이거 하나, 저거 하나 사요!", "roma": "geu-reom i-geo ha-na, jeo-geo ha-na sa-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "이것 / 그것 / 저것",
+      "forms": [
+        { "base": "이것", "form": "이거", "roma": "i-geo" },
+        { "base": "그것", "form": "그거", "roma": "geu-geo" },
+        { "base": "저것", "form": "저거", "roma": "jeo-geo" },
+        { "base": "이것이", "form": "이게", "roma": "i-ge" },
+        { "base": "이것은", "form": "이건", "roma": "i-geon" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "이것은 김밥이에요.", "roma": "i-geo-seun gim-ba-bi-e-yo" },
+        { "id": "g1e2", "ko": "그거 우유예요?", "roma": "geu-geo u-yu-ye-yo" },
+        { "id": "g1e3", "ko": "저거 맛있어요.", "roma": "jeo-geo ma-si-sseo-yo" },
+        { "id": "g1e4", "ko": "이거 제 숙제예요.", "roma": "i-geo je suk-je-ye-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "이거", "roma": "i-geo", "pos": "noun" },
+    { "id": "v2", "ko": "그거", "roma": "geu-geo", "pos": "noun" },
+    { "id": "v3", "ko": "저거", "roma": "jeo-geo", "pos": "noun" },
+    { "id": "v4", "ko": "편의점", "roma": "pyeo-nui-jeom", "pos": "noun" },
+    { "id": "v5", "ko": "김밥", "roma": "gim-bap", "pos": "noun" },
+    { "id": "v6", "ko": "삼각김밥", "roma": "sam-gak-gim-bap", "pos": "noun" },
+    { "id": "v7", "ko": "바나나 우유", "roma": "ba-na-na u-yu", "pos": "noun" },
+    { "id": "v8", "ko": "맛있어요", "roma": "ma-si-sseo-yo", "pos": "adj" },
+    { "id": "v9", "ko": "맛없어요", "roma": "ma-deop-seo-yo", "pos": "adj" },
+    { "id": "v10", "ko": "그럼", "roma": "geu-reom", "pos": "adv" },
+    { "id": "v11", "ko": "하나", "roma": "ha-na", "pos": "noun" },
+    { "id": "v12", "ko": "사다", "roma": "sa-da", "pos": "verb" },
+    { "id": "v13", "ko": "주세요", "roma": "ju-se-yo", "pos": "expr" },
+    { "id": "v14", "ko": "얼마", "roma": "eol-ma", "pos": "noun" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "이거 얼마예요?", "roma": "i-geo eol-ma-ye-yo" },
+    { "id": "x2", "ko": "이거 하나 주세요.", "roma": "i-geo ha-na ju-se-yo" },
+    { "id": "x3", "ko": "이게 뭐예요?", "roma": "i-ge mwo-ye-yo" },
+    { "id": "x4", "ko": "저 이거 처음 봐요.", "roma": "jeo i-geo cheo-eum bwa-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 9, "options": ["누구세요?", "이거 뭐예요?", "이름이 뭐예요?"], "answer": 1 },
+    { "id": "r2", "type": "choice", "day": 9, "options": ["이거", "그거", "저거"], "answer": 1 },
+    {
+      "id": "r3",
+      "type": "listen",
+      "day": 9,
+      "audio": "저거요? 바나나 우유예요.",
+      "options": ["이거요? 바나나 우유예요.", "그거요? 삼각김밥이에요.", "저거요? 바나나 우유예요."],
+      "answer": 2
+    },
+    { "id": "r4", "type": "blank", "day": 9, "stem": "이거 하나 ___.", "options": ["주세요", "반가워요", "알겠어요"], "answer": 0 },
+    { "id": "r5", "type": "blank", "day": 9, "stem": "___ 뭐예요?", "options": ["이거", "그거", "저거"], "answer": 2 },
+    { "id": "r6", "type": "listen", "day": 9, "audio": "맛있어요.", "options": ["맛없어요.", "맛있어요.", "있어요."], "answer": 1 },
+    { "id": "r7", "type": "choice", "day": 9, "options": ["이것", "그것", "저것"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 9, "options": [null, null, null], "answer": 2 }
+  ]
+}

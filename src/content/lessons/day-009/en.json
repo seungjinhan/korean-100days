@@ -1,0 +1,103 @@
+{
+  "title": "Asking what something is",
+  "dialogue": {
+    "d1": "(At a convenience store, Linh picks something up.) Minsu, what's this?",
+    "d2": "That? It's a triangle kimbap.",
+    "d3": "A triangle kimbap? Is it good?",
+    "d4": "Yes, it's really good.",
+    "d5": "What's that over there?",
+    "d6": "That? It's banana milk.",
+    "d7": "Then let's buy one of these and one of those!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "this thing, that thing (near you), that thing (over there)",
+      "explanation": "것 means \"thing\". Put 이, 그 or 저 in front, and you choose which thing. 이것 (this) is near ME, the speaker. 그것 (that) is near YOU, the listener. 저것 (that over there) is far from both of us. In everyday speech, people almost always use the short forms: 이거, 그거, 저거. In today's dialogue, Linh holds the kimbap and says 이거. Minsu answers 그거요?, because it is near Linh, not him. The banana milk is on a far shelf, so both say 저거.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "그 also points to something you just talked about: 그거 = that (thing we mentioned). It does not need to be near anyone."
+        },
+        {
+          "kind": "note",
+          "text": "In speech, 것 + a small word often shrinks: 이것이 → 이게, 이것은 → 이건. The same happens with 그 and 저: 그게, 저건. You will hear 이게 뭐예요? a lot."
+        },
+        {
+          "kind": "caution",
+          "text": "Don't use 이거, 그거 or 저거 for people. It sounds rude. For a person, say 이 사람 (this person) or, more politely, 이쪽 (this person, Day 5)."
+        },
+        {
+          "kind": "note",
+          "text": "저 alone means \"I\" (Day 1). 저거 means \"that thing\". The 거 tells you which one it is."
+        }
+      ],
+      "examples": {
+        "g1e1": "This is kimbap. (The full form 이것 is more common in writing.)",
+        "g1e2": "Is that milk? (near you)",
+        "g1e3": "That one over there is tasty.",
+        "g1e4": "This is my homework."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "this (thing); short for 이것",
+    "v2": "that (thing near you, or the thing we just talked about); short for 그것",
+    "v3": "that (thing over there); short for 저것",
+    "v4": "a convenience store",
+    "v5": "kimbap (rice and vegetables rolled in seaweed)",
+    "v6": "triangle kimbap (a rice ball in seaweed, sold at convenience stores)",
+    "v7": "banana milk",
+    "v8": "it's tasty; it's delicious",
+    "v9": "it's not tasty",
+    "v10": "then, in that case",
+    "v11": "one",
+    "v12": "to buy (사요 = I buy; let's buy)",
+    "v13": "please give me (after a thing: 이거 주세요 = this one, please)",
+    "v14": "how much (얼마예요? = How much is it?)"
+  },
+  "culture": {
+    "title": "Korea's convenience stores",
+    "body": "Korea has more than 50,000 convenience stores (편의점). In a city, there is often one on almost every street corner, and most are open 24 hours a day.\n\nThey are much more than small shops. You can eat a full meal there. People buy 삼각김밥 (triangle kimbap), lunch boxes and cup noodles, and eat at small tables inside or outside. There is hot water for the noodles and a microwave for the food. In Korean dramas, friends often sit at these tables at night, eat ramyeon and talk about life.\n\nA favorite drink is banana milk in a small round bottle. It has been popular since the 1970s, and many visitors try it on their first day.\n\nWatch for signs like 1+1 (buy one, get one free) and 2+1 (buy two, get one free). They are everywhere and can save you money.\n\nConvenience stores also help with daily life. You can top up a transport card, send a package, use an ATM, or buy an umbrella when it suddenly rains. If you don't know the name of something, just point and ask: 이거 뭐예요? Then, to buy it: 이거 주세요."
+  },
+  "extra": {
+    "x1": "How much is this? The most useful shopping question. 얼마 = how much.",
+    "x2": "One of these, please. Point at the thing and say it. 하나 = one.",
+    "x3": "What is this? 이게 = 이거 + 이 (subject marker). In dramas, said with a sharp voice, it means \"What is THIS?!\" when someone is surprised or upset.",
+    "x4": "I've never seen this before. (lit. \"I see this for the first time.\") 처음 = the first time (Day 1)."
+  },
+  "review": {
+    "r1": {
+      "prompt": "You are holding something and don't know what it is. What do you ask?",
+      "explanation": "이거 뭐예요? = What is this? 이거 = this (near me)."
+    },
+    "r2": {
+      "prompt": "The thing is near the person you're talking to, not near you. Which word do you use?",
+      "explanation": "그거 = that (near you, the listener)."
+    },
+    "r3": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 저거요? 바나나 우유예요. = That one over there? It's banana milk."
+    },
+    "r4": {
+      "prompt": "Fill in the blank: \"One of these, please.\"",
+      "explanation": "주세요 = please give me. 이거 하나 주세요."
+    },
+    "r5": {
+      "prompt": "Fill in the blank. The thing is far from you and from your friend: \"What's that over there?\"",
+      "explanation": "저거 = that (over there, far from both of you)."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 맛있어요 = It's tasty. 맛없어요 is the opposite."
+    },
+    "r7": {
+      "prompt": "What is the full form of 이거?",
+      "explanation": "이거 is the spoken short form of 이것 (this thing)."
+    },
+    "r8": {
+      "prompt": "What does 맛없어요 mean?",
+      "options": { "0": "It's delicious.", "1": "It's cheap.", "2": "It's not tasty." },
+      "explanation": "맛 = taste. 맛있어요 = it's tasty, and 맛없어요 = it's not tasty."
+    }
+  }
+}

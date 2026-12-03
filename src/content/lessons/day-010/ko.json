@@ -1,0 +1,93 @@
+{
+  "day": 10,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Sujin", "ko": "안녕하세요? 처음 뵙겠습니다. 저는 이수진이에요.", "roma": "an-nyeong-ha-se-yo? cheo-eum boep-get-seum-ni-da. jeo-neun i-su-ji-ni-e-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "아, 안녕하세요. 저는 린이에요. 베트남 사람이에요.", "roma": "a, an-nyeong-ha-se-yo. jeo-neun ri-ni-e-yo. be-teu-nam sa-ra-mi-e-yo" },
+    { "id": "d3", "speaker": "Sujin", "ko": "만나서 반갑습니다. 린 씨는 학생이에요?", "roma": "man-na-seo ban-gap-seum-ni-da. rin ssi-neun hak-saeng-i-e-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "네, 학생이에요. 수진 씨는요?", "roma": "ne, hak-saeng-i-e-yo. su-jin ssi-neun-yo" },
+    { "id": "d5", "speaker": "Sujin", "ko": "저는 회사원이에요. 아, 그거 뭐예요?", "roma": "jeo-neun hoe-sa-wo-ni-e-yo. a, geu-geo mwo-ye-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "이거요? 베트남 커피예요. 여기요!", "roma": "i-geo-yo? be-teu-nam keo-pi-ye-yo. yeo-gi-yo" },
+    { "id": "d7", "speaker": "Sujin", "ko": "정말 감사합니다! 또 만나요.", "roma": "jeong-mal gam-sa-ham-ni-da! tto man-na-yo" },
+    { "id": "d8", "speaker": "Linh", "ko": "네, 또 만나요. 안녕히 계세요!", "roma": "ne, tto man-na-yo. an-nyeong-hi gye-se-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "은/는 · 이/가 · 도",
+      "forms": [
+        { "base": "학생 (받침 ○)", "form": "학생은 · 학생이 · 학생도", "roma": "hak-saeng-eun · hak-saeng-i · hak-saeng-do" },
+        { "base": "이름 (받침 ○)", "form": "이름은 · 이름이 · 이름도", "roma": "i-reu-meun · i-reu-mi · i-reum-do" },
+        { "base": "친구 (받침 ×)", "form": "친구는 · 친구가 · 친구도", "roma": "chin-gu-neun · chin-gu-ga · chin-gu-do" },
+        { "base": "의사 (받침 ×)", "form": "의사는 · 의사가 · 의사도", "roma": "ui-sa-neun · ui-sa-ga · ui-sa-do" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "저는 베트남 사람이에요.", "roma": "jeo-neun be-teu-nam sa-ra-mi-e-yo" },
+        { "id": "g1e2", "ko": "이쪽은 제 친구 수진 씨예요.", "roma": "i-jjo-geun je chin-gu su-jin ssi-ye-yo" },
+        { "id": "g1e3", "ko": "이름이 뭐예요?", "roma": "i-reu-mi mwo-ye-yo" },
+        { "id": "g1e4", "ko": "저도 학생이에요.", "roma": "jeo-do hak-saeng-i-e-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N이에요/예요 · N이/가 아니에요 · N 있어요/없어요",
+      "forms": [
+        { "base": "학생", "form": "학생이에요 · 학생이 아니에요", "roma": "hak-saeng-i-e-yo · hak-saeng-i a-ni-e-yo" },
+        { "base": "커피", "form": "커피예요 · 커피가 아니에요", "roma": "keo-pi-ye-yo · keo-pi-ga a-ni-e-yo" },
+        { "base": "질문", "form": "질문 있어요 · 질문 없어요", "roma": "jil-mun i-sseo-yo · jil-mun eop-seo-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "수진 씨는 회사원이에요.", "roma": "su-jin ssi-neun hoe-sa-wo-ni-e-yo" },
+        { "id": "g2e2", "ko": "이거 커피예요?", "roma": "i-geo keo-pi-ye-yo" },
+        { "id": "g2e3", "ko": "아니요, 커피가 아니에요. 우유예요.", "roma": "a-ni-yo, keo-pi-ga a-ni-e-yo. u-yu-ye-yo" },
+        { "id": "g2e4", "ko": "질문 있어요? 네, 있어요.", "roma": "jil-mun i-sseo-yo? ne, i-sseo-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "처음 뵙겠습니다", "roma": "cheo-eum boep-get-seum-ni-da", "pos": "expr" },
+    { "id": "v2", "ko": "만나서 반갑습니다", "roma": "man-na-seo ban-gap-seum-ni-da", "pos": "expr" },
+    { "id": "v3", "ko": "학생", "roma": "hak-saeng", "pos": "noun" },
+    { "id": "v4", "ko": "회사원", "roma": "hoe-sa-won", "pos": "noun" },
+    { "id": "v5", "ko": "그거", "roma": "geu-geo", "pos": "noun" },
+    { "id": "v6", "ko": "여기요", "roma": "yeo-gi-yo", "pos": "expr" },
+    { "id": "v7", "ko": "또 만나요", "roma": "tto man-na-yo", "pos": "expr" },
+    { "id": "v8", "ko": "안녕히 계세요", "roma": "an-nyeong-hi gye-se-yo", "pos": "expr" },
+    { "id": "v9", "ko": "커피", "roma": "keo-pi", "pos": "noun" },
+    { "id": "v10", "ko": "우리", "roma": "u-ri", "pos": "noun" },
+    { "id": "v11", "ko": "친구 해요", "roma": "chin-gu hae-yo", "pos": "expr" },
+    { "id": "v12", "ko": "말 편하게 하세요", "roma": "mal pyeon-ha-ge ha-se-yo", "pos": "expr" },
+    { "id": "v13", "ko": "말 놓을까요?", "roma": "mal no-eul-kka-yo", "pos": "expr" },
+    { "id": "v14", "ko": "다음에", "roma": "da-eu-me", "pos": "adv" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "우리 친구 해요!", "roma": "u-ri chin-gu hae-yo" },
+    { "id": "x2", "ko": "말 편하게 하세요.", "roma": "mal pyeon-ha-ge ha-se-yo" },
+    { "id": "x3", "ko": "우리 말 놓을까요?", "roma": "u-ri mal no-eul-kka-yo" },
+    { "id": "x4", "ko": "다음에 또 만나요.", "roma": "da-eu-me tto man-na-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 10, "options": ["저는 학생이에요.", "저는 린이에요.", "저는 베트남 사람이에요."], "answer": 2 },
+    { "id": "r2", "type": "blank", "day": 10, "stem": "수진 씨는 회사원___.", "options": ["이에요", "예요"], "answer": 0 },
+    {
+      "id": "r3",
+      "type": "listen",
+      "day": 10,
+      "audio": "만나서 반갑습니다.",
+      "options": ["처음 뵙겠습니다.", "만나서 반갑습니다.", "잘 부탁드립니다."],
+      "answer": 1
+    },
+    { "id": "r4", "type": "choice", "day": 10, "options": ["안녕히 가세요.", "안녕히 계세요.", "안녕하세요?"], "answer": 0 },
+    { "id": "r5", "type": "blank", "day": 10, "stem": "아니요, 커피___ 아니에요.", "options": ["이", "가", "예요"], "answer": 1 },
+    {
+      "id": "r6",
+      "type": "listen",
+      "day": 10,
+      "audio": "이거요? 베트남 커피예요. 여기요!",
+      "options": ["그거요? 베트남 커피예요.", "이거요? 바나나 우유예요. 여기요!", "이거요? 베트남 커피예요. 여기요!"],
+      "answer": 2
+    },
+    { "id": "r7", "type": "choice", "day": 10, "options": ["죄송합니다.", "감사합니다.", "괜찮아요."], "answer": 1 },
+    { "id": "r8", "type": "choice", "day": 10, "options": [null, null, null], "answer": 0 }
+  ]
+}

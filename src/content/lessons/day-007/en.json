@@ -1,0 +1,128 @@
+{
+  "title": "Saying goodbye",
+  "dialogue": {
+    "d1": "Minsu, thank you so much for today. Goodbye. (Linh is leaving; Minsu stays home.)",
+    "d2": "Okay, Linh. Goodbye.",
+    "d3": "Minsu, goodbye.",
+    "d4": "You too, Jia. Get home safely!",
+    "d5": "(Outside, Linh and Jia go different ways.) Goodbye, Jia. See you again!",
+    "d6": "Okay. Goodbye to you too, Linh!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Three sound rules: tense sounds, nasal sounds and ㅎ",
+      "explanation": "Korean spelling shows how a word is built, so it doesn't always show how the word sounds. On Day 6 you learned linking. Here are three more rules. 1) Tense sounds (된소리). After a final ㄱ, ㄷ or ㅂ sound, the next ㄱ, ㄷ, ㅂ, ㅅ or ㅈ becomes tense: ㄲ, ㄸ, ㅃ, ㅆ or ㅉ. So 학생 sounds like [학쌩], 숙제 like [숙쩨], and 없어요 like [업써요]. 2) Nasal sounds (비음). Before ㄴ or ㅁ, a final ㄱ, ㄷ or ㅂ sound changes to ㅇ, ㄴ or ㅁ. So 합니다 sounds like [함니다], and 한국말 (the Korean language) like [한궁말]. 3) ㅎ is weak. Before a vowel, a final ㅎ disappears: 좋아요 → [조아요]. Next to ㄱ, ㄷ, ㅂ or ㅈ, it joins them and makes ㅋ, ㅌ, ㅍ or ㅊ: 좋다 (good) → [조타].",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "The romanization does NOT show tense sounds. It writes hak-saeng, suk-je and eop-seo-yo, but you say [학쌩], [숙쩨] and [업써요]. This is the Day 3 promise: trust the audio here."
+        },
+        {
+          "kind": "note",
+          "text": "The romanization DOES show nasal sounds and the silent ㅎ: ham-ni-da, han-gung-mal, jo-a-yo."
+        },
+        {
+          "kind": "note",
+          "text": "In fast speech, ㅎ between two voiced sounds often becomes very soft. 안녕히 can sound like [안녕이], and 감사합니다 almost like [감사암니다]. The romanization keeps the h."
+        },
+        {
+          "kind": "note",
+          "text": "That's the end of the Hangul reading part of this course. You can now read every Korean word. Keep listening, and the rules will become natural."
+        }
+      ],
+      "examples": {
+        "g1e1": "There's no homework. Sounds like [숙쩨 업써요].",
+        "g1e2": "I'm Korean. Sounds like [한국싸라미에요].",
+        "g1e3": "Thank you. Sounds like [고맙씀니다]: a tense sound and a nasal sound.",
+        "g1e4": "Goodbye (to someone who stays). In fast speech, [안녕이 계세요]."
+      }
+    },
+    "g2": {
+      "meaning": "Two goodbyes: to the person who goes, and to the person who stays",
+      "explanation": "Korean has two polite goodbyes. 안녕히 means \"in peace\" or \"well\". 가세요 comes from 가다 (to go), so 안녕히 가세요 means \"Go well.\" Say it to the person who is leaving. 계세요 comes from 계시다, the honorific word for 있다 (to be, to stay), so 안녕히 계세요 means \"Stay well.\" Say it when YOU leave and the other person stays. If you both leave and go different ways, you both say 안녕히 가세요. In today's dialogue, Linh and Jia say 안녕히 계세요 to Minsu, who stays home. Outside, they both say 안녕히 가세요.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "-세요 here shows respect for the other person. These are words for others, never for yourself. 계시다 is also only for others. About yourself, say 있어요."
+        },
+        {
+          "kind": "note",
+          "text": "Easy way to remember: look at who is moving. The person who moves hears 가세요 (go). The person who stays hears 계세요 (stay)."
+        },
+        {
+          "kind": "note",
+          "text": "With close friends, use casual words: 잘 가 (bye, to someone leaving), or just 안녕!"
+        }
+      ],
+      "examples": {
+        "g2e1": "Goodbye, Minsu. (Minsu is leaving.)",
+        "g2e2": "Okay, goodbye. (You are leaving; the other person stays.)",
+        "g2e3": "See you tomorrow. Goodbye."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "goodbye (to someone who is leaving; lit. \"go well\")",
+    "v2": "goodbye (said when you leave, to someone who stays; lit. \"stay well\")",
+    "v3": "in peace; well",
+    "v4": "to go",
+    "v5": "to be, to stay (honorific of 있다: for others, never yourself)",
+    "v6": "carefully, safely",
+    "v7": "again",
+    "v8": "see you again (lit. \"let's meet again\")",
+    "v9": "tomorrow",
+    "v10": "see you tomorrow",
+    "v11": "bye (casual: to a friend who is leaving)",
+    "v12": "good night (polite: to older people; lit. \"sleep well\")",
+    "v13": "get home safely; take care (said when parting, or to end a phone call)"
+  },
+  "culture": {
+    "title": "Goodbyes for the one who goes and the one who stays",
+    "body": "In English, everyone just says \"bye\". In Korean, you first check who is leaving.\n\nAt a friend's home, the guest says 안녕히 계세요, and the host says 안녕히 가세요. In a shop, you say 안녕히 계세요 to the staff when you leave. The staff say 안녕히 가세요, or 감사합니다, 또 오세요 (thank you, come again). When you get out of a taxi, you can say 감사합니다 or 안녕히 가세요, because the driver is the one who drives away.\n\nKoreans also like to see guests off. A host may walk you to the door, the elevator or even the street, and bow again when you part. That is called 배웅. At night, people often add 조심히 들어가세요 (get home safely).\n\nOn the phone, Koreans often end with 네, 들어가세요 or 안녕히 계세요, even though nobody is going anywhere. It is a set phrase.\n\nWith close friends, it's much simpler: 잘 가! (bye!) or 안녕! with a wave. And with older people, add a small bow when you say goodbye, just like when you say hello."
+  },
+  "extra": {
+    "x1": "Bye! See you tomorrow! Casual: only between close friends. 봐 is the casual form of 봐요.",
+    "x2": "Get home safely. Very common at night, after dinner or a party. You also hear it at the end of phone calls.",
+    "x3": "Good night. Polite: say it to parents, grandparents and older people at bedtime. With friends, say 잘 자!",
+    "x4": "See you! A light, friendly goodbye for people you will meet again."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Your friend is leaving your home. You are staying. What do you say?",
+      "explanation": "The person who leaves hears 안녕히 가세요 (go well)."
+    },
+    "r2": {
+      "prompt": "You are leaving a shop. What do you say to the staff?",
+      "explanation": "You leave and the staff stay, so you say 안녕히 계세요 (stay well)."
+    },
+    "r3": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 내일 봐요 = See you tomorrow."
+    },
+    "r4": {
+      "prompt": "Fill in the blank: \"See you again!\"",
+      "explanation": "또 = again, 만나요 = let's meet. 또 만나요!"
+    },
+    "r5": {
+      "prompt": "How does 학생 (student) really sound?",
+      "explanation": "After the final ㄱ, the ㅅ becomes tense: [학쌩]. The romanization still writes hak-saeng."
+    },
+    "r6": {
+      "prompt": "Why does 합니다 sound like [함니다]?",
+      "options": {
+        "0": "Before ㄴ, the final ㅂ changes to ㅁ.",
+        "1": "The ㅎ is silent.",
+        "2": "The ㅂ moves to the next block."
+      },
+      "explanation": "This is the nasal rule: before ㄴ or ㅁ, a final ㅂ sound becomes ㅁ."
+    },
+    "r7": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 안녕히 계세요, said to someone who stays."
+    },
+    "r8": {
+      "prompt": "You and a classmate leave school together, then go different ways. What do you both say?",
+      "explanation": "You are both leaving, so you both say 안녕히 가세요."
+    }
+  }
+}

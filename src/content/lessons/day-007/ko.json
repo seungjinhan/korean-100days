@@ -1,0 +1,80 @@
+{
+  "day": 7,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Linh", "ko": "민수 씨, 오늘 정말 고마워요. 안녕히 계세요.", "roma": "min-su ssi, o-neul jeong-mal go-ma-wo-yo. an-nyeong-hi gye-se-yo" },
+    { "id": "d2", "speaker": "Minsu", "ko": "네, 린 씨. 안녕히 가세요.", "roma": "ne, rin ssi. an-nyeong-hi ga-se-yo" },
+    { "id": "d3", "speaker": "Jia", "ko": "민수 씨, 안녕히 계세요.", "roma": "min-su ssi, an-nyeong-hi gye-se-yo" },
+    { "id": "d4", "speaker": "Minsu", "ko": "지아 씨도 조심히 가세요!", "roma": "ji-a ssi-do jo-sim-hi ga-se-yo" },
+    { "id": "d5", "speaker": "Linh", "ko": "지아 씨, 안녕히 가세요. 또 만나요!", "roma": "ji-a ssi, an-nyeong-hi ga-se-yo. tto man-na-yo" },
+    { "id": "d6", "speaker": "Jia", "ko": "네, 린 씨도 안녕히 가세요!", "roma": "ne, rin ssi-do an-nyeong-hi ga-se-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "발음 규칙: 된소리 · 비음 · ㅎ",
+      "forms": [
+        { "base": "학생", "form": "[학쌩]", "roma": "hak-saeng" },
+        { "base": "숙제", "form": "[숙쩨]", "roma": "suk-je" },
+        { "base": "한국 사람", "form": "[한국싸람]", "roma": "han-guk sa-ram" },
+        { "base": "합니다", "form": "[함니다]", "roma": "ham-ni-da" },
+        { "base": "한국말", "form": "[한궁말]", "roma": "han-gung-mal" },
+        { "base": "좋아요", "form": "[조아요]", "roma": "jo-a-yo" },
+        { "base": "좋다", "form": "[조타]", "roma": "jo-ta" },
+        { "base": "안녕히", "form": "[안녕히] → [안녕이]", "roma": "an-nyeong-hi" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "숙제 없어요.", "roma": "suk-je eop-seo-yo" },
+        { "id": "g1e2", "ko": "한국 사람이에요.", "roma": "han-guk sa-ra-mi-e-yo" },
+        { "id": "g1e3", "ko": "고맙습니다.", "roma": "go-map-seum-ni-da" },
+        { "id": "g1e4", "ko": "안녕히 계세요.", "roma": "an-nyeong-hi gye-se-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "안녕히 가세요 / 안녕히 계세요",
+      "forms": [
+        { "base": "가다", "form": "안녕히 가세요", "roma": "an-nyeong-hi ga-se-yo" },
+        { "base": "계시다", "form": "안녕히 계세요", "roma": "an-nyeong-hi gye-se-yo" },
+        { "base": "주무시다", "form": "안녕히 주무세요", "roma": "an-nyeong-hi ju-mu-se-yo" },
+        { "base": "들어가다", "form": "들어가세요", "roma": "deu-reo-ga-se-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "민수 씨, 안녕히 가세요.", "roma": "min-su ssi, an-nyeong-hi ga-se-yo" },
+        { "id": "g2e2", "ko": "네, 안녕히 계세요.", "roma": "ne, an-nyeong-hi gye-se-yo" },
+        { "id": "g2e3", "ko": "내일 봐요. 안녕히 가세요.", "roma": "nae-il bwa-yo. an-nyeong-hi ga-se-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "안녕히 가세요", "roma": "an-nyeong-hi ga-se-yo", "pos": "expr" },
+    { "id": "v2", "ko": "안녕히 계세요", "roma": "an-nyeong-hi gye-se-yo", "pos": "expr" },
+    { "id": "v3", "ko": "안녕히", "roma": "an-nyeong-hi", "pos": "adv" },
+    { "id": "v4", "ko": "가다", "roma": "ga-da", "pos": "verb" },
+    { "id": "v5", "ko": "계시다", "roma": "gye-si-da", "pos": "verb" },
+    { "id": "v6", "ko": "조심히", "roma": "jo-sim-hi", "pos": "adv" },
+    { "id": "v7", "ko": "또", "roma": "tto", "pos": "adv" },
+    { "id": "v8", "ko": "또 만나요", "roma": "tto man-na-yo", "pos": "expr" },
+    { "id": "v9", "ko": "내일", "roma": "nae-il", "pos": "noun" },
+    { "id": "v10", "ko": "내일 봐요", "roma": "nae-il bwa-yo", "pos": "expr" },
+    { "id": "v11", "ko": "잘 가", "roma": "jal ga", "pos": "expr" },
+    { "id": "v12", "ko": "안녕히 주무세요", "roma": "an-nyeong-hi ju-mu-se-yo", "pos": "expr" },
+    { "id": "v13", "ko": "들어가세요", "roma": "deu-reo-ga-se-yo", "pos": "expr" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "잘 가! 내일 봐!", "roma": "jal ga! nae-il bwa" },
+    { "id": "x2", "ko": "조심히 들어가세요.", "roma": "jo-sim-hi deu-reo-ga-se-yo" },
+    { "id": "x3", "ko": "안녕히 주무세요.", "roma": "an-nyeong-hi ju-mu-se-yo" },
+    { "id": "x4", "ko": "또 봐요!", "roma": "tto bwa-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 7, "options": ["안녕히 계세요.", "안녕히 가세요.", "안녕하세요?"], "answer": 1 },
+    { "id": "r2", "type": "choice", "day": 7, "options": ["안녕히 가세요.", "안녕하세요?", "안녕히 계세요."], "answer": 2 },
+    { "id": "r3", "type": "listen", "day": 7, "audio": "내일 봐요.", "options": ["내일 봐요.", "또 만나요.", "반가워요."], "answer": 0 },
+    { "id": "r4", "type": "blank", "day": 7, "stem": "또 ___!", "options": ["가세요", "만나요", "계세요"], "answer": 1 },
+    { "id": "r5", "type": "choice", "day": 7, "options": ["[학생]", "[하생]", "[학쌩]"], "answer": 2 },
+    { "id": "r6", "type": "choice", "day": 7, "options": [null, null, null], "answer": 0 },
+    { "id": "r7", "type": "listen", "day": 7, "audio": "안녕히 계세요.", "options": ["안녕히 계세요.", "안녕히 주무세요.", "안녕히 가세요."], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 7, "options": ["안녕히 주무세요.", "안녕히 계세요.", "안녕히 가세요."], "answer": 2 }
+  ]
+}

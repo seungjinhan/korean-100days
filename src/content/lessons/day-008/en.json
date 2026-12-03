@@ -1,0 +1,121 @@
+{
+  "title": "Introducing yourself",
+  "dialogue": {
+    "d1": "Hello. I'm Park Jihun.",
+    "d2": "Hello. I'm Linh. I'm Vietnamese.",
+    "d3": "Linh, are you a student?",
+    "d4": "Yes, I'm a student. Jihun, are you a student too?",
+    "d5": "No, I'm not a student. I'm a doctor.",
+    "d6": "Oh, really? Nice to meet you, Jihun."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "I am N; it is N",
+      "explanation": "You met this on Day 4 with names. Now use it for jobs and other nouns. 이에요 and 예요 both mean \"am\", \"is\" or \"are\". Look at the last block of the noun. If it has a 받침 (○ in the table), add 이에요: 학생 → 학생이에요. If it ends in a vowel (×), add 예요: 의사 → 의사예요. To ask a question, use the same words with a rising voice: 학생이에요? = Are you a student? Korean has no separate words for \"a\" or \"the\", and the same form works for I, you, he, she and it.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "A very common spelling mistake: never write 이예요. It is 학생이에요, not 학생이예요."
+        },
+        {
+          "kind": "note",
+          "text": "With 이에요, the 받침 moves over (Day 6): 회사원이에요 sounds like [회사워니에요]. But ㅇ stays: 학생이에요 is hak-saeng-i-e-yo."
+        },
+        {
+          "kind": "note",
+          "text": "In speech, 예요 after a vowel often sounds like [에요]: 의사예요 → [의사에요]."
+        }
+      ],
+      "examples": {
+        "g1e1": "I'm an office worker.",
+        "g1e2": "Jia is a singer.",
+        "g1e3": "My friend is a cook.",
+        "g1e4": "Are you a teacher?"
+      }
+    },
+    "g2": {
+      "meaning": "I am not N; it is not N",
+      "explanation": "To say \"not\", use 아니에요 (is not). Before it, the noun takes a small word that marks the subject: 이 after a consonant, 가 after a vowel. 학생 → 학생이 아니에요 (I'm not a student). 의사 → 의사가 아니에요 (I'm not a doctor). You already know 아니에요 from Day 2, where it means \"not at all\" as a reply to thanks. It is the same word: \"(That) is not (so).\"",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Spell it 아니에요, never 아니예요."
+        },
+        {
+          "kind": "note",
+          "text": "Don't mix up 아니요 and 아니에요. 아니요 is the answer \"no\". 아니에요 ends a sentence: \"is not\". You can use both: 아니요, 학생이 아니에요."
+        },
+        {
+          "kind": "note",
+          "text": "In everyday speech, people often drop 이/가: 저 학생 아니에요. You will hear this in More phrases."
+        }
+      ],
+      "examples": {
+        "g2e1": "I'm not a student.",
+        "g2e2": "Minsu is not a doctor.",
+        "g2e3": "No, I'm not Korean."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "a student",
+    "v2": "a university student",
+    "v3": "an office worker",
+    "v4": "a doctor",
+    "v5": "a teacher (polite, with 님: use it to call or talk about a teacher; about yourself, a teacher says 교사)",
+    "v6": "a cook, a chef",
+    "v7": "a singer",
+    "v8": "a homemaker (a person who runs the home)",
+    "v9": "work, a job",
+    "v10": "what kind of (before a noun: 무슨 일 = what work)",
+    "v11": "What do you do? (polite question about someone's job; for others, never yourself)",
+    "v12": "is not (N이/가 아니에요); also \"not at all\" (Day 2)",
+    "v13": "subject marker (after a vowel): 의사가",
+    "v14": "Really? Is that so? (with a rising voice)"
+  },
+  "culture": {
+    "title": "Jobs and self-introductions",
+    "body": "In Korea, a self-introduction (자기소개) usually has the same parts: a greeting, your name, then what you do. 안녕하세요. 저는 린이에요. 학생이에요. At school, at a new job or at a club, you may be asked to stand up and do this in front of everyone. A short, clear introduction with a small bow is perfect.\n\nIn formal places, people use 입니다 instead of 이에요/예요: 저는 린입니다. It means the same, but it is the formal style from Day 2 (-ㅂ니다).\n\nJobs matter in Korean conversation, partly because they often become names. People call their teacher 선생님, and a shop owner or company boss 사장님. At work, coworkers are called by their job title, not their name: for example 김 과장님 (Manager Kim). The 님 at the end shows respect. Never add it to your own name or title.\n\nWhen you meet someone in business, you will probably get a 명함 (business card). Take it with both hands, look at it for a moment, and don't put it straight into your back pocket. That shows respect for the person."
+  },
+  "extra": {
+    "x1": "What do you do (for work)? A polite way to ask someone's job. -세요 shows respect, so don't use it about yourself.",
+    "x2": "I'm not a student. In everyday speech, Koreans often drop 는 and 이/가. You hear this style in dramas all the time.",
+    "x3": "Are you a university student? A common question for young people. 대 = big, so 대학 = university.",
+    "x4": "I'm an office worker, too. 도 = too."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Fill in the blank: \"I'm a student.\"",
+      "explanation": "학생 ends in a consonant (ㅇ), so add 이에요: 학생이에요."
+    },
+    "r2": {
+      "prompt": "Fill in the blank: \"I'm a doctor.\"",
+      "explanation": "의사 ends in a vowel, so add 예요: 의사예요."
+    },
+    "r3": {
+      "prompt": "How do you say \"I'm not a student\"?",
+      "explanation": "N이 아니에요 = is not N. 학생이 없어요 would mean \"there are no students\"."
+    },
+    "r4": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 저는 회사원이에요 = I'm an office worker."
+    },
+    "r5": {
+      "prompt": "Fill in the blank: \"Jia is not a singer.\"",
+      "explanation": "가수 ends in a vowel, so it takes 가: 가수가 아니에요."
+    },
+    "r6": {
+      "prompt": "Which spelling is correct?",
+      "explanation": "학생 ends in a consonant, so it is 학생이에요. Never write 이예요."
+    },
+    "r7": {
+      "prompt": "Which word means \"office worker\"?",
+      "explanation": "회사원 = office worker. 요리사 = cook, 주부 = homemaker, 선생님 = teacher."
+    },
+    "r8": {
+      "prompt": "A new Korean friend asks you 무슨 일 하세요? What do they want to know?",
+      "options": { "0": "Your name", "1": "Your job", "2": "Your country" },
+      "explanation": "무슨 일 하세요? = What do you do? They are asking about your work."
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "day": 8,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Jihun", "ko": "안녕하세요. 저는 박지훈이에요.", "roma": "an-nyeong-ha-se-yo. jeo-neun bak-ji-hu-ni-e-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "안녕하세요. 저는 린이에요. 베트남 사람이에요.", "roma": "an-nyeong-ha-se-yo. jeo-neun ri-ni-e-yo. be-teu-nam sa-ra-mi-e-yo" },
+    { "id": "d3", "speaker": "Jihun", "ko": "린 씨는 학생이에요?", "roma": "rin ssi-neun hak-saeng-i-e-yo" },
+    { "id": "d4", "speaker": "Linh", "ko": "네, 저는 학생이에요. 지훈 씨도 학생이에요?", "roma": "ne, jeo-neun hak-saeng-i-e-yo. ji-hun ssi-do hak-saeng-i-e-yo" },
+    { "id": "d5", "speaker": "Jihun", "ko": "아니요, 저는 학생이 아니에요. 의사예요.", "roma": "a-ni-yo, jeo-neun hak-saeng-i a-ni-e-yo. ui-sa-ye-yo" },
+    { "id": "d6", "speaker": "Linh", "ko": "아, 그래요? 반가워요, 지훈 씨.", "roma": "a, geu-rae-yo? ban-ga-wo-yo, ji-hun ssi" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "N이에요 / N예요",
+      "forms": [
+        { "base": "학생 (받침 ○)", "form": "학생이에요", "roma": "hak-saeng-i-e-yo" },
+        { "base": "회사원 (받침 ○)", "form": "회사원이에요", "roma": "hoe-sa-wo-ni-e-yo" },
+        { "base": "선생님 (받침 ○)", "form": "선생님이에요", "roma": "seon-saeng-ni-mi-e-yo" },
+        { "base": "대학생 (받침 ○)", "form": "대학생이에요", "roma": "dae-hak-saeng-i-e-yo" },
+        { "base": "의사 (받침 ×)", "form": "의사예요", "roma": "ui-sa-ye-yo" },
+        { "base": "가수 (받침 ×)", "form": "가수예요", "roma": "ga-su-ye-yo" },
+        { "base": "요리사 (받침 ×)", "form": "요리사예요", "roma": "yo-ri-sa-ye-yo" },
+        { "base": "주부 (받침 ×)", "form": "주부예요", "roma": "ju-bu-ye-yo" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "저는 회사원이에요.", "roma": "jeo-neun hoe-sa-wo-ni-e-yo" },
+        { "id": "g1e2", "ko": "지아 씨는 가수예요.", "roma": "ji-a ssi-neun ga-su-ye-yo" },
+        { "id": "g1e3", "ko": "제 친구는 요리사예요.", "roma": "je chin-gu-neun yo-ri-sa-ye-yo" },
+        { "id": "g1e4", "ko": "선생님이에요?", "roma": "seon-saeng-ni-mi-e-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "N이 아니에요 / N가 아니에요",
+      "forms": [
+        { "base": "학생 (받침 ○)", "form": "학생이 아니에요", "roma": "hak-saeng-i a-ni-e-yo" },
+        { "base": "회사원 (받침 ○)", "form": "회사원이 아니에요", "roma": "hoe-sa-wo-ni a-ni-e-yo" },
+        { "base": "의사 (받침 ×)", "form": "의사가 아니에요", "roma": "ui-sa-ga a-ni-e-yo" },
+        { "base": "가수 (받침 ×)", "form": "가수가 아니에요", "roma": "ga-su-ga a-ni-e-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "저는 학생이 아니에요.", "roma": "jeo-neun hak-saeng-i a-ni-e-yo" },
+        { "id": "g2e2", "ko": "민수 씨는 의사가 아니에요.", "roma": "min-su ssi-neun ui-sa-ga a-ni-e-yo" },
+        { "id": "g2e3", "ko": "아니요, 저는 한국 사람이 아니에요.", "roma": "a-ni-yo, jeo-neun han-guk sa-ra-mi a-ni-e-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "학생", "roma": "hak-saeng", "pos": "noun" },
+    { "id": "v2", "ko": "대학생", "roma": "dae-hak-saeng", "pos": "noun" },
+    { "id": "v3", "ko": "회사원", "roma": "hoe-sa-won", "pos": "noun" },
+    { "id": "v4", "ko": "의사", "roma": "ui-sa", "pos": "noun" },
+    { "id": "v5", "ko": "선생님", "roma": "seon-saeng-nim", "pos": "noun" },
+    { "id": "v6", "ko": "요리사", "roma": "yo-ri-sa", "pos": "noun" },
+    { "id": "v7", "ko": "가수", "roma": "ga-su", "pos": "noun" },
+    { "id": "v8", "ko": "주부", "roma": "ju-bu", "pos": "noun" },
+    { "id": "v9", "ko": "일", "roma": "il", "pos": "noun" },
+    { "id": "v10", "ko": "무슨", "roma": "mu-seun", "pos": "other" },
+    { "id": "v11", "ko": "무슨 일 하세요?", "roma": "mu-seun il ha-se-yo", "pos": "expr" },
+    { "id": "v12", "ko": "아니에요", "roma": "a-ni-e-yo", "pos": "other" },
+    { "id": "v13", "ko": "가", "roma": "ga", "pos": "particle" },
+    { "id": "v14", "ko": "그래요?", "roma": "geu-rae-yo", "pos": "expr" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "무슨 일 하세요?", "roma": "mu-seun il ha-se-yo" },
+    { "id": "x2", "ko": "저 학생 아니에요.", "roma": "jeo hak-saeng a-ni-e-yo" },
+    { "id": "x3", "ko": "대학생이에요?", "roma": "dae-hak-saeng-i-e-yo" },
+    { "id": "x4", "ko": "저도 회사원이에요.", "roma": "jeo-do hoe-sa-wo-ni-e-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "blank", "day": 8, "stem": "저는 학생___.", "options": ["이에요", "예요"], "answer": 0 },
+    { "id": "r2", "type": "blank", "day": 8, "stem": "저는 의사___.", "options": ["이에요", "예요"], "answer": 1 },
+    { "id": "r3", "type": "choice", "day": 8, "options": ["저는 학생이에요.", "저는 학생이 없어요.", "저는 학생이 아니에요."], "answer": 2 },
+    {
+      "id": "r4",
+      "type": "listen",
+      "day": 8,
+      "audio": "저는 회사원이에요.",
+      "options": ["저는 학생이에요.", "저는 선생님이에요.", "저는 의사예요.", "저는 회사원이에요."],
+      "answer": 3
+    },
+    { "id": "r5", "type": "blank", "day": 8, "stem": "지아 씨는 가수___ 아니에요.", "options": ["이", "가", "예요"], "answer": 1 },
+    { "id": "r6", "type": "choice", "day": 8, "options": ["학생이예요", "학생이에요", "학생예요"], "answer": 1 },
+    { "id": "r7", "type": "choice", "day": 8, "options": ["회사원", "요리사", "주부", "선생님"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 8, "options": [null, null, null], "answer": 1 }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "Wrap-up: Meeting someone new",
+  "dialogue": {
+    "d1": "Hello. Nice to meet you. I'm Lee Sujin.",
+    "d2": "Oh, hello. I'm Linh. I'm Vietnamese.",
+    "d3": "Nice to meet you. Linh, are you a student?",
+    "d4": "Yes, I'm a student. And you, Sujin?",
+    "d5": "I'm an office worker. Oh, what's that?",
+    "d6": "This? It's Vietnamese coffee. Here you are!",
+    "d7": "Thank you so much! See you again.",
+    "d8": "(Later, Linh leaves first.) Yes, see you again. Goodbye!"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Unit 1 review: the small words after a noun",
+      "explanation": "In Unit 1 you met three small words (particles) that go right after a noun. 은/는 marks the topic, what you are talking about: 저는 = as for me (Days 4–5). 이/가 marks the subject: 이름이 뭐예요? (Day 4), 학생이 아니에요 (Day 8). 도 means \"too\" or \"also\": 저도 (Day 1). The first two have two forms. After a consonant, use 은 and 이. After a vowel, use 는 and 가. 도 never changes. The table shows all three with four nouns.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "도 replaces 은/는 and 이/가. Say 저도 학생이에요, never 저는도."
+        },
+        {
+          "kind": "note",
+          "text": "After a consonant, the 받침 links into the particle (Day 6): 이름이 → [이르미], 이쪽은 → [이쪼근]."
+        },
+        {
+          "kind": "caution",
+          "text": "In everyday speech, Koreans often drop 은/는 and 이/가 (저 학생 아니에요). But 도 is never dropped, because it changes the meaning."
+        }
+      ],
+      "examples": {
+        "g1e1": "I'm Vietnamese.",
+        "g1e2": "This is my friend Sujin.",
+        "g1e3": "What's your name?",
+        "g1e4": "I'm a student, too."
+      }
+    },
+    "g2": {
+      "meaning": "Unit 1 review: sentence endings for \"is\", \"is not\", \"there is\" and \"there is not\"",
+      "explanation": "With these few endings, you can already say a lot. N이에요/예요 = (it) is N (Days 4 and 8): 이에요 after a consonant, 예요 after a vowel. N이/가 아니에요 = (it) is not N (Day 8). N 있어요 / N 없어요 = there is N / there is no N, or I have N / I don't have N (Day 3). To ask a question, use the same sentence with a rising voice. You also learned many set phrases, like 감사합니다 (Day 2), 만나서 반갑습니다 (Day 5) and 안녕히 가세요 / 안녕히 계세요 (Day 7). Learn those as whole chunks.",
+      "notes": [
+        {
+          "kind": "caution",
+          "text": "Two spellings to remember: 이에요 (never 이예요) and 아니에요 (never 아니예요)."
+        },
+        {
+          "kind": "note",
+          "text": "Remember the sound rules: 있어요 [이써요], 없어요 [업써요], 학생 [학쌩]. The romanization doesn't show tense sounds, so trust the audio."
+        },
+        {
+          "kind": "note",
+          "text": "The Unit 1 test is next. It has 20 questions from Days 1–10. If you miss one, the test shows the Day to go back to."
+        }
+      ],
+      "examples": {
+        "g2e1": "Sujin is an office worker.",
+        "g2e2": "Is this coffee?",
+        "g2e3": "No, it's not coffee. It's milk.",
+        "g2e4": "Any questions? Yes, I have one."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "nice to meet you (formal; Day 1)",
+    "v2": "nice to meet you (Day 5)",
+    "v3": "a student (Day 8)",
+    "v4": "an office worker (Day 8)",
+    "v5": "that (thing near you; Day 9)",
+    "v6": "here you are (Day 2)",
+    "v7": "see you again (Day 7)",
+    "v8": "goodbye (said when you leave, to someone who stays; Day 7)",
+    "v9": "coffee",
+    "v10": "we, our",
+    "v11": "let's be friends",
+    "v12": "please speak casually to me (said by the older person to a younger one, never the other way)",
+    "v13": "shall we speak casually with each other? (between people of about the same age)",
+    "v14": "next time"
+  },
+  "culture": {
+    "title": "Making Korean friends",
+    "body": "In English, a friend can be any age. In Korean, 친구 usually means someone born in the same year as you. People who are older or younger are friends too, but you call them differently. A woman calls an older woman 언니 and an older man 오빠. A man calls an older woman 누나 and an older man 형. That is why Koreans often ask your age early (Day 5).\n\nAt first, new friends speak politely, with -요 at the end, like everything in this unit. When they get closer, they may switch to casual speech (반말). Someone may say 우리 말 놓을까요? (Shall we speak casually?). If you are younger, wait for the older person to offer: 말 편하게 하세요. Don't switch first with someone older.\n\nWhere can you meet Korean friends? Language exchange meetups are popular in big cities. You teach your language, and your partner teaches you Korean. Universities, churches, hobby clubs and online groups are other good places.\n\nKoreans often say 언제 밥 한번 먹어요 (let's have a meal sometime). It is often just a friendly goodbye, not a real plan. If you want to meet again, suggest a day. And don't worry about mistakes. Your Korean friends will be happy that you are learning their language."
+  },
+  "extra": {
+    "x1": "Let's be friends! (lit. \"Let's do friend.\") A warm, simple line that you often hear in dramas. 우리 = we.",
+    "x2": "Please speak casually to me. The older person says it to a younger one. Don't say it to someone older than you.",
+    "x3": "Shall we drop the formal speech? Between people of about the same age who are getting closer. 놓을까요 sounds like [노을까요]: the ㅎ is silent.",
+    "x4": "See you next time. A friendly goodbye. 다음에 = next time, 또 = again."
+  },
+  "review": {
+    "r1": {
+      "prompt": "Someone asks 어느 나라 사람이에요? Which answer fits?",
+      "explanation": "The question asks about your country: 저는 베트남 사람이에요 (Day 6)."
+    },
+    "r2": {
+      "prompt": "Fill in the blank: \"Sujin is an office worker.\"",
+      "explanation": "회사원 ends in a consonant (ㄴ), so add 이에요 (Day 8)."
+    },
+    "r3": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 만나서 반갑습니다 = Nice to meet you (Day 5)."
+    },
+    "r4": {
+      "prompt": "Linh leaves, and Sujin stays. What does Sujin say to Linh?",
+      "explanation": "The person who leaves hears 안녕히 가세요 (Day 7)."
+    },
+    "r5": {
+      "prompt": "Fill in the blank: \"No, it's not coffee.\"",
+      "explanation": "커피 ends in a vowel, so it takes 가: 커피가 아니에요 (Day 8)."
+    },
+    "r6": {
+      "prompt": "Listen and choose what you hear.",
+      "explanation": "You heard 이거요? 베트남 커피예요. 여기요! = This? It's Vietnamese coffee. Here you are!"
+    },
+    "r7": {
+      "prompt": "A new friend gives you a small gift. What do you say?",
+      "explanation": "감사합니다 = Thank you (Day 2). 죄송합니다 means \"I'm sorry\"."
+    },
+    "r8": {
+      "prompt": "An older friend tells you 말 편하게 하세요. What do they mean?",
+      "options": { "0": "You can speak casually with me.", "1": "Please speak more slowly.", "2": "Please say it again." },
+      "explanation": "말 = speech, 편하게 = comfortably. The older person is inviting you to use casual speech."
+    }
+  }
+}

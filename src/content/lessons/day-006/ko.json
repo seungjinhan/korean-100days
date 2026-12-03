@@ -1,0 +1,93 @@
+{
+  "day": 6,
+  "unit": 1,
+  "dialogue": [
+    { "id": "d1", "speaker": "Minsu", "ko": "린 씨는 어느 나라 사람이에요?", "roma": "rin ssi-neun eo-neu na-ra sa-ra-mi-e-yo" },
+    { "id": "d2", "speaker": "Linh", "ko": "저는 베트남 사람이에요.", "roma": "jeo-neun be-teu-nam sa-ra-mi-e-yo" },
+    { "id": "d3", "speaker": "Minsu", "ko": "아, 베트남이요! 톰 씨는요?", "roma": "a, be-teu-na-mi-yo! tom ssi-neun-yo" },
+    { "id": "d4", "speaker": "Tom", "ko": "저는 미국 사람이에요.", "roma": "jeo-neun mi-guk sa-ra-mi-e-yo" },
+    { "id": "d5", "speaker": "Linh", "ko": "민수 씨는 한국 사람이에요?", "roma": "min-su ssi-neun han-guk sa-ra-mi-e-yo" },
+    { "id": "d6", "speaker": "Minsu", "ko": "네, 맞아요. 저는 한국 사람이에요.", "roma": "ne, ma-ja-yo. jeo-neun han-guk sa-ra-mi-e-yo" }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "연음: 받침 + ㅇ",
+      "forms": [
+        { "base": "사람 + 이에요", "form": "사람이에요 [사라미에요]", "roma": "sa-ra-mi-e-yo" },
+        { "base": "한국 + 어", "form": "한국어 [한구거]", "roma": "han-gu-geo" },
+        { "base": "옷 + 이", "form": "옷이 [오시]", "roma": "o-si" },
+        { "base": "있 + 어요", "form": "있어요 [이써요]", "roma": "i-sseo-yo" },
+        { "base": "없 + 어요", "form": "없어요 [업써요]", "roma": "eop-seo-yo" },
+        { "base": "좋 + 아요", "form": "좋아요 [조아요]", "roma": "jo-a-yo" },
+        { "base": "강 + 이", "form": "강이 [강이]", "roma": "gang-i" }
+      ],
+      "examples": [
+        { "id": "g1e1", "ko": "한국어", "roma": "han-gu-geo" },
+        { "id": "g1e2", "ko": "옷이 좋아요.", "roma": "o-si jo-a-yo" },
+        { "id": "g1e3", "ko": "물이 없어요.", "roma": "mu-ri eop-seo-yo" },
+        { "id": "g1e4", "ko": "강이 있어요.", "roma": "gang-i i-sseo-yo" }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "나라 + 사람이에요",
+      "forms": [
+        { "base": "한국", "form": "한국 사람이에요", "roma": "han-guk sa-ra-mi-e-yo" },
+        { "base": "베트남", "form": "베트남 사람이에요", "roma": "be-teu-nam sa-ra-mi-e-yo" },
+        { "base": "일본", "form": "일본 사람이에요", "roma": "il-bon sa-ra-mi-e-yo" },
+        { "base": "중국", "form": "중국 사람이에요", "roma": "jung-guk sa-ra-mi-e-yo" },
+        { "base": "대만", "form": "대만 사람이에요", "roma": "dae-man sa-ra-mi-e-yo" },
+        { "base": "태국", "form": "태국 사람이에요", "roma": "tae-guk sa-ra-mi-e-yo" },
+        { "base": "인도네시아", "form": "인도네시아 사람이에요", "roma": "in-do-ne-si-a sa-ra-mi-e-yo" },
+        { "base": "스페인", "form": "스페인 사람이에요", "roma": "seu-pe-in sa-ra-mi-e-yo" },
+        { "base": "멕시코", "form": "멕시코 사람이에요", "roma": "mek-si-ko sa-ra-mi-e-yo" }
+      ],
+      "examples": [
+        { "id": "g2e1", "ko": "어느 나라 사람이에요?", "roma": "eo-neu na-ra sa-ra-mi-e-yo" },
+        { "id": "g2e2", "ko": "저는 일본 사람이에요.", "roma": "jeo-neun il-bon sa-ra-mi-e-yo" },
+        { "id": "g2e3", "ko": "제 친구는 태국 사람이에요.", "roma": "je chin-gu-neun tae-guk sa-ra-mi-e-yo" },
+        { "id": "g2e4", "ko": "지아 씨도 한국 사람이에요?", "roma": "ji-a ssi-do han-guk sa-ra-mi-e-yo" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "id": "v1", "ko": "나라", "roma": "na-ra", "pos": "noun" },
+    { "id": "v2", "ko": "사람", "roma": "sa-ram", "pos": "noun" },
+    { "id": "v3", "ko": "어느", "roma": "eo-neu", "pos": "other" },
+    { "id": "v4", "ko": "한국", "roma": "han-guk", "pos": "noun" },
+    { "id": "v5", "ko": "베트남", "roma": "be-teu-nam", "pos": "noun" },
+    { "id": "v6", "ko": "미국", "roma": "mi-guk", "pos": "noun" },
+    { "id": "v7", "ko": "일본", "roma": "il-bon", "pos": "noun" },
+    { "id": "v8", "ko": "중국", "roma": "jung-guk", "pos": "noun" },
+    { "id": "v9", "ko": "대만", "roma": "dae-man", "pos": "noun" },
+    { "id": "v10", "ko": "태국", "roma": "tae-guk", "pos": "noun" },
+    { "id": "v11", "ko": "인도네시아", "roma": "in-do-ne-si-a", "pos": "noun" },
+    { "id": "v12", "ko": "한국어", "roma": "han-gu-geo", "pos": "noun" },
+    { "id": "v13", "ko": "외국인", "roma": "oe-gu-gin", "pos": "noun" },
+    { "id": "v14", "ko": "잘해요", "roma": "jal-hae-yo", "pos": "verb" }
+  ],
+  "extra": [
+    { "id": "x1", "ko": "한국어 정말 잘해요!", "roma": "han-gu-geo jeong-mal jal-hae-yo" },
+    { "id": "x2", "ko": "한국 사람 아니에요?", "roma": "han-guk sa-ram a-ni-e-yo" },
+    { "id": "x3", "ko": "저도 외국인이에요.", "roma": "jeo-do oe-gu-gi-ni-e-yo" },
+    { "id": "x4", "ko": "외국인 친구 있어요?", "roma": "oe-gu-gin chin-gu i-sseo-yo" }
+  ],
+  "review": [
+    { "id": "r1", "type": "choice", "day": 6, "options": ["저는 베트남이에요.", "저는 베트남 사람이에요.", "저는 베트남 나라예요."], "answer": 1 },
+    {
+      "id": "r2",
+      "type": "listen",
+      "day": 6,
+      "audio": "어느 나라 사람이에요?",
+      "options": ["어느 나라 사람이에요?", "이름이 뭐예요?", "한국 사람이에요?"],
+      "answer": 0
+    },
+    { "id": "r3", "type": "blank", "day": 6, "stem": "톰 씨는 미국 ___이에요.", "options": ["나라", "한국어", "사람"], "answer": 2 },
+    { "id": "r4", "type": "choice", "day": 6, "options": [null, null, null], "answer": 2 },
+    { "id": "r5", "type": "choice", "day": 6, "options": ["o-di", "o-si", "ot-i"], "answer": 1 },
+    { "id": "r6", "type": "listen", "day": 6, "audio": "물이 없어요.", "options": ["물이 있어요.", "옷이 없어요.", "물이 없어요."], "answer": 2 },
+    { "id": "r7", "type": "blank", "day": 6, "stem": "아, 베트남___!", "options": ["이요", "요"], "answer": 0 },
+    { "id": "r8", "type": "choice", "day": 6, "options": [null, null, null], "answer": 0 }
+  ]
+}
