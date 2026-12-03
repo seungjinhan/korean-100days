@@ -1,0 +1,133 @@
+import { describe, expect, it } from "vitest";
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { parse, type HTMLElement } from "node-html-parser";
+import { LANGS, htmlLang, nativeName } from "../../src/i18n/langs";
+
+const DIST = resolve(__dirname, "../../dist");
+const BASE = "/korean-100days/";
+const missing = !existsSync(resolve(DIST, "index.html"));
+if (missing) console.warn("tests/dist skipped: dist/ not found. Run `npm run build` first.");
+
+// Parsed lazily (and cached) so collecting the suite never reads a missing dist/.
+const cache = new Map<string, HTMLElement>();
+function page(path: string): HTMLElement {
+  if (!cache.has(path)) cache.set(path, parse(readFileSync(resolve(DIST, path, "index.html"), "utf8")));
+  return cache.get(path)!;
+}
+
+const FOCUSABLE = "a[href], button, summary, input, select, textarea, [tabindex]";
+const firstFocusable = (root: HTMLElement): HTMLElement | undefined =>
+  root.querySelectorAll(FOCUSABLE).find((el) => el.getAttribute("tabindex") !== "-1");
+
+const REGIONAL_INDICATOR = /[\u{1F1E6}-\u{1F1FF}]/u;
+const TABS = ["learn", "video", "test", "info"];
+
+describe.skipIf(missing)("layout (needs `npm run build`)", () => {
+  describe("/en/", () => {
+    const en = () => page("en");
+
+    it("has html[lang=en]", () => {
+      expect(en().querySelector("html")?.getAttribute("lang")).toBe("en");
+    });
+
+    it("has the skip link as the first focusable element, pointing at main#main[tabindex=-1]", () => {
+      const first = firstFocusable(en().querySelector("body")!);
+      expect(first?.tagName).toBe("A");
+      expect(first?.getAttribute("href")).toBe("#main");
+      expect(en().querySelector("main#main")?.getAttribute("tabindex")).toBe("-1");
+    });
+
+    it("has named navs with the 4 tab links and no current tab on home", () => {
+      const navs = en().querySelectorAll("nav[aria-label]");
+      expect(navs.length).toBeGreaterThan(0);
+      for (const nav of navs) {
+        expect(nav.querySelectorAll("a").map((a) => a.getAttribute("href"))).toEqual(
+          TABS.map((tab) => `${BASE}en/${tab}/`),
+        );
+        expect(nav.querySelectorAll("[aria-current]")).toHaveLength(0);
+      }
+    });
+
+    it("has 8 hreflang alternates with absolute URLs", () => {
+      const alts = en().querySelectorAll("link[rel=alternate][hreflang]");
+      expect(alts).toHaveLength(8);
+      expect(alts.map((l) => l.getAttribute("hreflang"))).toEqual(LANGS.map(htmlLang));
+      expect(alts[1].getAttribute("href")).toBe(`https://seungjinhan.github.io${BASE}vi/`);
+    });
+
+    it("has #secret-entry, viewport-fit=cover and the manifest link", () => {
+      expect(en().querySelector("#secret-entry")).not.toBeNull();
+      expect(en().querySelector("meta[name=viewport]")?.getAttribute("content")).toContain("viewport-fit=cover");
+      expect(en().querySelector("link[rel=manifest]")?.getAttribute("href")).toBe(`${BASE}manifest.webmanifest`);
+    });
+
+    it("does not show the machine-translation notice", () => {
+      expect(en().querySelector(".mt-notice")).toBeNull();
+    });
+
+    it("renders the resume prompt with a start link and a progressbar", () => {
+      const start = en().querySelector("#resume-link");
+      expect(start?.getAttribute("href")).toBe(`${BASE}en/learn/day-1/`);
+      expect(start?.text.trim()).toBe("Start Day 1");
+      const bar = en().querySelector("[role=progressbar]");
+      expect(bar?.getAttribute("aria-valuenow")).toBe("0");
+      expect(bar?.getAttribute("aria-valuemax")).toBe("100");
+      expect(en().querySelector("#progress-text")?.text.trim()).toBe("0 / 100 days");
+    });
+  });
+
+  // The learn page arrives in Task 6; until then this check is skipped.
+  it.skipIf(!existsSync(resolve(DIST, "en/learn/index.html")))(
+    "/en/learn/ marks only the learn tab aria-current=page",
+    () => {
+      for (const nav of page("en/learn").querySelectorAll("nav[aria-label]")) {
+        const current = nav.querySelectorAll("[aria-current]");
+        expect(current).toHaveLength(1);
+        expect(current[0].getAttribute("aria-current")).toBe("page");
+        expect(current[0].getAttribute("href")).toBe(`${BASE}en/learn/`);
+      }
+    },
+  );
+
+  it("/zh-hant/ has html[lang=zh-Hant]", () => {
+    expect(page("zh-hant").querySelector("html")?.getAttribute("lang")).toBe("zh-Hant");
+  });
+
+  it("every non-en home shows the machine-translation notice", () => {
+    for (const lang of LANGS.filter((l) => l !== "en")) {
+      expect(page(lang).querySelector(".mt-notice"), lang).not.toBeNull();
+    }
+  });
+
+  describe("language picker on /vi/", () => {
+    const picker = () => page("vi").querySelector(".lang-picker")!;
+
+    it("lists the 8 native names, each with its own lang attribute and link", () => {
+      const links = picker().querySelectorAll("a");
+      expect(links.map((a) => a.text.trim())).toEqual(LANGS.map(nativeName));
+      expect(links.map((a) => a.getAttribute("lang"))).toEqual(LANGS.map(htmlLang));
+      expect(links.map((a) => a.getAttribute("href"))).toEqual(LANGS.map((l) => `${BASE}${l}/`));
+    });
+
+    it("marks the current language with aria-current=true", () => {
+      const current = picker().querySelectorAll("[aria-current]");
+      expect(current).toHaveLength(1);
+      expect(current[0].getAttribute("aria-current")).toBe("true");
+      expect(current[0].text.trim()).toBe("Tiếng Việt");
+    });
+
+    it("has no flag emoji", () => {
+      expect(REGIONAL_INDICATOR.test(picker().text)).toBe(false);
+      expect(REGIONAL_INDICATOR.test(page("vi").text)).toBe(false);
+    });
+  });
+
+  it("root index.html contains the 8 language choices as links with lang attributes", () => {
+    const links = page(".").querySelectorAll("a[data-lang]");
+    expect(links.map((a) => a.getAttribute("href"))).toEqual(LANGS.map((l) => `${BASE}${l}/`));
+    expect(links.map((a) => a.getAttribute("lang"))).toEqual(LANGS.map(htmlLang));
+    expect(links.map((a) => a.querySelector(".lang-name")?.text.trim())).toEqual(LANGS.map(nativeName));
+    expect(REGIONAL_INDICATOR.test(page(".").text)).toBe(false);
+  });
+});

@@ -1,0 +1,88 @@
+---
+import "../styles/global.css";
+import { LANGS, altLangPath, htmlLang, type Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+import NavBar from "../components/NavBar.astro";
+import LanguagePicker from "../components/LanguagePicker.astro";
+import Footer from "../components/Footer.astro";
+import BottomTabBar from "../components/BottomTabBar.astro";
+import type { Tab } from "../components/nav-tabs";
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  active: Tab | null;
+}
+const { lang, title, description, active } = Astro.props;
+const BASE = import.meta.env.BASE_URL;
+const SITE_NAME = "Korean 100 Days";
+const path = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang={htmlLang(lang)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{`${title} · ${SITE_NAME}`}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml" />
+    <link rel="manifest" href={`${BASE}manifest.webmanifest`} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={htmlLang(l)} href={new URL(altLangPath(path, l), Astro.site).href} />)}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t(lang, "a11y.skip")}</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href={altLangPath(BASE, lang)}>{SITE_NAME}</a>
+        <NavBar lang={lang} active={active} />
+        <LanguagePicker lang={lang} />
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="container">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+    <BottomTabBar lang={lang} active={active} />
+  </body>
+</html>
+
+<style>
+  body {
+    /* Keep the end of the page clear of the fixed tab bar on mobile. */
+    padding-bottom: calc(var(--tabbar-h) + var(--space-4) + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 768px) {
+    body {
+      padding-bottom: 0;
+    }
+  }
+  .site-header {
+    border-bottom: 1px solid var(--color-line);
+    padding-top: env(safe-area-inset-top);
+  }
+  .site-header__inner {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    max-width: 64rem;
+    margin-inline: auto;
+    padding: var(--space-2) max(var(--space-4), env(safe-area-inset-right)) var(--space-2)
+      max(var(--space-4), env(safe-area-inset-left));
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap);
+    margin-right: auto;
+    color: var(--color-ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  main {
+    padding-top: var(--space-6);
+  }
+</style>

@@ -1,0 +1,45 @@
+---
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+---
+
+<footer class="site-footer">
+  <div class="container">
+    {lang !== "en" && <p class="mt-notice">{t(lang, "footer.mt-notice")}</p>}
+    <p id="secret-entry">{t(lang, "footer.copyright")}</p>
+  </div>
+</footer>
+
+<script>
+  // Hidden admin entry: 5 taps within 3 s on the copyright line. No visual hint.
+  const WINDOW_MS = 3000;
+  const TAPS = 5;
+  const el = document.getElementById("secret-entry");
+  let taps: number[] = [];
+  el?.addEventListener("click", () => {
+    const now = Date.now();
+    taps = [...taps.filter((at) => now - at < WINDOW_MS), now];
+    if (taps.length >= TAPS) location.href = `${import.meta.env.BASE_URL}admin/`;
+  });
+</script>
+
+<style>
+  .site-footer {
+    margin-top: var(--space-7);
+    padding-block: var(--space-5);
+    border-top: 1px solid var(--color-line);
+    color: var(--color-muted);
+    font-size: var(--step--1);
+  }
+  p {
+    margin: 0 0 var(--space-2);
+  }
+  #secret-entry {
+    touch-action: manipulation;
+  }
+</style>

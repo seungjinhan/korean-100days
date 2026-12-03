@@ -1,0 +1,105 @@
+---
+// Header language switch. Pattern: language-picker (native names, no flags, lang per name).
+// A native <details> disclosure of plain links, so it works without JS.
+import { LANGS, altLangPath, htmlLang, nativeName, type Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const path = Astro.url.pathname;
+---
+
+<details class="lang-picker">
+  <summary>
+    <svg
+      viewBox="0 0 24 24"
+      width="20"
+      height="20"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <circle cx="12" cy="12" r="10"></circle>
+      <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"></path>
+    </svg>
+    <span class="sr-only">{t(lang, "lang.label")}:</span>
+    <span lang={htmlLang(lang)}>{nativeName(lang)}</span>
+  </summary>
+  <ul>
+    {
+      LANGS.map((l) => (
+        <li>
+          <a
+            href={altLangPath(path, l)}
+            lang={htmlLang(l)}
+            hreflang={htmlLang(l)}
+            data-lang={l}
+            aria-current={l === lang ? "true" : undefined}
+          >
+            {nativeName(l)}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>
+
+<script>
+  import { rememberLangOnClick } from "../scripts/remember-lang";
+  document.querySelectorAll(".lang-picker").forEach((el) => rememberLangOnClick(el));
+</script>
+
+<style>
+  .lang-picker {
+    position: relative;
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--tap);
+    padding-inline: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    list-style: none;
+    touch-action: manipulation;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  ul {
+    position: absolute;
+    right: 0;
+    top: calc(100% + var(--space-1));
+    z-index: 20;
+    min-width: 12rem;
+    margin: 0;
+    padding: var(--space-1) 0;
+    list-style: none;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+  a {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-4);
+    border-left: 4px solid transparent;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  a:hover {
+    background: var(--color-surface);
+  }
+  a[aria-current="true"] {
+    border-left-color: var(--color-accent);
+    font-weight: 700;
+  }
+</style>

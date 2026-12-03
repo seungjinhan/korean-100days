@@ -13,7 +13,7 @@
     "typecheck": "astro check",
     "astro": "astro",
     "test": "vitest run tests/unit tests/content.test.ts --passWithNoTests",
-    "test:dist": "echo \"test:dist not defined yet\"",
+    "test:dist": "vitest run tests/dist",
     "check:weight": "echo \"check:weight not defined yet\""
   },
   "dependencies": {

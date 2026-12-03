@@ -1,0 +1,128 @@
+---
+// Home. Patterns: resume-prompt, goal-gradient-effect, hicks-law (one primary action).
+import type { GetStaticPaths } from "astro";
+import Base from "../../layouts/Base.astro";
+import { LANGS, altLangPath, type Lang } from "../../i18n/langs";
+import { t } from "../../i18n/t";
+import { loadCurriculum } from "../../lib/content";
+
+export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const TOTAL_DAYS = 100;
+const home = altLangPath(import.meta.env.BASE_URL, lang);
+// Day titles for this language only, so the script can show the title of the day it links to.
+const titles = Object.fromEntries(loadCurriculum().days.map((d) => [d.day, { ko: d.ko, t: d.title[lang] }]));
+const day1 = titles[1];
+---
+
+<Base lang={lang} title={t(lang, "welcome.title")} description={t(lang, "welcome.body")} active={null}>
+  <section
+    class="resume"
+    aria-labelledby="home-title"
+    data-home={home}
+    data-total={TOTAL_DAYS}
+    data-resume={t(lang, "home.resume")}
+    data-progress={t(lang, "home.progress")}
+    data-day-label={t(lang, "lesson.day")}
+    data-titles={JSON.stringify(titles)}
+  >
+    <h1 id="home-title">{t(lang, "welcome.title")}</h1>
+    <div class="today">
+      <p class="today__label muted" id="day-label">{t(lang, "lesson.day", { day: 1 })}</p>
+      <p class="today__ko ko" lang="ko" id="day-ko">{day1.ko}</p>
+      <p class="today__title" id="day-title">{day1.t}</p>
+    </div>
+    <a class="btn resume__action" id="resume-link" href={`${home}learn/day-1/`}>{t(lang, "home.start")}</a>
+    <div class="progress">
+      <p id="progress-text">{t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}</p>
+      <div
+        class="progress__track"
+        role="progressbar"
+        aria-labelledby="home-title"
+        aria-valuemin="0"
+        aria-valuemax={TOTAL_DAYS}
+        aria-valuenow="0"
+        aria-valuetext={t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}
+      >
+        <span class="progress__fill" id="progress-fill"></span>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { loadProgress } from "../../lib/progress";
+
+  const section = document.querySelector<HTMLElement>(".resume");
+  if (section) {
+    const d = section.dataset;
+    const fill = (tpl: string, vars: Record<string, number>) =>
+      tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));
+    const byId = (id: string) => document.getElementById(id)!;
+    const total = Number(d.total);
+    const p = loadProgress();
+
+    if (p.last) {
+      const day = p.last.day;
+      const link = byId("resume-link") as HTMLAnchorElement;
+      link.href = `${d.home}learn/day-${day}/`;
+      link.textContent = fill(d.resume!, { day });
+      const title = (JSON.parse(d.titles!) as Record<string, { ko: string; t: string }>)[day];
+      byId("day-label").textContent = fill(d.dayLabel!, { day });
+      if (title) {
+        byId("day-ko").textContent = title.ko;
+        byId("day-title").textContent = title.t;
+      }
+    }
+
+    const done = Math.min(p.completed.length, total);
+    const text = fill(d.progress!, { done, total });
+    byId("progress-text").textContent = text;
+    const bar = section.querySelector<HTMLElement>("[role=progressbar]")!;
+    bar.setAttribute("aria-valuenow", String(done));
+    bar.setAttribute("aria-valuetext", text);
+    byId("progress-fill").style.width = `${(done / total) * 100}%`;
+  }
+</script>
+
+<style>
+  .today {
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius);
+  }
+  .today p {
+    margin: 0;
+  }
+  .today__ko {
+    font-weight: 700;
+  }
+  .resume__action {
+    width: 100%;
+    font-size: var(--step-1);
+  }
+  .progress {
+    margin-top: var(--space-5);
+  }
+  .progress p {
+    margin-bottom: var(--space-2);
+  }
+  .progress__track {
+    height: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    overflow: hidden;
+  }
+  .progress__fill {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: var(--color-accent);
+  }
+</style>

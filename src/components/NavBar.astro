@@ -1,0 +1,63 @@
+---
+// Desktop navigation (>= 768px). Pattern: navbar.
+import { altLangPath, type Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+import { TABS, type Tab } from "./nav-tabs";
+
+interface Props {
+  lang: Lang;
+  active: Tab | null;
+}
+const { lang, active } = Astro.props;
+const home = altLangPath(import.meta.env.BASE_URL, lang);
+---
+
+<nav class="navbar" aria-label={t(lang, "nav.label")}>
+  <ul>
+    {
+      TABS.map((tab) => (
+        <li>
+          <a href={`${home}${tab}/`} aria-current={active === tab ? "page" : undefined}>
+            {t(lang, `nav.${tab}`)}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .navbar {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    .navbar {
+      display: block;
+    }
+  }
+  ul {
+    display: flex;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  a {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap);
+    padding-inline: var(--space-3);
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  a[aria-current="page"] {
+    color: var(--color-accent);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.4em;
+  }
+</style>

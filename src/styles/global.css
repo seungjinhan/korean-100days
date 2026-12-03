@@ -1,0 +1,185 @@
+/* Korean 100 Days — design tokens and base styles.
+   Minimal / flat: paper + ink, one accent. Components use only these tokens.
+   Breakpoint (media queries can't read custom properties): 768px = navbar, below = bottom tab bar. */
+
+:root {
+  color-scheme: light dark;
+
+  /* Colour — light. Contrast on --color-bg: ink 18.9:1, muted 7.0:1, accent 6.2:1, border 4.5:1. */
+  --color-bg: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-ink: #111111;
+  --color-muted: #595959;
+  --color-line: #d6d6d6; /* decorative dividers only */
+  --color-border: #767676; /* control borders, >= 3:1 */
+  --color-accent: #1558d6;
+  --color-on-accent: #ffffff;
+
+  /* Type scale (6 steps). */
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5rem;
+  --step-3: 1.875rem;
+  --step-4: 2.25rem;
+  --lh-body: 1.6;
+  --lh-tight: 1.25;
+  --ko-scale: 1.25; /* Korean text is 1.25x the surrounding explanation text */
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans KR",
+    "Noto Sans Thai", "Noto Sans JP", "Noto Sans SC", "Noto Sans TC", sans-serif;
+  --font-ko: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", var(--font-sans);
+
+  /* Spacing. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius: 0.5rem;
+  --tap: 2.75rem; /* 44px minimum touch target */
+  --measure: 40rem; /* content column width */
+  --tabbar-h: 3.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Contrast on --color-bg: ink 15.9:1, muted 7.9:1, accent 8.5:1, border 5.4:1. */
+    --color-bg: #121212;
+    --color-surface: #1e1e1e;
+    --color-ink: #ececec;
+    --color-muted: #a8a8a8;
+    --color-line: #333333;
+    --color-border: #8a8a8a;
+    --color-accent: #7fb0ff;
+    --color-on-accent: #121212;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  line-height: var(--lh-body);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  line-height: var(--lh-tight);
+  margin: 0 0 var(--space-4);
+}
+h1 { font-size: var(--step-3); }
+h2 { font-size: var(--step-2); }
+h3 { font-size: var(--step-1); }
+
+p {
+  margin: 0 0 var(--space-4);
+}
+
+a {
+  color: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+main:focus {
+  outline: none;
+}
+
+:lang(ko) {
+  font-family: var(--font-ko);
+}
+
+/* Korean text: put lang="ko" on the element too. */
+.ko {
+  font-size: calc(var(--ko-scale) * 1em);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* First focusable element on every page; visible only when focused. */
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: var(--space-2);
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+.container {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: max(var(--space-4), env(safe-area-inset-left)) max(var(--space-4), env(safe-area-inset-right));
+}
+
+/* Primary action button (a link or a button). */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap);
+  padding: var(--space-3) var(--space-5);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
