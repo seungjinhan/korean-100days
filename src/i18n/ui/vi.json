@@ -104,5 +104,11 @@
   "install.dismiss": "Để sau",
   "offline.banner": "Bạn đang ngoại tuyến. Các bài đã mở vẫn xem được.",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "Trang này được dịch bằng máy và có thể có lỗi."
+  "footer.mt-notice": "Trang này được dịch bằng máy và có thể có lỗi.",
+  "theme.label": "Giao diện",
+  "theme.paper": "Giấy ấm",
+  "theme.sky": "Bầu trời trong",
+  "theme.hanji": "Giấy Hanji",
+  "theme.note": "Chế độ tối theo cài đặt của điện thoại.",
+  "theme.close": "Đóng"
 }

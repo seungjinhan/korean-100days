@@ -62,3 +62,25 @@ describe.skipIf(missing)("theme head (needs `npm run build`)", () => {
     }
   });
 });
+
+const LANGS = ["en", "vi", "ja", "zh-hant", "zh-hans", "th", "es", "id"] as const;
+
+describe.skipIf(missing)("theme picker in the header (needs `npm run build`)", () => {
+  for (const lang of LANGS) {
+    it(`${lang}: theme button before the language picker, dialog with 3 radios`, () => {
+      const src = html(`${lang}/index.html`);
+      const header = src.slice(src.indexOf("<header"), src.indexOf("</header>"));
+      const btn = header.indexOf('class="theme-btn');
+      expect(btn).toBeGreaterThan(-1);
+      expect(btn).toBeLessThan(header.indexOf("lang-picker"));
+      expect(header).toMatch(/class="theme-btn[^"]*"[^>]*aria-haspopup="dialog"|aria-haspopup="dialog"[^>]*class="theme-btn/);
+
+      const dlg = src.slice(src.indexOf('<dialog id="theme-dialog"'), src.indexOf("</dialog>"));
+      expect(dlg.length).toBeGreaterThan(0);
+      const values = [...dlg.matchAll(/<input[^>]*type="radio"[^>]*>/g)].map((m) => m[0].match(/value="([^"]+)"/)![1]);
+      expect(values).toEqual(["paper", "sky", "hanji"]);
+      const ui = JSON.parse(readFileSync(resolve(__dirname, `../../src/i18n/ui/${lang}.json`), "utf8"));
+      expect(dlg).toContain(ui["theme.paper"]);
+    });
+  }
+});

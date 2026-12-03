@@ -104,5 +104,11 @@
   "install.dismiss": "Not now",
   "offline.banner": "You're offline. Lessons you've opened still work.",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "This page was machine-translated and may contain errors."
+  "footer.mt-notice": "This page was machine-translated and may contain errors.",
+  "theme.label": "Theme",
+  "theme.paper": "Warm paper",
+  "theme.sky": "Clear sky",
+  "theme.hanji": "Hanji",
+  "theme.note": "Dark versions follow your phone's dark mode.",
+  "theme.close": "Close"
 }

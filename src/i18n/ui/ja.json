@@ -104,5 +104,11 @@
   "install.dismiss": "今はしない",
   "offline.banner": "オフラインです。一度開いたレッスンは見られます。",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "このページは機械翻訳のため、誤りを含む場合があります。"
+  "footer.mt-notice": "このページは機械翻訳のため、誤りを含む場合があります。",
+  "theme.label": "テーマ",
+  "theme.paper": "あたたかい紙",
+  "theme.sky": "晴れた空",
+  "theme.hanji": "韓紙",
+  "theme.note": "ダーク表示はスマホの設定に合わせます。",
+  "theme.close": "閉じる"
 }

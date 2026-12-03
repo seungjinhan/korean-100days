@@ -1,0 +1,167 @@
+---
+// Header theme switch. Patterns: bottom-sheet (modal on wide screens) + radio-group in a native <dialog>.
+// Behaviour lives in src/scripts/theme-picker.ts. The ✓ is written in the template (not set:html) so scoped CSS reaches it.
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+import { PALETTES, THEMES } from "../config/themes";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+---
+
+<button type="button" class="theme-btn" aria-haspopup="dialog">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.7 1.8-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"></path>
+    <circle cx="7.5" cy="11" r="1"></circle>
+    <circle cx="10.5" cy="7" r="1"></circle>
+    <circle cx="15" cy="7.5" r="1"></circle>
+  </svg>
+  <span class="sr-only">{t(lang, "theme.label")}</span>
+</button>
+
+<dialog id="theme-dialog" aria-labelledby="theme-title">
+  <p id="theme-title" class="title">{t(lang, "theme.label")}</p>
+  <p class="note">{t(lang, "theme.note")}</p>
+  <fieldset>
+    <legend class="sr-only">{t(lang, "theme.label")}</legend>
+    {
+      THEMES.map((id) => (
+        <label class="theme-opt">
+          <input type="radio" name="theme" value={id} />
+          <span class="box">
+            <span class="swatch" aria-hidden="true">
+              <span style={`background:${PALETTES[id].light.bg}`}></span>
+              <span style={`background:${PALETTES[id].light.accent}`}></span>
+              <span style={`background:${PALETTES[id].light.ink}`}></span>
+            </span>
+            <span class="name">{t(lang, `theme.${id}`)}</span>
+            <svg class="check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M5 12l5 5 9-10"></path>
+            </svg>
+          </span>
+        </label>
+      ))
+    }
+  </fieldset>
+  <button type="button" class="theme-close">{t(lang, "theme.close")}</button>
+</dialog>
+
+<style>
+  .theme-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--tap);
+    height: var(--tap);
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--color-ink);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  dialog {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: auto 0 0;
+    padding: var(--space-5) var(--space-4) calc(var(--space-5) + env(safe-area-inset-bottom));
+    border: 0;
+    border-radius: var(--radius) var(--radius) 0 0;
+    background: var(--color-card);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-card);
+  }
+  dialog::backdrop {
+    background: rgb(0 0 0 / 0.5);
+  }
+  @media (min-width: 768px) {
+    dialog {
+      max-width: 24rem;
+      margin: auto;
+      padding-bottom: var(--space-5);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+    }
+  }
+  .title {
+    margin: 0 0 var(--space-2);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  .note {
+    margin: 0 0 var(--space-4);
+    color: var(--color-muted);
+  }
+  fieldset {
+    display: grid;
+    gap: var(--space-2);
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  .theme-opt input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+  .box {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-3);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .swatch {
+    display: inline-flex;
+    flex: none;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+  }
+  .swatch span {
+    width: 1.25rem;
+    height: 1.75rem;
+  }
+  .name {
+    flex: 1;
+    min-width: 0;
+  }
+  .check {
+    display: none;
+    flex: none;
+    color: var(--color-accent);
+  }
+  .theme-opt input:checked + .box {
+    border-color: var(--color-accent);
+    font-weight: 700;
+  }
+  .theme-opt input:checked + .box .check {
+    display: block;
+  }
+  .theme-opt input:focus-visible + .box,
+  .theme-btn:focus-visible,
+  .theme-close:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  .theme-close {
+    width: 100%;
+    min-height: var(--tap);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--color-ink);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+</style>

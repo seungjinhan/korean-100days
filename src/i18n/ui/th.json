@@ -104,5 +104,11 @@
   "install.dismiss": "ไว้ทีหลัง",
   "offline.banner": "คุณออฟไลน์อยู่ บทเรียนที่เคยเปิดแล้วยังดูได้",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "หน้านี้แปลด้วยเครื่อง อาจมีข้อผิดพลาด"
+  "footer.mt-notice": "หน้านี้แปลด้วยเครื่อง อาจมีข้อผิดพลาด",
+  "theme.label": "ธีม",
+  "theme.paper": "กระดาษอบอุ่น",
+  "theme.sky": "ท้องฟ้าใส",
+  "theme.hanji": "ฮันจี",
+  "theme.note": "โหมดมืดจะเปลี่ยนตามการตั้งค่าโทรศัพท์",
+  "theme.close": "ปิด"
 }

@@ -104,5 +104,11 @@
   "install.dismiss": "稍後再說",
   "offline.banner": "目前離線。開過的課程仍可觀看。",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "本頁為機器翻譯，可能有錯誤。"
+  "footer.mt-notice": "本頁為機器翻譯，可能有錯誤。",
+  "theme.label": "主題",
+  "theme.paper": "暖色紙張",
+  "theme.sky": "晴空",
+  "theme.hanji": "韓紙",
+  "theme.note": "深色版本會跟隨手機的深色模式。",
+  "theme.close": "關閉"
 }

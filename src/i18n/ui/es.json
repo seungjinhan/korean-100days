@@ -104,5 +104,11 @@
   "install.dismiss": "Ahora no",
   "offline.banner": "Estás sin conexión. Las lecciones que ya abriste siguen disponibles.",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "Esta página se tradujo automáticamente y puede contener errores."
+  "footer.mt-notice": "Esta página se tradujo automáticamente y puede contener errores.",
+  "theme.label": "Tema",
+  "theme.paper": "Papel cálido",
+  "theme.sky": "Cielo claro",
+  "theme.hanji": "Hanji",
+  "theme.note": "La versión oscura sigue el modo oscuro de tu teléfono.",
+  "theme.close": "Cerrar"
 }

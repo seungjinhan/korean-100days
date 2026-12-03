@@ -104,5 +104,11 @@
   "install.dismiss": "Nanti saja",
   "offline.banner": "Kamu sedang offline. Pelajaran yang pernah dibuka tetap bisa dilihat.",
   "footer.copyright": "© 2026 Korean 100 Days",
-  "footer.mt-notice": "Halaman ini diterjemahkan oleh mesin dan mungkin mengandung kesalahan."
+  "footer.mt-notice": "Halaman ini diterjemahkan oleh mesin dan mungkin mengandung kesalahan.",
+  "theme.label": "Tema",
+  "theme.paper": "Kertas hangat",
+  "theme.sky": "Langit cerah",
+  "theme.hanji": "Hanji",
+  "theme.note": "Versi gelap mengikuti mode gelap ponselmu.",
+  "theme.close": "Tutup"
 }
