@@ -23,7 +23,7 @@
         },
         {
           "kind": "caution",
-          "text": "Linking happens across words too: 린 씨는 어느 나라 사람이에요? flows as one long sound. But when the next part is a new word, the 7-sound version moves, not the real letter: 맛없어요 → [마덥써요]."
+          "text": "Linking happens across words too: 린 씨는 어느 나라 사람이에요? flows as one long sound. But when the next part is a new word, the 7-sound version moves, not the real letter: 맛없어요 (not tasty) → [마덥써요]."
         }
       ],
       "examples": {
