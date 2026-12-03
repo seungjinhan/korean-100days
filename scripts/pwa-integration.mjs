@@ -31,7 +31,9 @@ export default function pwa() {
         const swPath = join(root, "sw.js");
         const contentHash = sha(JSON.stringify({ days: listLessonDays(), units: listTestUnits() }));
         const files = walk(root).filter((f) => f !== swPath);
-        const buildHash = sha(...files.flatMap((f) => [f.slice(root.length), readFileSync(f)]));
+        const h = createHash("sha1");
+        for (const f of files) h.update(f.slice(root.length)).update(readFileSync(f));
+        const buildHash = h.digest("hex").slice(0, 10);
         const sw = readFileSync(swPath, "utf8")
           .replaceAll("__CONTENT_HASH__", contentHash)
           .replaceAll("__BUILD_HASH__", buildHash);

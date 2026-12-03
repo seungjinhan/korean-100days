@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse } from "node-html-parser";
+import { BASE } from "../../scripts/base.mjs";
 import { LANGS, htmlLang } from "../../src/i18n/langs";
 
 const DIST = resolve(__dirname, "../../dist");
@@ -29,7 +30,7 @@ describe.skipIf(missing)("pwa (needs `npm run build`)", () => {
     const html = read("offline/index.html");
     const root = parse(html);
     for (const l of LANGS) expect(root.querySelector(`p[lang="${htmlLang(l)}"]`)).not.toBeNull();
-    expect(root.querySelector("a[href='/korean-100days/']")).not.toBeNull();
+    expect(root.querySelector(`a[href='${BASE}/']`)).not.toBeNull();
     expect(root.querySelectorAll("script")).toHaveLength(0);
   });
 

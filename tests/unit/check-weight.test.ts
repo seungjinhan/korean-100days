@@ -3,15 +3,16 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
+import { BASE } from "../../scripts/base.mjs";
 import { pageWeight } from "../../scripts/check-weight.mjs";
 
 const gz = (s: string): number => gzipSync(s).length;
 let dist: string;
 
 const html = `<!doctype html><html><head>
-<link rel="stylesheet" href="/korean-100days/_astro/a.css">
+<link rel="stylesheet" href="${BASE}/_astro/a.css">
 <link rel="stylesheet" href="https://fonts.example.com/x.css">
-<script type="module" src="/korean-100days/_astro/a.js"></script>
+<script type="module" src="${BASE}/_astro/a.js"></script>
 </head><body>${"hello ".repeat(200)}</body></html>`;
 const css = "body{color:red}".repeat(100);
 const js = 'import"./chunk.js";console.log("hi");'.repeat(20);

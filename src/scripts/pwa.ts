@@ -22,7 +22,7 @@ if (banner) {
 
 // nagging: install card, shown at most until the learner says "Not now".
 const card = $("[data-install]");
-let deferred: (Event & { prompt(): Promise<unknown> }) | null = null;
+let deferred: (Event & { prompt(): Promise<void>; userChoice: Promise<{ outcome: string }> }) | null = null;
 if (card) {
   const hide = () => (card.hidden = true);
   const dismiss = () => {
@@ -38,8 +38,9 @@ if (card) {
   window.addEventListener("appinstalled", hide);
   $("[data-install-add]")?.addEventListener("click", () => {
     hide();
-    void deferred?.prompt();
+    const d = deferred;
     deferred = null;
+    void d?.prompt().then(() => d.userChoice).then((c) => c.outcome === "dismissed" && dismiss()).catch(() => {});
   });
   $("[data-install-dismiss]")?.addEventListener("click", dismiss);
   card.addEventListener("keydown", (e) => e.key === "Escape" && dismiss());
@@ -81,6 +82,13 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
       // No controller yet means first install: nothing to refresh.
       const check = () => reg.waiting && navigator.serviceWorker.controller && offerUpdate(reg.waiting);
       check();
+      // The first load happens before the worker controls the page: have it cache this page and its assets.
+      void navigator.serviceWorker.ready.then((r) =>
+        r.active?.postMessage({
+          type: "CACHE_URLS",
+          urls: [location.href, ...performance.getEntriesByType("resource").map((e) => e.name)],
+        }),
+      );
       reg.addEventListener("updatefound", () =>
         reg.installing?.addEventListener("statechange", (e) => (e.target as ServiceWorker).state === "installed" && check()),
       );

@@ -29,7 +29,21 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
-      for (const k of await caches.keys()) if (k.startsWith(PREFIX) && k !== CACHE) await caches.delete(k);
+      const cache = await caches.open(CACHE);
+      const old = (await caches.keys()).filter((k) => k.startsWith(PREFIX) && k !== CACHE);
+      if (old.length) {
+        // Keep audio and assets the learner already has; HTML is network-first, so it is not carried.
+        const prev = await caches.open(old[old.length - 1]);
+        for (const req of await prev.keys()) {
+          if (!isImmutable(new URL(req.url).pathname, SCOPE_PATH) || (await cache.match(req))) continue;
+          try {
+            await cache.put(req, await prev.match(req));
+          } catch {
+            /* quota */
+          }
+        }
+      }
+      for (const k of old) await caches.delete(k);
       await self.clients.claim();
     })(),
   );
@@ -37,42 +51,69 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("message", (event) => {
   if (event.data?.type === "SKIP_WAITING") self.skipWaiting();
+  else if (event.data?.type === "CACHE_URLS") event.waitUntil(cacheUrls(event.data.urls));
   else if (event.data?.type === "VERSION") event.ports[0]?.postMessage(CACHE);
 });
 
-const isStatic = (p) =>
-  p.startsWith(`${SCOPE_PATH}_astro/`) ||
-  p.startsWith(`${SCOPE_PATH}icons/`) ||
-  p === `${SCOPE_PATH}manifest.webmanifest` ||
-  (p.startsWith(`${SCOPE_PATH}audio/`) && p.endsWith(".mp3"));
+// Pure helpers (declarations, so tests/unit/sw-rules.test.ts can load them from this file in a vm).
+function isImmutable(p, scopePath) {
+  return (
+    p.startsWith(`${scopePath}_astro/`) ||
+    p.startsWith(`${scopePath}icons/`) ||
+    (p.startsWith(`${scopePath}audio/`) && p.endsWith(".mp3"))
+  );
+}
+function isStatic(p, scopePath) {
+  return isImmutable(p, scopePath) || p === `${scopePath}manifest.webmanifest`;
+}
+/** Same-origin, in-scope URLs that the routing rules would cache (page HTML or a static asset). */
+function isCacheable(href, origin, scopePath) {
+  let u;
+  try {
+    u = new URL(href);
+  } catch {
+    return false;
+  }
+  return u.origin === origin && u.pathname.startsWith(scopePath) && (u.pathname.endsWith("/") || isStatic(u.pathname, scopePath));
+}
 
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(SCOPE_PATH)) return;
-  if (req.mode === "navigate") event.respondWith(networkFirst(req));
-  else if (isStatic(url.pathname)) event.respondWith(cacheFirst(req));
+  if (req.mode === "navigate") event.respondWith(networkFirst(event));
+  else if (isStatic(url.pathname, SCOPE_PATH)) event.respondWith(cacheFirst(event));
 });
 
-async function networkFirst(req) {
+async function putSafe(key, res) {
+  try {
+    await (await caches.open(CACHE)).put(key, res);
+  } catch {
+    /* quota exceeded or similar: the page still works, it just will not be available offline */
+  }
+}
+
+async function networkFirst(event) {
+  const req = event.request;
   try {
     const res = await fetch(req);
-    if (res.ok) (await caches.open(CACHE)).put(req, res.clone());
+    if (res.ok) event.waitUntil(putSafe(req, res.clone()));
     return res;
   } catch {
     return (await caches.match(req)) || (await caches.match(OFFLINE)) || Response.error();
   }
 }
 
-async function cacheFirst(req) {
+async function cacheFirst(event) {
+  const req = event.request;
   const range = req.headers.get("range");
   // Cache keys are the plain URL, so media range requests are answered from the one full copy.
   const key = new Request(req.url);
   let res = await caches.match(key);
   if (!res) {
     res = await fetch(range ? key : req);
-    if (res.ok) (await caches.open(CACHE)).put(key, res.clone());
+    if (res.ok) event.waitUntil(putSafe(key, res.clone()));
   }
   return range && res.status === 200 ? slice(res, range) : res;
 }
@@ -90,4 +131,21 @@ async function slice(res, range) {
       "Content-Length": String(end - start + 1),
     },
   });
+}
+
+/** The page that registered us was loaded before we controlled it: cache it and what it loaded. */
+async function cacheUrls(urls) {
+  if (!Array.isArray(urls)) return;
+  const cache = await caches.open(CACHE);
+  for (const href of urls) {
+    if (typeof href !== "string" || !isCacheable(href, self.location.origin, SCOPE_PATH)) continue;
+    const key = new Request(href);
+    try {
+      if (await cache.match(key)) continue;
+      const res = await fetch(key);
+      if (res.ok) await cache.put(key, res);
+    } catch {
+      /* offline or quota: skip */
+    }
+  }
 }
