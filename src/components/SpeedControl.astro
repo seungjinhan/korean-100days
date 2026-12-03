@@ -1,0 +1,78 @@
+---
+// Pattern: segmented-control (native radios in fieldset + legend; the checked option gets fill, weight and a check mark).
+// The saved value is applied and saved by initSpeedControls() in src/scripts/audio-buttons.ts.
+import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
+import { SPEEDS } from "../lib/speed";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const check = '<svg class="seg__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+---
+
+<fieldset class="seg" data-speed>
+  <legend>{t(lang, "audio.speed")}</legend>
+  <div class="seg__opts">
+    {
+      SPEEDS.map((value) => (
+        <label class="seg__opt">
+          <input type="radio" name="speed" value={value} checked={value === "normal"} />
+          <span>
+            <Fragment set:html={check} />
+            {t(lang, `audio.speed-${value}`)}
+          </span>
+        </label>
+      ))
+    }
+  </div>
+</fieldset>
+
+<style>
+  .seg {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  .seg__opts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .seg__opt input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+  .seg__opt span {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-4);
+    border: 2px solid var(--color-border);
+    border-radius: 999px;
+    color: var(--color-ink);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .seg__check {
+    display: none;
+  }
+  .seg__opt input:checked + span {
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+  }
+  .seg__opt input:checked + span .seg__check {
+    display: block;
+  }
+  .seg__opt input:focus-visible + span {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+</style>

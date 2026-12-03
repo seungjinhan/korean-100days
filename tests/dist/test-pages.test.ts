@@ -60,6 +60,40 @@ describe.skipIf(missing)("unit test pages (needs `npm run build`)", () => {
       expect(form.querySelectorAll("button.quiz-item__check").length).toBe(0);
     });
 
+    it("has a speed control above the questions and a status line for audio", () => {
+      const d = doc();
+      const speed = d.querySelectorAll("fieldset[data-speed]");
+      expect(speed).toHaveLength(1);
+      expect(speed[0].querySelector("legend")?.text).toBe(t("en", "audio.speed"));
+      expect(speed[0].querySelectorAll("input[type=radio]").map((i) => i.getAttribute("value"))).toEqual(["slow", "normal", "fast"]);
+      expect(d.querySelector("#audio-status")?.getAttribute("role")).toBe("status");
+      expect(d.querySelector(".unit-test")?.getAttribute("data-unavailable")).toBe(t("en", "audio.unavailable"));
+      expect(d.querySelector("form")!.querySelector("fieldset[data-speed]")).toBeNull();
+    });
+
+    it("ships the play wiring, so listen items can play", () => {
+      const d = doc();
+      // The page script and every chunk it imports (the wiring lives in a shared chunk).
+      const seen = new Set<string>();
+      const load = (file: string): string => {
+        if (seen.has(file)) return "";
+        seen.add(file);
+        const js = readFileSync(resolve(DIST, file), "utf8");
+        const deps = [...js.matchAll(/from"\.\/([^"]+\.js)"/g)].map((m) => load(`_astro/${m[1]}`));
+        return [js, ...deps].join("\n");
+      };
+      const code = d
+        .querySelectorAll("script")
+        .map((s) => {
+          const src = s.getAttribute("src");
+          return src ? load(src.replace(BASE, "")) : s.text;
+        })
+        .join("\n");
+      expect(code).toContain("button[data-say]");
+      expect(code).toContain("speechSynthesis");
+      expect(d.querySelectorAll("button[data-say]").length).toBeGreaterThan(0);
+    });
+
     it("gives every item a unique id, so wrong-list rows can link to it", () => {
       const ids = doc().querySelectorAll("li.quiz-item").map((li) => li.id);
       expect(ids.length).toBe(test.items.length);

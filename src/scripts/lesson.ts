@@ -1,7 +1,7 @@
 // Lesson page client: one section at a time (hash-based), progress saving, audio, quizzes, completion.
 import { completeDay, loadProgress, saveProgress, visit, type Progress, type SectionId } from "../lib/progress";
 import { SECTIONS, isSection, nextSection, prevSection, sectionFromHash, sectionIndex } from "../lib/lesson-nav";
-import { play, type PlayResult } from "../lib/speech";
+import { initSpeedControls, wireAudioButtons } from "./audio-buttons";
 import { initPracticeQuiz } from "./quiz";
 
 const root = document.querySelector<HTMLElement>(".lesson");
@@ -113,20 +113,8 @@ function init(root: HTMLElement): void {
   let playingAll = false;
   let stopAll = false;
 
-  async function say(btn: HTMLElement): Promise<PlayResult> {
-    btn.setAttribute("aria-current", "true");
-    const r = await play(btn.dataset.say!, btn.dataset.audio!);
-    btn.removeAttribute("aria-current");
-    status.textContent = r === "unavailable" ? d.unavailable! : "";
-    return r;
-  }
-
-  root.addEventListener("click", (e) => {
-    const btn = (e.target as Element).closest<HTMLElement>("button[data-say]");
-    if (!btn) return;
-    stopAll = true;
-    void say(btn);
-  });
+  const { say } = wireAudioButtons(root, status, d.unavailable!, () => (stopAll = true));
+  initSpeedControls();
 
   const playAll = document.getElementById("play-all");
   if (playAll) {

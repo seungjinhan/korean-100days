@@ -1,4 +1,5 @@
 // The only audio entry point (spec §4.4): the browser's Korean voice first, the pre-made mp3 otherwise.
+import { loadSpeed, mp3PlaybackRate, SPEED_RATE, type Speed } from "./speed";
 
 export interface VoiceLike {
   lang: string;
@@ -21,6 +22,8 @@ export interface SynthLike {
 export interface AudioLike {
   onended: (() => void) | null;
   onerror: (() => void) | null;
+  playbackRate?: number;
+  preservesPitch?: boolean;
   play(): Promise<void>;
   pause(): void;
 }
@@ -28,6 +31,8 @@ export interface SpeechEnv {
   speechSynthesis?: SynthLike | null;
   Utterance?: new (text: string) => UtteranceLike;
   Audio?: new (url: string) => AudioLike;
+  /** Playback speed level; defaults to the saved setting. */
+  speed?: Speed;
   /** How long to wait for voices to load, in ms. */
   timeout?: number;
 }
@@ -66,11 +71,14 @@ function koreanVoice(synth: SynthLike, timeout: number): Promise<VoiceLike | nul
 // Stops the file that is playing now (if any) and settles its promise.
 let stopFile: (() => void) | null = null;
 
-function playFile(url: string, Audio: SpeechEnv["Audio"]): Promise<PlayResult> {
+function playFile(url: string, Audio: SpeechEnv["Audio"], speed: Speed): Promise<PlayResult> {
   stopFile?.();
   if (!Audio) return Promise.resolve("unavailable");
   return new Promise((resolve) => {
     const a = new Audio(url);
+    a.playbackRate = mp3PlaybackRate(speed);
+    a.preservesPitch = true;
+    (a as { webkitPreservesPitch?: boolean }).webkitPreservesPitch = true;
     const finish = (r: PlayResult) => {
       if (stopFile === stop) stopFile = null;
       resolve(r);
@@ -94,7 +102,7 @@ function playFile(url: string, Audio: SpeechEnv["Audio"]): Promise<PlayResult> {
 let speaking: UtteranceLike | null = null;
 const watchdogMs = (text: string) => Math.min(1500 + 250 * text.length, 15000);
 
-function speak(synth: SynthLike, Utterance: NonNullable<SpeechEnv["Utterance"]>, voice: VoiceLike, text: string) {
+function speak(synth: SynthLike, Utterance: NonNullable<SpeechEnv["Utterance"]>, voice: VoiceLike, text: string, rate: number) {
   return new Promise<boolean>((resolve) => {
     const u = new Utterance(text);
     const settle = (ok: boolean) => {
@@ -103,7 +111,7 @@ function speak(synth: SynthLike, Utterance: NonNullable<SpeechEnv["Utterance"]>,
       resolve(ok);
     };
     u.lang = "ko-KR";
-    u.rate = 0.9;
+    u.rate = rate;
     u.voice = voice;
     u.onend = () => settle(true);
     // Being cut off by the next line is not a failure; anything else falls back to the file.
@@ -122,11 +130,12 @@ export async function play(text: string, fallbackUrl: string, env: SpeechEnv = {
   const synth = env.speechSynthesis === undefined ? g.speechSynthesis : env.speechSynthesis;
   const Utterance = env.Utterance ?? g.SpeechSynthesisUtterance;
   const Audio = env.Audio ?? g.Audio;
+  const speed = env.speed ?? loadSpeed(); // read per call, so a change applies from the next line
 
   if (synth && Utterance) {
     stopFile?.();
     const voice = await koreanVoice(synth, env.timeout ?? VOICE_WAIT_MS);
-    if (voice && (await speak(synth, Utterance, voice, text))) return "tts";
+    if (voice && (await speak(synth, Utterance, voice, text, SPEED_RATE[speed]))) return "tts";
   }
-  return playFile(fallbackUrl, Audio);
+  return playFile(fallbackUrl, Audio, speed);
 }

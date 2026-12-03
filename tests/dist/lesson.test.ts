@@ -59,9 +59,9 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
     });
 
     it("quiz options are radios inside a fieldset with a legend", () => {
-      const radios = main().querySelectorAll("input[type=radio]");
+      const radios = main().querySelectorAll(".quiz input[type=radio]");
       const items = lesson.review.length + lesson.prevReview.length;
-      expect(main().querySelectorAll("fieldset")).toHaveLength(items);
+      expect(main().querySelectorAll(".quiz fieldset")).toHaveLength(items);
       expect(radios.length).toBe(
         [...lesson.review, ...lesson.prevReview].reduce((n, q) => n + q.options.length, 0),
       );
@@ -103,6 +103,18 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
     it("blank items name the blank in words; Play all toggles to Stop", () => {
       for (const b of main().querySelectorAll(".blank")) expect(b.text.trim()).toBe(t("en", "quiz.blank"));
       expect(main().querySelector("#play-all")?.getAttribute("data-stop")).toBe(t("en", "audio.stop"));
+    });
+
+    it("puts the speed control next to Play all", () => {
+      const tools = main().querySelector("#dialogue .tools")!;
+      expect(tools.querySelector("#play-all")).not.toBeNull();
+      const speed = tools.querySelector("fieldset[data-speed]")!;
+      expect(speed.querySelector("legend")?.text).toBe(t("en", "audio.speed"));
+      expect(speed.querySelectorAll("label").map((l) => l.text.trim())).toEqual(
+        (["audio.speed-slow", "audio.speed-normal", "audio.speed-fast"] as const).map((k) => t("en", k)),
+      );
+      expect(speed.querySelector("input:checked")?.getAttribute("value")).toBe("normal");
+      expect(main().querySelectorAll("fieldset[data-speed]")).toHaveLength(1);
     });
 
     it("has a progressbar, one action button and a Previous link", () => {

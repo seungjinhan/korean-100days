@@ -34,11 +34,15 @@ function fakeSynth(voices: VoiceLike[], later?: VoiceLike[], silent = false) {
 
 function fakeAudio(mode: "ok" | "reject" | "error" | "hang") {
   const urls: string[] = [];
+  const made: FakeAudio[] = [];
   class FakeAudio implements AudioLike {
     onended: (() => void) | null = null;
     onerror: (() => void) | null = null;
+    playbackRate = 1;
+    preservesPitch = false;
     constructor(url: string) {
       urls.push(url);
+      made.push(this);
     }
     play(): Promise<void> {
       if (mode === "reject") return Promise.reject(new Error("NotAllowedError"));
@@ -47,7 +51,7 @@ function fakeAudio(mode: "ok" | "reject" | "error" | "hang") {
     }
     pause() {}
   }
-  return { Audio: FakeAudio, urls };
+  return { Audio: FakeAudio, urls, made };
 }
 
 const URL = "/korean-100days/audio/e9a95de0add7606b.mp3";
@@ -65,10 +69,27 @@ describe("play", () => {
     expect(spoken).toHaveLength(1);
     expect(spoken[0].text).toBe("안녕하세요");
     expect(spoken[0].lang).toBe("ko-KR");
-    expect(spoken[0].rate).toBe(0.9);
+    expect(spoken[0].rate).toBe(0.8);
     expect(spoken[0].voice).toBe(KO);
     expect(urls).toHaveLength(0);
   });
+
+  it.each([["slow", 0.6], ["normal", 0.8], ["fast", 1.0]] as const)("speaks at the %s rate", async (speed, rate) => {
+    const { synth, spoken } = fakeSynth([KO]);
+    await play("네", URL, { speechSynthesis: synth, Utterance: FakeUtterance, speed });
+    expect(spoken[0].rate).toBe(rate);
+  });
+
+  it.each([["slow", 0.6 / 0.9], ["normal", 0.8 / 0.9], ["fast", 1.0 / 0.9]] as const)(
+    "plays the file at the %s rate, keeping the pitch",
+    async (speed, playbackRate) => {
+      const { synth } = fakeSynth([EN]);
+      const { Audio, made } = fakeAudio("ok");
+      await play("네", URL, { speechSynthesis: synth, Utterance: FakeUtterance, Audio, speed, timeout: 50 });
+      expect(made[0].playbackRate).toBeCloseTo(playbackRate, 10);
+      expect(made[0].preservesPitch).toBe(true);
+    },
+  );
 
   it("waits for voiceschanged before deciding", async () => {
     const { synth, spoken, fireVoicesChanged } = fakeSynth([], [{ lang: "ko_KR" }]);

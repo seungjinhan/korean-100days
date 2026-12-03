@@ -1,6 +1,7 @@
 // Unit test page client: grade on submit, record the score, show the result, retake.
 import { loadProgress, recordTest, saveProgress } from "../lib/progress";
 import { grade } from "../lib/quiz";
+import { initSpeedControls, wireAudioButtons } from "./audio-buttons";
 import { chosenAnswer, revealItem } from "./quiz";
 
 const root = document.querySelector<HTMLElement>(".unit-test");
@@ -23,6 +24,9 @@ function init(root: HTMLElement): void {
   const wrongList = wrongBox.querySelector("ul")!;
   const items = Array.from(form.querySelectorAll<HTMLElement>(".quiz-item"));
   let warned = false;
+
+  wireAudioButtons(root, byId("audio-status"), d.unavailable!);
+  initSpeedControls();
 
   const unanswered = () => items.filter((it) => chosenAnswer(it) === undefined).length;
   const clearWarning = () => {
