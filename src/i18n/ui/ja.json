@@ -13,6 +13,8 @@
   "home.resume": "{day}日目の続きから",
   "home.start": "1日目を始める",
   "home.progress": "{done} / {total}日",
+  "home.this-lesson": "このレッスン",
+  "home.resume-here": "ここから続ける",
   "section.prev-review": "前回の復習",
   "section.dialogue": "会話",
   "section.grammar": "文法",

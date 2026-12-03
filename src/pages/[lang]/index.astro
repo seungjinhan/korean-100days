@@ -5,6 +5,7 @@ import Base from "../../layouts/Base.astro";
 import { LANGS, altLangPath, type Lang } from "../../i18n/langs";
 import { t } from "../../i18n/t";
 import { listLessonDays, loadCurriculum } from "../../lib/content";
+import { SECTION_IDS } from "../../lib/progress";
 
 export const getStaticPaths = (() => LANGS.map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
 
@@ -28,35 +29,51 @@ const day1 = titles[1];
     data-resume={t(lang, "home.resume")}
     data-progress={t(lang, "home.progress")}
     data-day-label={t(lang, "lesson.day")}
+    data-here={t(lang, "home.resume-here")}
+    data-completed={t(lang, "learn.completed")}
     data-titles={JSON.stringify(titles)}
     data-published={JSON.stringify(listLessonDays())}
   >
     <h1 id="home-title">{t(lang, "welcome.title")}</h1>
     <div class="today">
-      <p class="today__label muted" id="day-label">{t(lang, "lesson.day", { day: 1 })}</p>
+      <p class="today__label" id="day-label">{t(lang, "lesson.day", { day: 1 })}</p>
       <p class="today__ko ko" lang="ko" id="day-ko">{day1.ko}</p>
       <p class="today__title" id="day-title">{day1.t}</p>
-    </div>
-    <a class="btn resume__action" id="resume-link" href={`${home}learn/day-1/`}>{t(lang, "home.start")}</a>
-    <div class="progress">
-      <p id="progress-text">{t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}</p>
-      <div
-        class="progress__track"
-        role="progressbar"
-        aria-labelledby="home-title"
-        aria-valuemin="0"
-        aria-valuemax={TOTAL_DAYS}
-        aria-valuenow="0"
-        aria-valuetext={t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}
-      >
-        <span class="progress__fill" id="progress-fill"></span>
+      <div class="progress">
+        <div
+          class="progress__track"
+          role="progressbar"
+          aria-labelledby="home-title"
+          aria-valuemin="0"
+          aria-valuemax={TOTAL_DAYS}
+          aria-valuenow="0"
+          aria-valuetext={t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}
+        >
+          <span class="progress__fill" id="progress-fill"></span>
+        </div>
+        <p id="progress-text">{t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}</p>
       </div>
+      <a class="today__action" id="resume-link" href={`${home}learn/day-1/`}>{t(lang, "home.start")}</a>
     </div>
+    <h2 class="sections__title">{t(lang, "home.this-lesson")}</h2>
+    <ol class="sections" id="sections">
+      {
+        SECTION_IDS.map((id, i) => (
+          <li>
+            <a class="sections__link" href={`${home}learn/day-1/#${id}`} data-section={id}>
+              <span class="sections__mark" data-mark="none" aria-hidden="true">{i + 1}</span>
+              <span class="sections__name">{t(lang, `section.${id}`)}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
   </section>
 </Base>
 
 <script>
-  import { loadProgress, resumeDay } from "../../lib/progress";
+  import { loadProgress, resumeDay, SECTION_IDS } from "../../lib/progress";
+  import { sectionMarks } from "../../lib/home";
 
   const section = document.querySelector<HTMLElement>(".resume");
   if (section) {
@@ -68,6 +85,25 @@ const day1 = titles[1];
     const p = loadProgress();
 
     const day = resumeDay(p, JSON.parse(d.published!) as number[]);
+    const shown = day ?? 1;
+    const marks = sectionMarks(p, shown);
+    SECTION_IDS.forEach((id, i) => {
+      const a = section.querySelector<HTMLAnchorElement>(`[data-section="${id}"]`)!;
+      a.href = `${d.home}learn/day-${shown}/#${id}`;
+      const mark = a.querySelector<HTMLElement>(".sections__mark")!;
+      mark.dataset.mark = marks[id];
+      mark.textContent = marks[id] === "done" ? "\u2713" : marks[id] === "here" ? d.here! : String(i + 1);
+      mark.removeAttribute("aria-hidden");
+      if (marks[id] === "none") mark.setAttribute("aria-hidden", "true");
+      if (marks[id] === "here") a.setAttribute("aria-current", "step");
+      if (marks[id] === "done") {
+        mark.setAttribute("aria-hidden", "true");
+        const sr = document.createElement("span");
+        sr.className = "sr-only";
+        sr.textContent = d.completed!;
+        a.append(sr);
+      }
+    });
     if (day) {
       const link = byId("resume-link") as HTMLAnchorElement;
       link.href = `${d.home}learn/day-${day}/`;
@@ -92,38 +128,132 @@ const day1 = titles[1];
 
 <style>
   .today {
+    position: relative;
+    overflow: hidden;
     margin-bottom: var(--space-5);
-    padding: var(--space-4);
-    border: 1px solid var(--color-line);
+    padding: var(--space-5) var(--space-4);
     border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--hero-bg), var(--hero-bg-end));
+    color: var(--hero-ink);
+    box-shadow: var(--shadow-card);
+  }
+  :global(html[data-theme="hanji"]) .today::after {
+    content: "";
+    position: absolute;
+    top: calc(var(--space-5) * -1);
+    right: calc(var(--space-5) * -1);
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--color-danger) 20%, transparent);
+    pointer-events: none;
+  }
+  .today > * {
+    position: relative;
+    z-index: 1;
   }
   .today p {
     margin: 0;
   }
-  .today__ko {
-    font-weight: 700;
+  .today__label {
+    color: var(--hero-muted);
   }
-  .resume__action {
-    width: 100%;
-    font-size: var(--step-1);
+  .today__ko {
+    margin-top: var(--space-2);
+    font-size: var(--step-3, 2rem);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .today__title {
+    color: var(--hero-muted);
   }
   .progress {
-    margin-top: var(--space-5);
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin: var(--space-4) 0;
   }
   .progress p {
-    margin-bottom: var(--space-2);
+    flex: none;
+    color: var(--hero-muted);
+    font-size: var(--step--1, 0.875rem);
   }
   .progress__track {
-    height: var(--space-3);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
-    background: var(--color-surface);
+    flex: 1;
+    height: var(--space-2);
+    border-radius: var(--radius-pill);
+    background: var(--hero-track);
     overflow: hidden;
   }
   .progress__fill {
     display: block;
     width: 0;
     height: 100%;
+    border-radius: var(--radius-pill);
+    background: var(--hero-accent);
+  }
+  .today__action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: var(--tap);
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius-pill);
+    background: var(--hero-btn-bg);
+    color: var(--hero-btn-ink);
+    font-size: var(--step-1);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .sections__title {
+    margin-bottom: var(--space-3);
+  }
+  .sections {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .sections li + li {
+    margin-top: var(--space-2);
+  }
+  .sections__link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-card, var(--color-surface));
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .sections__link[aria-current="step"] {
+    border-color: var(--color-accent);
+    border-width: 2px;
+    font-weight: 700;
+  }
+  .sections__mark {
+    flex: none;
+    min-width: 1.75rem;
+    text-align: center;
+    color: var(--color-muted, var(--color-ink));
+    font-weight: 700;
+  }
+  .sections__mark[data-mark="done"] {
+    color: var(--color-success);
+  }
+  .sections__mark[data-mark="here"] {
+    order: 2;
+    margin-left: auto;
+    padding: 0 var(--space-3);
+    border-radius: var(--radius-pill);
     background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-size: var(--step--1, 0.875rem);
+  }
+  .sections__link:has([data-mark="here"]) .sections__name {
+    order: 1;
   }
 </style>

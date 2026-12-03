@@ -13,6 +13,8 @@
   "home.resume": "Lanjutkan Hari {day}",
   "home.start": "Mulai Hari 1",
   "home.progress": "{done} / {total} hari",
+  "home.this-lesson": "Pelajaran ini",
+  "home.resume-here": "Lanjut di sini",
   "section.prev-review": "Ulasan sebelumnya",
   "section.dialogue": "Percakapan",
   "section.grammar": "Tata bahasa",

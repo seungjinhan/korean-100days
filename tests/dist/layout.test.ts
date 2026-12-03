@@ -27,6 +27,22 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
   describe("/en/", () => {
     const en = () => page("en");
 
+    it("home has the hero card and 7 section links in SECTION_IDS order", () => {
+      const links = en().querySelectorAll("#sections a").map((a) => a.getAttribute("href"));
+      expect(links).toEqual(
+        ["prev-review", "dialogue", "grammar", "vocab", "culture", "extra", "review"].map(
+          (id) => `${BASE}en/learn/day-1/#${id}`,
+        ),
+      );
+      const hero = en().querySelector(".today")!;
+      expect(hero.querySelector("#resume-link")).not.toBeNull();
+      expect(hero.querySelector("[role=progressbar]")).not.toBeNull();
+    });
+
+    it("home vi page has the vi 'this lesson' heading", () => {
+      expect(page("vi").querySelector("h2")?.text).toContain("Bài học này");
+    });
+
     it("has html[lang=en]", () => {
       expect(en().querySelector("html")?.getAttribute("lang")).toBe("en");
     });

@@ -13,6 +13,8 @@
   "home.resume": "Continuar Día {day}",
   "home.start": "Empezar Día 1",
   "home.progress": "{done} / {total} días",
+  "home.this-lesson": "Esta lección",
+  "home.resume-here": "Sigue aquí",
   "section.prev-review": "Repaso anterior",
   "section.dialogue": "Diálogo",
   "section.grammar": "Gramática",

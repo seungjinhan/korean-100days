@@ -13,6 +13,8 @@
   "home.resume": "เรียนต่อวันที่ {day}",
   "home.start": "เริ่มวันที่ 1",
   "home.progress": "{done} / {total} วัน",
+  "home.this-lesson": "บทเรียนนี้",
+  "home.resume-here": "เรียนต่อตรงนี้",
   "section.prev-review": "ทบทวนบทก่อน",
   "section.dialogue": "บทสนทนา",
   "section.grammar": "ไวยากรณ์",

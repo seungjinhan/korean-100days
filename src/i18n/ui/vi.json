@@ -13,6 +13,8 @@
   "home.resume": "Học tiếp Ngày {day}",
   "home.start": "Bắt đầu Ngày 1",
   "home.progress": "{done} / {total} ngày",
+  "home.this-lesson": "Bài học này",
+  "home.resume-here": "Học tiếp từ đây",
   "section.prev-review": "Ôn bài trước",
   "section.dialogue": "Hội thoại",
   "section.grammar": "Ngữ pháp",

@@ -13,6 +13,8 @@
   "home.resume": "Continue Day {day}",
   "home.start": "Start Day 1",
   "home.progress": "{done} / {total} days",
+  "home.this-lesson": "This lesson",
+  "home.resume-here": "Continue here",
   "section.prev-review": "Recap",
   "section.dialogue": "Dialogue",
   "section.grammar": "Grammar",
