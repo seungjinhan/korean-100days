@@ -95,7 +95,6 @@ const path = Astro.url.pathname;
     align-items: center;
     min-height: var(--tap);
     padding: var(--space-2) var(--space-4);
-    border-left: 4px solid transparent;
     color: var(--color-ink);
     text-decoration: none;
   }
@@ -103,7 +102,8 @@ const path = Astro.url.pathname;
     background: var(--color-surface);
   }
   a[aria-current="true"] {
-    border-left-color: var(--color-accent);
+    background: var(--color-surface);
+    box-shadow: inset 0 0 0 1px var(--color-accent);
     font-weight: 700;
   }
 </style>

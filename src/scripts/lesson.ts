@@ -48,7 +48,7 @@ function init(root: HTMLElement): void {
     step.textContent = text;
     bar.setAttribute("aria-valuenow", String(n));
     bar.setAttribute("aria-valuetext", text);
-    (bar.firstElementChild as HTMLElement).style.width = `${(n / SECTIONS.length) * 100}%`;
+    (bar.firstElementChild as HTMLElement).style.transform = `scaleX(${n / SECTIONS.length})`;
 
     const nx = nextSection(id);
     next.textContent = nx ? fill(d.next!, { section: labels[nx] }) : d.finish!;

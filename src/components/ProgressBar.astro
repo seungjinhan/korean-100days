@@ -22,7 +22,7 @@ const { text, now, max, labelledby } = Astro.props;
     aria-valuenow={now}
     aria-valuetext={text}
   >
-    <span class="lesson-bar__fill" style={`width:${(now / max) * 100}%`}></span>
+    <span class="lesson-bar__fill" style={`transform:scaleX(${now / max})`}></span>
   </div>
 </div>
 
@@ -52,7 +52,13 @@ const { text, now, max, labelledby } = Astro.props;
   .lesson-bar__fill {
     display: block;
     height: 100%;
+    width: 100%;
     background: var(--color-accent);
-    transition: width 0.2s;
+    transform-origin: left;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .lesson-bar__fill {
+      transition: transform 0.2s;
+    }
   }
 </style>

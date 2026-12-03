@@ -173,7 +173,7 @@ main:focus {
   color: var(--color-muted);
   cursor: not-allowed;
 }
-.pg:active:not(:disabled) {
+.pg:active:not(:disabled):not([aria-current]) {
   background: var(--color-surface);
 }
 @media (prefers-reduced-motion: no-preference) {

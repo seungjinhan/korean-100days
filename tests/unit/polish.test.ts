@@ -25,7 +25,8 @@ describe("hallmark polish: global.css", () => {
   });
   it("has pressed and disabled states, never transition: all", () => {
     expect(css).toContain(":active");
-    expect(css).toMatch(/\[aria-disabled="true"\]/);
+    expect(css).toMatch(/\n\.btn:disabled\s*\{[^}]*cursor:\s*not-allowed/);
+    expect(css).toMatch(/\n\.pg:active:not\(:disabled\):not\(\[aria-current\]\)\s*\{/);
     expect(css).not.toMatch(/transition:\s*all/);
   });
 });
