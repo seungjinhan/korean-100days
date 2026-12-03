@@ -1,0 +1,27 @@
+{
+  "name": "korean-100days",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "test": "vitest run tests/unit tests/content.test.ts --passWithNoTests",
+    "test:dist": "echo \"test:dist not defined yet\"",
+    "check:weight": "echo \"check:weight not defined yet\""
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.1"
+  },
+  "devDependencies": {
+    "node-html-parser": "^9.0.10",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}
