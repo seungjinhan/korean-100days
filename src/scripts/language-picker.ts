@@ -10,14 +10,22 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
   const radios = () => Array.from(form.querySelectorAll<HTMLInputElement>('input[name="lang"]'));
   const isRadio = (el: EventTarget | null): el is HTMLInputElement => !!(el as HTMLElement | null)?.matches?.('input[name="lang"]');
 
+  const btn = root.querySelector<HTMLElement>(".lang-btn");
+  const dlg = root.querySelector<HTMLDialogElement>("#lang-dialog");
+  let pointer = false;
+
   const go = (radio: HTMLInputElement) => {
+    // The current language: nothing to load, so just close the dialog.
+    if (dlg?.hasAttribute("open") && radio.hasAttribute("checked")) {
+      dlg.close();
+      return;
+    }
     const lang = radio.value;
     // Remember the choice before leaving; the 8 URLs and the stored value are unchanged.
     if (isLang(lang)) saveProgress(setLang(loadProgress(), lang));
     navigate(radio.dataset.href!);
   };
 
-  let pointer = false;
   form.addEventListener("pointerdown", () => (pointer = true), true);
   form.addEventListener("keydown", (e) => {
     pointer = false;
@@ -40,13 +48,12 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
     if (checked) go(checked);
   });
 
-  const btn = root.querySelector<HTMLElement>(".lang-btn");
-  const dlg = root.querySelector<HTMLDialogElement>("#lang-dialog");
   if (!btn || !dlg) return;
   const initial = radios().find((r) => r.hasAttribute("checked"));
 
   btn.addEventListener("click", () => {
     // Open on the current language (the one rendered checked), even if an earlier arrow press moved the selection.
+    pointer = false; // a screen-reader activation must not take a stale pointer path
     for (const r of radios()) r.checked = r === initial;
     dlg.showModal();
     initial?.focus(); // showModal focuses the first radio
@@ -58,7 +65,14 @@ export function initLanguagePicker(root: Document, navigate: (url: string) => vo
     const r = dlg.getBoundingClientRect();
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
   });
-  dlg.addEventListener("close", () => btn.focus());
+  dlg.addEventListener("close", () => {
+    pointer = false;
+    btn.focus();
+  });
+  // Back/forward cache restores the page as it was left: do not show a stale open dialog.
+  window.addEventListener("pageshow", (e) => {
+    if ((e as PageTransitionEvent).persisted && dlg.hasAttribute("open")) dlg.close();
+  });
 }
 
 if (typeof document !== "undefined") initLanguagePicker(document);

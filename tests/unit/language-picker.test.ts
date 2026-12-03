@@ -55,14 +55,67 @@ describe("language picker", () => {
     expect(focused).toBe("en");
   });
 
-  it("moving the selection with the keyboard does not navigate", () => {
-    const { nav, ev, radio, btn } = setup();
-    btn.dispatchEvent(ev("click"));
-    radio("en").dispatchEvent(ev("keydown", { key: "ArrowDown" }));
-    radio("en").checked = false;
-      radio("vi").checked = true;
-    radio("vi").dispatchEvent(ev("change"));
-    expect(nav).toEqual([]);
+  // Browsers fire a synthetic click on the radio after an arrow key moves the selection; it must not navigate.
+  const arrowTo = (t: ReturnType<typeof setup>, to: string) => {
+    t.radio("en").dispatchEvent(t.ev("keydown", { key: "ArrowDown" }));
+    t.radio("en").checked = false;
+    t.radio(to).checked = true;
+    t.radio(to).dispatchEvent(t.ev("change"));
+    t.radio(to).dispatchEvent(t.ev("click"));
+  };
+
+  it("moving the selection with the keyboard does not navigate, even with the synthetic click", () => {
+    const t = setup();
+    t.btn.dispatchEvent(t.ev("click"));
+    arrowTo(t, "vi");
+    expect(t.nav).toEqual([]);
+  });
+
+  it("a keyboard-made change after an earlier pointer tap does not navigate", () => {
+    const t = setup();
+    t.form.dispatchEvent(t.ev("pointerdown"));
+    arrowTo(t, "vi");
+    expect(t.nav).toEqual([]);
+  });
+
+  it("pointerdown then click navigates", () => {
+    const t = setup();
+    t.btn.dispatchEvent(t.ev("click"));
+    t.form.dispatchEvent(t.ev("pointerdown"));
+    t.radio("ja").checked = true;
+    t.radio("ja").dispatchEvent(t.ev("click"));
+    expect(t.nav).toEqual(["/base/ja/page/"]);
+  });
+
+  it("choosing the current language closes the dialog instead of reloading", () => {
+    const t = setup();
+    t.btn.dispatchEvent(t.ev("click"));
+    t.form.dispatchEvent(t.ev("pointerdown"));
+    t.radio("en").dispatchEvent(t.ev("click"));
+    expect(t.nav).toEqual([]);
+    expect(t.dlg.hasAttribute("open")).toBe(false);
+    t.btn.dispatchEvent(t.ev("click"));
+    t.radio("en").dispatchEvent(t.ev("keydown", { key: "Enter" }));
+    expect(t.nav).toEqual([]);
+    expect(t.dlg.hasAttribute("open")).toBe(false);
+  });
+
+  it("clears the pointer flag when the dialog opens", () => {
+    const t = setup();
+    t.form.dispatchEvent(t.ev("pointerdown"));
+    t.btn.dispatchEvent(t.ev("click"));
+    t.radio("vi").checked = true;
+    t.radio("vi").dispatchEvent(t.ev("click")); // no pointerdown since opening: not a pointer path
+    expect(t.nav).toEqual([]);
+  });
+
+  it("closes an open dialog when the page is restored from the back/forward cache", () => {
+    const t = setup();
+    t.btn.dispatchEvent(t.ev("click"));
+    (globalThis as any).window.dispatchEvent(t.ev("pageshow", { persisted: false }));
+    expect(t.dlg.hasAttribute("open")).toBe(true);
+    (globalThis as any).window.dispatchEvent(t.ev("pageshow", { persisted: true }));
+    expect(t.dlg.hasAttribute("open")).toBe(false);
   });
 
   it("Enter and Space confirm through a form submit and navigate to the chosen language", () => {
@@ -79,23 +132,6 @@ describe("language picker", () => {
       expect(nav).toEqual(["/base/vi/page/"]);
       expect(JSON.parse(store[STORAGE_KEY]).lang).toBe("vi");
     }
-  });
-
-  it("a pointer tap on an option navigates at once, even on the current language", () => {
-    const { nav, ev, radio, document } = setup();
-    document.querySelector("form")!.dispatchEvent(ev("pointerdown"));
-    radio("ja").checked = true;
-    radio("ja").dispatchEvent(ev("click"));
-    expect(nav).toEqual(["/base/ja/page/"]);
-  });
-
-  it("a keyboard-made change after a pointer tap does not navigate", () => {
-    const { nav, ev, radio, form } = setup();
-    form.dispatchEvent(ev("pointerdown"));
-    radio("en").dispatchEvent(ev("keydown", { key: "ArrowDown" }));
-    radio("vi").checked = true;
-    radio("vi").dispatchEvent(ev("change"));
-    expect(nav).toEqual([]);
   });
 
   it("closes with the button, Esc and a backdrop click, returning focus to the trigger", () => {

@@ -56,6 +56,15 @@ describe("disabled and pressed contrast", () => {
     expect(r).toMatch(/cursor:\s*not-allowed/);
     expect(r).not.toMatch(/opacity/);
   });
+  it("a busy or aria-disabled .btn keeps text contrast: muted on surface, no opacity", () => {
+    for (const [src, sel] of [[board, '.btn[aria-disabled="true"]'], [readFileSync("src/pages/admin/index.astro", "utf8"), '.btn[aria-disabled="true"]']] as const) {
+      const r = src.match(/\.btn\[aria-busy="true"\],\s*\.btn\[aria-disabled="true"\]\s*\{([^}]*)\}|\.btn\[aria-disabled="true"\]\s*\{([^}]*)\}/);
+      const body = (r?.[1] ?? r?.[2]) ?? "";
+      expect(body, sel).toMatch(/color:\s*var\(--color-muted\)/);
+      expect(body).toMatch(/background:\s*var\(--color-surface\)/);
+      expect(body).not.toMatch(/opacity/);
+    }
+  });
   it("navbar pressed state changes the surface, not the opacity", () => {
     expect(rule(navbar, "a:active")).toMatch(/background:\s*var\(--color-surface\)/);
     expect(navbar).not.toMatch(/opacity/);
