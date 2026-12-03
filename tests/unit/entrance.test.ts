@@ -5,6 +5,11 @@ import { themeCss } from "../../src/lib/theme-css";
 
 const css = readFileSync("src/styles/global.css", "utf8");
 
+const board = readFileSync("src/styles/board.css", "utf8");
+const lessonTs = readFileSync("src/scripts/lesson.ts", "utf8");
+const navbar = readFileSync("src/components/NavBar.astro", "utf8");
+const rule = (src: string, sel: string) => src.match(new RegExp(`${sel.replace(/[.[\]()*:]/g, "\\$&")}\\s*\\{([^}]*)\\}`))?.[1] ?? "";
+
 describe("entrance motion", () => {
   it("only hides content under the script-added .enter-item class, animating transform and opacity", () => {
     const m = css.match(/\.enter-item\s*\{([^}]*)\}/);
@@ -12,12 +17,48 @@ describe("entrance motion", () => {
     expect(m![1]).toMatch(/animation:\s*enter\b/);
     const k = css.match(/@keyframes enter\s*\{([\s\S]*?)\n\}/);
     expect(k![1]).toMatch(/opacity/);
-    expect(k![1]).toMatch(/translateY\(8px\)/);
-    expect(k![1].replace(/opacity|transform|translateY\(8px\)|translateY\(0\)|from|to/g, "")).not.toMatch(/[a-z]{3,}:/);
+    expect(k![1]).toMatch(/translateY\(var\(--rise\)\)/);
+    expect(k![1].replace(/opacity|transform|translateY\(var\(--rise\)\)|translateY\(0\)|from|to/g, "")).not.toMatch(/[a-z]{3,}:/);
     expect(css).not.toMatch(/^\.enter-item\s*,?\s*\{[^}]*opacity:\s*0/m);
   });
-  it("has a reduced-motion rule that turns the entrance off", () => {
-    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)\s*\{[^@]*\.enter-item\s*\{[^}]*animation:\s*none/);
+  it("first open is fade-up: --rise is 12px and the stagger is 120ms (fade-up guide)", () => {
+    expect(css).toMatch(/--rise:\s*12px/);
+    expect(rule(css, ".enter-item")).toMatch(/calc\(var\(--i, 0\) \* 120ms\)/);
+  });
+  it("a lesson section change is an opacity-only 160ms fade, no translate, no stagger (fade guide)", () => {
+    const k = css.match(/@keyframes fade\s*\{([\s\S]*?)\n\}/);
+    expect(k).not.toBeNull();
+    expect(k![1]).toMatch(/opacity/);
+    expect(k![1]).not.toMatch(/transform|translate/);
+    const r = rule(css, ".enter-item--fade");
+    expect(r).toMatch(/animation:\s*fade 160ms/);
+    expect(r).toMatch(/animation-delay:\s*0ms/);
+    expect(lessonTs).toMatch(/enter\(\[byId\(id\)\], "fade"\)/);
+  });
+  it("under reduced motion every entrance is a 160ms opacity-only fade, not removed (reduced-motion guide)", () => {
+    const block = css.match(/@media \(prefers-reduced-motion: reduce\)\s*\{([\s\S]*?)\n\}\n/)![1];
+    expect(block).not.toMatch(/animation:\s*none/);
+    const r = block.match(/\.enter-item\s*\{([^}]*)\}/)![1];
+    expect(r).toMatch(/animation-name:\s*fade/);
+    expect(r).toMatch(/animation-duration:\s*160ms/);
+    expect(r).toMatch(/animation-delay:\s*0ms/);
+  });
+  it("entrance.ts never returns early for reduced motion", () => {
+    expect(readFileSync("src/scripts/entrance.ts", "utf8")).not.toMatch(/matchMedia|return;/);
+  });
+});
+
+describe("disabled and pressed contrast", () => {
+  it(".pg:disabled keeps its text contrast: no opacity (disabled-button, color-contrast guides)", () => {
+    const r = rule(board, ".pg:disabled");
+    expect(r).toMatch(/color:\s*var\(--color-muted\)/);
+    expect(r).toMatch(/background:\s*var\(--color-surface\)/);
+    expect(r).toMatch(/cursor:\s*not-allowed/);
+    expect(r).not.toMatch(/opacity/);
+  });
+  it("navbar pressed state changes the surface, not the opacity", () => {
+    expect(rule(navbar, "a:active")).toMatch(/background:\s*var\(--color-surface\)/);
+    expect(navbar).not.toMatch(/opacity/);
   });
 });
 

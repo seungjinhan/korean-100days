@@ -43,7 +43,7 @@ function init(root: HTMLElement): void {
     done.hidden = true;
     actionBar.hidden = false;
     SECTIONS.forEach((s) => (byId(s).hidden = s !== id));
-    enter(Array.from(byId(id).children) as HTMLElement[]);
+    enter([byId(id)], "fade"); // already reading: opacity-only, no rise
 
     const n = sectionIndex(id) + 1;
     const text = fill(d.step!, { n, total: SECTIONS.length, section: labels[id] });

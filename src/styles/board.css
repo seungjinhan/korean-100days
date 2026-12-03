@@ -149,7 +149,6 @@
 .pg:disabled {
   background: var(--color-surface);
   color: var(--color-muted);
-  opacity: 0.6;
   cursor: not-allowed;
 }
 /* Not a target, so it does not need 44px: keeps ‹ 1 … 10 … 20 › on one row at 360px. */

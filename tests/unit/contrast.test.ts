@@ -24,6 +24,8 @@ const AA: [Key, Key][] = [
   ["heroInk", "heroBg"], ["heroInk", "heroBgEnd"], ["heroMuted", "heroBg"], ["heroMuted", "heroBgEnd"],
   ["heroBtnInk", "heroBtnBg"],
   ["danger", "bg"],
+  // disabled .pg and .btn (muted on surface); pressed navbar, hovered language option (ink on surface)
+  ["muted", "surface"], ["ink", "surface"],
 ];
 const NON_TEXT: [Key, Key][] = [
   ["border", "bg"], ["border", "card"], ["heroAccent", "heroTrack"], ["heroBtnBg", "heroBg"], ["heroBtnBg", "heroBgEnd"],

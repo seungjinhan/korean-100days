@@ -191,25 +191,44 @@ main:focus {
   }
 }
 
-/* The one entrance: scripts/entrance.ts adds .enter-item (and --i) to the elements that appear; nothing is hidden without it. */
+/* Entrances (Atlas fade-up / fade / reduced-motion). scripts/entrance.ts adds .enter-item (and --i) to the elements that appear;
+   nothing is hidden without it. First open: fade-up, 120ms apart, rising --rise. A lesson section change (.enter-item--fade) is an
+   opacity-only 160ms fade. Under reduced motion every entrance is that 160ms fade; none is skipped. */
+:root {
+  --rise: 12px;
+}
 @keyframes enter {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(var(--rise));
   }
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 .enter-item {
   animation: enter 220ms ease-out backwards;
-  animation-delay: calc(var(--i, 0) * 40ms);
+  animation-delay: calc(var(--i, 0) * 120ms);
+}
+.enter-item--fade {
+  animation: fade 160ms ease-out backwards;
+  animation-delay: 0ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .enter-item {
-    animation: none;
+    animation-name: fade;
+    animation-duration: 160ms !important; /* beats the 0.01ms rule below: the fade stays */
+    animation-delay: 0ms;
   }
   *,
   *::before,
