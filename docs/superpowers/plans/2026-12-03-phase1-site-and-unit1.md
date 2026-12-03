@@ -383,8 +383,8 @@ Rules (from spec §4.2, §4.6, §6):
 
 **Interfaces:** Produces `src/config/firebase.ts` exporting `firebaseConfig` (the web app config object), `PROJECT_ID: string`, `ADMIN_UID: string` (placeholder `"SET_AFTER_FIRST_LOGIN"` until Task 15).
 
-- [ ] **Step 1: Ask the user to confirm** creating the Firebase project `korean-100days` under the console account (nomadsj). Do not proceed without a yes.
-- [ ] **Step 2: In ego-browser (Firebase console):**
+- [x] **Step 1 (done 2026-12-03, user asked for it): Ask the user to confirm** creating the Firebase project `korean-100days` under the console account (nomadsj). Do not proceed without a yes.
+- [x] **Step 2 (done 2026-12-03: project `korean-100days`, Spark plan, Analytics and Gemini off, Firestore Standard edition in asia-southeast1 with production rules, Google sign-in on, `seungjinhan.github.io` authorized, web app `korean-100days-web` registered, config in `src/config/firebase.ts`, and `firebase.json`/`.firebaserc`/deny-all `firestore.rules`/`firestore.indexes.json` committed). In ego-browser (Firebase console):**
   - Create the project with Analytics off.
   - Create a Firestore database in **production mode**, location `asia-southeast1`.
   - Enable Authentication → Google.
