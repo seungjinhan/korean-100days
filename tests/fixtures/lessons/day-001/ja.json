@@ -1,17 +1,70 @@
 {
-  "title": "Hello and introductions",
-  "dialogue": {"d1":"Hello?","d2":"Hello. I am Minsu.","d3":"I am Sujin.","d4":"Nice to meet you."},
-  "grammar": {"g1":{"meaning":"I am (a/an) N","explanation":"Use 이에요 after a final consonant and 예요 after a vowel.",
-    "notes":[{"kind":"note","text":"저 is the polite word for I."}],
-    "examples":{"g1e1":"I am a student.","g1e2":"I am Minsu.","g1e3":"I am a teacher."}}},
-  "vocab": {"v1":"hello","v2":"I (polite)","v3":"name","v4":"student","v5":"teacher","v6":"yes","v7":"no","v8":"thank you"},
-  "culture": {"title":"Greetings","body":"Koreans often greet with a small bow."},
-  "extra": {"x1":"Please take care of me.","x2":"Nice to meet you (formal).","x3":"Nice to meet you."},
+  "title": "あいさつと自己紹介",
+  "dialogue": {
+    "d1": "こんにちは。",
+    "d2": "こんにちは。私はミンスです。",
+    "d3": "私はスジンです。",
+    "d4": "はじめまして。"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "私はNです",
+      "explanation": "最後がパッチムなら이에요、母音なら예요を使います。",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "저は「私」の丁寧な言い方です。"
+        }
+      ],
+      "examples": {
+        "g1e1": "私は学生です。",
+        "g1e2": "私はミンスです。",
+        "g1e3": "私は先生です。"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "こんにちは",
+    "v2": "私（丁寧）",
+    "v3": "名前",
+    "v4": "学生",
+    "v5": "先生",
+    "v6": "はい",
+    "v7": "いいえ",
+    "v8": "ありがとう"
+  },
+  "culture": {
+    "title": "あいさつ",
+    "body": "韓国では軽くお辞儀をしてあいさつすることが多いです。"
+  },
+  "extra": {
+    "x1": "よろしくお願いします。",
+    "x2": "はじめまして（改まった言い方）。",
+    "x3": "お会いできてうれしいです。"
+  },
   "review": {
-    "r1":{"prompt":"Which means \"hello\"?","options":{"0":"안녕하세요","1":"감사합니다","2":"아니요"},"explanation":"안녕하세요 means hello."},
-    "r2":{"prompt":"Listen and choose what you hear.","explanation":"You heard 안녕하세요."},
-    "r3":{"prompt":"Fill in the blank.","explanation":"학생 ends in a consonant, so 이에요."},
-    "r4":{"prompt":"Which means \"no\"?","options":{"2":"hello"},"explanation":"아니요 means no."},
-    "r5":{"prompt":"Fill in the blank.","explanation":"민수 ends in a vowel, so 예요."}
+    "r1": {
+      "prompt": "「こんにちは」はどれですか？",
+      "explanation": "こんにちは = 안녕하세요."
+    },
+    "r2": {
+      "prompt": "音声を聞いて選んでください。",
+      "explanation": "안녕하세요 = こんにちは"
+    },
+    "r3": {
+      "prompt": "空欄を埋めてください。",
+      "explanation": "학생 + 이에요"
+    },
+    "r4": {
+      "prompt": "「いいえ」はどれですか？",
+      "options": {
+        "2": "こんにちは"
+      },
+      "explanation": "아니요 = いいえ"
+    },
+    "r5": {
+      "prompt": "空欄を埋めてください。",
+      "explanation": "민수 + 예요"
+    }
   }
 }

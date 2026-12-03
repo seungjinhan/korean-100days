@@ -138,6 +138,6 @@ export function loadTest(unit: number, lang: Lang, root: string = defaultRoot())
   return { unit: ko.unit, items: resolveQuiz(ko.items, t.items, `unit ${unit} lang ${lang}`) };
 }
 
-export function loadCurriculum(): Curriculum {
-  return Curriculum.parse(readJson(join(contentDir(), "curriculum.json")));
+export function loadCurriculum(dir: string = contentDir()): Curriculum {
+  return Curriculum.parse(readJson(join(dir, "curriculum.json")));
 }

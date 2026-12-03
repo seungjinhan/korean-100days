@@ -1,17 +1,70 @@
 {
-  "title": "Hello and introductions",
-  "dialogue": {"d1":"Hello?","d2":"Hello. I am Minsu.","d3":"I am Sujin.","d4":"Nice to meet you."},
-  "grammar": {"g1":{"meaning":"I am (a/an) N","explanation":"Use 이에요 after a final consonant and 예요 after a vowel.",
-    "notes":[{"kind":"note","text":"저 is the polite word for I."}],
-    "examples":{"g1e1":"I am a student.","g1e2":"I am Minsu.","g1e3":"I am a teacher."}}},
-  "vocab": {"v1":"hello","v2":"I (polite)","v3":"name","v4":"student","v5":"teacher","v6":"yes","v7":"no","v8":"thank you"},
-  "culture": {"title":"Greetings","body":"Koreans often greet with a small bow."},
-  "extra": {"x1":"Please take care of me.","x2":"Nice to meet you (formal).","x3":"Nice to meet you."},
+  "title": "問候與自我介紹",
+  "dialogue": {
+    "d1": "你好嗎？",
+    "d2": "你好。我是敏秀。",
+    "d3": "我是秀珍。",
+    "d4": "很高興認識你。"
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "我是N",
+      "explanation": "最後有尾音用이에요，以母音結尾用예요。",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "저是「我」的敬語說法。"
+        }
+      ],
+      "examples": {
+        "g1e1": "我是學生。",
+        "g1e2": "我是敏秀。",
+        "g1e3": "我是老師。"
+      }
+    }
+  },
+  "vocab": {
+    "v1": "你好",
+    "v2": "我（敬語）",
+    "v3": "名字",
+    "v4": "學生",
+    "v5": "老師",
+    "v6": "是",
+    "v7": "不是",
+    "v8": "謝謝"
+  },
+  "culture": {
+    "title": "問候",
+    "body": "韓國人常以輕輕鞠躬來打招呼。"
+  },
+  "extra": {
+    "x1": "請多多關照。",
+    "x2": "幸會（正式）。",
+    "x3": "很高興認識你。"
+  },
   "review": {
-    "r1":{"prompt":"Which means \"hello\"?","options":{"0":"안녕하세요","1":"감사합니다","2":"아니요"},"explanation":"안녕하세요 means hello."},
-    "r2":{"prompt":"Listen and choose what you hear.","explanation":"You heard 안녕하세요."},
-    "r3":{"prompt":"Fill in the blank.","explanation":"학생 ends in a consonant, so 이에요."},
-    "r4":{"prompt":"Which means \"no\"?","options":{"2":"hello"},"explanation":"아니요 means no."},
-    "r5":{"prompt":"Fill in the blank.","explanation":"민수 ends in a vowel, so 예요."}
+    "r1": {
+      "prompt": "哪一個是「你好」的意思？",
+      "explanation": "你好 = 안녕하세요."
+    },
+    "r2": {
+      "prompt": "請聽音檔並選出你聽到的。",
+      "explanation": "안녕하세요 = 你好"
+    },
+    "r3": {
+      "prompt": "請填空。",
+      "explanation": "학생 + 이에요"
+    },
+    "r4": {
+      "prompt": "哪一個是「不是」的意思？",
+      "options": {
+        "2": "你好"
+      },
+      "explanation": "아니요 = 不是"
+    },
+    "r5": {
+      "prompt": "請填空。",
+      "explanation": "민수 + 예요"
+    }
   }
 }

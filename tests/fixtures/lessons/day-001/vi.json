@@ -1,17 +1,70 @@
 {
-  "title": "Hello and introductions",
-  "dialogue": {"d1":"Hello?","d2":"Hello. I am Minsu.","d3":"I am Sujin.","d4":"Nice to meet you."},
-  "grammar": {"g1":{"meaning":"I am (a/an) N","explanation":"Use 이에요 after a final consonant and 예요 after a vowel.",
-    "notes":[{"kind":"note","text":"저 is the polite word for I."}],
-    "examples":{"g1e1":"I am a student.","g1e2":"I am Minsu.","g1e3":"I am a teacher."}}},
-  "vocab": {"v1":"hello","v2":"I (polite)","v3":"name","v4":"student","v5":"teacher","v6":"yes","v7":"no","v8":"thank you"},
-  "culture": {"title":"Greetings","body":"Koreans often greet with a small bow."},
-  "extra": {"x1":"Please take care of me.","x2":"Nice to meet you (formal).","x3":"Nice to meet you."},
+  "title": "Chào hỏi và giới thiệu",
+  "dialogue": {
+    "d1": "Xin chào?",
+    "d2": "Xin chào. Tôi là Minsu.",
+    "d3": "Tôi là Sujin.",
+    "d4": "Rất vui được gặp bạn."
+  },
+  "grammar": {
+    "g1": {
+      "meaning": "Tôi là N",
+      "explanation": "Dùng 이에요 sau phụ âm cuối và 예요 sau nguyên âm.",
+      "notes": [
+        {
+          "kind": "note",
+          "text": "저 là từ lịch sự cho \"tôi\"."
+        }
+      ],
+      "examples": {
+        "g1e1": "Tôi là học sinh.",
+        "g1e2": "Tôi là Minsu.",
+        "g1e3": "Tôi là giáo viên."
+      }
+    }
+  },
+  "vocab": {
+    "v1": "xin chào",
+    "v2": "tôi (lịch sự)",
+    "v3": "tên",
+    "v4": "học sinh",
+    "v5": "giáo viên",
+    "v6": "vâng",
+    "v7": "không",
+    "v8": "cảm ơn"
+  },
+  "culture": {
+    "title": "Lời chào",
+    "body": "Người Hàn thường chào kèm cúi đầu nhẹ."
+  },
+  "extra": {
+    "x1": "Xin hãy giúp đỡ tôi.",
+    "x2": "Rất hân hạnh được gặp (trang trọng).",
+    "x3": "Rất vui được gặp bạn."
+  },
   "review": {
-    "r1":{"prompt":"Which means \"hello\"?","options":{"0":"안녕하세요","1":"감사합니다","2":"아니요"},"explanation":"안녕하세요 means hello."},
-    "r2":{"prompt":"Listen and choose what you hear.","explanation":"You heard 안녕하세요."},
-    "r3":{"prompt":"Fill in the blank.","explanation":"학생 ends in a consonant, so 이에요."},
-    "r4":{"prompt":"Which means \"no\"?","options":{"2":"hello"},"explanation":"아니요 means no."},
-    "r5":{"prompt":"Fill in the blank.","explanation":"민수 ends in a vowel, so 예요."}
+    "r1": {
+      "prompt": "Từ nào nghĩa là \"xin chào\"?",
+      "explanation": "xin chào = 안녕하세요."
+    },
+    "r2": {
+      "prompt": "Nghe và chọn điều bạn nghe được.",
+      "explanation": "안녕하세요 = xin chào"
+    },
+    "r3": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "학생 + 이에요"
+    },
+    "r4": {
+      "prompt": "Từ nào nghĩa là \"không\"?",
+      "options": {
+        "2": "xin chào"
+      },
+      "explanation": "아니요 = không"
+    },
+    "r5": {
+      "prompt": "Điền vào chỗ trống.",
+      "explanation": "민수 + 예요"
+    }
   }
 }
