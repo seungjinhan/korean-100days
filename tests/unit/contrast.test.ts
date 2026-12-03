@@ -20,7 +20,7 @@ describe("contrastRatio (WCAG 2.x)", () => {
 type Key = keyof Palette;
 const AA: [Key, Key][] = [
   ["ink", "bg"], ["ink", "card"], ["muted", "bg"], ["muted", "card"], ["accent", "bg"], ["accent", "card"],
-  ["onAccent", "accent"], ["success", "card"], ["danger", "card"],
+  ["onAccent", "accent"], ["onAccent", "danger"], ["success", "card"], ["danger", "card"],
   ["heroInk", "heroBg"], ["heroInk", "heroBgEnd"], ["heroMuted", "heroBg"], ["heroMuted", "heroBgEnd"],
   ["heroBtnInk", "heroBtnBg"],
 ];
@@ -47,4 +47,13 @@ describe("palette contrast", () => {
       });
     }
   }
+});
+
+describe("manifest", () => {
+  it("theme_color and background_color equal hanji's light bg", async () => {
+    const { readFileSync } = await import("node:fs");
+    const m = JSON.parse(readFileSync("public/manifest.webmanifest", "utf8"));
+    expect(m.theme_color).toBe(PALETTES.hanji.light.bg);
+    expect(m.background_color).toBe(PALETTES.hanji.light.bg);
+  });
 });

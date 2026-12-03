@@ -65,7 +65,7 @@ const path = Astro.url.pathname;
     min-height: var(--tap);
     padding-inline: var(--space-3);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius);
+    border-radius: var(--radius-pill);
     cursor: pointer;
     list-style: none;
     touch-action: manipulation;
@@ -82,8 +82,9 @@ const path = Astro.url.pathname;
     margin: 0;
     padding: var(--space-1) 0;
     list-style: none;
-    background: var(--color-bg);
+    background: var(--color-card);
     border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-card);
     border-radius: var(--radius);
   }
   a {

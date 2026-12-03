@@ -259,7 +259,7 @@ const LANG_KO: Record<string, string> = {
     max-height: 60vh;
   }
   .field [aria-invalid="true"] {
-    border-color: #c62828;
+    border-color: var(--color-danger);
   }
   .hint {
     margin: 0;
@@ -275,7 +275,7 @@ const LANG_KO: Record<string, string> = {
     align-items: flex-start;
     gap: var(--space-1);
     margin: 0;
-    color: #b71c1c;
+    color: var(--color-danger);
     font-weight: 700;
   }
   .err:empty {
@@ -285,14 +285,6 @@ const LANG_KO: Record<string, string> = {
     flex: none;
     margin-top: 0.2em;
   }
-  @media (prefers-color-scheme: dark) {
-    .err {
-      color: #ff8a80;
-    }
-    .field [aria-invalid="true"] {
-      border-color: #ff8a80;
-    }
-  }
   .editor__actions,
   .dialog__actions {
     display: flex;
@@ -300,9 +292,9 @@ const LANG_KO: Record<string, string> = {
     gap: var(--space-3);
   }
   .btn--danger {
-    border-color: #b71c1c;
-    background: #b71c1c;
-    color: #fff;
+    border-color: var(--color-danger);
+    background: var(--color-danger);
+    color: var(--color-on-accent);
   }
   .btn[aria-busy="true"],
   .btn[aria-disabled="true"] {
@@ -318,7 +310,7 @@ const LANG_KO: Record<string, string> = {
     color: var(--color-ink);
   }
   .dialog::backdrop {
-    background: rgb(0 0 0 / 0.5);
+    background: rgb(0 0 0 / 0.5); /* dialog backdrop scrim */
   }
   .toasts {
     position: fixed;

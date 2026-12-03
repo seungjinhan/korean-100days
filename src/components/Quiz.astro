@@ -122,6 +122,8 @@ const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힣]/;
     padding: var(--space-2) var(--space-3);
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
+    background: var(--color-card);
+    box-shadow: var(--shadow-card);
     cursor: pointer;
     touch-action: manipulation;
   }
@@ -145,26 +147,32 @@ const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힣]/;
     flex: none;
   }
   .option.option--correct {
-    border: 2px solid var(--color-accent);
+    border: 2px solid var(--color-success);
     padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);
     background: var(--color-surface);
+  }
+  .option.option--correct :global(.mark) {
+    color: var(--color-success);
   }
   /* Neutral dashed border, not the "selected" accent. Two rules: the chosen wrong answer is also :checked,
      so the :has() one must out-rank `.option:has(input:checked)`; kept separate so browsers without :has()
      still apply the plain one. */
   .option.option--wrong {
-    border: 2px dashed var(--color-border);
+    border: 2px dashed var(--color-danger);
     padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);
   }
   .option.option--wrong:has(input:checked) {
-    border: 2px dashed var(--color-border);
+    border: 2px dashed var(--color-danger);
+  }
+  .option.option--wrong :global(.mark) {
+    color: var(--color-danger);
   }
   .quiz-item__check {
     margin-top: var(--space-3);
   }
   .quiz-item__check[aria-disabled="true"] {
     border-color: var(--color-border);
-    background: var(--color-bg);
+    background: var(--color-surface);
     color: var(--color-muted);
     cursor: default;
   }

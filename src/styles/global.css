@@ -187,7 +187,8 @@ main:focus {
   padding: var(--space-2) var(--space-3);
   border: 2px solid var(--color-border);
   border-radius: var(--radius);
-  background: var(--color-surface);
+  background: var(--color-card);
+  box-shadow: var(--shadow-card);
   color: var(--color-ink);
 }
 .notice[hidden] {

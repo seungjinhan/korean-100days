@@ -71,14 +71,14 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
     light: {
       bg: "#F6F2E9", card: "#FFFDF8", surface: "#E9E1D0", ink: "#1C2541", muted: "#555B6E",
       line: "#E2D9C6", border: "#8A8170", accent: "#B0372E", onAccent: "#FFFFFF",
-      success: "#2C6E5A", danger: "#B3261E",
+      success: "#2C6E5A", danger: "#8A4B00",
       heroBg: "#1C2541", heroBgEnd: "#1C2541", heroInk: "#F6F2E9", heroMuted: "#C3C7D4",
       heroAccent: "#E9B949", heroTrack: "#3A4466", heroBtnBg: "#F6F2E9", heroBtnInk: "#B0372E",
     },
     dark: {
       bg: "#14161F", card: "#1D2130", surface: "#262B3D", ink: "#EDE7DA", muted: "#A9AEBF",
       line: "#2F354A", border: "#767D93", accent: "#E46A5E", onAccent: "#14161F",
-      success: "#5FB59A", danger: "#F2A19B",
+      success: "#5FB59A", danger: "#F2B35E",
       heroBg: "#232A44", heroBgEnd: "#232A44", heroInk: "#EDE7DA", heroMuted: "#B4B9CA",
       heroAccent: "#E9B949", heroTrack: "#3A4466", heroBtnBg: "#EDE7DA", heroBtnInk: "#9E2F27",
     },

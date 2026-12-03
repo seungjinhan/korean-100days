@@ -152,7 +152,8 @@ function init(root: HTMLElement): void {
 /** A short, decorative burst for unit milestones. Skipped under reduced motion; gone within 1.2 s. */
 function confetti(): void {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const colors = ["#1558d6", "#e8a33d", "#2e9e5b", "#d6455d"];
+  const css = getComputedStyle(document.documentElement);
+  const colors = ["--color-accent", "--color-success", "--hero-accent", "--color-danger"].map((v) => css.getPropertyValue(v).trim());
   const box = document.createElement("div");
   box.className = "confetti";
   box.setAttribute("aria-hidden", "true");

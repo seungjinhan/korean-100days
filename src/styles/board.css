@@ -44,7 +44,7 @@
   padding: var(--space-2) calc(var(--tap) + var(--space-1)) var(--space-2) calc(var(--space-3) + 20px + var(--space-2));
   border: 2px solid var(--color-border);
   border-radius: var(--radius);
-  background: var(--color-bg);
+  background: var(--color-card);
   color: var(--color-ink);
   font: inherit;
 }
@@ -92,7 +92,7 @@
   min-height: var(--tap);
   padding: var(--space-2) var(--space-4);
   border: 2px solid var(--color-border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   color: var(--color-ink);
   cursor: pointer;
   touch-action: manipulation;
@@ -133,7 +133,7 @@
   padding: 0 var(--space-2);
   border: 2px solid var(--color-border);
   border-radius: var(--radius);
-  background: var(--color-bg);
+  background: var(--color-card);
   color: var(--color-ink);
   font: inherit;
   cursor: pointer;
@@ -164,7 +164,7 @@
   display: inline-block;
   padding: 0 var(--space-2);
   border: 1px solid var(--color-border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   color: var(--color-ink);
   font-size: var(--step--1);
   line-height: 1.6;
@@ -208,6 +208,8 @@
   position: relative;
   border: 1px solid var(--color-line);
   border-radius: var(--radius);
+  background: var(--color-card);
+  box-shadow: var(--shadow-card);
   overflow: hidden;
 }
 .vcard__media {
@@ -231,10 +233,10 @@
   margin: auto;
 }
 .vcard__play circle {
-  fill: rgb(0 0 0 / 0.65);
+  fill: rgb(0 0 0 / 0.65); /* scrim behind the play badge: not themed */
 }
 .vcard__play path {
-  fill: #fff;
+  fill: #fff; /* white glyph on the dark video scrim: not themed */
 }
 .vcard__meta {
   padding: var(--space-3) var(--space-4) 0;
@@ -297,8 +299,12 @@
   flex-direction: column;
   gap: var(--space-1);
   min-height: var(--tap);
-  padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--color-line);
+  margin-bottom: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-card);
+  box-shadow: var(--shadow-card);
   color: var(--color-ink);
   text-decoration: none;
 }
