@@ -33,6 +33,18 @@ describe("loadLesson", () => {
     expect(listLessonDays(root)).toEqual([1]);
   });
 
+  it("carries grammar forms, defaulting to []", () => {
+    expect(loadLesson(1, "en", root).grammar[0].forms[0]).toEqual({
+      base: "학생", form: "학생이에요", roma: "hak-saeng-i-e-yo",
+    });
+    const d = copyFixture();
+    const f = join(d, "lessons/day-001/ko.json");
+    const ko = readJ(f);
+    delete ko.grammar[0].forms;
+    writeJ(f, ko);
+    expect(loadLesson(1, "en", d).grammar[0].forms).toEqual([]);
+  });
+
   it("loads the requested language", () => {
     const en = loadLesson(1, "en", root);
     const ja = loadLesson(1, "ja", root);
@@ -136,6 +148,11 @@ describe("LessonKo schema", () => {
   it("rejects answer out of range", () => {
     const f = clone();
     f.review[2].answer = 5;
+    expect(LessonKo.safeParse(f).success).toBe(false);
+  });
+  it("rejects a grammar form without roma", () => {
+    const f = clone();
+    delete f.grammar[0].forms[0].roma;
     expect(LessonKo.safeParse(f).success).toBe(false);
   });
   it("rejects 3 dialogue lines", () => {

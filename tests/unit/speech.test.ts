@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { play, type AudioLike, type SynthLike, type UtteranceLike, type VoiceLike } from "../../src/lib/speech";
 
 class FakeUtterance implements UtteranceLike {
@@ -10,7 +10,7 @@ class FakeUtterance implements UtteranceLike {
   constructor(public text: string) {}
 }
 
-function fakeSynth(voices: VoiceLike[], later?: VoiceLike[]) {
+function fakeSynth(voices: VoiceLike[], later?: VoiceLike[], silent = false) {
   let current = voices;
   const listeners: (() => void)[] = [];
   const spoken: FakeUtterance[] = [];
@@ -18,7 +18,7 @@ function fakeSynth(voices: VoiceLike[], later?: VoiceLike[]) {
     getVoices: () => current,
     speak: (u) => {
       spoken.push(u as FakeUtterance);
-      setTimeout(() => u.onend?.(), 0);
+      if (!silent) setTimeout(() => u.onend?.(), 0);
     },
     cancel: () => {},
     addEventListener: (_type, fn) => listeners.push(fn),
@@ -28,7 +28,8 @@ function fakeSynth(voices: VoiceLike[], later?: VoiceLike[]) {
     if (later) current = later;
     listeners.slice().forEach((fn) => fn());
   };
-  return { synth, spoken, fireVoicesChanged };
+  const setVoices = (v: VoiceLike[]) => (current = v);
+  return { synth, spoken, fireVoicesChanged, setVoices };
 }
 
 function fakeAudio(mode: "ok" | "reject" | "error" | "hang") {
@@ -54,6 +55,8 @@ const KO: VoiceLike = { lang: "ko-KR" };
 const EN: VoiceLike = { lang: "en-US" };
 
 describe("play", () => {
+  afterEach(() => vi.useRealTimers());
+
   it("uses tts when korean voice exists", async () => {
     const { synth, spoken } = fakeSynth([EN, KO]);
     const { Audio, urls } = fakeAudio("ok");
@@ -84,6 +87,61 @@ describe("play", () => {
     expect(r).toBe("file");
     expect(urls).toEqual([URL]);
     expect(spoken).toHaveLength(0);
+  });
+
+  it("falls back to the file at once when voices are loaded but none is korean", async () => {
+    const { synth } = fakeSynth([EN]);
+    const { Audio, urls } = fakeAudio("ok");
+    const start = Date.now();
+    const r = await play("안녕하세요", URL, { speechSynthesis: synth, Utterance: FakeUtterance, Audio, timeout: 1000 });
+    expect(r).toBe("file");
+    expect(urls).toEqual([URL]);
+    expect(Date.now() - start).toBeLessThan(200);
+  });
+
+  it("uses a korean voice that loads after an earlier timeout", async () => {
+    const { synth, spoken, setVoices } = fakeSynth([]);
+    const { Audio } = fakeAudio("ok");
+    const env = { speechSynthesis: synth, Utterance: FakeUtterance, Audio, timeout: 30 };
+    expect(await play("네", URL, env)).toBe("file");
+    setVoices([KO]); // no voiceschanged event
+    expect(await play("네", URL, env)).toBe("tts");
+    expect(spoken).toHaveLength(1);
+  });
+
+  it("does not wait again after voices timed out once", async () => {
+    const { synth } = fakeSynth([]);
+    const { Audio } = fakeAudio("ok");
+    const env = { speechSynthesis: synth, Utterance: FakeUtterance, Audio, timeout: 300 };
+    await play("네", URL, env);
+    const start = Date.now();
+    expect(await play("네", URL, env)).toBe("file");
+    expect(Date.now() - start).toBeLessThan(200);
+  });
+
+  it("settles tts by a length-based watchdog when onend never fires", async () => {
+    vi.useFakeTimers();
+    const { synth, spoken } = fakeSynth([KO], undefined, true);
+    const { Audio, urls } = fakeAudio("ok");
+    let result: string | undefined;
+    void play("네네", URL, { speechSynthesis: synth, Utterance: FakeUtterance, Audio }).then((r) => (result = r));
+    await vi.advanceTimersByTimeAsync(1500 + 250 * 2 - 10);
+    expect(spoken).toHaveLength(1);
+    expect(result).toBeUndefined();
+    await vi.advanceTimersByTimeAsync(20);
+    expect(result).toBe("tts");
+    expect(urls).toHaveLength(0);
+  });
+
+  it("caps the watchdog at 15 s", async () => {
+    vi.useFakeTimers();
+    const { synth } = fakeSynth([KO], undefined, true);
+    let result: string | undefined;
+    void play("가".repeat(200), URL, { speechSynthesis: synth, Utterance: FakeUtterance }).then((r) => (result = r));
+    await vi.advanceTimersByTimeAsync(14_990);
+    expect(result).toBeUndefined();
+    await vi.advanceTimersByTimeAsync(20);
+    expect(result).toBe("tts");
   });
 
   it("fallback failure reports unavailable", async () => {

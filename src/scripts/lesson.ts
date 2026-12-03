@@ -30,8 +30,15 @@ function init(root: HTMLElement): void {
     byId(id).focus({ preventScroll: true });
   };
 
+  // The fixed bar's real height (it grows when the audio message shows) sets the page's bottom room.
+  const measureBar = () =>
+    document.documentElement.style.setProperty("--actionbar-h", `${actionBar.offsetHeight}px`);
+  measureBar();
+  if (typeof ResizeObserver !== "undefined") new ResizeObserver(measureBar).observe(actionBar);
+
   function show(id: SectionId, moveFocus: boolean): void {
     current = id;
+    status.textContent = "";
     done.hidden = true;
     actionBar.hidden = false;
     SECTIONS.forEach((s) => (byId(s).hidden = s !== id));
@@ -132,7 +139,7 @@ function init(root: HTMLElement): void {
       }
       playingAll = true;
       stopAll = false;
-      label.textContent = playAll.dataset.pause!;
+      label.textContent = playAll.dataset.stop!;
       for (const line of lines) {
         if (stopAll || (await say(line)) === "unavailable") break;
       }

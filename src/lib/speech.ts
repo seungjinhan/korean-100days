@@ -36,30 +36,31 @@ export type PlayResult = "tts" | "file" | "unavailable";
 const VOICE_WAIT_MS = 1000;
 const isKo = (v: VoiceLike) => v.lang.toLowerCase().startsWith("ko");
 
-// Voices are looked up once per speechSynthesis object.
-const voiceCache = new WeakMap<SynthLike, Promise<VoiceLike | null>>();
+// Synths whose voice list stayed empty for a whole wait: later calls check getVoices() without waiting,
+// so a voice that loads late is still picked up, but no tap waits twice.
+const waited = new WeakSet<SynthLike>();
 
 function koreanVoice(synth: SynthLike, timeout: number): Promise<VoiceLike | null> {
-  let found = voiceCache.get(synth);
-  if (!found) {
-    found = new Promise((resolve) => {
-      const now = synth.getVoices().find(isKo);
-      if (now || !synth.addEventListener) return resolve(now ?? null);
-      const done = (v: VoiceLike | null) => {
-        clearTimeout(timer);
-        synth.removeEventListener?.("voiceschanged", onChange);
-        resolve(v);
-      };
-      const onChange = () => {
-        const v = synth.getVoices().find(isKo);
-        if (v) done(v);
-      };
-      const timer = setTimeout(() => done(null), timeout);
-      synth.addEventListener("voiceschanged", onChange);
-    });
-    voiceCache.set(synth, found);
+  const voices = synth.getVoices();
+  if (voices.length || waited.has(synth) || !synth.addEventListener) {
+    return Promise.resolve(voices.find(isKo) ?? null);
   }
-  return found;
+  return new Promise((resolve) => {
+    const done = (v: VoiceLike | null) => {
+      clearTimeout(timer);
+      synth.removeEventListener?.("voiceschanged", onChange);
+      resolve(v);
+    };
+    const onChange = () => {
+      const vs = synth.getVoices();
+      if (vs.length) done(vs.find(isKo) ?? null);
+    };
+    const timer = setTimeout(() => {
+      waited.add(synth);
+      done(null);
+    }, timeout);
+    synth.addEventListener!("voiceschanged", onChange);
+  });
 }
 
 // Stops the file that is playing now (if any) and settles its promise.
@@ -89,16 +90,28 @@ function playFile(url: string, Audio: SpeechEnv["Audio"]): Promise<PlayResult> {
   });
 }
 
+// Strong reference to the utterance being spoken: Chrome can garbage-collect it and never fire onend.
+let speaking: UtteranceLike | null = null;
+const watchdogMs = (text: string) => Math.min(1500 + 250 * text.length, 15000);
+
 function speak(synth: SynthLike, Utterance: NonNullable<SpeechEnv["Utterance"]>, voice: VoiceLike, text: string) {
   return new Promise<boolean>((resolve) => {
     const u = new Utterance(text);
+    const settle = (ok: boolean) => {
+      clearTimeout(watchdog);
+      if (speaking === u) speaking = null;
+      resolve(ok);
+    };
     u.lang = "ko-KR";
     u.rate = 0.9;
     u.voice = voice;
-    u.onend = () => resolve(true);
+    u.onend = () => settle(true);
     // Being cut off by the next line is not a failure; anything else falls back to the file.
-    u.onerror = (e) => resolve(e?.error === "interrupted" || e?.error === "canceled");
+    u.onerror = (e) => settle(e?.error === "interrupted" || e?.error === "canceled");
+    // If neither event ever fires (a known Chrome quirk), settle anyway so callers never hang.
+    const watchdog = setTimeout(() => settle(true), watchdogMs(text));
     synth.cancel();
+    speaking = u;
     synth.speak(u);
   });
 }

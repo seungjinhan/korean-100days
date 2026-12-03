@@ -1,6 +1,7 @@
 ---
-// Grammar points: pattern, meaning, explanation, callout notes, examples with audio.
+// Grammar points: pattern, meaning, explanation, conjugation table, callout notes, examples with audio.
 import type { Lang } from "../i18n/langs";
+import { t } from "../i18n/t";
 import type { Lesson } from "../lib/content";
 import Callout from "./Callout.astro";
 import KoRow from "./KoRow.astro";
@@ -18,6 +19,27 @@ const { lang, points } = Astro.props;
       <h3 class="ko" lang="ko">{g.pattern}</h3>
       <p class="point__meaning">{g.meaning}</p>
       <p>{g.explanation}</p>
+      {g.forms.length > 0 && (
+        <table class="forms">
+          <thead>
+            <tr>
+              <th scope="col">{t(lang, "grammar.base")}</th>
+              <th scope="col">{t(lang, "grammar.form")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {g.forms.map((f) => (
+              <tr>
+                <td class="ko" lang="ko">{f.base}</td>
+                <td>
+                  <span class="ko" lang="ko">{f.form}</span>
+                  <span class="forms__roma muted">{f.roma}</span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
       {g.notes.map((n) => (
         <Callout lang={lang} kind={n.kind}>
           <p>{n.text}</p>
@@ -38,6 +60,26 @@ const { lang, points } = Astro.props;
   }
   .point__meaning {
     font-weight: 700;
+  }
+  .forms {
+    width: 100%;
+    margin-bottom: var(--space-4);
+    border-collapse: collapse;
+  }
+  .forms th,
+  .forms td {
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-line);
+    text-align: start;
+    vertical-align: top;
+  }
+  .forms th {
+    background: var(--color-surface);
+    font-size: var(--step--1);
+  }
+  .forms__roma {
+    display: block;
+    font-size: var(--step--1);
   }
   .rows {
     margin: 0;

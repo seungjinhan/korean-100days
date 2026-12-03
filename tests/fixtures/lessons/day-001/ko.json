@@ -31,6 +31,28 @@
     {
       "id": "g1",
       "pattern": "저는 N이에요/예요",
+      "forms": [
+        {
+          "base": "학생",
+          "form": "학생이에요",
+          "roma": "hak-saeng-i-e-yo"
+        },
+        {
+          "base": "의사",
+          "form": "의사예요",
+          "roma": "ui-sa-ye-yo"
+        },
+        {
+          "base": "선생님",
+          "form": "선생님이에요",
+          "roma": "seon-saeng-ni-mi-e-yo"
+        },
+        {
+          "base": "친구",
+          "form": "친구예요",
+          "roma": "chin-gu-ye-yo"
+        }
+      ],
       "examples": [
         {
           "id": "g1e1",

@@ -101,8 +101,9 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
 
 <style>
   .lesson {
-    /* Room for the fixed action bar so the last content is never hidden behind it. */
-    padding-bottom: calc(var(--tap) + 2 * var(--space-3) + var(--space-4));
+    /* Room for the fixed action bar so the last content is never hidden behind it.
+       --actionbar-h is the bar's measured height (set by src/scripts/lesson.ts); 5rem is a close fallback. */
+    padding-bottom: calc(var(--actionbar-h, 5rem) + var(--space-4));
   }
   .lesson__day {
     display: block;
@@ -111,7 +112,7 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
   }
   /* Keep focused or scrolled-to content clear of the sticky progress bar and the fixed bottom bars. */
   :global(html) {
-    scroll-padding: 4rem 0 calc(var(--tabbar-h) + var(--tap) + 2 * var(--space-3) + env(safe-area-inset-bottom));
+    scroll-padding: 4rem 0 calc(var(--tabbar-h) + var(--actionbar-h, 5rem) + env(safe-area-inset-bottom));
   }
   .lesson__prev {
     margin: var(--space-6) 0 0;

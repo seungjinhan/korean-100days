@@ -33,9 +33,10 @@ export interface Lesson {
     meaning: string;
     explanation: string;
     notes: { kind: "note" | "caution"; text: string }[];
+    forms: { base: string; form: string; roma: string }[];
     examples: KoT[];
   }[];
-  vocab: { id: string; ko: string; roma: string; pos: string; t: string }[];
+  vocab: { id: string; ko: string; roma: string; pos: LessonKo["vocab"][number]["pos"]; t: string }[];
   culture: { title: string; body: string };
   extra: { id: string; ko: string; roma: string; t: string; source?: { title: string; kind: "drama" | "film" } }[];
   review: QuizItem[];
@@ -120,6 +121,7 @@ export function loadLesson(day: number, lang: Lang, root: string = defaultRoot()
         meaning: gt.meaning,
         explanation: gt.explanation,
         notes: gt.notes ?? [],
+        forms: g.forms ?? [],
         examples: withT(g.examples, gt.examples, `grammar "${g.id}" example`),
       };
     }),

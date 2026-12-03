@@ -33,7 +33,15 @@ export const LessonKo = z.object({
   unit: z.number().int().positive(),
   dialogue: z.array(KoLine.extend({ speaker: text })).min(4).max(8),
   grammar: z
-    .array(z.object({ id, pattern: text, examples: z.array(KoLine).min(3) }))
+    .array(
+      z.object({
+        id,
+        pattern: text,
+        // Conjugation table (spec §4.2 활용표): base word → word with the pattern.
+        forms: z.array(z.object({ base: text, form: text, roma: text })).optional(),
+        examples: z.array(KoLine).min(3),
+      }),
+    )
     .min(1)
     .max(2),
   vocab: z

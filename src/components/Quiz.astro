@@ -32,7 +32,7 @@ const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힣]/;
                     <>
                       {i > 0 && (
                         <span class="blank">
-                          <span class="sr-only">___</span>
+                          <span class="sr-only">{t(lang, "quiz.blank")}</span>
                         </span>
                       )}
                       {part}
@@ -149,8 +149,15 @@ const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힣]/;
     padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);
     background: var(--color-surface);
   }
+  /* Neutral dashed border, not the "selected" accent. Two rules: the chosen wrong answer is also :checked,
+     so the :has() one must out-rank `.option:has(input:checked)`; kept separate so browsers without :has()
+     still apply the plain one. */
   .option.option--wrong {
-    border-style: dashed;
+    border: 2px dashed var(--color-border);
+    padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);
+  }
+  .option.option--wrong:has(input:checked) {
+    border: 2px dashed var(--color-border);
   }
   .quiz-item__check {
     margin-top: var(--space-3);

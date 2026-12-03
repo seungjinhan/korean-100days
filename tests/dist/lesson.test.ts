@@ -6,6 +6,7 @@ import { LANGS } from "../../src/i18n/langs";
 import { listLessonDays, loadLesson } from "../../src/lib/content";
 import { audioFileName } from "../../src/lib/audio-name";
 import { SECTION_IDS } from "../../src/lib/progress";
+import { t } from "../../src/i18n/t";
 
 // Lesson pages exist only for days with content. Until real lessons land, run against fixtures:
 //   CONTENT_ROOT=tests/fixtures npm run build && CONTENT_ROOT=tests/fixtures npm run test:dist
@@ -70,6 +71,38 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
         expect(fs!.querySelector("legend")?.text.trim()).toBeTruthy();
         expect(r.closest("label")).not.toBeNull();
       }
+    });
+
+    it("renders a conjugation table for each grammar point with forms", () => {
+      const points = main().querySelectorAll("#grammar article");
+      expect(points).toHaveLength(lesson.grammar.length);
+      lesson.grammar.forEach((g, i) => {
+        const table = points[i].querySelector("table");
+        if (g.forms.length === 0) {
+          expect(table).toBeNull();
+          return;
+        }
+        expect(table!.querySelectorAll("thead th").map((th) => th.text.trim())).toEqual([
+          t("en", "grammar.base"), t("en", "grammar.form"),
+        ]);
+        const rows = table!.querySelectorAll("tbody tr");
+        expect(rows).toHaveLength(g.forms.length);
+        rows.forEach((tr, j) => {
+          expect(tr.querySelectorAll("[lang=ko]").map((el) => el.text.trim())).toEqual([g.forms[j].base, g.forms[j].form]);
+          expect(tr.text).toContain(g.forms[j].roma);
+        });
+      });
+    });
+
+    it("shows each word's part of speech", () => {
+      const rows = main().querySelectorAll("#vocab li");
+      expect(rows).toHaveLength(lesson.vocab.length);
+      rows.forEach((li, i) => expect(li.querySelector(".pos")?.text.trim()).toBe(t("en", `pos.${lesson.vocab[i].pos}`)));
+    });
+
+    it("blank items name the blank in words; Play all toggles to Stop", () => {
+      for (const b of main().querySelectorAll(".blank")) expect(b.text.trim()).toBe(t("en", "quiz.blank"));
+      expect(main().querySelector("#play-all")?.getAttribute("data-stop")).toBe(t("en", "audio.stop"));
     });
 
     it("has a progressbar, one action button and a Previous link", () => {
