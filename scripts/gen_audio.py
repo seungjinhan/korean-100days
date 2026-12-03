@@ -4,6 +4,12 @@
 # Run:  npm run audio [-- --out DIR] [-- --prune]
 #   Content root: $CONTENT_ROOT (relative to the repo root, or absolute), else src/content.
 #   Output: public/audio/<sha1(NFC text)[:16]>.mp3 (same naming as src/lib/audio-name.ts).
+#   Existing files are skipped: delete a file to regenerate it.
+#
+# Overrides (optional): scripts/audio-overrides.json fixes clips that MeloTTS misreads.
+#   { "<display text>": { "text": "<text to synthesize>", "speed": 0.8 } }  (both keys optional)
+#   The file name stays the hash of the DISPLAY text, so the site lookup is unchanged.
+#   Default speed is 0.9. After adding or changing an override, delete that clip and rerun.
 #
 # One-time setup: install ffmpeg (`brew install ffmpeg`) and uv. Nothing else by hand:
 # `npm run audio` installs the packages pinned in requirements-audio.txt (MeloTTS at an exact commit); on first run the script downloads the
@@ -21,6 +27,7 @@ import unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+DEFAULT_SPEED = 0.9
 
 
 def file_name(text: str) -> str:
@@ -46,6 +53,19 @@ def korean_texts(root: Path) -> list[str]:
         out += [q["audio"] for q in d.get("review", []) if q.get("audio")]
     for f in sorted((root / "tests").glob("unit-*/ko.json")):
         out += [q["audio"] for q in load(f).get("items", []) if q.get("audio")]
+    return out
+
+
+def load_overrides() -> dict[str, dict]:
+    p = REPO / "scripts/audio-overrides.json"
+    if not p.exists():
+        return {}
+    raw = load(p)
+    out: dict[str, dict] = {}
+    for k, v in raw.items():
+        if not isinstance(v, dict) or not set(v) <= {"text", "speed"} or not v:
+            sys.exit(f"error: {p}: bad override for {k!r} (allowed keys: text, speed)")
+        out[unicodedata.normalize("NFC", k)] = v
     return out
 
 
@@ -81,6 +101,10 @@ def main() -> int:
         sys.exit("error: no Korean texts found; refusing to --prune")
     out.mkdir(parents=True, exist_ok=True)
 
+    overrides = load_overrides()
+    unused = set(overrides) - set(names.values())
+    if unused:
+        print(f"warning: overrides for texts not in the course: {sorted(unused)}", file=sys.stderr)
     todo = {n: t for n, t in names.items() if not (out / n).exists()}
     skipped = len(names) - len(todo)
     if todo:
@@ -93,7 +117,8 @@ def main() -> int:
         with tempfile.TemporaryDirectory() as tmp:
             for n, text in todo.items():
                 wav = Path(tmp) / (n[:-4] + ".wav")
-                model.tts_to_file(text, speaker, str(wav), speed=0.9, quiet=True)
+                o = overrides.get(text, {})
+                model.tts_to_file(o.get("text", text), speaker, str(wav), speed=o.get("speed", DEFAULT_SPEED), quiet=True)
                 part = Path(tmp) / n
                 subprocess.run(
                     ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "32k", str(part)],
