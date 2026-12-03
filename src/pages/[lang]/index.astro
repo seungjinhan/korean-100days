@@ -63,7 +63,7 @@ const day1 = titles[1];
               <span class="sections__mark" data-mark="none" aria-hidden="true">{i + 1}</span>
               <span class="sections__name">{t(lang, `section.${id}`)}</span>
               <span class="sections__badge" hidden>
-                <span aria-hidden="true">▶</span> {t(lang, "home.resume-here")}
+                <svg class="here-icon" viewBox="0 0 24 24" width="0.8em" height="0.8em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6 4l14 8-14 8z"></path></svg> {t(lang, "home.resume-here")}
               </span>
             </a>
           </li>
@@ -234,6 +234,12 @@ const day1 = titles[1];
     color: var(--color-ink);
     text-decoration: none;
   }
+  .sections__link:active {
+    background: var(--color-surface);
+  }
+  .today__action:active {
+    opacity: 0.85;
+  }
   .sections__link[aria-current="step"] {
     border-color: var(--color-accent);
     border-width: 2px;
@@ -249,6 +255,9 @@ const day1 = titles[1];
   }
   .sections__mark[data-mark="done"] {
     color: var(--color-success);
+  }
+  .here-icon {
+    vertical-align: -0.05em;
   }
   .sections__badge {
     margin-left: auto;

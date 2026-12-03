@@ -32,6 +32,14 @@ describe("no hard-coded colours outside the theme source", () => {
     }
     expect(bad).toEqual([]);
   });
+  it("has no inline style= attribute with a colour literal in .astro files", () => {
+    const bad: string[] = [];
+    for (const f of walk(join(ROOT, "src")).filter((f) => f.endsWith(".astro"))) {
+      for (const [i, line] of readFileSync(f, "utf8").split("\n").entries())
+        if (/style=/.test(line) && /#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?|oklch)\(|PALETTES/.test(line)) bad.push(`${relative(ROOT, f)}:${i + 1}`);
+    }
+    expect(bad).toEqual([]);
+  });
   it("every allowed entry still exists (no stale exceptions)", () => {
     for (const a of ALLOWED) {
       const [file, ...rest] = a.split(": ");

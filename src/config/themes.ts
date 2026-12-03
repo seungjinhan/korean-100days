@@ -33,10 +33,10 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
   // Warm paper: cream background, deep navy text, orange accent, white cards with a soft shadow.
   paper: {
     light: {
-      bg: "#FBF7F0", card: "#FFFFFF", surface: "#F1E9DC", ink: "#1E2433", muted: "#5B6170",
+      bg: "#FBF7F0", card: "#FFFCF7", surface: "#F1E9DC", ink: "#1E2433", muted: "#5B6170",
       line: "#E4D9C7", border: "#8C8172", accent: "#B4441E", onAccent: "#FFFFFF",
       success: "#2F7A5B", danger: "#B3261E",
-      heroBg: "#FFFFFF", heroBgEnd: "#FFFFFF", heroInk: "#1E2433", heroMuted: "#5B6170",
+      heroBg: "#FFFAF2", heroBgEnd: "#FFF6EA", heroInk: "#1E2433", heroMuted: "#5B6170",
       heroAccent: "#D9582B", heroTrack: "#F1E9DC", heroBtnBg: "#B4441E", heroBtnInk: "#FFFFFF",
     },
     dark: {
@@ -51,16 +51,16 @@ export const PALETTES: Record<Theme, { light: Palette; dark: Palette; radius: st
   // Clear sky: light blue background, blue gradient hero card, green completion.
   sky: {
     light: {
-      bg: "#F4F7FF", card: "#FFFFFF", surface: "#E3EAFF", ink: "#0F172A", muted: "#52607A",
-      line: "#D5DEF2", border: "#7A869E", accent: "#1D4ED8", onAccent: "#FFFFFF",
-      success: "#047857", danger: "#B3261E",
+      bg: "#F4F7FF", card: "#FBFCFF", surface: "#E3EAFF", ink: "#0B1A3A", muted: "#52607A",
+      line: "#D5DEF2", border: "#7A869E", accent: "#1F4CD0", onAccent: "#FFFFFF",
+      success: "#067856", danger: "#B3261E",
       heroBg: "#2F5BEA", heroBgEnd: "#4064CF", heroInk: "#FFFFFF", heroMuted: "#E8EEFF",
-      heroAccent: "#FFFFFF", heroTrack: "#1E3FA8", heroBtnBg: "#FFFFFF", heroBtnInk: "#1D4ED8",
+      heroAccent: "#FFFFFF", heroTrack: "#1E3FA8", heroBtnBg: "#FFFFFF", heroBtnInk: "#1F4CD0",
     },
     dark: {
       bg: "#0B1220", card: "#141C2E", surface: "#1C2740", ink: "#E6ECF8", muted: "#9AA8C2",
       line: "#24304A", border: "#6B7A96", accent: "#7FA6FF", onAccent: "#0B1220",
-      success: "#34D399", danger: "#F2A19B",
+      success: "#3CCF98", danger: "#F2A19B",
       heroBg: "#1E3A8A", heroBgEnd: "#2F5BEA", heroInk: "#FFFFFF", heroMuted: "#E3EAFF",
       heroAccent: "#FFFFFF", heroTrack: "#142A66", heroBtnBg: "#E6ECF8", heroBtnInk: "#1E3A8A",
     },

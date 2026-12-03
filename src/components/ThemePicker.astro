@@ -3,7 +3,7 @@
 // Behaviour lives in src/scripts/theme-picker.ts. The ✓ is written in the template (not set:html) so scoped CSS reaches it.
 import type { Lang } from "../i18n/langs";
 import { t } from "../i18n/t";
-import { PALETTES, THEMES } from "../config/themes";
+import { THEMES } from "../config/themes";
 
 interface Props {
   lang: Lang;
@@ -31,10 +31,10 @@ const { lang } = Astro.props;
         <label class="theme-opt">
           <input type="radio" name="theme" value={id} />
           <span class="box">
-            <span class="swatch" aria-hidden="true">
-              <span style={`background:${PALETTES[id].light.bg}`}></span>
-              <span style={`background:${PALETTES[id].light.accent}`}></span>
-              <span style={`background:${PALETTES[id].light.ink}`}></span>
+            <span class={`swatch swatch--${id}`} aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
             </span>
             <span class="name">{t(lang, `theme.${id}`)}</span>
             <svg class="check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -62,6 +62,13 @@ const { lang } = Astro.props;
     color: var(--color-ink);
     cursor: pointer;
     touch-action: manipulation;
+  }
+  .theme-btn:active,
+  .theme-close:active {
+    background: var(--color-surface);
+  }
+  .box:active {
+    background: var(--color-surface);
   }
   dialog {
     box-sizing: border-box;

@@ -127,6 +127,9 @@ const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힣]/;
     cursor: pointer;
     touch-action: manipulation;
   }
+  .option:active {
+    background: var(--color-surface);
+  }
   .option:has(input:checked) {
     border: 2px solid var(--color-accent);
     padding: calc(var(--space-2) - 1px) calc(var(--space-3) - 1px);

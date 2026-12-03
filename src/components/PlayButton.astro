@@ -51,6 +51,9 @@ const custom = Astro.slots.has("default");
     cursor: pointer;
     touch-action: manipulation;
   }
+  .play:active {
+    background: var(--color-surface);
+  }
   .play[aria-current="true"] {
     border-color: var(--color-accent);
     background: var(--color-surface);
