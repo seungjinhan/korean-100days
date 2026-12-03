@@ -105,7 +105,7 @@ describe.skipIf(missing)("layout (needs `npm run build`)", () => {
 
     it("lists the published days for the Continue link (never an unpublished day)", () => {
       const days = JSON.parse(en().querySelector(".resume")!.getAttribute("data-published")!);
-      expect(days).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+      expect(days).toEqual(Array.from({ length: 20 }, (_, i) => i + 1));
     });
   });
 
