@@ -79,6 +79,49 @@ The audit (sloplint static, on built `/en/`, `/en/learn/day-1/`, `/en/test/unit-
   - Re-run sloplint static on the same 4 built pages. Only the waived items may remain.
   - ego-browser at 360px and 1280px: the 3 themes × light/dark look unchanged apart from the tints, and pressed states are visible.
 
+### Task 1b: frontend-slides principles: one entrance, theme atmosphere
+
+Source: `https://github.com/zarazhangrui/frontend-slides` (commit 9906a34): `SKILL.md` § Design Aesthetics and `animation-patterns.md`.
+
+We do **not** take its fixed 16:9 stage. This site reflows for phones, as the spec requires. We also do not take its web fonts, because the spec says "no web fonts" and the page has a 100 KB budget.
+
+What we take:
+
+1. **One orchestrated entrance**, not scattered motion. When a lesson section becomes visible (the step change in `src/scripts/lesson.ts`, and the first load), its direct children fade and rise in with a short stagger:
+   - `opacity` 0→1 and `translateY(8px)`→0;
+   - 220ms ease-out;
+   - 40ms stagger per child, capped at the first 6 children.
+
+   Constraints:
+   - Content is visible by default with scripting off, so the hidden start state applies only under a class the script adds.
+   - Under `prefers-reduced-motion: reduce` there is no motion at all.
+   - Use `transform` and `opacity` only.
+   - Apply the same entrance once to the home hero card and the section list on load.
+   - Nothing else animates.
+2. **Atmosphere, not flat fills.** Each theme gets one subtle background treatment on `body`, through a token (`--bg-texture`) defined in `theme-css.ts`:
+   - hanji: a faint paper-fibre texture (an inline SVG `feTurbulence` data URI at ≤ 6% opacity);
+   - paper: a soft warm grain;
+   - sky: a very light radial wash at the top.
+
+   Dark versions get matching low-opacity versions.
+
+   Constraints:
+   - Every text contrast test must still pass when computed against the plain bg token. The texture must not lower measured contrast by any noticeable amount. Keep the texture opacity ≤ 6%.
+   - The total added CSS is ≤ 2 KB gzip.
+   - `background-attachment` stays scroll-friendly on mobile. No `fixed` attachment on iOS.
+
+- [ ] **Step 1:** Failing tests:
+  - built CSS has a `prefers-reduced-motion: reduce` rule that disables the entrance;
+  - the entrance hidden state is scoped under a JS-added class;
+  - each `html[data-theme]` block defines `--bg-texture`;
+  - `check:weight` still passes.
+- [ ] **Step 2:** Implement.
+- [ ] **Step 3:** `npm test && npm run typecheck && npm run build && npm run test:dist && npm run check:weight` all pass.
+- [ ] **Step 4:** Commit `style: section entrance and theme atmosphere`.
+- [ ] **Step 5 (controller):**
+  - Check in ego-browser that each step change shows one quick entrance, and that reduced-motion emulation shows none.
+  - Take screenshots of the 3 themes × light/dark to confirm the texture is subtle and text reads the same.
+
 ### Task 2: Content: Days 11–15 (Korean + English) and their audio
 
 **Files:** `src/content/lessons/day-011` … `day-015` / `ko.json`, `en.json`; `public/audio/*.mp3`. Optionally `src/content/curriculum.json`, only if a title must change.
