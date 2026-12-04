@@ -1,6 +1,7 @@
 ---
 // Lesson page. Patterns: progress-bar + sticky-header, progressive-disclosure (one section at a time),
-// sticky-action-bar + safe-area, success-screen. Client logic: src/scripts/lesson.ts.
+// sticky-action-bar + safe-area, success-screen, stepper in a bottom-sheet (section menu), page-transition (sections fade through).
+// Client logic: src/scripts/lesson.ts and src/scripts/section-menu.ts.
 import type { GetStaticPaths } from "astro";
 import Base from "../../../layouts/Base.astro";
 import ProgressBar from "../../../components/ProgressBar.astro";
@@ -74,23 +75,46 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
       ))
     }
 
-    <p class="lesson__prev"><a id="lesson-prev" href="#prev-review" hidden>{t(lang, "lesson.prev")}</a></p>
-
     <LessonComplete lang={lang} lesson={lesson} hasNext={hasNext} totalDays={TOTAL_DAYS} />
 
     <div class="action-bar">
       <div class="action-bar__inner">
         <p class="action-bar__status" id="audio-status" role="status"></p>
-        <button type="button" class="btn action-bar__btn" id="lesson-next">
-          {t(lang, "lesson.next", { section: label(SECTIONS[1]) })}
-        </button>
+        <div class="action-bar__row">
+          <button type="button" class="btn btn--quiet action-bar__prev" id="lesson-prev" hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+              <path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            {t(lang, "lesson.prev")}
+          </button>
+          <button type="button" class="btn action-bar__btn" id="lesson-next">
+            {t(lang, "lesson.next", { section: label(SECTIONS[1]) })}
+          </button>
+        </div>
       </div>
     </div>
+
+    <dialog id="section-menu" aria-labelledby="section-menu-title">
+      <p id="section-menu-title" class="menu__title">{t(lang, "home.this-lesson")}</p>
+      <ol class="menu">
+        {
+          SECTIONS.map((id, i) => (
+            <li>
+              <a class="menu__link" href={`#${id}`} data-section={id} aria-current={i === 0 ? "step" : undefined}>
+                <span class="menu__num" aria-hidden="true">{i + 1}</span>
+                <span>{label(id)}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+      <button type="button" class="menu-close">{t(lang, "theme.close")}</button>
+    </dialog>
   </div>
   <noscript>
     <style is:inline>
       .lesson-section[hidden] { display: block; }
-      .action-bar { display: none; }
+      .action-bar, .lesson-bar__icon { display: none; }
     </style>
   </noscript>
 </Base>
@@ -114,14 +138,6 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
   :global(html) {
     scroll-padding: 4rem 0 calc(var(--tabbar-h) + var(--actionbar-h, 5rem) + env(safe-area-inset-bottom));
   }
-  .lesson__prev {
-    margin: var(--space-6) 0 0;
-  }
-  .lesson__prev a:not([hidden]) {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--tap);
-  }
   .action-bar {
     position: fixed;
     inset: auto 0 calc(var(--tabbar-h) + env(safe-area-inset-bottom)) 0;
@@ -142,8 +158,95 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
     margin: 0;
     font-size: var(--step--1);
   }
+  /* Previous (quiet, left) and Next (primary, fills the rest). On the first section Previous is hidden and Next is full width. */
+  .action-bar__row {
+    display: flex;
+    gap: var(--space-2);
+  }
+  .action-bar__prev {
+    flex: none;
+    gap: var(--space-1);
+    padding-inline: var(--space-3) var(--space-4);
+    white-space: nowrap;
+  }
+  .action-bar__prev[hidden] {
+    display: none;
+  }
   .action-bar__btn {
+    flex: 1;
+    min-width: 0;
+  }
+  /* Section menu: a bottom sheet under 768px, centred above (the same sheet as LanguagePicker). */
+  dialog {
+    box-sizing: border-box;
     width: 100%;
+    max-width: none;
+    max-height: 85dvh;
+    margin: auto 0 0;
+    padding: var(--space-5) var(--space-4) calc(var(--space-5) + env(safe-area-inset-bottom));
+    border: 0;
+    border-radius: var(--radius) var(--radius) 0 0;
+    background: var(--color-card);
+    color: var(--color-ink);
+    box-shadow: var(--shadow-card);
+    overflow-y: auto;
+  }
+  dialog::backdrop {
+    background: color-mix(in srgb, var(--color-scrim) 50%, transparent);
+  }
+  .menu__title {
+    margin: 0 0 var(--space-4);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  .menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .menu li + li {
+    margin-top: var(--space-1);
+  }
+  .menu__link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: var(--tap);
+    padding: var(--space-1) var(--space-3);
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .menu__link:active {
+    background: var(--color-surface);
+  }
+  .menu__link[aria-current="step"] {
+    border: 2px solid var(--color-accent);
+    padding: calc(var(--space-1) - 1px) calc(var(--space-3) - 1px); /* the 2px border keeps the row size */
+    font-weight: 700;
+  }
+  .menu__num {
+    flex: none;
+    min-width: 1.5rem;
+    color: var(--color-muted);
+    font-weight: 700;
+    text-align: center;
+  }
+  .menu-close {
+    width: 100%;
+    min-height: var(--tap);
+    margin-top: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--color-ink);
+    font: inherit;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .menu-close:active {
+    background: var(--color-surface);
   }
   @media (min-width: 768px) {
     /* Wide screens: no fixed bar (sticky-action-bar guide), the button follows the content. */
@@ -160,6 +263,13 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
     }
     .action-bar__inner {
       padding-inline: 0;
+    }
+    dialog {
+      max-width: 24rem;
+      margin: auto;
+      padding-bottom: var(--space-5);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
     }
   }
 </style>

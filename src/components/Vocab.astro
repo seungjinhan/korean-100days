@@ -1,9 +1,10 @@
 ---
-// Pattern: list. Korean / romanization / meaning / part of speech / play button.
+// Pattern: list. Dense rows, one idea per screen: Korean + romanization on one line, the meaning below with the part of
+// speech as a small inline tag, and a play button. Two columns from 640px.
 import type { Lang } from "../i18n/langs";
 import { t } from "../i18n/t";
 import type { Lesson } from "../lib/content";
-import KoRow from "./KoRow.astro";
+import PlayButton from "./PlayButton.astro";
 
 interface Props {
   lang: Lang;
@@ -15,17 +16,22 @@ const { lang, words } = Astro.props;
 <ul class="rows">
   {
     words.map((w) => (
-      <KoRow lang={lang} ko={w.ko} roma={w.roma} t={w.t}>
-        <span class="pos muted">{t(lang, `pos.${w.pos}`)}</span>
-      </KoRow>
+      <li class="word">
+        <div class="word__text">
+          <span class="word__head">
+            <span class="word__ko ko" lang="ko">{w.ko}</span> <span class="word__roma muted">{w.roma}</span>
+          </span>
+          <span class="word__meaning">
+            {w.t} <span class="pos">{t(lang, `pos.${w.pos}`)}</span>
+          </span>
+        </div>
+        <PlayButton lang={lang} ko={w.ko} />
+      </li>
     ))
   }
 </ul>
 
 <style>
-  .pos {
-    font-size: var(--step--1);
-  }
   .rows {
     margin: 0;
     padding-inline: var(--space-4);
@@ -34,5 +40,50 @@ const { lang, words } = Astro.props;
     background: var(--color-card);
     box-shadow: var(--shadow-card);
     list-style: none;
+  }
+  .word {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-1) 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .word:last-child {
+    border-bottom: 0;
+  }
+  .word__text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    line-height: var(--lh-tight);
+  }
+  .word__ko {
+    font-weight: 700;
+  }
+  .word__roma {
+    font-size: var(--step--1);
+  }
+  .word__meaning {
+    margin-top: var(--space-1);
+  }
+  .pos {
+    display: inline-block;
+    padding: 0 var(--space-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    color: var(--color-muted);
+    font-size: var(--step--1);
+  }
+  @media (min-width: 640px) {
+    .rows {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: var(--space-5);
+    }
+    /* The last row of the left column is the second-to-last item when it sits in column one. */
+    .word:nth-last-child(2):nth-child(odd) {
+      border-bottom: 0;
+    }
   }
 </style>

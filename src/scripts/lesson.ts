@@ -1,14 +1,19 @@
 // Lesson page client: one section at a time (hash-based), progress saving, audio, quizzes, completion.
+// Moving between sections: Next/Previous in the action bar, the section menu (src/scripts/section-menu.ts) and the
+// ArrowLeft/ArrowRight keys. No swipe: Atlas swipe-navigation rules it out between sections of different kinds.
 import { completeDay, loadProgress, saveProgress, visit, type Progress, type SectionId } from "../lib/progress";
 import { SECTIONS, isSection, nextSection, prevSection, sectionFromHash, sectionIndex } from "../lib/lesson-nav";
 import { initSpeedControls, wireAudioButtons } from "./audio-buttons";
 import { initPracticeQuiz } from "./quiz";
 import { enter } from "./entrance";
+import { initSectionMenu } from "./section-menu";
 
-const root = document.querySelector<HTMLElement>(".lesson");
-if (root) init(root);
+if (typeof document !== "undefined") {
+  const root = document.querySelector<HTMLElement>(".lesson");
+  if (root) init(root);
+}
 
-function init(root: HTMLElement): void {
+export function init(root: HTMLElement): void {
   const d = root.dataset;
   const day = Number(d.day);
   const labels = JSON.parse(d.labels!) as Record<SectionId, string>;
@@ -20,10 +25,11 @@ function init(root: HTMLElement): void {
   const step = byId("lesson-step");
   const bar = byId("lesson-progress");
   const next = byId<HTMLButtonElement>("lesson-next");
-  const prev = byId<HTMLAnchorElement>("lesson-prev");
+  const prev = byId<HTMLButtonElement>("lesson-prev");
   const actionBar = root.querySelector<HTMLElement>(".action-bar")!;
   const done = byId("lesson-complete");
   const status = byId("audio-status");
+  const setMenuCurrent = initSectionMenu(document);
   let current: SectionId = SECTIONS[0];
 
   const focusHeading = (id: string) => {
@@ -51,12 +57,11 @@ function init(root: HTMLElement): void {
     bar.setAttribute("aria-valuenow", String(n));
     bar.setAttribute("aria-valuetext", text);
     (bar.firstElementChild as HTMLElement).style.transform = `scaleX(${n / SECTIONS.length})`;
+    setMenuCurrent?.(id);
 
     const nx = nextSection(id);
     next.textContent = nx ? fill(d.next!, { section: labels[nx] }) : d.finish!;
-    const pv = prevSection(id);
-    prev.hidden = !pv;
-    if (pv) prev.href = `#${pv}`;
+    prev.hidden = !prevSection(id); // the first section has no Previous; Next fills the bar
 
     saveProgress(visit(loadProgress(), day, id));
     if (moveFocus) focusHeading(`${id}-title`);
@@ -96,6 +101,25 @@ function init(root: HTMLElement): void {
     const nx = nextSection(current);
     if (nx) location.hash = nx; // hashchange shows it, and Back returns here
     else finish();
+  });
+
+  prev.addEventListener("click", () => {
+    const pv = prevSection(current);
+    if (pv) location.hash = pv;
+  });
+
+  // ArrowLeft/ArrowRight step through the sections. Not while typing or choosing an answer, with a modifier, in a dialog
+  // or on the completion screen; ArrowRight on the last section does nothing (only the Finish button finishes).
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const target = e.target as Element | null;
+    if (target?.closest?.('input, textarea, select, [role="radio"], [contenteditable]:not([contenteditable="false"])')) return;
+    if (document.querySelector("dialog[open]") || !done.hidden) return;
+    const to = e.key === "ArrowLeft" ? prevSection(current) : nextSection(current);
+    if (!to) return;
+    e.preventDefault();
+    location.hash = to;
   });
 
   window.addEventListener("hashchange", () => {

@@ -122,12 +122,32 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
       expect(svg.hasAttribute(scope)).toBe(true);
     });
 
-    it("has a progressbar, one action button and a Previous link", () => {
+    it("has a progressbar, and Previous (hidden on the first section) left of Next in the action bar", () => {
       const bar = main().querySelector("[role=progressbar]");
       expect(bar?.getAttribute("aria-valuemax")).toBe("7");
       expect(main().querySelector("#lesson-step")?.text.trim()).toBe("1 / 7 · Recap");
-      expect(main().querySelector("#lesson-next")?.text.trim()).toBe("Next: Dialogue");
-      expect(main().querySelector("#lesson-prev")?.text.trim()).toBe("Previous");
+      const buttons = main().querySelectorAll(".action-bar button");
+      expect(buttons.map((b) => b.id)).toEqual(["lesson-prev", "lesson-next"]);
+      expect(buttons[0].text.trim()).toBe("Previous");
+      expect(buttons[0].hasAttribute("hidden")).toBe(true);
+      expect(buttons[0].querySelector("svg[aria-hidden=true]")).not.toBeNull();
+      expect(buttons[1].text.trim()).toBe("Next: Dialogue");
+      expect(main().querySelector("a#lesson-prev")).toBeNull(); // the old bottom text link is gone
+      expect(main().querySelector(".lesson__prev")).toBeNull();
+    });
+
+    it("the step text opens a section menu dialog listing the 7 sections", () => {
+      const trigger = main().querySelector("button#section-menu-btn")!;
+      expect(trigger.getAttribute("aria-haspopup")).toBe("dialog");
+      expect(trigger.querySelector("#lesson-step")).not.toBeNull();
+      const dlg = main().querySelector("dialog#section-menu")!;
+      expect(dlg.getAttribute("aria-labelledby")).toBe("section-menu-title");
+      expect(dlg.querySelector("#section-menu-title")?.text.trim()).toBe(t("en", "home.this-lesson"));
+      const links = dlg.querySelectorAll("ol > li > a");
+      expect(links.map((a) => a.getAttribute("href"))).toEqual(SECTION_IDS.map((id) => `#${id}`));
+      expect(links.map((a) => a.text.trim().replace(/^\d+\s*/, ""))).toEqual(SECTION_IDS.map((id) => t("en", `section.${id}`)));
+      expect(links.map((a) => a.getAttribute("aria-current") ?? null)).toEqual(["step", ...Array(6).fill(null)]);
+      expect(dlg.querySelector("button.menu-close")?.text.trim()).toBe(t("en", "theme.close"));
     });
 
     it("renders the completion screen hidden, with the right next step", () => {
