@@ -34,6 +34,7 @@
   "unit.label": "Unidad {unit}",
   "unit.complete": "¡Unidad {unit} completada!",
   "learn.completed": "(completado)",
+  "learn.up-next": "Siguiente",
   "common.coming-soon": "Próximamente",
   "audio.play": "Reproducir",
   "audio.pause": "Pausa",

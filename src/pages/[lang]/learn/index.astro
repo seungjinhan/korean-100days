@@ -1,5 +1,6 @@
 ---
-// Learn TOC. Patterns: accordion, list.
+// Learn TOC. Patterns: resume-prompt (a named section, no close button), accordion, list.
+// Client logic: src/scripts/learn-list.ts.
 import type { GetStaticPaths } from "astro";
 import Base from "../../../layouts/Base.astro";
 import UnitAccordion from "../../../components/UnitAccordion.astro";
@@ -22,48 +23,63 @@ const units = cur.units.map((u) => ({
     .filter((d) => d.unit === u.unit)
     .map((d) => ({ day: d.day, ko: d.ko, title: d.title[lang], hasContent: available.has(d.day) })),
 }));
-const unitOf = Object.fromEntries(cur.days.map((d) => [d.day, d.unit]));
+const TOTAL_DAYS = 100;
+const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
+const day1 = cur.days.find((d) => d.day === 1)!;
 ---
 
 <Base lang={lang} title={t(lang, "nav.learn")} description={t(lang, "nav.learn")} active="learn">
   <h1>{t(lang, "nav.learn")}</h1>
-  <div class="toc" data-unit-of={JSON.stringify(unitOf)}>
-    {units.map((u) => <UnitAccordion lang={lang} unit={u.unit} title={u.title} days={u.days} expanded={u.unit === 1} />)}
+  <section
+    class="resume"
+    aria-labelledby="resume-link"
+    data-learn={learn}
+    data-total={TOTAL_DAYS}
+    data-resume={t(lang, "home.resume")}
+    data-progress={t(lang, "home.progress")}
+    data-day-label={t(lang, "lesson.day")}
+    data-published={JSON.stringify(listLessonDays())}
+  >
+    <p class="resume__day"><span id="resume-day">{t(lang, "lesson.day", { day: 1 })}</span><span class="resume__ko ko" lang="ko" id="resume-ko">{day1.ko}</span></p>
+    <p id="resume-title">{day1.title[lang]}</p>
+    <p class="resume__progress muted" id="resume-progress">{t(lang, "home.progress", { done: 0, total: TOTAL_DAYS })}</p>
+    <a class="btn resume__action" id="resume-link" href={`${learn}day-1/`}>{t(lang, "home.start")}</a>
+  </section>
+  <div class="toc">
+    {units.map((u) => <UnitAccordion lang={lang} unit={u.unit} title={u.title} days={u.days} expanded={u.days.some((d) => d.hasContent)} />)}
   </div>
 </Base>
 
 <script>
-  import { loadProgress } from "../../../lib/progress";
-
-  const toc = document.querySelector<HTMLElement>(".toc");
-  if (toc) {
-    const unitOf = JSON.parse(toc.dataset.unitOf!) as Record<string, number>;
-    const p = loadProgress();
-    const set = (unit: number, open: boolean) => {
-      const btn = document.getElementById(`unit-${unit}-btn`);
-      const panel = document.getElementById(`unit-${unit}-panel`);
-      if (!btn || !panel) return;
-      btn.setAttribute("aria-expanded", String(open));
-      panel.hidden = !open;
-    };
-
-    for (const day of p.completed) {
-      const li = toc.querySelector(`li[data-day="${day}"]`);
-      if (!li) continue;
-      li.querySelectorAll<HTMLElement>(".day__check, .day__done").forEach((el) => (el.hidden = false));
-    }
-    toc.querySelectorAll<HTMLElement>(".unit").forEach((section) => {
-      section.querySelector(".unit__done")!.textContent = String(section.querySelectorAll(".day__check:not([hidden])").length);
-    });
-
-    const cur = p.last ? unitOf[p.last.day] : undefined;
-    if (cur && cur !== 1) {
-      set(1, false);
-      set(cur, true);
-    }
-
-    toc.querySelectorAll<HTMLButtonElement>(".unit__button").forEach((btn) => {
-      btn.addEventListener("click", () => set(Number(btn.closest<HTMLElement>(".unit")!.dataset.unit), btn.getAttribute("aria-expanded") !== "true"));
-    });
-  }
+  import "../../../scripts/learn-list";
 </script>
+
+<style>
+  .resume {
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius);
+    background: var(--color-card);
+    box-shadow: var(--shadow-card);
+  }
+  .resume p {
+    margin: 0;
+  }
+  .resume__day {
+    color: var(--color-muted);
+  }
+  .resume__ko {
+    margin-inline-start: var(--space-2);
+    color: var(--color-ink);
+    font-weight: 700;
+  }
+  .resume .resume__progress {
+    margin-top: var(--space-1);
+    font-size: var(--step--1);
+  }
+  .resume__action {
+    width: 100%;
+    margin-top: var(--space-4);
+  }
+</style>

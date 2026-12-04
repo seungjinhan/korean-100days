@@ -34,6 +34,7 @@
   "unit.label": "第 {unit} 单元",
   "unit.complete": "第 {unit} 单元完成！",
   "learn.completed": "（已完成）",
+  "learn.up-next": "接下来",
   "common.coming-soon": "即将推出",
   "audio.play": "播放",
   "audio.pause": "暂停",

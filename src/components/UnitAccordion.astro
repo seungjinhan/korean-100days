@@ -1,5 +1,7 @@
 ---
 // Patterns: accordion (heading > button, aria-expanded/aria-controls, region) and list.
+// A unit with no published lesson is muted and says "Coming soon" instead of a count; it still opens to preview the titles.
+// Each lesson row carries a hidden "Up next" label; src/scripts/learn-list.ts shows it on the day the resume card links to.
 import { t } from "../i18n/t";
 import type { Lang } from "../i18n/langs";
 
@@ -18,9 +20,10 @@ interface Props {
 }
 const { lang, unit, title, days, expanded } = Astro.props;
 const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
+const soon = !days.some((d) => d.hasContent);
 ---
 
-<section class="unit" data-unit={unit}>
+<section class:list={["unit", soon && "unit--soon"]} data-unit={unit}>
   <h2 class="unit__heading">
     <button
       type="button"
@@ -30,7 +33,13 @@ const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
       aria-controls={`unit-${unit}-panel`}
     >
       <span class="unit__name">{t(lang, "unit.label", { unit })} · {title}</span>
-      <span class="unit__count"><span class="unit__done">0</span> / {days.length}</span>
+      {
+        soon ? (
+          <span class="unit__count">{t(lang, "common.coming-soon")}</span>
+        ) : (
+          <span class="unit__count"><span class="unit__done">0</span> / {days.length}</span>
+        )
+      }
       <svg class="unit__chevron" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
         <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
       </svg>
@@ -52,7 +61,10 @@ const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
           return (
             <li data-day={d.day}>
               {d.hasContent ? (
-                <a class="day" href={`${learn}day-${d.day}/`}>{body}</a>
+                <a class="day" href={`${learn}day-${d.day}/`}>
+                  {body}
+                  <span class="day__next" hidden>{t(lang, "learn.up-next")}</span>
+                </a>
               ) : (
                 <div class="day day--soon">{body}</div>
               )}
@@ -114,8 +126,8 @@ const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
   }
   .day {
     display: grid;
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas: "label ko check" "title title title";
+    grid-template-columns: auto 1fr auto auto;
+    grid-template-areas: "label ko next check" "title title title title";
     align-items: baseline;
     column-gap: var(--space-3);
     min-height: var(--tap);
@@ -142,6 +154,24 @@ const learn = `${import.meta.env.BASE_URL}${lang}/learn/`;
     grid-area: check;
     color: var(--color-success);
     font-weight: 700;
+  }
+  /* Up next: an accent edge plus a visible label (never colour alone). The inset shadow does not move layout. */
+  .day[aria-current="step"] {
+    box-shadow: inset 3px 0 0 var(--color-accent);
+  }
+  .day__next {
+    grid-area: next;
+    align-self: center;
+    padding: 0 var(--space-2);
+    border-radius: var(--radius-pill);
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-size: var(--step--1);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .unit--soon .unit__button {
+    color: var(--color-muted);
   }
   .day--soon,
   .day--soon .day__ko {

@@ -26,9 +26,50 @@ describe.skipIf(missing)("/en/learn/ (needs `npm run build`)", () => {
     }
   });
 
-  it("expands only unit 1 in the server render", () => {
-    const states = doc().querySelectorAll("h2 button").map((b) => b.getAttribute("aria-expanded"));
-    expect(states).toEqual(["true", ...Array(9).fill("false")]);
+  it("server-renders units with a published lesson expanded and the rest collapsed, muted, with Coming soon", () => {
+    const have = new Set(listLessonDays());
+    expect([...have].sort((a, b) => a - b)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1)); // Units 1-2
+    const units = doc().querySelectorAll("section.unit");
+    expect(units).toHaveLength(10);
+    units.forEach((u, i) => {
+      const btn = u.querySelector("h2 button")!;
+      const panel = u.querySelector("[role=region]")!;
+      const count = btn.querySelector(".unit__count")!.text.trim();
+      if (i < 2) {
+        expect(btn.getAttribute("aria-expanded"), `unit ${i + 1}`).toBe("true");
+        expect(panel.hasAttribute("hidden")).toBe(false);
+        expect(count).toBe("0 / 10");
+        expect(u.classList.contains("unit--soon")).toBe(false);
+      } else {
+        expect(btn.getAttribute("aria-expanded"), `unit ${i + 1}`).toBe("false");
+        expect(panel.hasAttribute("hidden")).toBe(true);
+        expect(count).toBe("Coming soon");
+        expect(u.classList.contains("unit--soon")).toBe(true);
+      }
+    });
+  });
+
+  it("has a named resume section that server-renders Start Day 1 with the published days", () => {
+    const card = doc().querySelector("section.resume")!;
+    expect(card.getAttribute("aria-labelledby")).toBe("resume-link");
+    const link = card.querySelector("#resume-link")!;
+    expect(link.text.trim()).toBe("Start Day 1");
+    expect(link.getAttribute("href")).toBe(`${BASE}en/learn/day-1/`);
+    expect(card.querySelector("#resume-progress")?.text.trim()).toBe("0 / 100 days");
+    expect(JSON.parse(card.getAttribute("data-published")!)).toEqual(listLessonDays());
+    expect(card.querySelector("button")).toBeNull(); // no close button
+  });
+
+  it("each lesson row has a hidden Up next label for the client to show", () => {
+    for (const r of rows()) {
+      const label = r.querySelector(".day__next");
+      if (r.querySelector("a")) {
+        expect(label?.text.trim()).toBe("Up next");
+        expect(label?.hasAttribute("hidden")).toBe(true);
+      } else {
+        expect(label).toBeNull();
+      }
+    }
   });
 
   it("has 100 day rows with a Korean sentence", () => {

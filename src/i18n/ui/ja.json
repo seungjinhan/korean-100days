@@ -34,6 +34,7 @@
   "unit.label": "ユニット{unit}",
   "unit.complete": "ユニット{unit} 完了！",
   "learn.completed": "（完了）",
+  "learn.up-next": "次はここ",
   "common.coming-soon": "準備中",
   "audio.play": "再生",
   "audio.pause": "一時停止",
