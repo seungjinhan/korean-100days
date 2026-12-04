@@ -46,8 +46,8 @@ export function initLearnList(root: Document): void {
     root.getElementById("resume-progress")!.textContent = fill(d.progress!, { done: Math.min(p.completed.length, total), total });
   }
 
-  // Up next: the row the card links to.
-  const next = row?.querySelector<HTMLElement>("a.day");
+  // Up next: the row the card links to, unless that day is already done (the last published day, finished).
+  const next = p.completed.includes(shown) ? null : row?.querySelector<HTMLElement>("a.day");
   if (next) {
     next.setAttribute("aria-current", "step");
     next.querySelector<HTMLElement>(".day__next")!.hidden = false;

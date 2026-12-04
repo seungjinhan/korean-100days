@@ -79,6 +79,13 @@ describe("learn list client", () => {
     expect(marked()).toEqual(["11"]);
   });
 
+  it("does not mark a completed resume day as up next (last published day done), but the card still continues it", () => {
+    const { $, marked } = setup({ last: { day: 20, section: "review" }, completed: range(1, 20) });
+    expect($("#resume-link").textContent).toBe("Continue Day 20");
+    expect(marked()).toEqual([]);
+    expect(Array.from($(".toc").querySelectorAll(".day__next:not([hidden])"))).toHaveLength(0);
+  });
+
   it("never collapses Unit 1 when the learner is in another unit", () => {
     const { $ } = setup({ last: { day: 15, section: "dialogue" }, completed: range(1, 14) });
     expect($("#unit-1-btn").getAttribute("aria-expanded")).toBe("true");

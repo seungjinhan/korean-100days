@@ -85,7 +85,7 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
               <path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
-            {t(lang, "lesson.prev")}
+            <span class="action-bar__prev-label">{t(lang, "lesson.prev")}</span>
           </button>
           <button type="button" class="btn action-bar__btn" id="lesson-next">
             {t(lang, "lesson.next", { section: label(SECTIONS[1]) })}
@@ -175,6 +175,24 @@ const dayLabel = t(lang, "lesson.day", { day: lesson.day });
   .action-bar__btn {
     flex: 1;
     min-width: 0;
+    padding-inline: var(--space-3);
+    line-height: var(--lh-tight); /* two-line labels stay compact */
+  }
+  /* Narrow phones: Previous becomes a chevron-only 44px button; its label stays as the accessible name. */
+  @media (max-width: 359px) {
+    .action-bar__prev {
+      min-width: var(--tap);
+      padding-inline: var(--space-2);
+    }
+    .action-bar__prev-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
   }
   /* Section menu: a bottom sheet under 768px, centred above (the same sheet as LanguagePicker). */
   dialog {

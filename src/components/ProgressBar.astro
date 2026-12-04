@@ -1,6 +1,7 @@
 ---
 // Lesson progress. Patterns: progress-bar inside a sticky-header ("3 / 7 · Grammar").
 // The step text is also the button that opens the section menu (#section-menu in day-[n].astro, src/scripts/section-menu.ts).
+// It is rendered disabled (inert, out of the tab order without JS); section-menu.ts enables it.
 interface Props {
   /** Visible text, e.g. "1 / 7 · Recap". */
   text: string;
@@ -12,7 +13,7 @@ const { text, now, max, labelledby } = Astro.props;
 ---
 
 <div class="lesson-bar">
-  <button type="button" class="lesson-bar__btn" id="section-menu-btn" aria-haspopup="dialog">
+  <button type="button" class="lesson-bar__btn" id="section-menu-btn" aria-haspopup="dialog" disabled>
     <span id="lesson-step">{text}</span>
     <svg class="lesson-bar__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
       <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -60,7 +61,10 @@ const { text, now, max, labelledby } = Astro.props;
     cursor: pointer;
     touch-action: manipulation;
   }
-  .lesson-bar__btn:active {
+  .lesson-bar__btn:disabled {
+    cursor: default;
+  }
+  .lesson-bar__btn:active:not(:disabled) {
     background: var(--color-surface);
   }
   .lesson-bar__icon {

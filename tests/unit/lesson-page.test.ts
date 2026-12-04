@@ -196,11 +196,23 @@ describe("lesson page navigation", () => {
       expect(t.focused()).toBe(t.document.querySelector('#section-menu a[data-section="dialogue"]'));
       t.document.querySelector('#section-menu a[data-section="extra"]')!.dispatchEvent(t.ev("click"));
       expect(t.dlg.hasAttribute("open")).toBe(false);
-      expect(t.focused()).toBe(t.$("section-menu-btn")); // close returns focus first
+      expect(t.focused()).not.toBe(t.$("section-menu-btn")); // a tap does not pull focus back to the trigger
       t.go("extra"); // the link's default action (no navigation in this DOM)
       expect(t.shown()).toEqual(["extra"]);
       expect(t.focused()).toBe(t.$("extra-title"));
       expect(t.$("lesson-step").textContent).toBe("6 / 7 · EXTRA");
+    });
+
+    it("on the completion screen, choosing the current section (no hashchange) shows it again", () => {
+      const t = setup("#review");
+      t.$("lesson-next").dispatchEvent(t.ev("click")); // Finish
+      expect(t.$("lesson-complete").hidden).toBe(false);
+      t.$("section-menu-btn").dispatchEvent(t.ev("click"));
+      t.document.querySelector('#section-menu a[data-section="review"]')!.dispatchEvent(t.ev("click"));
+      expect(t.hash()).toBe("#review");
+      expect(t.$("lesson-complete").hidden).toBe(true);
+      expect(t.shown()).toEqual(["review"]);
+      expect(t.focused()).toBe(t.$("review-title"));
     });
 
     it("closing without a jump returns focus to the trigger", () => {

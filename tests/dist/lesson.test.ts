@@ -129,6 +129,7 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
       const buttons = main().querySelectorAll(".action-bar button");
       expect(buttons.map((b) => b.id)).toEqual(["lesson-prev", "lesson-next"]);
       expect(buttons[0].text.trim()).toBe("Previous");
+      expect(buttons[0].querySelector(".action-bar__prev-label")?.text.trim()).toBe("Previous"); // the name when chevron-only
       expect(buttons[0].hasAttribute("hidden")).toBe(true);
       expect(buttons[0].querySelector("svg[aria-hidden=true]")).not.toBeNull();
       expect(buttons[1].text.trim()).toBe("Next: Dialogue");
@@ -139,6 +140,7 @@ describe.skipIf(missing)("lesson pages (needs `npm run build`)", () => {
     it("the step text opens a section menu dialog listing the 7 sections", () => {
       const trigger = main().querySelector("button#section-menu-btn")!;
       expect(trigger.getAttribute("aria-haspopup")).toBe("dialog");
+      expect(trigger.hasAttribute("disabled")).toBe(true); // inert without JS; src/scripts/section-menu.ts enables it
       expect(trigger.querySelector("#lesson-step")).not.toBeNull();
       const dlg = main().querySelector("dialog#section-menu")!;
       expect(dlg.getAttribute("aria-labelledby")).toBe("section-menu-title");

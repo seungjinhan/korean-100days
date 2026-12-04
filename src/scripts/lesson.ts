@@ -29,7 +29,10 @@ export function init(root: HTMLElement): void {
   const actionBar = root.querySelector<HTMLElement>(".action-bar")!;
   const done = byId("lesson-complete");
   const status = byId("audio-status");
-  const setMenuCurrent = initSectionMenu(document);
+  // Choosing the section already in the hash fires no hashchange (e.g. Review from the completion screen): show it here.
+  const setMenuCurrent = initSectionMenu(document, (id) => {
+    if (location.hash === `#${id}` && isSection(id)) show(id, true);
+  });
   let current: SectionId = SECTIONS[0];
 
   const focusHeading = (id: string) => {

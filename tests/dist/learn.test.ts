@@ -28,14 +28,15 @@ describe.skipIf(missing)("/en/learn/ (needs `npm run build`)", () => {
 
   it("server-renders units with a published lesson expanded and the rest collapsed, muted, with Coming soon", () => {
     const have = new Set(listLessonDays());
-    expect([...have].sort((a, b) => a - b)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1)); // Units 1-2
     const units = doc().querySelectorAll("section.unit");
     expect(units).toHaveLength(10);
     units.forEach((u, i) => {
       const btn = u.querySelector("h2 button")!;
       const panel = u.querySelector("[role=region]")!;
       const count = btn.querySelector(".unit__count")!.text.trim();
-      if (i < 2) {
+      // A unit is open exactly when one of its days has content.
+      const published = u.querySelectorAll("li[data-day]").some((r) => have.has(Number(r.getAttribute("data-day"))));
+      if (published) {
         expect(btn.getAttribute("aria-expanded"), `unit ${i + 1}`).toBe("true");
         expect(panel.hasAttribute("hidden")).toBe(false);
         expect(count).toBe("0 / 10");
